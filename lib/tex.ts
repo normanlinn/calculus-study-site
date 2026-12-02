@@ -28,6 +28,8 @@ function renderBlock(b: Block): Block {
       return { ...b, html: tex(b.html) };
     case "lab":
       return { ...b, html: tex(b.html) };
+    case "video":
+      return { ...b, summary: tex(b.summary) };
     case "rules":
       return { ...b, items: b.items.map((i) => ({ ...i, html: tex(i.html) })) };
     case "examples":

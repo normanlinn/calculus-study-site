@@ -10493,6 +10493,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-4-3",
+    "title": "Reading f′ and f″ on a graph",
+    "summary": "Watch a tangent line sweep across \\(f(x)=x^3-3x\\): green where \\(f'>0\\) (increasing), red where \\(f'<0\\) (decreasing), local extrema where \\(f'=0\\), and the inflection point where \\(f''\\) flips sign.",
+    "src": "/videos/4-3.mp4",
+    "poster": "/videos/4-3.jpg",
+    "duration": "0:13"
+   },
+   {
     "type": "heading",
     "text": "The routine (sign chart)"
    },
@@ -11371,6 +11380,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-4-4",
+    "title": "Why 0/0 becomes f′/g′",
+    "summary": "Zooming in near \\(x=0\\) shows why two curves passing through \\((0,0)\\) act like their tangent lines \\(f'(0)x\\) and \\(g'(0)x\\), plus quick rewrites for \\(0\\cdot\\infty\\), \\(\\infty-\\infty\\), and \\(1^\\infty\\).",
+    "src": "/videos/4-4.mp4",
+    "poster": "/videos/4-4.jpg",
+    "duration": "0:11"
+   },
+   {
     "type": "heading",
     "text": "Worked examples"
    },
@@ -12023,6 +12041,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-4-5",
+    "title": "Curve sketching step by step",
+    "summary": "See the A–H checklist build \\(f(x)=\\frac{x^2}{x-1}\\) from scratch: vertical asymptote \\(x=1\\), slant asymptote \\(y=x+1\\), critical points \\((0,0)\\) and \\((2,4)\\), and both branches.",
+    "src": "/videos/4-5.mp4",
+    "poster": "/videos/4-5.jpg",
+    "duration": "0:10"
+   },
+   {
     "type": "heading",
     "text": "Practice",
     "id": "practice"
@@ -12520,6 +12547,15 @@ export const sections: Section[] = [
       "html": "<span class=\"tag\">Justify it</span><p>Write one line such as “\\(f''>0\\), so this is a min” or “\\(f'\\) changes \\(+\\to-\\)”. Teachers take marks off without it.</p>"
      }
     ]
+   },
+   {
+    "type": "video",
+    "id": "vid-4-7",
+    "title": "Objective, constraint, and the peak",
+    "summary": "Watch a fenced river rectangle morph with fixed perimeter \\(2x+y=24\\) while tracking the area curve \\(A(x)=24x-2x^2\\) to its peak at \\(x=6,\\ y=12\\).",
+    "src": "/videos/4-7.mp4",
+    "poster": "/videos/4-7.jpg",
+    "duration": "0:10"
    },
    {
     "type": "heading",
@@ -13664,6 +13700,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-4-8",
+    "title": "Sliding down tangent lines to a root",
+    "summary": "See two iterations of \\(x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\) on \\(f(x)=x^2-2\\) starting at \\(x_1=2\\), converging rapidly toward \\(\\sqrt{2}\\).",
+    "src": "/videos/4-8.mp4",
+    "poster": "/videos/4-8.jpg",
+    "duration": "0:10"
+   },
+   {
     "type": "heading",
     "text": "Practice",
     "id": "practice"
@@ -14284,6 +14329,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-4-9",
+    "title": "Why +C shifts curves vertically",
+    "summary": "Every curve \\(F(x)=0.6x^2+C\\) shares the exact same tangent slope at any \\(x\\); an initial condition like \\(F(0)=2\\) pins down the single curve \\(C=2\\).",
+    "src": "/videos/4-9.mp4",
+    "poster": "/videos/4-9.jpg",
+    "duration": "0:10"
+   },
+   {
     "type": "heading",
     "text": "Practice",
     "id": "practice"
@@ -14840,6 +14894,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-5-1",
+    "title": "Left, right & midpoint rectangles",
+    "summary": "Compare \\(L_4\\), \\(R_4\\), and \\(M_4\\) under \\(f(x)=x^2\\) on \\([0,2]\\), then watch the approximation tighten as \\(n\\to 32\\) toward the exact area \\(\\frac{8}{3}\\).",
+    "src": "/videos/5-1.mp4",
+    "poster": "/videos/5-1.jpg",
+    "duration": "0:12"
+   },
+   {
     "type": "heading",
     "text": "Practice",
     "id": "practice"
@@ -15108,6 +15171,15 @@ export const sections: Section[] = [
       "html": "<span class=\"tag\">Geometry shortcut</span><p>Lines and semicircles: use triangle, rectangle, trapezoid or circle area formulas directly.</p>"
      }
     ]
+   },
+   {
+    "type": "video",
+    "id": "vid-5-2",
+    "title": "Net signed area: above (+) vs below (−)",
+    "summary": "See why a definite integral subtracts area below the \\(x\\)-axis from area above it using \\(\\int_0^3 (2-x)\\,dx = (+2)+(-0.5)=1.5\\), plus the limit-swap and split-interval rules.",
+    "src": "/videos/5-2.mp4",
+    "poster": "/videos/5-2.jpg",
+    "duration": "0:10"
    },
    {
     "type": "heading",
@@ -15420,6 +15492,15 @@ export const sections: Section[] = [
       "html": "<span class=\"tag\">Needs continuity</span><p>\\(f\\) must be continuous on \\([a,b]\\). \\(\\int_{-1}^1\\frac1{x^2}dx\\) can't be done with FTC.</p>"
      }
     ]
+   },
+   {
+    "type": "video",
+    "id": "vid-5-3",
+    "title": "Both parts of the Fundamental Theorem",
+    "summary": "Watch the thin slice of height \\(f(x)\\) add area at rate \\(g'(x)=f(x)\\) (Part 1, plus the chain rule for \\(u(x)\\)), and connect it to \\(\\int_a^b f(x)\\,dx = F(b)-F(a)\\) (Part 2).",
+    "src": "/videos/5-3.mp4",
+    "poster": "/videos/5-3.jpg",
+    "duration": "0:10"
    },
    {
     "type": "heading",
@@ -15800,6 +15881,15 @@ export const sections: Section[] = [
     ]
    },
    {
+    "type": "video",
+    "id": "vid-5-4",
+    "title": "Displacement vs. total distance",
+    "summary": "Follow a particle with velocity \\(v(t)=2-t\\) moving \\(+2\\) m forward then \\(-2\\) m back: displacement is \\(\\int_0^4 v\\,dt=0\\) m, while total distance is \\(\\int_0^4 |v|\\,dt=4\\) m.",
+    "src": "/videos/5-4.mp4",
+    "poster": "/videos/5-4.jpg",
+    "duration": "0:10"
+   },
+   {
     "type": "heading",
     "text": "Practice",
     "id": "practice"
@@ -16100,6 +16190,15 @@ export const sections: Section[] = [
       "html": "<span class=\"tag\">Useful results</span><p>\\(\\int\\tan x\\,dx=\\ln|\\sec x|+C\\) · \\(\\int e^{kx}dx=\\frac1ke^{kx}+C\\) · \\(\\int\\cos(kx)dx=\\frac1k\\sin(kx)+C\\)</p>"
      }
     ]
+   },
+   {
+    "type": "video",
+    "id": "vid-5-5",
+    "title": "u-substitution & changing the limits",
+    "summary": "Walk through \\(\\int_0^1 2x(x^2+1)^2\\,dx\\) with \\(u=x^2+1\\), \\(du=2x\\,dx\\), and see how changing limits \\([0,1]\\to[1,2]\\) transforms it into an equal-area integral \\(\\int_1^2 u^2\\,du=\\frac{7}{3}\\).",
+    "src": "/videos/5-5.mp4",
+    "poster": "/videos/5-5.jpg",
+    "duration": "0:10"
    },
    {
     "type": "heading",

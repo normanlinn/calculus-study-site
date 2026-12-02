@@ -4,6 +4,7 @@ export type Block =
   | { type: "heading"; text: string; id?: string }
   | { type: "prose"; html: string }
   | { type: "lab"; id: LabId; html: string }
+  | { type: "video"; id: string; title: string; summary: string; src: string; poster?: string; duration?: string }
   | { type: "rules"; items: { key: boolean; html: string }[] }
   | { type: "examples"; items: { label: string; html: string }[] }
   | { type: "practice"; items: Problem[] }

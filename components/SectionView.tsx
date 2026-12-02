@@ -1,5 +1,6 @@
 import type { Block } from "@/content/types";
 import Lab from "./Lab";
+import VideoExplainer from "./VideoExplainer";
 import Problem from "./Problem";
 import Quiz from "./Quiz";
 import Flashcards from "./Flashcards";
@@ -19,6 +20,19 @@ function BlockView({ b }: { b: Block }) {
       return <Reveal><H className="prose" html={b.html} /></Reveal>;
     case "lab":
       return <Reveal><Lab id={b.id} html={b.html} /></Reveal>;
+    case "video":
+      return (
+        <Reveal>
+          <VideoExplainer
+            id={b.id}
+            title={b.title}
+            summary={b.summary}
+            src={b.src}
+            poster={b.poster}
+            duration={b.duration}
+          />
+        </Reveal>
+      );
     case "rules":
       return <Stagger className="rules">{b.items.map((r, i) => <H key={i} className={"rule" + (r.key ? " key" : "")} html={r.html} />)}</Stagger>;
     case "examples":
