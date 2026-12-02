@@ -13532,19 +13532,19 @@ export const sections: Section[] = [
  {
   "id": "m3plan",
   "slug": "midterm-3",
-  "num": "Midterm 3 · Tue, Dec 1",
+  "num": "Midterm 3 · Thu, Dec 3",
   "title": "Midterm 3 study plan",
-  "lede": "Midterm 3 is Tue, Dec 1. It most likely covers everything since Midterm 2: §4.3–4.9 and Ch. 5. A week-long plan, the sections, and a practice exam.",
+  "lede": "Midterm 3 moved to Thu, Dec 3 (weather in LA). It most likely covers everything since Midterm 2: §4.3–4.9 and Ch. 5. A week-long plan, the sections, and a practice exam.",
   "unit": "m3",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-12-01",
+    "target": "2026-12-03",
     "label": "Midterm 3"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Check the coverage in class.</strong> The syllabus only says Midterm 3 is Dec 1. This plan assumes it covers §4.3–4.9 and §5.1–5.5 (everything after Midterm 2; §4.2 was read-only and §4.6 is skipped). If the review day says otherwise, drop what isn't on it.</p>"
+    "html": "<p class=\"callout\"><strong>Check the coverage in class.</strong> The syllabus said Dec 1; it moved to Thu, Dec 3 because of the weather. This plan assumes it covers §4.3–4.9 and §5.1–5.5 (everything after Midterm 2; §4.2 was read-only and §4.6 is skipped). If the review day says otherwise, drop what isn't on it.</p>"
    },
    {
     "type": "heading",
@@ -13573,11 +13573,11 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Day by day to Dec 1"
+    "text": "Day by day to Dec 3"
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Tue Nov 24 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Wed Nov 25 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Thu Nov 26 (Thanksgiving) · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Fri Nov 27 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Sat Nov 28 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Sun Nov 29 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Mon Nov 30 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky. Sleep early.</li><li><strong>Tue Dec 1 · Midterm 3.</strong> 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">Quiz 6 (take-home) is also due Dec 1. Its problems are the same skills, so it doubles as practice.</p>"
+    "html": "<ol class=\"steps\"><li><strong>Tue Nov 24 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Wed Nov 25 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Thu Nov 26 (Thanksgiving) · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Fri Nov 27 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Sat Nov 28 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Sun Nov 29 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Mon Nov 30 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Tue Dec 1 · Ch. 5, again.</strong> The midterm moved, so use today: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish Quiz 6.</li><li><strong>Wed Dec 2 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Thu Dec 3 · Midterm 3.</strong> 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">Quiz 6 (take-home) is due with the midterm. Its problems are the same skills, so it doubles as practice.</p>"
    },
    {
     "type": "heading",
@@ -13632,7 +13632,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>On Midterm 3 (Tue, Dec 1) and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>"
+    "html": "<p class=\"callout\"><strong>On Midterm 3 (Thu, Dec 3) and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>"
    },
    {
     "type": "prose",
@@ -17226,7 +17226,7 @@ export const sections: Section[] = [
    },
    {
     "type": "countdown",
-    "target": "2026-12-01",
+    "target": "2026-12-03",
     "label": "Midterm 3"
    },
    {
@@ -17242,7 +17242,7 @@ export const sections: Section[] = [
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Midterm 3 · Tue Dec 1</span><p>Most likely the rest of Ch. 4 and Ch. 5 (whatever is covered after Midterm 2). A review is held the class before each exam.</p>"
+      "html": "<span class=\"tag\">Midterm 3 · Thu Dec 3</span><p>Most likely the rest of Ch. 4 and Ch. 5 (whatever is covered after Midterm 2). A review is held the class before each exam.</p>"
      },
      {
       "key": true,
@@ -17274,7 +17274,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Now → Tue Dec 1:</strong> follow the <a href=\"/midterm-3/\">Midterm 3 plan</a> (§4.3–5.5, plus the <a href=\"/warmup/\">warm-up</a> on day one). That covers a third of the final.</li><li><strong>Wed Dec 2 · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Thu Dec 3 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Fri Dec 4 · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Sat Dec 5 · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Sun Dec 6 · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Mon Dec 7 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Tue Dec 8 · final, 2:25 pm.</strong> Do the problems you are sure of first, then come back.</li></ol>"
+    "html": "<ol class=\"steps\"><li><strong>Now → Thu Dec 3:</strong> follow the <a href=\"/midterm-3/\">Midterm 3 plan</a> (§4.3–5.5, plus the <a href=\"/warmup/\">warm-up</a> on day one). That covers a third of the final.</li><li><strong>Fri Dec 4 · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Sat Dec 5 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Sat Dec 5 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Sun Dec 6 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Sun Dec 6 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Mon Dec 7 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Tue Dec 8 · final, 2:25 pm.</strong> Do the problems you are sure of first, then come back.</li></ol>"
    },
    {
     "type": "heading",

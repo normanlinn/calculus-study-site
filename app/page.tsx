@@ -42,13 +42,13 @@ export default function Home() {
         <HeroTitle />
         <HeroFade delay={0.35}>
           <p className="lede">
-            Midterm 3 is Tue, Dec 1 (§4.3–5.5) and the final is Tue, Dec 8 (everything, Ch. 1–5).
+            Midterm 3 moved to Thu, Dec 3 because of the weather (§4.3–5.5) and the final is Tue, Dec 8 (everything, Ch. 1–5).
             Every section has a short lesson and practice problems you can step through line by line, plus a practice exam for each test and a day-by-day plan.
           </p>
         </HeroFade>
         <HeroFade delay={0.45}>
           <div className="countdowns">
-            <Link href="/midterm-3/"><Countdown target="2026-12-01" label="Midterm 3" /></Link>
+            <Link href="/midterm-3/"><Countdown target="2026-12-03" label="Midterm 3" /></Link>
             <Link href="/final/"><Countdown target="2026-12-08" label="Final" /></Link>
           </div>
         </HeroFade>
@@ -62,7 +62,7 @@ export default function Home() {
           </div>
         </HeroFade>
       </section>
-      <h2 className="unit-head">Midterm 3 · §4.3–5.5 <span>Tue, Dec 1</span></h2>
+      <h2 className="unit-head">Midterm 3 · §4.3–5.5 <span>Thu, Dec 3</span></h2>
       <Cards list={m3} />
       <h2 className="unit-head">Final · Ch. 1–5, plus Midterm 1 material <span>Tue, Dec 8</span></h2>
       <Cards list={later} />

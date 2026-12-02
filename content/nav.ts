@@ -55,7 +55,7 @@ const SHORT: Record<string, string> = {
 };
 
 export const UNITS: { id: Unit; label: string; long: string; date: string | null }[] = [
-  { id: "m3", label: "Midterm 3", long: "Midterm 3 · §4.3–5.5", date: "2026-12-01" },
+  { id: "m3", label: "Midterm 3", long: "Midterm 3 · §4.3–5.5", date: "2026-12-03" },
   { id: "later", label: "Final", long: "Final · everything, Ch. 1–5", date: "2026-12-08" },
   { id: "q5", label: "Q5", long: "Quiz 5 · §4.3, 4.4, 4.5, 4.7", date: "2026-11-17" },
   { id: "q4", label: "Q4", long: "Quiz 4 · §3.6–4.1", date: "2026-10-27" },
