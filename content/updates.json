@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "Practice #7 now ends with \"Going deeper\": why +C (a family of shifted curves), why the point picks one, why the backwards power rule works, why n ≠ −1, and why −3/x² becomes +3/x."
+  },
+  {
+    "date": "2026-12-03",
     "text": "Midterm 3 practice #7 (find f from f′) now has a 10-step walkthrough: rewriting 3/x² as 3x⁻², the backwards power rule term by term, why −3/x² becomes +3/x, a derivative check, and solving for C."
   },
   {
