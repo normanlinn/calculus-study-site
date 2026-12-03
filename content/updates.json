@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "All 44 practice problems on the §4.9 and §5.1–5.5 pages now have detailed walkthroughs (antiderivatives, Riemann sums, area by geometry, the limit definition, both parts of the FTC, net change, displacement vs. distance, and substitution). Every problem explains each step, ends with a check, and lists the common mistakes; the debugger step-through follows the same steps."
+  },
+  {
+    "date": "2026-12-03",
     "text": "Every integral problem on the Midterm 3 practice exam (#8–#14) now has a detailed walkthrough: Riemann sums (L₃ and reading a limit of sums as an integral), FTC part 1 with the chain rule, FTC part 2 with roots, substitution with and without limits, and displacement vs. distance. Each ends with a check and the common mistakes."
   },
   {

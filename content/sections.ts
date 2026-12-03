@@ -14353,11 +14353,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Term by term: add one to each power and divide by the new power.</p>"
+        "html": "<p>Power rule backwards on each term: add 1 to the exponent, divide by the new exponent. A constant \\(k\\) becomes \\(kx\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Power 3 becomes 4, divide by 4.</p>\\[\\displaystyle 4x^3\\to\\frac{4x^4}{4}=x^4\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle -6x\\to-\\frac{6x^2}{2}=-3x^2\\]<p><strong>Step 3.</strong> A constant picks up an \\(x\\).</p>\\[\\displaystyle 2\\to2x\\]<p><strong>Step 4.</strong> Check: \\(F'=4x^3-6x+2\\). ✓</p>\\[\\displaystyle F=x^4-3x^2+2x+C\\]<p><strong>What you found:</strong></p><ul><li>\\(F=x^4-3x^2+2x+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> An antiderivative \\(F\\) is a function whose derivative is \\(f\\). Work one term at a time.</p>\\[\\displaystyle F'(x)=f(x)=4x^3-6x+2\\]<p><strong>Step 2. Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\".</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>Step 3. First term.</strong> \\(3+1=4\\); divide by 4. The 4s cancel.</p>\\[\\displaystyle \\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4\\]<p><strong>Step 4. Second term.</strong> \\(x=x^1\\): \\(1+1=2\\); divide by 2.</p>\\[\\displaystyle \\int-6x\\,dx=-6\\cdot\\frac{x^2}{2}=-3x^2\\]<p><strong>Step 5. Constant term.</strong> A constant is \\(2x^0\\): \\(0+1=1\\), so it becomes \\(2x\\). (Check: \\((2x)'=2\\).)</p>\\[\\displaystyle \\int2\\,dx=2x\\]<p><strong>Step 6. Put it together with \\(+C\\).</strong> One \\(+C\\) for the whole thing.</p>\\[\\displaystyle F(x)=x^4-3x^2+2x+C\\]<p><strong>Step 7. Check by differentiating.</strong> You should get \\(f\\) back.</p>\\[\\displaystyle F'(x)=4x^3-6x+2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=x^4-3x^2+2x+C\\)</li></ul><p><strong>\"Most general\"</strong> means: include \\(+C\\). Every constant has derivative 0, so \\(F+C\\) works for every \\(C\\).</p><p><strong>Common mistakes:</strong> \\(\\int2\\,dx=2x\\), not 0 or 2. Forgetting \\(+C\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14366,23 +14366,35 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "4x^3\\to\\frac{4x^4}{4}=x^4",
-        "why": "Power 3 becomes 4, divide by 4."
+        "code": "F'(x)=f(x)=4x^3-6x+2",
+        "why": "<strong>The idea.</strong> An antiderivative \\(F\\) is a function whose derivative is \\(f\\). Work one term at a time."
        },
        {
-        "code": "-6x\\to-\\frac{6x^2}{2}=-3x^2",
-        "why": ""
+        "code": "\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)",
+        "why": "<strong>Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\"."
        },
        {
-        "code": "2\\to2x",
-        "why": "A constant picks up an \\(x\\)."
+        "code": "\\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4",
+        "why": "<strong>First term.</strong> \\(3+1=4\\); divide by 4. The 4s cancel."
        },
        {
-        "code": "F=x^4-3x^2+2x+C",
-        "why": "Check: \\(F'=4x^3-6x+2\\). ✓",
+        "code": "\\int-6x\\,dx=-6\\cdot\\frac{x^2}{2}=-3x^2",
+        "why": "<strong>Second term.</strong> \\(x=x^1\\): \\(1+1=2\\); divide by 2."
+       },
+       {
+        "code": "\\int2\\,dx=2x",
+        "why": "<strong>Constant term.</strong> A constant is \\(2x^0\\): \\(0+1=1\\), so it becomes \\(2x\\). (Check: \\((2x)'=2\\).)"
+       },
+       {
+        "code": "F(x)=x^4-3x^2+2x+C",
+        "why": "<strong>Put it together with \\(+C\\).</strong> One \\(+C\\) for the whole thing."
+       },
+       {
+        "code": "F'(x)=4x^3-6x+2\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> You should get \\(f\\) back.",
         "watch": [
          [
-          "F",
+          "F(x)",
           "x^4-3x^2+2x+C"
          ]
         ]
@@ -14397,11 +14409,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\sqrt x=x^{1/2}\\). And \\(\\frac1x\\) is the special case.</p>"
+        "html": "<p>\\(\\sqrt x=x^{1/2}\\): power rule. \\(\\frac1x\\) is the one exception: its antiderivative is \\(\\ln|x|\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\tfrac12+1=\\tfrac32\\).</p>\\[\\displaystyle x^{1/2}\\to\\frac{x^{3/2}}{3/2}\\]<p><strong>Step 2.</strong> Dividing by \\(\\tfrac32\\) is multiplying by \\(\\tfrac23\\).</p>\\[\\displaystyle =\\tfrac23x^{3/2}\\]<p><strong>Step 3.</strong> The power rule would divide by 0 here, so use the special case.</p>\\[\\displaystyle \\tfrac1x\\to\\ln|x|\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle F=\\tfrac23x^{3/2}+\\ln|x|+C\\]<p><strong>What you found:</strong></p><ul><li>\\(F=\\tfrac23x^{3/2}+\\ln|x|+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\) and \\(\\frac1x=x^{-1}\\).</p>\\[\\displaystyle f(x)=x^{1/2}+x^{-1}\\]<p><strong>Step 2. Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\".</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>Step 3. First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).</p>\\[\\displaystyle \\int x^{1/2}\\,dx=\\frac{x^{3/2}}{3/2}=\\frac23x^{3/2}\\]<p><strong>Step 4. Second term: the exception.</strong> For \\(x^{-1}\\), adding 1 gives \\(x^0\\) and you'd divide by 0. So \\(\\frac1x\\) has its own rule, because \\((\\ln|x|)'=\\frac1x\\). The absolute value lets it work for negative \\(x\\) too.</p>\\[\\displaystyle \\int\\frac1x\\,dx=\\ln|x|\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\]<p><strong>Step 6. Check by differentiating.</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\).</p>\\[\\displaystyle F'(x)=x^{1/2}+\\frac1x=\\sqrt x+\\frac1x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\)</li></ul><p><strong>\"Most general\"</strong> means: include \\(+C\\). Every constant has derivative 0, so \\(F+C\\) works for every \\(C\\).</p><p><strong>Common mistakes:</strong> using the power rule on \\(\\frac1x\\) (you'd get \\(\\frac{x^0}0\\)). Writing \\(\\frac32x^{3/2}\\): you divide by \\(\\frac32\\), which gives \\(\\frac23\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14410,23 +14422,31 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "x^{1/2}\\to\\frac{x^{3/2}}{3/2}",
-        "why": "\\(\\tfrac12+1=\\tfrac32\\)."
+        "code": "f(x)=x^{1/2}+x^{-1}",
+        "why": "<strong>Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\) and \\(\\frac1x=x^{-1}\\)."
        },
        {
-        "code": "=\\tfrac23x^{3/2}",
-        "why": "Dividing by \\(\\tfrac32\\) is multiplying by \\(\\tfrac23\\)."
+        "code": "\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)",
+        "why": "<strong>Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\"."
        },
        {
-        "code": "\\tfrac1x\\to\\ln|x|",
-        "why": "The power rule would divide by 0 here, so use the special case."
+        "code": "\\int x^{1/2}\\,dx=\\frac{x^{3/2}}{3/2}=\\frac23x^{3/2}",
+        "why": "<strong>First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\)."
        },
        {
-        "code": "F=\\tfrac23x^{3/2}+\\ln|x|+C",
-        "why": "",
+        "code": "\\int\\frac1x\\,dx=\\ln|x|",
+        "why": "<strong>Second term: the exception.</strong> For \\(x^{-1}\\), adding 1 gives \\(x^0\\) and you'd divide by 0. So \\(\\frac1x\\) has its own rule, because \\((\\ln|x|)'=\\frac1x\\). The absolute value lets it work for negative \\(x\\) too."
+       },
+       {
+        "code": "F(x)=\\tfrac23x^{3/2}+\\ln|x|+C",
+        "why": "<strong>Put it together with \\(+C\\).</strong> "
+       },
+       {
+        "code": "F'(x)=x^{1/2}+\\frac1x=\\sqrt x+\\frac1x\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\).",
         "watch": [
          [
-          "F",
+          "F(x)",
           "\\tfrac23x^{3/2}+\\ln|x|+C"
          ]
         ]
@@ -14441,11 +14461,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\frac{3}{x^2}=3x^{-2}\\).</p>"
+        "html": "<p>\\(\\frac3{x^2}=3x^{-2}\\): power rule. \\(\\sec^2x\\) is the derivative of \\(\\tan x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(-2+1=-1\\). Divide by \\(-1\\).</p>\\[\\displaystyle 3x^{-2}\\to\\frac{3x^{-1}}{-1}=-\\tfrac{3}{x}\\]<p><strong>Step 2.</strong> Because \\((\\tan x)'=\\sec^2x\\).</p>\\[\\displaystyle -5\\sec^2x\\to-5\\tan x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle F=-\\tfrac3x-5\\tan x+C\\]<p><strong>What you found:</strong></p><ul><li>\\(F=-3/x-5\\tan x+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite as powers.</strong> Move \\(x^2\\) up from the bottom: the exponent flips sign.</p>\\[\\displaystyle \\frac3{x^2}=3x^{-2}\\]<p><strong>Step 2. First term.</strong> \\(-2+1=-1\\) (not \\(-3\\)). Divide by \\(-1\\): two negatives... here only one, so the result is negative.</p>\\[\\displaystyle \\int3x^{-2}\\,dx=3\\cdot\\frac{x^{-1}}{-1}=-3x^{-1}=-\\frac3x\\]<p><strong>Step 3. Second term: a trig rule.</strong> Run the derivative table backwards: \\((\\tan x)'=\\sec^2x\\), so \\(\\int\\sec^2x\\,dx=\\tan x\\). Keep the \\(-5\\) in front.</p>\\[\\displaystyle \\int-5\\sec^2x\\,dx=-5\\tan x\\]<p><strong>Step 4. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=-\\frac3x-5\\tan x+C\\]<p><strong>Step 5. Check by differentiating.</strong> \\((-3x^{-1})'=3x^{-2}\\) and \\((-5\\tan x)'=-5\\sec^2x\\).</p>\\[\\displaystyle F'(x)=\\frac3{x^2}-5\\sec^2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=-\\dfrac3x-5\\tan x+C\\)</li></ul><p><strong>Trig antiderivatives to know:</strong> \\(\\int\\cos x=\\sin x\\), \\(\\int\\sin x=-\\cos x\\), \\(\\int\\sec^2x=\\tan x\\), \\(\\int\\sec x\\tan x=\\sec x\\).</p><p><strong>Common mistakes:</strong> \\(-2+1=-1\\), not \\(-3\\). Forgetting that dividing by \\(-1\\) makes the term negative.</p></div>"
        },
        {
         "label": "Full solution",
@@ -14454,20 +14474,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "3x^{-2}\\to\\frac{3x^{-1}}{-1}=-\\tfrac{3}{x}",
-        "why": "\\(-2+1=-1\\). Divide by \\(-1\\)."
+        "code": "\\frac3{x^2}=3x^{-2}",
+        "why": "<strong>Rewrite as powers.</strong> Move \\(x^2\\) up from the bottom: the exponent flips sign."
        },
        {
-        "code": "-5\\sec^2x\\to-5\\tan x",
-        "why": "Because \\((\\tan x)'=\\sec^2x\\)."
+        "code": "\\int3x^{-2}\\,dx=3\\cdot\\frac{x^{-1}}{-1}=-3x^{-1}=-\\frac3x",
+        "why": "<strong>First term.</strong> \\(-2+1=-1\\) (not \\(-3\\)). Divide by \\(-1\\): two negatives... here only one, so the result is negative."
        },
        {
-        "code": "F=-\\tfrac3x-5\\tan x+C",
-        "why": "",
+        "code": "\\int-5\\sec^2x\\,dx=-5\\tan x",
+        "why": "<strong>Second term: a trig rule.</strong> Run the derivative table backwards: \\((\\tan x)'=\\sec^2x\\), so \\(\\int\\sec^2x\\,dx=\\tan x\\). Keep the \\(-5\\) in front."
+       },
+       {
+        "code": "F(x)=-\\frac3x-5\\tan x+C",
+        "why": "<strong>Put it together with \\(+C\\).</strong> "
+       },
+       {
+        "code": "F'(x)=\\frac3{x^2}-5\\sec^2x\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> \\((-3x^{-1})'=3x^{-2}\\) and \\((-5\\tan x)'=-5\\sec^2x\\).",
         "watch": [
          [
-          "F",
-          "-3/x-5\\tan x+C"
+          "F(x)",
+          "-\\tfrac3x-5\\tan x+C"
          ]
         ]
        }
@@ -14481,11 +14509,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>There's no quotient rule backwards. Split the fraction first.</p>"
+        "html": "<p>There's no quotient rule for antiderivatives. Divide each term on top by \\(x\\) first.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Divide every term by \\(x\\).</p>\\[\\displaystyle \\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle x\\to\\tfrac{x^2}{2}\\\\\\displaystyle 3\\to3x\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle -\\tfrac1x\\to-\\ln|x|\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle F=\\tfrac{x^2}2+3x-\\ln|x|+C\\]<p><strong>What you found:</strong></p><ul><li>\\(F=\\tfrac{x^2}2+3x-\\ln|x|+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Split the fraction.</strong> Divide every term on top by the bottom \\(x\\).</p>\\[\\displaystyle \\frac{x^2+3x-1}{x}=\\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x\\]<p><strong>Step 2. First term.</strong> Power rule: \\(1+1=2\\), divide by 2.</p>\\[\\displaystyle \\int x\\,dx=\\frac{x^2}2\\]<p><strong>Step 3. Second term.</strong> A constant \\(k\\) becomes \\(kx\\).</p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>Step 4. Third term: the \\(\\frac1x\\) exception.</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\), with the minus sign kept.</p>\\[\\displaystyle \\int-\\frac1x\\,dx=-\\ln|x|\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=\\frac{x^2}{2}+3x-\\ln|x|+C\\]<p><strong>Step 6. Check by differentiating.</strong> </p>\\[\\displaystyle F'(x)=x+3-\\frac1x=\\frac{x^2+3x-1}{x}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=\\tfrac{x^2}{2}+3x-\\ln|x|+C\\)</li></ul><p><strong>Common mistakes:</strong> integrating top and bottom separately (not allowed). Using the power rule on \\(\\frac1x\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14494,23 +14522,31 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x",
-        "why": "Divide every term by \\(x\\)."
+        "code": "\\frac{x^2+3x-1}{x}=\\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x",
+        "why": "<strong>Split the fraction.</strong> Divide every term on top by the bottom \\(x\\)."
        },
        {
-        "code": "x\\to\\tfrac{x^2}{2},\\quad3\\to3x",
-        "why": ""
+        "code": "\\int x\\,dx=\\frac{x^2}2",
+        "why": "<strong>First term.</strong> Power rule: \\(1+1=2\\), divide by 2."
        },
        {
-        "code": "-\\tfrac1x\\to-\\ln|x|",
-        "why": ""
+        "code": "\\int3\\,dx=3x",
+        "why": "<strong>Second term.</strong> A constant \\(k\\) becomes \\(kx\\)."
        },
        {
-        "code": "F=\\tfrac{x^2}2+3x-\\ln|x|+C",
-        "why": "",
+        "code": "\\int-\\frac1x\\,dx=-\\ln|x|",
+        "why": "<strong>Third term: the \\(\\frac1x\\) exception.</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\), with the minus sign kept."
+       },
+       {
+        "code": "F(x)=\\frac{x^2}{2}+3x-\\ln|x|+C",
+        "why": "<strong>Put it together with \\(+C\\).</strong> "
+       },
+       {
+        "code": "F'(x)=x+3-\\frac1x=\\frac{x^2+3x-1}{x}\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> ",
         "watch": [
          [
-          "F",
+          "F(x)",
           "\\tfrac{x^2}2+3x-\\ln|x|+C"
          ]
         ]
@@ -14525,11 +14561,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\frac1{1+x^2}\\) is the derivative of \\(\\tan^{-1}x\\).</p>"
+        "html": "<p>Three table rules: \\(\\int e^x=e^x\\), \\(\\int\\frac1{1+x^2}=\\tan^{-1}x\\), \\(\\int\\sin x=-\\cos x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(e^x\\) is its own antiderivative.</p>\\[\\displaystyle 2e^x\\to2e^x\\]<p><strong>Step 2.</strong> Inverse-tan pattern.</p>\\[\\displaystyle \\frac{4}{1+x^2}\\to4\\tan^{-1}x\\]<p><strong>Step 3.</strong> Since \\((\\cos x)'=-\\sin x\\). The signs are tricky, so check by differentiating.</p>\\[\\displaystyle -\\sin x\\to\\cos x\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle F=2e^x+4\\tan^{-1}x+\\cos x+C\\]<p><strong>What you found:</strong></p><ul><li>\\(F=2e^x+4\\tan^{-1}x+\\cos x+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Work term by term.</strong> Each term matches a derivative you already know, read backwards.</p>\\[\\displaystyle f(x)=2e^x+\\frac{4}{1+x^2}-\\sin x\\]<p><strong>Step 2. First term.</strong> \\(e^x\\) is its own derivative, so it's its own antiderivative. Keep the 2.</p>\\[\\displaystyle \\int2e^x\\,dx=2e^x\\]<p><strong>Step 3. Second term.</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\), so the antiderivative is \\(\\tan^{-1}x\\) (arctan). Keep the 4.</p>\\[\\displaystyle \\int\\frac4{1+x^2}\\,dx=4\\tan^{-1}x\\]<p><strong>Step 4. Third term.</strong> \\((\\cos x)'=-\\sin x\\), so \\(\\int-\\sin x\\,dx=\\cos x\\). The minus signs cancel.</p>\\[\\displaystyle \\int-\\sin x\\,dx=\\cos x\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\]<p><strong>Step 6. Check by differentiating.</strong> </p>\\[\\displaystyle F'(x)=2e^x+\\frac4{1+x^2}-\\sin x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\)</li></ul><p><strong>Common mistakes:</strong> \\(\\int\\sin x=-\\cos x\\) (negative!), so \\(\\int-\\sin x=+\\cos x\\). Writing \\(\\frac{e^{x+1}}{x+1}\\) for \\(e^x\\): the power rule is for \\(x^n\\), not \\(e^x\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14538,23 +14574,31 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "2e^x\\to2e^x",
-        "why": "\\(e^x\\) is its own antiderivative."
+        "code": "f(x)=2e^x+\\frac{4}{1+x^2}-\\sin x",
+        "why": "<strong>Work term by term.</strong> Each term matches a derivative you already know, read backwards."
        },
        {
-        "code": "\\frac{4}{1+x^2}\\to4\\tan^{-1}x",
-        "why": "Inverse-tan pattern."
+        "code": "\\int2e^x\\,dx=2e^x",
+        "why": "<strong>First term.</strong> \\(e^x\\) is its own derivative, so it's its own antiderivative. Keep the 2."
        },
        {
-        "code": "-\\sin x\\to\\cos x",
-        "why": "Since \\((\\cos x)'=-\\sin x\\). The signs are tricky, so check by differentiating."
+        "code": "\\int\\frac4{1+x^2}\\,dx=4\\tan^{-1}x",
+        "why": "<strong>Second term.</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\), so the antiderivative is \\(\\tan^{-1}x\\) (arctan). Keep the 4."
        },
        {
-        "code": "F=2e^x+4\\tan^{-1}x+\\cos x+C",
-        "why": "",
+        "code": "\\int-\\sin x\\,dx=\\cos x",
+        "why": "<strong>Third term.</strong> \\((\\cos x)'=-\\sin x\\), so \\(\\int-\\sin x\\,dx=\\cos x\\). The minus signs cancel."
+       },
+       {
+        "code": "F(x)=2e^x+4\\tan^{-1}x+\\cos x+C",
+        "why": "<strong>Put it together with \\(+C\\).</strong> "
+       },
+       {
+        "code": "F'(x)=2e^x+\\frac4{1+x^2}-\\sin x\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> ",
         "watch": [
          [
-          "F",
+          "F(x)",
           "2e^x+4\\tan^{-1}x+\\cos x+C"
          ]
         ]
@@ -14569,11 +14613,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Antidifferentiate with \\(+C\\), then plug in \\(x=1\\).</p>"
+        "html": "<p>Antidifferentiate to get \\(f=2x^3-2x^2+C\\), then plug in \\(x=1\\) and set it equal to 5.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(6\\cdot\\frac{x^3}{3}\\) and \\(4\\cdot\\frac{x^2}{2}\\).</p>\\[\\displaystyle f(x)=2x^3-2x^2+C\\]<p><strong>Step 2.</strong> Use the condition.</p>\\[\\displaystyle f(1)=2-2+C=5\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle C=5\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f(x)=2x^3-2x^2+5\\]<p><strong>What you found:</strong></p><ul><li>\\(C=5\\)</li><li>\\(f=2x^3-2x^2+5\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> You know the slope \\(f'\\) and one point. Antidifferentiate (gets a \\(+C\\)), then the point picks \\(C\\).</p>\\[\\displaystyle f'(x)=6x^2-4x,\\quad f(1)=5\\]<p><strong>Step 2. First term.</strong> \\(2+1=3\\); divide by 3.</p>\\[\\displaystyle \\int6x^2\\,dx=6\\cdot\\frac{x^3}3=2x^3\\]<p><strong>Step 3. Second term.</strong> \\(1+1=2\\); divide by 2.</p>\\[\\displaystyle \\int-4x\\,dx=-4\\cdot\\frac{x^2}2=-2x^2\\]<p><strong>Step 4. General answer.</strong> Don't forget \\(C\\): you need it next.</p>\\[\\displaystyle f(x)=2x^3-2x^2+C\\]<p><strong>Step 5. Use the point.</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\)).</p>\\[\\displaystyle f(1)=2-2+C=C=5\\]<p><strong>Step 6. Final answer.</strong> Check: \\(f(1)=2-2+5=5\\ \\checkmark\\).</p>\\[\\displaystyle f(x)=2x^3-2x^2+5\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=2x^3-2x^2+5\\)</li></ul><p><strong>Why +C matters:</strong> \\(f'\\) only gives the shape. All curves \\(2x^3-2x^2+C\\) are the same shape shifted up or down; the point \\((1,5)\\) picks one.</p></div>"
        },
        {
         "label": "Full solution",
@@ -14582,29 +14626,35 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
+        "code": "f'(x)=6x^2-4x,\\quad f(1)=5",
+        "why": "<strong>The idea.</strong> You know the slope \\(f'\\) and one point. Antidifferentiate (gets a \\(+C\\)), then the point picks \\(C\\)."
+       },
+       {
+        "code": "\\int6x^2\\,dx=6\\cdot\\frac{x^3}3=2x^3",
+        "why": "<strong>First term.</strong> \\(2+1=3\\); divide by 3."
+       },
+       {
+        "code": "\\int-4x\\,dx=-4\\cdot\\frac{x^2}2=-2x^2",
+        "why": "<strong>Second term.</strong> \\(1+1=2\\); divide by 2."
+       },
+       {
         "code": "f(x)=2x^3-2x^2+C",
-        "why": "\\(6\\cdot\\frac{x^3}{3}\\) and \\(4\\cdot\\frac{x^2}{2}\\)."
+        "why": "<strong>General answer.</strong> Don't forget \\(C\\): you need it next."
        },
        {
-        "code": "f(1)=2-2+C=5",
-        "why": "Use the condition."
+        "code": "f(1)=2-2+C=C=5",
+        "why": "<strong>Use the point.</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\))."
        },
        {
-        "code": "C=5",
-        "why": "",
+        "code": "f(x)=2x^3-2x^2+5",
+        "why": "<strong>Final answer.</strong> Check: \\(f(1)=2-2+5=5\\ \\checkmark\\).",
         "watch": [
          [
           "C",
           "5"
-         ]
-        ]
-       },
-       {
-        "code": "f(x)=2x^3-2x^2+5",
-        "why": "",
-        "watch": [
+         ],
          [
-          "f",
+          "f(x)",
           "2x^3-2x^2+5"
          ]
         ]
@@ -14619,11 +14669,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Two steps: \\(f''\\to f'\\) (find \\(C\\)), then \\(f'\\to f\\) (find \\(D\\)).</p>"
+        "html": "<p>Two steps back: \\(f''\\to f'\\) (constant \\(C\\), use \\(f'(0)=1\\)), then \\(f'\\to f\\) (constant \\(D\\), use \\(f(0)=3\\)).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> First antiderivative.</p>\\[\\displaystyle f'(x)=4x^3+3x^2+C\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'(0)=C=1\\]<p><strong>Step 3.</strong> Antidifferentiate \\(4x^3+3x^2+1\\).</p>\\[\\displaystyle f(x)=x^4+x^3+x+D\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f(0)=D=3\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle f(x)=x^4+x^3+x+3\\]<p><strong>What you found:</strong></p><ul><li>\\(C=1\\)</li><li>\\(D=3\\)</li><li>\\(f=x^4+x^3+x+3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The plan.</strong> Going back twice gives two constants, so you need two conditions. Use each one as soon as its constant appears.</p>\\[\\displaystyle f''\\ \\xrightarrow{\\ \\int\\ }\\ f'\\ \\xrightarrow{\\ \\int\\ }\\ f\\]<p><strong>Step 2. First antiderivative.</strong> Power rule on each term.</p>\\[\\displaystyle f'(x)=\\int(12x^2+6x)\\,dx=4x^3+3x^2+C\\]<p><strong>Step 3. Use \\(f'(0)=1\\).</strong> Plug \\(x=0\\) into \\(f'\\): the \\(x\\)-terms vanish.</p>\\[\\displaystyle f'(0)=0+0+C=1\\ \\Rightarrow\\ C=1\\]<p><strong>Step 4. Second antiderivative.</strong> Antidifferentiate \\(f'=4x^3+3x^2+1\\). The constant 1 becomes \\(x\\).</p>\\[\\displaystyle f(x)=x^4+x^3+x+D\\]<p><strong>Step 5. Use \\(f(0)=3\\).</strong> Plug \\(x=0\\) into \\(f\\).</p>\\[\\displaystyle f(0)=0+0+0+D=3\\ \\Rightarrow\\ D=3\\]<p><strong>Step 6. Final answer.</strong> </p>\\[\\displaystyle f(x)=x^4+x^3+x+3\\]<p><strong>Step 7. Check.</strong> Differentiate twice: \\(f'=4x^3+3x^2+1\\), \\(f''=12x^2+6x\\ \\checkmark\\). \\(f'(0)=1\\), \\(f(0)=3\\ \\checkmark\\).</p>\\[\\displaystyle f''(x)=12x^2+6x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=x^4+x^3+x+3\\)</li></ul><p><strong>Common mistakes:</strong> using one \\(C\\) for both steps. Forgetting that \\(C=1\\) becomes \\(x\\) in the second step. Plugging \\(f'(0)\\) into \\(f\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14632,39 +14682,43 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f'(x)=4x^3+3x^2+C",
-        "why": "First antiderivative."
+        "code": "f''\\ \\xrightarrow{\\ \\int\\ }\\ f'\\ \\xrightarrow{\\ \\int\\ }\\ f",
+        "why": "<strong>The plan.</strong> Going back twice gives two constants, so you need two conditions. Use each one as soon as its constant appears."
        },
        {
-        "code": "f'(0)=C=1",
-        "why": "",
+        "code": "f'(x)=\\int(12x^2+6x)\\,dx=4x^3+3x^2+C",
+        "why": "<strong>First antiderivative.</strong> Power rule on each term."
+       },
+       {
+        "code": "f'(0)=0+0+C=1\\ \\Rightarrow\\ C=1",
+        "why": "<strong>Use \\(f'(0)=1\\).</strong> Plug \\(x=0\\) into \\(f'\\): the \\(x\\)-terms vanish."
+       },
+       {
+        "code": "f(x)=x^4+x^3+x+D",
+        "why": "<strong>Second antiderivative.</strong> Antidifferentiate \\(f'=4x^3+3x^2+1\\). The constant 1 becomes \\(x\\)."
+       },
+       {
+        "code": "f(0)=0+0+0+D=3\\ \\Rightarrow\\ D=3",
+        "why": "<strong>Use \\(f(0)=3\\).</strong> Plug \\(x=0\\) into \\(f\\)."
+       },
+       {
+        "code": "f(x)=x^4+x^3+x+3",
+        "why": "<strong>Final answer.</strong> "
+       },
+       {
+        "code": "f''(x)=12x^2+6x\\ \\checkmark",
+        "why": "<strong>Check.</strong> Differentiate twice: \\(f'=4x^3+3x^2+1\\), \\(f''=12x^2+6x\\ \\checkmark\\). \\(f'(0)=1\\), \\(f(0)=3\\ \\checkmark\\).",
         "watch": [
          [
           "C",
           "1"
-         ]
-        ]
-       },
-       {
-        "code": "f(x)=x^4+x^3+x+D",
-        "why": "Antidifferentiate \\(4x^3+3x^2+1\\)."
-       },
-       {
-        "code": "f(0)=D=3",
-        "why": "",
-        "watch": [
+         ],
          [
           "D",
           "3"
-         ]
-        ]
-       },
-       {
-        "code": "f(x)=x^4+x^3+x+3",
-        "why": "",
-        "watch": [
+         ],
          [
-          "f",
+          "f(x)",
           "x^4+x^3+x+3"
          ]
         ]
@@ -14679,11 +14733,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(f=2\\sin x+\\tan x+C\\). Then use \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\) and \\(\\tan\\frac\\pi3=\\sqrt3\\).</p>"
+        "html": "<p>\\(\\int\\cos x=\\sin x\\), \\(\\int\\sec^2x=\\tan x\\). Then use \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\) and \\(\\tan\\frac\\pi3=\\sqrt3\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+C\\]<p><strong>Step 2.</strong> Exact values.</p>\\[\\displaystyle f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}{2}+\\sqrt3+C\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 2\\sqrt3+C=4\\Rightarrow C=4-2\\sqrt3\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f=2\\sin x+\\tan x+4-2\\sqrt3\\]<p><strong>What you found:</strong></p><ul><li>\\(C=4-2\\sqrt3\\)</li><li>\\(f=2\\sin x+\\tan x+4-2\\sqrt3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Antidifferentiate each term.</strong> \\((\\sin x)'=\\cos x\\) and \\((\\tan x)'=\\sec^2x\\), read backwards.</p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+C\\]<p><strong>Step 2. Why only one \\(C\\)?</strong> The interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) is one piece where \\(\\tan x\\) is defined (no asymptote inside), so a single \\(C\\) works.</p>\\[\\displaystyle -\\tfrac\\pi2<x<\\tfrac\\pi2\\]<p><strong>Step 3. Exact trig values at \\(\\frac\\pi3\\) (60°).</strong> From the unit circle.</p>\\[\\displaystyle \\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}2,\\qquad \\tan\\tfrac\\pi3=\\frac{\\sin}{\\cos}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\]<p><strong>Step 4. Use the point.</strong> Plug \\(x=\\frac\\pi3\\) into \\(f\\) and set it equal to 4.</p>\\[\\displaystyle f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}2+\\sqrt3+C=\\sqrt3+\\sqrt3+C=2\\sqrt3+C=4\\]<p><strong>Step 5. Solve for \\(C\\).</strong> </p>\\[\\displaystyle C=4-2\\sqrt3\\]<p><strong>Step 6. Final answer.</strong> </p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\)</li></ul><p><strong>Common mistakes:</strong> \\(\\int\\cos x=\\sin x\\) (positive). \\(\\tan\\frac\\pi3=\\sqrt3\\), not \\(\\frac{\\sqrt3}3\\) (that's \\(\\tan\\frac\\pi6\\)). Leaving \\(C\\) as a decimal: keep it exact.</p></div>"
        },
        {
         "label": "Full solution",
@@ -14693,29 +14747,31 @@ export const sections: Section[] = [
       "debug": [
        {
         "code": "f(x)=2\\sin x+\\tan x+C",
-        "why": ""
+        "why": "<strong>Antidifferentiate each term.</strong> \\((\\sin x)'=\\cos x\\) and \\((\\tan x)'=\\sec^2x\\), read backwards."
        },
        {
-        "code": "f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}{2}+\\sqrt3+C",
-        "why": "Exact values."
+        "code": "-\\tfrac\\pi2<x<\\tfrac\\pi2",
+        "why": "<strong>Why only one \\(C\\)?</strong> The interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) is one piece where \\(\\tan x\\) is defined (no asymptote inside), so a single \\(C\\) works."
        },
        {
-        "code": "2\\sqrt3+C=4\\Rightarrow C=4-2\\sqrt3",
-        "why": "",
+        "code": "\\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}2,\\qquad \\tan\\tfrac\\pi3=\\frac{\\sin}{\\cos}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3",
+        "why": "<strong>Exact trig values at \\(\\frac\\pi3\\) (60°).</strong> From the unit circle."
+       },
+       {
+        "code": "f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}2+\\sqrt3+C=\\sqrt3+\\sqrt3+C=2\\sqrt3+C=4",
+        "why": "<strong>Use the point.</strong> Plug \\(x=\\frac\\pi3\\) into \\(f\\) and set it equal to 4."
+       },
+       {
+        "code": "C=4-2\\sqrt3",
+        "why": "<strong>Solve for \\(C\\).</strong> "
+       },
+       {
+        "code": "f(x)=2\\sin x+\\tan x+4-2\\sqrt3",
+        "why": "<strong>Final answer.</strong> ",
         "watch": [
          [
           "C",
           "4-2\\sqrt3"
-         ]
-        ]
-       },
-       {
-        "code": "f=2\\sin x+\\tan x+4-2\\sqrt3",
-        "why": "",
-        "watch": [
-         [
-          "f",
-          "2\\sin x+\\tan x+4-2\\sqrt3"
          ]
         ]
        }
@@ -14729,11 +14785,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(v=\\int a\\), then \\(s=\\int v\\).</p>"
+        "html": "<p>\\(a\\to v\\to s\\): antidifferentiate twice. Use \\(v(0)=-3\\) after the first step, \\(s(0)=1\\) after the second.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Antiderivative of the acceleration.</p>\\[\\displaystyle v(t)=3t^2+2t+C\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle v(0)=C=-3\\]<p><strong>Step 3.</strong> Antiderivative of the velocity.</p>\\[\\displaystyle s(t)=t^3+t^2-3t+D\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle s(0)=D=1\\]<p><strong>What you found:</strong></p><ul><li>\\(v=3t^2+2t-3\\)</li><li>\\(s=t^3+t^2-3t+1\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The chain.</strong> Velocity is the derivative of position, acceleration is the derivative of velocity. So go backwards twice.</p>\\[\\displaystyle s'(t)=v(t),\\quad v'(t)=a(t)\\qquad a\\ \\xrightarrow{\\int}\\ v\\ \\xrightarrow{\\int}\\ s\\]<p><strong>Step 2. Velocity.</strong> Antidifferentiate \\(a=6t+2\\).</p>\\[\\displaystyle v(t)=\\int(6t+2)\\,dt=3t^2+2t+C\\]<p><strong>Step 3. Use \\(v(0)=-3\\).</strong> The initial velocity is the constant.</p>\\[\\displaystyle v(0)=C=-3\\ \\Rightarrow\\ v(t)=3t^2+2t-3\\]<p><strong>Step 4. Position.</strong> Antidifferentiate \\(v\\).</p>\\[\\displaystyle s(t)=\\int(3t^2+2t-3)\\,dt=t^3+t^2-3t+D\\]<p><strong>Step 5. Use \\(s(0)=1\\).</strong> The initial position is the constant.</p>\\[\\displaystyle s(0)=D=1\\]<p><strong>Step 6. Final answer.</strong> Check: \\(s'=3t^2+2t-3=v\\), \\(v'=6t+2=a\\ \\checkmark\\).</p>\\[\\displaystyle s(t)=t^3+t^2-3t+1\\]<p><strong>What you found:</strong></p><ul><li>\\(s(t)=t^3+t^2-3t+1\\)</li></ul><p><strong>Pattern:</strong> when the conditions are at \\(t=0\\), each constant is just the given value: \\(C=v(0)\\), \\(D=s(0)\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14742,29 +14798,35 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "v(t)=3t^2+2t+C",
-        "why": "Antiderivative of the acceleration."
+        "code": "s'(t)=v(t),\\quad v'(t)=a(t)\\qquad a\\ \\xrightarrow{\\int}\\ v\\ \\xrightarrow{\\int}\\ s",
+        "why": "<strong>The chain.</strong> Velocity is the derivative of position, acceleration is the derivative of velocity. So go backwards twice."
        },
        {
-        "code": "v(0)=C=-3",
-        "why": "",
-        "watch": [
-         [
-          "v",
-          "3t^2+2t-3"
-         ]
-        ]
+        "code": "v(t)=\\int(6t+2)\\,dt=3t^2+2t+C",
+        "why": "<strong>Velocity.</strong> Antidifferentiate \\(a=6t+2\\)."
        },
        {
-        "code": "s(t)=t^3+t^2-3t+D",
-        "why": "Antiderivative of the velocity."
+        "code": "v(0)=C=-3\\ \\Rightarrow\\ v(t)=3t^2+2t-3",
+        "why": "<strong>Use \\(v(0)=-3\\).</strong> The initial velocity is the constant."
+       },
+       {
+        "code": "s(t)=\\int(3t^2+2t-3)\\,dt=t^3+t^2-3t+D",
+        "why": "<strong>Position.</strong> Antidifferentiate \\(v\\)."
        },
        {
         "code": "s(0)=D=1",
-        "why": "",
+        "why": "<strong>Use \\(s(0)=1\\).</strong> The initial position is the constant."
+       },
+       {
+        "code": "s(t)=t^3+t^2-3t+1",
+        "why": "<strong>Final answer.</strong> Check: \\(s'=3t^2+2t-3=v\\), \\(v'=6t+2=a\\ \\checkmark\\).",
         "watch": [
          [
-          "s",
+          "v(t)",
+          "3t^2+2t-3"
+         ],
+         [
+          "s(t)",
           "t^3+t^2-3t+1"
          ]
         ]
@@ -14779,11 +14841,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>“Dropped” means \\(v(0)=0\\). \\(s(0)=450\\).</p>"
+        "html": "<p>\\(a=-9.8\\). Dropped means \\(v(0)=0\\); the cliff gives \\(s(0)=450\\). It hits the ground when \\(s(t)=0\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Dropped, not thrown: starts at rest.</p>\\[\\begin{gathered}\\displaystyle v(t)=-9.8t+C\\\\\\displaystyle v(0)=0\\end{gathered}\\]<p><strong>Step 2.</strong> \\(-9.8\\cdot\\frac{t^2}{2}\\).</p>\\[\\begin{gathered}\\displaystyle s(t)=-4.9t^2+D\\\\\\displaystyle s(0)=450\\end{gathered}\\]<p><strong>Step 3.</strong> Hits the ground when the height is 0.</p>\\[\\displaystyle 450-4.9t^2=0\\]<p><strong>Step 4.</strong> Take the positive root.</p>\\[\\displaystyle t=\\sqrt{450/4.9}\\approx9.58\\text{ s}\\]<p><strong>What you found:</strong></p><ul><li>\\(v=-9.8t\\)</li><li>\\(s=450-4.9t^2\\)</li><li>\\(t=9.58\\text{ s}\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Read the setup.</strong> Up is positive, so gravity is \\(-9.8\\). <em>Dropped</em> (not thrown) means it starts at rest. It starts at the top of the cliff.</p>\\[\\displaystyle a(t)=-9.8,\\qquad v(0)=0,\\qquad s(0)=450\\]<p><strong>Step 2. Velocity.</strong> The antiderivative of a constant \\(k\\) is \\(kt\\).</p>\\[\\displaystyle v(t)=\\int-9.8\\,dt=-9.8t+C,\\quad v(0)=C=0\\ \\Rightarrow\\ v(t)=-9.8t\\]<p><strong>Step 3. Position.</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\).</p>\\[\\displaystyle s(t)=\\int-9.8t\\,dt=-4.9t^2+D,\\quad s(0)=D=450\\]<p><strong>Step 4. Height formula.</strong> </p>\\[\\displaystyle s(t)=450-4.9t^2\\]<p><strong>Step 5. Hits the ground: height 0.</strong> Set \\(s(t)=0\\) and solve for \\(t\\).</p>\\[\\displaystyle 450-4.9t^2=0\\ \\Rightarrow\\ t^2=\\frac{450}{4.9}\\approx91.84\\]<p><strong>Step 6. Take the positive root.</strong> Time can't be negative.</p>\\[\\displaystyle t=\\sqrt{91.84}\\approx9.58\\ \\text{s}\\]<p><strong>What you found:</strong></p><ul><li>\\(s(t)=450-4.9t^2\\)</li><li>\\(t\\approx9.58\\text{ s}\\)</li></ul><p><strong>Common mistakes:</strong> using \\(+9.8\\) when up is positive. Forgetting \\(s(0)=450\\). Setting \\(v=0\\) instead of \\(s=0\\) for hitting the ground.</p></div>"
        },
        {
         "label": "Full solution",
@@ -14792,36 +14854,36 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "v(t)=-9.8t+C,\\ v(0)=0",
-        "why": "Dropped, not thrown: starts at rest.",
-        "watch": [
-         [
-          "v",
-          "-9.8t"
-         ]
-        ]
+        "code": "a(t)=-9.8,\\qquad v(0)=0,\\qquad s(0)=450",
+        "why": "<strong>Read the setup.</strong> Up is positive, so gravity is \\(-9.8\\). <em>Dropped</em> (not thrown) means it starts at rest. It starts at the top of the cliff."
        },
        {
-        "code": "s(t)=-4.9t^2+D,\\ s(0)=450",
-        "why": "\\(-9.8\\cdot\\frac{t^2}{2}\\).",
+        "code": "v(t)=\\int-9.8\\,dt=-9.8t+C,\\quad v(0)=C=0\\ \\Rightarrow\\ v(t)=-9.8t",
+        "why": "<strong>Velocity.</strong> The antiderivative of a constant \\(k\\) is \\(kt\\)."
+       },
+       {
+        "code": "s(t)=\\int-9.8t\\,dt=-4.9t^2+D,\\quad s(0)=D=450",
+        "why": "<strong>Position.</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\)."
+       },
+       {
+        "code": "s(t)=450-4.9t^2",
+        "why": "<strong>Height formula.</strong> "
+       },
+       {
+        "code": "450-4.9t^2=0\\ \\Rightarrow\\ t^2=\\frac{450}{4.9}\\approx91.84",
+        "why": "<strong>Hits the ground: height 0.</strong> Set \\(s(t)=0\\) and solve for \\(t\\)."
+       },
+       {
+        "code": "t=\\sqrt{91.84}\\approx9.58\\ \\text{s}",
+        "why": "<strong>Take the positive root.</strong> Time can't be negative.",
         "watch": [
          [
-          "s",
+          "s(t)",
           "450-4.9t^2"
-         ]
-        ]
-       },
-       {
-        "code": "450-4.9t^2=0",
-        "why": "Hits the ground when the height is 0."
-       },
-       {
-        "code": "t=\\sqrt{450/4.9}\\approx9.58\\text{ s}",
-        "why": "Take the positive root.",
-        "watch": [
+         ],
          [
           "t",
-          "9.58\\text{ s}"
+          "\\approx9.58"
          ]
         ]
        }
@@ -14918,11 +14980,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta x=\\frac{2-0}{4}=0.5\\). Right endpoints: \\(0.5,1,1.5,2\\).</p>"
+        "html": "<p>\\(\\Delta x=\\frac{2-0}4=0.5\\). Right endpoints: \\(0.5,1,1.5,2\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Width of each strip.</p>\\[\\displaystyle \\Delta x=\\tfrac{2-0}{4}=\\tfrac12\\]<p><strong>Step 2.</strong> Right ends of the strips.</p>\\[\\begin{gathered}\\displaystyle x_i:\\ 0.5\\\\\\displaystyle 1\\\\\\displaystyle 1.5\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>Step 3.</strong> Square each one.</p>\\[\\begin{gathered}\\displaystyle f:\\ 0.25\\\\\\displaystyle 1\\\\\\displaystyle 2.25\\\\\\displaystyle 4\\end{gathered}\\]<p><strong>Step 4.</strong> Width × (sum of heights).</p>\\[\\displaystyle R_4=0.5(7.5)=3.75\\]<p><strong>What you found:</strong></p><ul><li>\\(\\Delta x=0.5\\)</li><li>\\(R_4=3.75\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> Split \\([0,2]\\) into 4 equal pieces.</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{2-0}{4}=0.5\\]<p><strong>Step 3. Cut points.</strong> Start at 0 and add 0.5 each time.</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>Step 4. Right endpoints.</strong> The right edge of each strip: drop the first point (0).</p>\\[\\displaystyle 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>Step 5. Heights.</strong> Square each one.</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0.5 & 1 & 1.5 & 2\\\\\\hline x^2 & 0.25 & 1 & 2.25 & 4\\end{array}\\]<p><strong>Step 6. Add the heights, times the width.</strong> </p>\\[\\displaystyle R_4=0.5\\,(0.25+1+2.25+4)=0.5\\,(7.5)=3.75\\]<p><strong>Step 7. Too high or too low?</strong> \\(x^2\\) is increasing on \\([0,2]\\), so the right edge is the tallest point of each strip: every rectangle pokes above the curve. Overestimate.</p>\\[\\displaystyle R_4=3.75>\\tfrac83\\approx2.67=\\text{exact area}\\]<p><strong>What you found:</strong></p><ul><li>\\(R_4=3.75\\)</li></ul><p><strong>Rule:</strong> for an increasing function, \\(L_n\\) is too low and \\(R_n\\) is too high. For a decreasing one, it's the other way around.</p><p><strong>Common mistakes:</strong> using 0 as a right endpoint. Forgetting to multiply by \\(\\Delta x=0.5\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -14931,27 +14993,37 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\tfrac{2-0}{4}=\\tfrac12",
-        "why": "Width of each strip.",
+        "code": "\\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]",
+        "why": "<strong>The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles."
+       },
+       {
+        "code": "\\Delta x=\\frac{b-a}{n}=\\frac{2-0}{4}=0.5",
+        "why": "<strong>Width.</strong> Split \\([0,2]\\) into 4 equal pieces."
+       },
+       {
+        "code": "0,\\ 0.5,\\ 1,\\ 1.5,\\ 2",
+        "why": "<strong>Cut points.</strong> Start at 0 and add 0.5 each time."
+       },
+       {
+        "code": "0.5,\\ 1,\\ 1.5,\\ 2",
+        "why": "<strong>Right endpoints.</strong> The right edge of each strip: drop the first point (0)."
+       },
+       {
+        "code": "\\begin{array}{c|cccc} x & 0.5 & 1 & 1.5 & 2\\\\\\hline x^2 & 0.25 & 1 & 2.25 & 4\\end{array}",
+        "why": "<strong>Heights.</strong> Square each one."
+       },
+       {
+        "code": "R_4=0.5\\,(0.25+1+2.25+4)=0.5\\,(7.5)=3.75",
+        "why": "<strong>Add the heights, times the width.</strong> "
+       },
+       {
+        "code": "R_4=3.75>\\tfrac83\\approx2.67=\\text{exact area}",
+        "why": "<strong>Too high or too low?</strong> \\(x^2\\) is increasing on \\([0,2]\\), so the right edge is the tallest point of each strip: every rectangle pokes above the curve. Overestimate.",
         "watch": [
          [
           "\\Delta x",
           "0.5"
-         ]
-        ]
-       },
-       {
-        "code": "x_i:\\ 0.5,\\ 1,\\ 1.5,\\ 2",
-        "why": "Right ends of the strips."
-       },
-       {
-        "code": "f:\\ 0.25,\\ 1,\\ 2.25,\\ 4",
-        "why": "Square each one."
-       },
-       {
-        "code": "R_4=0.5(7.5)=3.75",
-        "why": "Width × (sum of heights).",
-        "watch": [
+         ],
          [
           "R_4",
           "3.75"
@@ -14968,11 +15040,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Left endpoints: \\(0,0.5,1,1.5\\).</p>"
+        "html": "<p>Same \\(\\Delta x=0.5\\). Left endpoints: \\(0,0.5,1,1.5\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Left ends: start at \\(a\\), stop one short of \\(b\\).</p>\\[\\begin{gathered}\\displaystyle x_i:\\ 0\\\\\\displaystyle 0.5\\\\\\displaystyle 1\\\\\\displaystyle 1.5\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle f:\\ 0\\\\\\displaystyle 0.25\\\\\\displaystyle 1\\\\\\displaystyle 2.25\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle L_4=0.5(3.5)=1.75\\]<p><strong>What you found:</strong></p><ul><li>\\(L_4=1.75\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> Same as before.</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{4}=0.5\\]<p><strong>Step 3. Left endpoints.</strong> The left edge of each strip: drop the last point (2).</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5\\]<p><strong>Step 4. Heights.</strong> Square each one.</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0 & 0.5 & 1 & 1.5\\\\\\hline x^2 & 0 & 0.25 & 1 & 2.25\\end{array}\\]<p><strong>Step 5. Add the heights, times the width.</strong> </p>\\[\\displaystyle L_4=0.5\\,(0+0.25+1+2.25)=0.5\\,(3.5)=1.75\\]<p><strong>Step 6. Too high or too low?</strong> \\(x^2\\) is increasing, so the left edge is the lowest point of each strip: underestimate.</p>\\[\\displaystyle L_4=1.75<\\tfrac83<3.75=R_4\\]<p><strong>Step 7. Shortcut.</strong> \\(L_4\\) and \\(R_4\\) share the middle heights; only the ends differ.</p>\\[\\displaystyle R_4-L_4=\\Delta x\\,[f(2)-f(0)]=0.5(4-0)=2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(L_4=1.75\\)</li></ul><p><strong>The true area is trapped:</strong> \\(1.75<\\frac83<3.75\\). More rectangles squeeze the gap.</p></div>"
        },
        {
         "label": "Full solution",
@@ -14981,16 +15053,32 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "x_i:\\ 0,\\ 0.5,\\ 1,\\ 1.5",
-        "why": "Left ends: start at \\(a\\), stop one short of \\(b\\)."
+        "code": "\\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]",
+        "why": "<strong>The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles."
        },
        {
-        "code": "f:\\ 0,\\ 0.25,\\ 1,\\ 2.25",
-        "why": ""
+        "code": "\\Delta x=\\frac{2-0}{4}=0.5",
+        "why": "<strong>Width.</strong> Same as before."
        },
        {
-        "code": "L_4=0.5(3.5)=1.75",
-        "why": "",
+        "code": "0,\\ 0.5,\\ 1,\\ 1.5",
+        "why": "<strong>Left endpoints.</strong> The left edge of each strip: drop the last point (2)."
+       },
+       {
+        "code": "\\begin{array}{c|cccc} x & 0 & 0.5 & 1 & 1.5\\\\\\hline x^2 & 0 & 0.25 & 1 & 2.25\\end{array}",
+        "why": "<strong>Heights.</strong> Square each one."
+       },
+       {
+        "code": "L_4=0.5\\,(0+0.25+1+2.25)=0.5\\,(3.5)=1.75",
+        "why": "<strong>Add the heights, times the width.</strong> "
+       },
+       {
+        "code": "L_4=1.75<\\tfrac83<3.75=R_4",
+        "why": "<strong>Too high or too low?</strong> \\(x^2\\) is increasing, so the left edge is the lowest point of each strip: underestimate."
+       },
+       {
+        "code": "R_4-L_4=\\Delta x\\,[f(2)-f(0)]=0.5(4-0)=2\\ \\checkmark",
+        "why": "<strong>Shortcut.</strong> \\(L_4\\) and \\(R_4\\) share the middle heights; only the ends differ.",
         "watch": [
          [
           "L_4",
@@ -15008,11 +15096,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Two strips of width 1. Midpoints \\(0.5\\) and \\(1.5\\).</p>"
+        "html": "<p>\\(\\Delta x=1\\). Midpoints of \\([0,1]\\) and \\([1,2]\\): \\(0.5\\) and \\(1.5\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Middles of \\([0,1]\\) and \\([1,2]\\).</p>\\[\\begin{gathered}\\displaystyle \\Delta x=1\\\\\\displaystyle \\bar x=0.5\\\\\\displaystyle 1.5\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle 0.5^3=0.125\\\\\\displaystyle 1.5^3=3.375\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle M_2=1(3.5)=3.5\\]<p><strong>What you found:</strong></p><ul><li>\\(M_2=3.5\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> 2 rectangles on \\([0,2]\\).</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{2}=1\\]<p><strong>Step 3. Strips and midpoints.</strong> The midpoint is the average of the two ends.</p>\\[\\displaystyle [0,1]\\to\\tfrac{0+1}2=0.5,\\qquad[1,2]\\to\\tfrac{1+2}2=1.5\\]<p><strong>Step 4. Heights.</strong> Cube each midpoint.</p>\\[\\displaystyle 0.5^3=0.125,\\qquad1.5^3=3.375\\]<p><strong>Step 5. Add, times the width.</strong> </p>\\[\\displaystyle M_2=1\\cdot(0.125+3.375)=3.5\\]<p><strong>Step 6. How close?</strong> The exact area (FTC) is 4, so \\(M_2\\) is close with only 2 rectangles. Midpoints usually beat left and right.</p>\\[\\displaystyle \\int_0^2x^3\\,dx=\\Big[\\tfrac{x^4}4\\Big]_0^2=4\\]<p><strong>What you found:</strong></p><ul><li>\\(M_2=3.5\\)</li></ul><p><strong>Common mistakes:</strong> using the cut points 0, 1, 2 instead of the midpoints. \\(1.5^3=1.5\\cdot1.5\\cdot1.5=3.375\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15021,16 +15109,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=1,\\ \\ \\bar x=0.5,\\ 1.5",
-        "why": "Middles of \\([0,1]\\) and \\([1,2]\\)."
+        "code": "\\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]",
+        "why": "<strong>The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles."
        },
        {
-        "code": "0.5^3=0.125,\\ \\ 1.5^3=3.375",
-        "why": ""
+        "code": "\\Delta x=\\frac{2-0}{2}=1",
+        "why": "<strong>Width.</strong> 2 rectangles on \\([0,2]\\)."
        },
        {
-        "code": "M_2=1(3.5)=3.5",
-        "why": "",
+        "code": "[0,1]\\to\\tfrac{0+1}2=0.5,\\qquad[1,2]\\to\\tfrac{1+2}2=1.5",
+        "why": "<strong>Strips and midpoints.</strong> The midpoint is the average of the two ends."
+       },
+       {
+        "code": "0.5^3=0.125,\\qquad1.5^3=3.375",
+        "why": "<strong>Heights.</strong> Cube each midpoint."
+       },
+       {
+        "code": "M_2=1\\cdot(0.125+3.375)=3.5",
+        "why": "<strong>Add, times the width.</strong> "
+       },
+       {
+        "code": "\\int_0^2x^3\\,dx=\\Big[\\tfrac{x^4}4\\Big]_0^2=4",
+        "why": "<strong>How close?</strong> The exact area (FTC) is 4, so \\(M_2\\) is close with only 2 rectangles. Midpoints usually beat left and right.",
         "watch": [
          [
           "M_2",
@@ -15048,11 +15148,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta t=1\\). Left uses \\(t=0,1,2\\); right uses \\(t=1,2,3\\).</p>"
+        "html": "<p>Distance \\(\\approx\\) speed \\(\\times\\) time on each 1-second piece. Left uses \\(t=0,1,2\\); right uses \\(t=1,2,3\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\Delta t=1\\]<p><strong>Step 2.</strong> Speed at the start of each second.</p>\\[\\displaystyle \\text{left: }(2+4+7)(1)=13\\]<p><strong>Step 3.</strong> Speed at the end of each second.</p>\\[\\displaystyle \\text{right: }(4+7+9)(1)=20\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{between}:\\ 13\\text{ and }20\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Over a short time, distance \\(\\approx\\) speed \\(\\times\\) time. So distance is the area under the speed graph, estimated with rectangles.</p>\\[\\displaystyle \\text{distance}\\approx\\sum v(t_i^*)\\,\\Delta t\\]<p><strong>Step 2. Width.</strong> Measurements are every second.</p>\\[\\displaystyle \\Delta t=1\\text{ s}\\quad\\text{pieces: }[0,1],[1,2],[2,3]\\]<p><strong>Step 3. Left endpoints.</strong> Speed at the start of each second: \\(t=0,1,2\\) (not 3).</p>\\[\\displaystyle L=1\\cdot(v(0)+v(1)+v(2))=2+4+7=13\\text{ m}\\]<p><strong>Step 4. Right endpoints.</strong> Speed at the end of each second: \\(t=1,2,3\\) (not 0).</p>\\[\\displaystyle R=1\\cdot(v(1)+v(2)+v(3))=4+7+9=20\\text{ m}\\]<p><strong>Step 5. Which is closer?</strong> The speed keeps increasing, so left uses the slowest speed in each second (too low) and right the fastest (too high).</p>\\[\\displaystyle 13<\\text{true distance}<20\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{Left }13\\text{ m},\\ \\text{right }20\\text{ m}\\)</li></ul><p><strong>Better guess:</strong> the average of the two, \\(\\frac{13+20}2=16.5\\) m.</p><p><strong>Common mistakes:</strong> adding all 4 speeds (that's 4 rectangles, but there are only 3 seconds).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15061,20 +15161,32 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta t=1",
-        "why": ""
+        "code": "\\text{distance}\\approx\\sum v(t_i^*)\\,\\Delta t",
+        "why": "<strong>The idea.</strong> Over a short time, distance \\(\\approx\\) speed \\(\\times\\) time. So distance is the area under the speed graph, estimated with rectangles."
        },
        {
-        "code": "\\text{left: }(2+4+7)(1)=13",
-        "why": "Speed at the start of each second."
+        "code": "\\Delta t=1\\text{ s}\\quad\\text{pieces: }[0,1],[1,2],[2,3]",
+        "why": "<strong>Width.</strong> Measurements are every second."
        },
        {
-        "code": "\\text{right: }(4+7+9)(1)=20",
-        "why": "Speed at the end of each second.",
+        "code": "L=1\\cdot(v(0)+v(1)+v(2))=2+4+7=13\\text{ m}",
+        "why": "<strong>Left endpoints.</strong> Speed at the start of each second: \\(t=0,1,2\\) (not 3)."
+       },
+       {
+        "code": "R=1\\cdot(v(1)+v(2)+v(3))=4+7+9=20\\text{ m}",
+        "why": "<strong>Right endpoints.</strong> Speed at the end of each second: \\(t=1,2,3\\) (not 0)."
+       },
+       {
+        "code": "13<\\text{true distance}<20",
+        "why": "<strong>Which is closer?</strong> The speed keeps increasing, so left uses the slowest speed in each second (too low) and right the fastest (too high).",
         "watch": [
          [
-          "\\text{between}",
-          "13\\text{ and }20"
+          "L",
+          "13"
+         ],
+         [
+          "R",
+          "20"
          ]
         ]
        }
@@ -15088,11 +15200,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta x=\\frac3n\\), \\(x_i=1+\\frac{3i}{n}\\).</p>"
+        "html": "<p>\\(\\Delta x=\\frac{4-1}n=\\frac3n\\), \\(x_i=1+i\\cdot\\frac3n\\). Plug \\(x_i\\) into \\(x^2\\) and multiply by \\(\\Delta x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\Delta x=\\tfrac{4-1}{n}=\\tfrac3n\\]<p><strong>Step 2.</strong> Start at \\(a=1\\) and take \\(i\\) steps.</p>\\[\\displaystyle x_i=1+i\\cdot\\tfrac3n\\]<p><strong>Step 3.</strong> Height × width of the \\(i\\)-th rectangle.</p>\\[\\displaystyle f(x_i)\\Delta x=\\big(1+\\tfrac{3i}{n}\\big)^2\\cdot\\tfrac3n\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\big(1+\\tfrac{3i}{n}\\big)^2\\tfrac3n\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The definition.</strong> The exact area is the limit of right sums as the number of rectangles \\(n\\to\\infty\\).</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>Step 2. Width.</strong> \\(a=1\\), \\(b=4\\).</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{4-1}{n}=\\frac3n\\]<p><strong>Step 3. Right endpoints.</strong> Start at \\(a=1\\) and take \\(i\\) steps of \\(\\Delta x\\).</p>\\[\\displaystyle x_i=a+i\\,\\Delta x=1+\\frac{3i}{n}\\]<p><strong>Step 4. Heights.</strong> Plug \\(x_i\\) into \\(f(x)=x^2\\).</p>\\[\\displaystyle f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2\\]<p><strong>Step 5. Put it together.</strong> Height times width, summed, then the limit.</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\Big(1+\\frac{3i}{n}\\Big)^2\\frac{3}{n}\\]<p><strong>Step 6. Check the end.</strong> When \\(i=n\\) (last rectangle), \\(x_n=1+3=4=b\\ \\checkmark\\). (Its value is \\(\\int_1^4x^2=21\\), but don't evaluate here.)</p>\\[\\displaystyle x_n=1+\\frac{3n}n=4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim_{n\\to\\infty}\\sum_{i=1}^n\\big(1+\\tfrac{3i}n\\big)^2\\tfrac3n\\)</li></ul><p><strong>Common mistakes:</strong> \\(x_i=\\frac{3i}n\\) (forgot to start at \\(a=1\\)). \\(\\Delta x=\\frac4n\\) (it's \\(b-a\\), not \\(b\\)).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15101,20 +15213,38 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\tfrac{4-1}{n}=\\tfrac3n",
-        "why": ""
+        "code": "A=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x",
+        "why": "<strong>The definition.</strong> The exact area is the limit of right sums as the number of rectangles \\(n\\to\\infty\\)."
        },
        {
-        "code": "x_i=1+i\\cdot\\tfrac3n",
-        "why": "Start at \\(a=1\\) and take \\(i\\) steps."
+        "code": "\\Delta x=\\frac{b-a}{n}=\\frac{4-1}{n}=\\frac3n",
+        "why": "<strong>Width.</strong> \\(a=1\\), \\(b=4\\)."
        },
        {
-        "code": "f(x_i)\\Delta x=\\big(1+\\tfrac{3i}{n}\\big)^2\\cdot\\tfrac3n",
-        "why": "Height × width of the \\(i\\)-th rectangle."
+        "code": "x_i=a+i\\,\\Delta x=1+\\frac{3i}{n}",
+        "why": "<strong>Right endpoints.</strong> Start at \\(a=1\\) and take \\(i\\) steps of \\(\\Delta x\\)."
        },
        {
-        "code": "A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\big(1+\\tfrac{3i}{n}\\big)^2\\tfrac3n",
-        "why": ""
+        "code": "f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2",
+        "why": "<strong>Heights.</strong> Plug \\(x_i\\) into \\(f(x)=x^2\\)."
+       },
+       {
+        "code": "A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\Big(1+\\frac{3i}{n}\\Big)^2\\frac{3}{n}",
+        "why": "<strong>Put it together.</strong> Height times width, summed, then the limit."
+       },
+       {
+        "code": "x_n=1+\\frac{3n}n=4",
+        "why": "<strong>Check the end.</strong> When \\(i=n\\) (last rectangle), \\(x_n=1+3=4=b\\ \\checkmark\\). (Its value is \\(\\int_1^4x^2=21\\), but don't evaluate here.)",
+        "watch": [
+         [
+          "\\Delta x",
+          "\\tfrac3n"
+         ],
+         [
+          "x_i",
+          "1+\\tfrac{3i}n"
+         ]
+        ]
        }
       ]
      }
@@ -15197,11 +15327,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Under a straight line from \\(x=0\\) to \\(3\\): a trapezoid.</p>"
+        "html": "<p>Sketch \\(y=2x+1\\) from 0 to 3. It's a trapezoid (or a rectangle plus a triangle).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> The two parallel sides.</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f(3)=7\\end{gathered}\\]<p><strong>Step 2.</strong> Trapezoid: average height × width.</p>\\[\\displaystyle A=\\tfrac{1+7}{2}\\cdot3\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=12\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. Sketch it.</strong> \\(y=2x+1\\) is a straight line. Find its height at both ends.</p>\\[\\displaystyle f(0)=1,\\qquad f(3)=2(3)+1=7\\]<p><strong>Step 3. Name the shape.</strong> Under a straight line, above the axis, between \\(x=0\\) and \\(x=3\\): a trapezoid with parallel sides 1 and 7 and width 3.</p>\\[\\displaystyle \\text{trapezoid: sides }1,\\ 7;\\ \\text{width }3\\]<p><strong>Step 4. Trapezoid area.</strong> Average of the two parallel sides, times the width.</p>\\[\\displaystyle \\frac{1+7}{2}\\cdot3=4\\cdot3=12\\]<p><strong>Step 5. Same thing another way.</strong> Rectangle \\(3\\times1\\) plus triangle with base 3, height 6.</p>\\[\\displaystyle 3\\cdot1+\\tfrac12\\cdot3\\cdot6=3+9=12\\ \\checkmark\\]<p><strong>Step 6. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[x^2+x\\Big]_0^3=9+3=12\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(12\\)</li></ul></div>"
        },
        {
         "label": "Full solution",
@@ -15210,19 +15340,31 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f(0)=1,\\ f(3)=7",
-        "why": "The two parallel sides."
+        "code": "\\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})",
+        "why": "<strong>The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus."
        },
        {
-        "code": "A=\\tfrac{1+7}{2}\\cdot3",
-        "why": "Trapezoid: average height × width."
+        "code": "f(0)=1,\\qquad f(3)=2(3)+1=7",
+        "why": "<strong>Sketch it.</strong> \\(y=2x+1\\) is a straight line. Find its height at both ends."
        },
        {
-        "code": "=12",
-        "why": "",
+        "code": "\\text{trapezoid: sides }1,\\ 7;\\ \\text{width }3",
+        "why": "<strong>Name the shape.</strong> Under a straight line, above the axis, between \\(x=0\\) and \\(x=3\\): a trapezoid with parallel sides 1 and 7 and width 3."
+       },
+       {
+        "code": "\\frac{1+7}{2}\\cdot3=4\\cdot3=12",
+        "why": "<strong>Trapezoid area.</strong> Average of the two parallel sides, times the width."
+       },
+       {
+        "code": "3\\cdot1+\\tfrac12\\cdot3\\cdot6=3+9=12\\ \\checkmark",
+        "why": "<strong>Same thing another way.</strong> Rectangle \\(3\\times1\\) plus triangle with base 3, height 6."
+       },
+       {
+        "code": "\\Big[x^2+x\\Big]_0^3=9+3=12\\ \\checkmark",
+        "why": "<strong>Check with the FTC.</strong> ",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "12"
          ]
         ]
@@ -15237,11 +15379,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(y=\\sqrt{4-x^2}\\) is the top half of a circle of radius 2.</p>"
+        "html": "<p>\\(y=\\sqrt{4-x^2}\\) is the top half of the circle \\(x^2+y^2=4\\) (radius 2).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Upper semicircle, \\(r=2\\).</p>\\[\\begin{gathered}\\displaystyle y=\\sqrt{4-x^2}\\Rightarrow x^2+y^2=4\\\\\\displaystyle y\\ge0\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\tfrac12\\pi(2)^2=2\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=2\\pi\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. What curve is it?</strong> Square both sides and rearrange. Since \\(y=\\sqrt{\\ \\ }\\ge0\\), it's only the <em>top</em> half.</p>\\[\\displaystyle y=\\sqrt{4-x^2}\\ \\Rightarrow\\ y^2=4-x^2\\ \\Rightarrow\\ x^2+y^2=4\\]<p><strong>Step 3. Radius.</strong> \\(x^2+y^2=r^2\\) with \\(r^2=4\\).</p>\\[\\displaystyle r=2\\]<p><strong>Step 4. The limits.</strong> From \\(-2\\) to \\(2\\) is the whole width of the circle, so you get the whole top half.</p>\\[\\displaystyle [-2,2]=\\text{full diameter}\\]<p><strong>Step 5. Area of a half circle.</strong> Half of \\(\\pi r^2\\).</p>\\[\\displaystyle \\tfrac12\\pi r^2=\\tfrac12\\pi(2)^2=\\tfrac12\\cdot4\\pi=2\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(2\\pi\\)</li></ul><p><strong>Pattern:</strong> \\(\\int_{-r}^{r}\\sqrt{r^2-x^2}\\,dx=\\frac12\\pi r^2\\) and \\(\\int_0^r\\sqrt{r^2-x^2}\\,dx=\\frac14\\pi r^2\\) (a quarter circle). You can't do these with the power rule, so recognizing the circle is the whole trick.</p></div>"
        },
        {
         "label": "Full solution",
@@ -15250,15 +15392,27 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "y=\\sqrt{4-x^2}\\Rightarrow x^2+y^2=4,\\ y\\ge0",
-        "why": "Upper semicircle, \\(r=2\\)."
+        "code": "\\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})",
+        "why": "<strong>The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus."
        },
        {
-        "code": "\\tfrac12\\pi(2)^2=2\\pi",
-        "why": "",
+        "code": "y=\\sqrt{4-x^2}\\ \\Rightarrow\\ y^2=4-x^2\\ \\Rightarrow\\ x^2+y^2=4",
+        "why": "<strong>What curve is it?</strong> Square both sides and rearrange. Since \\(y=\\sqrt{\\ \\ }\\ge0\\), it's only the <em>top</em> half."
+       },
+       {
+        "code": "r=2",
+        "why": "<strong>Radius.</strong> \\(x^2+y^2=r^2\\) with \\(r^2=4\\)."
+       },
+       {
+        "code": "[-2,2]=\\text{full diameter}",
+        "why": "<strong>The limits.</strong> From \\(-2\\) to \\(2\\) is the whole width of the circle, so you get the whole top half."
+       },
+       {
+        "code": "\\tfrac12\\pi r^2=\\tfrac12\\pi(2)^2=\\tfrac12\\cdot4\\pi=2\\pi",
+        "why": "<strong>Area of a half circle.</strong> Half of \\(\\pi r^2\\).",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "2\\pi"
          ]
         ]
@@ -15273,11 +15427,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Part of the region is below the x-axis.</p>"
+        "html": "<p>\\(y=x-2\\) crosses the axis at \\(x=2\\): a triangle below on \\([0,2]\\) and one above on \\([2,4]\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Below the axis counts negative.</p>\\[\\displaystyle [0,2]:\\ -\\tfrac12(2)(2)=-2\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle [2,4]:\\ +\\tfrac12(2)(2)=2\\]<p><strong>Step 3.</strong> Net signed area.</p>\\[\\displaystyle -2+2=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=0\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. Where does it cross the axis?</strong> Set \\(x-2=0\\).</p>\\[\\displaystyle x=2\\]<p><strong>Step 3. Triangle below, \\([0,2]\\).</strong> At \\(x=0\\), \\(y=-2\\). Base 2, height 2. Below the axis, so it counts negative.</p>\\[\\displaystyle -\\tfrac12\\cdot2\\cdot2=-2\\]<p><strong>Step 4. Triangle above, \\([2,4]\\).</strong> At \\(x=4\\), \\(y=2\\). Base 2, height 2. Above, so positive.</p>\\[\\displaystyle +\\tfrac12\\cdot2\\cdot2=+2\\]<p><strong>Step 5. Add the signed areas.</strong> They cancel.</p>\\[\\displaystyle \\int_0^4(x-2)\\,dx=-2+2=0\\]<p><strong>Step 6. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2-2x\\Big]_0^4=(8-8)-0=0\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul><p><strong>Note:</strong> 0 is the <em>net</em> (signed) area. The total area of the two triangles is \\(2+2=4\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15286,19 +15440,31 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "[0,2]:\\ -\\tfrac12(2)(2)=-2",
-        "why": "Below the axis counts negative."
+        "code": "\\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})",
+        "why": "<strong>The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus."
        },
        {
-        "code": "[2,4]:\\ +\\tfrac12(2)(2)=2",
-        "why": ""
+        "code": "x=2",
+        "why": "<strong>Where does it cross the axis?</strong> Set \\(x-2=0\\)."
        },
        {
-        "code": "-2+2=0",
-        "why": "Net signed area.",
+        "code": "-\\tfrac12\\cdot2\\cdot2=-2",
+        "why": "<strong>Triangle below, \\([0,2]\\).</strong> At \\(x=0\\), \\(y=-2\\). Base 2, height 2. Below the axis, so it counts negative."
+       },
+       {
+        "code": "+\\tfrac12\\cdot2\\cdot2=+2",
+        "why": "<strong>Triangle above, \\([2,4]\\).</strong> At \\(x=4\\), \\(y=2\\). Base 2, height 2. Above, so positive."
+       },
+       {
+        "code": "\\int_0^4(x-2)\\,dx=-2+2=0",
+        "why": "<strong>Add the signed areas.</strong> They cancel."
+       },
+       {
+        "code": "\\Big[\\tfrac{x^2}2-2x\\Big]_0^4=(8-8)-0=0\\ \\checkmark",
+        "why": "<strong>Check with the FTC.</strong> ",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "0"
          ]
         ]
@@ -15313,11 +15479,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta x=\\frac2n\\), \\(x_i=\\frac{2i}{n}\\). Use the formula for \\(\\sum i^2\\).</p>"
+        "html": "<p>\\(\\Delta x=\\frac2n\\), \\(x_i=\\frac{2i}n\\). You need \\(\\sum_{i=1}^ni^2=\\frac{n(n+1)(2n+1)}6\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle \\Delta x=\\tfrac2n\\\\\\displaystyle x_i=\\tfrac{2i}{n}\\end{gathered}\\]<p><strong>Step 2.</strong> Pull out everything that doesn't depend on \\(i\\).</p>\\[\\displaystyle \\sum_{i=1}^n\\Big(\\tfrac{2i}{n}\\Big)^2\\tfrac2n=\\tfrac{8}{n^3}\\sum i^2\\]<p><strong>Step 3.</strong> Sum of squares formula.</p>\\[\\displaystyle =\\tfrac{8}{n^3}\\cdot\\tfrac{n(n+1)(2n+1)}{6}\\]<p><strong>Step 4.</strong> Split up the three powers of \\(n\\) to take the limit.</p>\\[\\displaystyle =\\tfrac{8}{6}\\cdot\\tfrac{n}{n}\\cdot\\tfrac{n+1}{n}\\cdot\\tfrac{2n+1}{n}\\]<p><strong>Step 5.</strong> \\(\\frac{n+1}n\\to1\\), \\(\\frac{2n+1}n\\to2\\).</p>\\[\\displaystyle \\to\\tfrac86\\cdot1\\cdot1\\cdot2=\\tfrac83\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=8/3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The definition.</strong> Right endpoints, then let \\(n\\to\\infty\\).</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>Step 2. Width and endpoints.</strong> \\(a=0\\), \\(b=2\\).</p>\\[\\displaystyle \\Delta x=\\frac{2-0}n=\\frac2n,\\qquad x_i=0+i\\cdot\\frac2n=\\frac{2i}n\\]<p><strong>Step 3. Heights.</strong> Square \\(x_i\\): square the top and the bottom.</p>\\[\\displaystyle f(x_i)=\\Big(\\frac{2i}n\\Big)^2=\\frac{4i^2}{n^2}\\]<p><strong>Step 4. Height times width.</strong> Multiply the fractions.</p>\\[\\displaystyle f(x_i)\\,\\Delta x=\\frac{4i^2}{n^2}\\cdot\\frac2n=\\frac{8i^2}{n^3}\\]<p><strong>Step 5. Pull out what doesn't depend on \\(i\\).</strong> \\(n\\) is fixed inside the sum, so \\(\\frac8{n^3}\\) comes out front.</p>\\[\\displaystyle \\sum_{i=1}^n\\frac{8i^2}{n^3}=\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>Step 6. Use the sum formula.</strong> Memorize: \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p>\\[\\displaystyle \\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>Step 7. Simplify for the limit.</strong> Give one \\(n\\) to each factor on top: \\(\\frac nn=1\\), \\(\\frac{n+1}n=1+\\frac1n\\), \\(\\frac{2n+1}n=2+\\frac1n\\).</p>\\[\\displaystyle \\frac86\\cdot\\frac{n}{n}\\cdot\\frac{n+1}{n}\\cdot\\frac{2n+1}{n}=\\frac43\\Big(1+\\frac1n\\Big)\\Big(2+\\frac1n\\Big)\\]<p><strong>Step 8. Take the limit.</strong> \\(\\frac1n\\to0\\).</p>\\[\\displaystyle \\frac43(1)(2)=\\frac83\\]<p><strong>Step 9. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^3}3\\Big]_0^2=\\tfrac83\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac83\\)</li></ul><p><strong>Common mistakes:</strong> squaring only the top of \\(\\frac{2i}n\\). Leaving \\(n\\) inside the sum. Forgetting the limit at the end (an answer with \\(n\\) in it isn't finished).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15326,28 +15492,48 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\tfrac2n,\\ x_i=\\tfrac{2i}{n}",
-        "why": ""
+        "code": "\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x",
+        "why": "<strong>The definition.</strong> Right endpoints, then let \\(n\\to\\infty\\)."
        },
        {
-        "code": "\\sum_{i=1}^n\\Big(\\tfrac{2i}{n}\\Big)^2\\tfrac2n=\\tfrac{8}{n^3}\\sum i^2",
-        "why": "Pull out everything that doesn't depend on \\(i\\)."
+        "code": "\\Delta x=\\frac{2-0}n=\\frac2n,\\qquad x_i=0+i\\cdot\\frac2n=\\frac{2i}n",
+        "why": "<strong>Width and endpoints.</strong> \\(a=0\\), \\(b=2\\)."
        },
        {
-        "code": "=\\tfrac{8}{n^3}\\cdot\\tfrac{n(n+1)(2n+1)}{6}",
-        "why": "Sum of squares formula."
+        "code": "f(x_i)=\\Big(\\frac{2i}n\\Big)^2=\\frac{4i^2}{n^2}",
+        "why": "<strong>Heights.</strong> Square \\(x_i\\): square the top and the bottom."
        },
        {
-        "code": "=\\tfrac{8}{6}\\cdot\\tfrac{n}{n}\\cdot\\tfrac{n+1}{n}\\cdot\\tfrac{2n+1}{n}",
-        "why": "Split up the three powers of \\(n\\) to take the limit."
+        "code": "f(x_i)\\,\\Delta x=\\frac{4i^2}{n^2}\\cdot\\frac2n=\\frac{8i^2}{n^3}",
+        "why": "<strong>Height times width.</strong> Multiply the fractions."
        },
        {
-        "code": "\\to\\tfrac86\\cdot1\\cdot1\\cdot2=\\tfrac83",
-        "why": "\\(\\frac{n+1}n\\to1\\), \\(\\frac{2n+1}n\\to2\\).",
+        "code": "\\sum_{i=1}^n\\frac{8i^2}{n^3}=\\frac8{n^3}\\sum_{i=1}^ni^2",
+        "why": "<strong>Pull out what doesn't depend on \\(i\\).</strong> \\(n\\) is fixed inside the sum, so \\(\\frac8{n^3}\\) comes out front."
+       },
+       {
+        "code": "\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6",
+        "why": "<strong>Use the sum formula.</strong> Memorize: \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\)."
+       },
+       {
+        "code": "\\frac86\\cdot\\frac{n}{n}\\cdot\\frac{n+1}{n}\\cdot\\frac{2n+1}{n}=\\frac43\\Big(1+\\frac1n\\Big)\\Big(2+\\frac1n\\Big)",
+        "why": "<strong>Simplify for the limit.</strong> Give one \\(n\\) to each factor on top: \\(\\frac nn=1\\), \\(\\frac{n+1}n=1+\\frac1n\\), \\(\\frac{2n+1}n=2+\\frac1n\\)."
+       },
+       {
+        "code": "\\frac43(1)(2)=\\frac83",
+        "why": "<strong>Take the limit.</strong> \\(\\frac1n\\to0\\)."
+       },
+       {
+        "code": "\\Big[\\tfrac{x^3}3\\Big]_0^2=\\tfrac83\\ \\checkmark",
+        "why": "<strong>Check with the FTC.</strong> ",
         "watch": [
          [
-          "\\int",
-          "8/3"
+          "\\Delta x",
+          "\\tfrac2n"
+         ],
+         [
+          "\\text{value}",
+          "\\tfrac83"
          ]
         ]
        }
@@ -15361,11 +15547,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\int_0^2+\\int_2^5=\\int_0^5\\). Swapping the limits flips the sign.</p>"
+        "html": "<p>Split \\([0,5]\\) at 2: \\(\\int_0^5=\\int_0^2+\\int_2^5\\). Flipping the limits flips the sign.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Split the interval.</p>\\[\\displaystyle \\int_0^2f+\\int_2^5f=\\int_0^5f\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle 3+\\int_2^5f=10\\Rightarrow\\int_2^5f=7\\]<p><strong>Step 3.</strong> The constant comes out; reversed limits give a minus.</p>\\[\\displaystyle \\int_5^2 2f=-2\\int_2^5f\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle =-14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_2^5f=7\\)</li><li>\\(\\int_5^22f=-14\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Splitting rule.</strong> Area from 0 to 5 = area from 0 to 2 plus area from 2 to 5.</p>\\[\\displaystyle \\int_0^5f=\\int_0^2f+\\int_2^5f\\]<p><strong>Step 2. Plug in what you know.</strong> </p>\\[\\displaystyle 10=3+\\int_2^5f\\]<p><strong>Step 3. Solve.</strong> </p>\\[\\displaystyle \\int_2^5f=10-3=7\\]<p><strong>Step 4. Second one: flip the limits.</strong> Going backwards (from 5 down to 2) flips the sign.</p>\\[\\displaystyle \\int_5^2f=-\\int_2^5f=-7\\]<p><strong>Step 5. Constants come out.</strong> A constant multiple can be pulled in front.</p>\\[\\displaystyle \\int_5^2 2f=2\\int_5^2f=2(-7)=-14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_2^5f=7\\)</li><li>\\(\\int_5^22f=-14\\)</li></ul><p><strong>Properties to know:</strong> \\(\\int_a^bf=-\\int_b^af\\); \\(\\int_a^af=0\\); \\(\\int_a^bcf=c\\int_a^bf\\); \\(\\int_a^b(f\\pm g)=\\int f\\pm\\int g\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15374,27 +15560,29 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\int_0^2f+\\int_2^5f=\\int_0^5f",
-        "why": "Split the interval."
+        "code": "\\int_0^5f=\\int_0^2f+\\int_2^5f",
+        "why": "<strong>Splitting rule.</strong> Area from 0 to 5 = area from 0 to 2 plus area from 2 to 5."
        },
        {
-        "code": "3+\\int_2^5f=10\\Rightarrow\\int_2^5f=7",
-        "why": "",
+        "code": "10=3+\\int_2^5f",
+        "why": "<strong>Plug in what you know.</strong> "
+       },
+       {
+        "code": "\\int_2^5f=10-3=7",
+        "why": "<strong>Solve.</strong> "
+       },
+       {
+        "code": "\\int_5^2f=-\\int_2^5f=-7",
+        "why": "<strong>Second one: flip the limits.</strong> Going backwards (from 5 down to 2) flips the sign."
+       },
+       {
+        "code": "\\int_5^2 2f=2\\int_5^2f=2(-7)=-14",
+        "why": "<strong>Constants come out.</strong> A constant multiple can be pulled in front.",
         "watch": [
          [
           "\\int_2^5f",
           "7"
-         ]
-        ]
-       },
-       {
-        "code": "\\int_5^2 2f=-2\\int_2^5f",
-        "why": "The constant comes out; reversed limits give a minus."
-       },
-       {
-        "code": "=-14",
-        "why": "",
-        "watch": [
+         ],
          [
           "\\int_5^22f",
           "-14"
@@ -15411,11 +15599,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Match it to \\(f(x_i)\\Delta x\\) with \\(\\Delta x=\\frac1n\\) and \\(x_i=\\frac in\\).</p>"
+        "html": "<p>Match \\(\\sum f(x_i)\\Delta x\\): \\(\\Delta x=\\frac1n\\), \\(x_i=\\frac in\\) (so \\(a=0\\), \\(b=1\\)), \\(f(x)=x^3\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\Delta x=\\tfrac1n\\Rightarrow b-a=1\\]<p><strong>Step 2.</strong> \\(x_i=a+i\\Delta x\\).</p>\\[\\begin{gathered}\\displaystyle x_i=\\tfrac in\\Rightarrow a=0\\\\\\displaystyle b=1\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f(x)=x^3\\]<p><strong>Step 4.</strong> Using §5.3 to evaluate.</p>\\[\\displaystyle \\int_0^1x^3dx=\\tfrac14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{value}:\\ 1/4\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The pattern to match.</strong> Read off \\(\\Delta x\\), \\(a\\), \\(b\\), \\(f\\).</p>\\[\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\quad\\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\Delta x\\]<p><strong>Step 2. \\(\\Delta x\\).</strong> The factor with \\(n\\) on the bottom and no \\(i\\).</p>\\[\\displaystyle \\Delta x=\\frac1n\\]<p><strong>Step 3. \\(x_i\\) and \\(a\\).</strong> \\(\\frac in=0+i\\cdot\\frac1n\\), so \\(a=0\\).</p>\\[\\displaystyle x_i=\\frac in\\ \\Rightarrow\\ a=0\\]<p><strong>Step 4. \\(b\\).</strong> \\(b-a=1\\).</p>\\[\\displaystyle b=1\\]<p><strong>Step 5. \\(f\\).</strong> \\(x_i\\) is cubed.</p>\\[\\displaystyle f(x)=x^3\\]<p><strong>Step 6. Write and evaluate.</strong> Power rule: \\(x^3\\to\\frac{x^4}4\\).</p>\\[\\displaystyle \\int_0^1x^3\\,dx=\\Big[\\frac{x^4}4\\Big]_0^1=\\frac14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_0^1x^3\\,dx=\\tfrac14\\)</li></ul><p><strong>Common mistake:</strong> \\(b\\) is where \\(x_i\\) ends when \\(i=n\\): \\(x_n=\\frac nn=1\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15424,24 +15612,32 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\tfrac1n\\Rightarrow b-a=1",
-        "why": ""
+        "code": "\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\quad\\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\Delta x",
+        "why": "<strong>The pattern to match.</strong> Read off \\(\\Delta x\\), \\(a\\), \\(b\\), \\(f\\)."
        },
        {
-        "code": "x_i=\\tfrac in\\Rightarrow a=0,\\ b=1",
-        "why": "\\(x_i=a+i\\Delta x\\)."
+        "code": "\\Delta x=\\frac1n",
+        "why": "<strong>\\(\\Delta x\\).</strong> The factor with \\(n\\) on the bottom and no \\(i\\)."
+       },
+       {
+        "code": "x_i=\\frac in\\ \\Rightarrow\\ a=0",
+        "why": "<strong>\\(x_i\\) and \\(a\\).</strong> \\(\\frac in=0+i\\cdot\\frac1n\\), so \\(a=0\\)."
+       },
+       {
+        "code": "b=1",
+        "why": "<strong>\\(b\\).</strong> \\(b-a=1\\)."
        },
        {
         "code": "f(x)=x^3",
-        "why": ""
+        "why": "<strong>\\(f\\).</strong> \\(x_i\\) is cubed."
        },
        {
-        "code": "\\int_0^1x^3dx=\\tfrac14",
-        "why": "Using §5.3 to evaluate.",
+        "code": "\\int_0^1x^3\\,dx=\\Big[\\frac{x^4}4\\Big]_0^1=\\frac14",
+        "why": "<strong>Write and evaluate.</strong> Power rule: \\(x^3\\to\\frac{x^4}4\\).",
         "watch": [
          [
           "\\text{value}",
-          "1/4"
+          "\\tfrac14"
          ]
         ]
        }
@@ -15518,11 +15714,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Part 1: replace \\(t\\) with \\(x\\).</p>"
+        "html": "<p>FTC part 1: replace \\(t\\) with \\(x\\). The lower limit 1 doesn't matter.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> The upper limit is plain \\(x\\).</p>\\[\\displaystyle g(x)=\\int_1^xf(t)\\,dt\\]<p><strong>Step 2.</strong> No integrating needed.</p>\\[\\displaystyle g'(x)=f(x)=(x^2+1)^5\\]<p><strong>What you found:</strong></p><ul><li>\\(g'=(x^2+1)^5\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate.</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>Step 2. Identify \\(f\\).</strong> The function inside, in terms of \\(t\\).</p>\\[\\displaystyle f(t)=(t^2+1)^5\\]<p><strong>Step 3. Plug in the top limit.</strong> The top is just \\(x\\) (derivative 1), so no chain rule.</p>\\[\\displaystyle g'(x)=f(x)=(x^2+1)^5\\]<p><strong>Step 4. Why the lower limit doesn't matter.</strong> Changing 1 to another constant only adds a constant to \\(g\\), and constants have derivative 0.</p>\\[\\displaystyle g(x)=F(x)-F(1)\\ \\Rightarrow\\ g'(x)=F'(x)-0=f(x)\\]<p><strong>What you found:</strong></p><ul><li>\\(g'(x)=(x^2+1)^5\\)</li></ul><p><strong>Common mistakes:</strong> trying to expand \\((t^2+1)^5\\) and integrate (way too much work). Leaving the answer in \\(t\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15531,15 +15727,23 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "g(x)=\\int_1^xf(t)\\,dt",
-        "why": "The upper limit is plain \\(x\\)."
+        "code": "\\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)",
+        "why": "<strong>FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate."
+       },
+       {
+        "code": "f(t)=(t^2+1)^5",
+        "why": "<strong>Identify \\(f\\).</strong> The function inside, in terms of \\(t\\)."
        },
        {
         "code": "g'(x)=f(x)=(x^2+1)^5",
-        "why": "No integrating needed.",
+        "why": "<strong>Plug in the top limit.</strong> The top is just \\(x\\) (derivative 1), so no chain rule."
+       },
+       {
+        "code": "g(x)=F(x)-F(1)\\ \\Rightarrow\\ g'(x)=F'(x)-0=f(x)",
+        "why": "<strong>Why the lower limit doesn't matter.</strong> Changing 1 to another constant only adds a constant to \\(g\\), and constants have derivative 0.",
         "watch": [
          [
-          "g'",
+          "g'(x)",
           "(x^2+1)^5"
          ]
         ]
@@ -15554,11 +15758,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>The upper limit is \\(x^2\\): plug it in, then multiply by its derivative.</p>"
+        "html": "<p>The top limit is \\(x^2\\), so plug \\(x^2\\) in for \\(t\\) and multiply by \\((x^2)'=2x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Plug in the upper limit.</p>\\[\\displaystyle f(g(x))=\\sin(x^2)\\]<p><strong>Step 2.</strong> Chain rule.</p>\\[\\displaystyle g'(x)=2x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=2x\\sin(x^2)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=2x\\sin(x^2)\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears.</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>Step 2. Pieces.</strong> </p>\\[\\displaystyle f(t)=\\sin t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad\\text{bottom }0\\text{ (constant)}\\]<p><strong>Step 3. Top in, times top′.</strong> </p>\\[\\displaystyle \\sin(x^2)\\cdot2x\\]<p><strong>Step 4. Bottom part.</strong> The bottom is the constant 0, so its derivative is 0: nothing to subtract.</p>\\[\\displaystyle -\\sin(0)\\cdot0=0\\]<p><strong>Step 5. Answer.</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x\\sin(x^2)\\]<p><strong>Step 6. Check the long way.</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\). Differentiate with the chain rule.</p>\\[\\displaystyle \\big(-\\cos(x^2)+1\\big)'=\\sin(x^2)\\cdot2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(2x\\sin(x^2)\\)</li></ul><p><strong>Common mistake:</strong> forgetting the \\(2x\\) (chain rule).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15567,16 +15771,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f(g(x))=\\sin(x^2)",
-        "why": "Plug in the upper limit."
+        "code": "\\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)",
+        "why": "<strong>With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears."
        },
        {
-        "code": "g'(x)=2x",
-        "why": "Chain rule."
+        "code": "f(t)=\\sin t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad\\text{bottom }0\\text{ (constant)}",
+        "why": "<strong>Pieces.</strong> "
        },
        {
-        "code": "y'=2x\\sin(x^2)",
-        "why": "",
+        "code": "\\sin(x^2)\\cdot2x",
+        "why": "<strong>Top in, times top′.</strong> "
+       },
+       {
+        "code": "-\\sin(0)\\cdot0=0",
+        "why": "<strong>Bottom part.</strong> The bottom is the constant 0, so its derivative is 0: nothing to subtract."
+       },
+       {
+        "code": "\\frac{dy}{dx}=2x\\sin(x^2)",
+        "why": "<strong>Answer.</strong> "
+       },
+       {
+        "code": "\\big(-\\cos(x^2)+1\\big)'=\\sin(x^2)\\cdot2x\\ \\checkmark",
+        "why": "<strong>Check the long way.</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\). Differentiate with the chain rule.",
         "watch": [
          [
           "y'",
@@ -15594,11 +15810,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(x\\) is in the <em>lower</em> limit. Flip the limits first.</p>"
+        "html": "<p>\\(x\\) is on the <em>bottom</em>. Flip the limits (which flips the sign), then use FTC part 1.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Swapping the limits adds a minus.</p>\\[\\displaystyle y=-\\int_3^{x}e^{t^2}dt\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'=-e^{x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-e^{x^2}\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Problem: \\(x\\) is the bottom limit.</strong> FTC part 1 is stated with \\(x\\) on top.</p>\\[\\displaystyle y=\\int_x^3e^{t^2}\\,dt\\]<p><strong>Step 2. Flip the limits.</strong> Swapping the limits changes the sign.</p>\\[\\displaystyle y=-\\int_3^xe^{t^2}\\,dt\\]<p><strong>Step 3. FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate.</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>Step 4. Differentiate.</strong> Plug \\(x\\) in for \\(t\\); keep the minus.</p>\\[\\displaystyle \\frac{dy}{dx}=-e^{x^2}\\]<p><strong>Step 5. Same answer from the general rule.</strong> Top is the constant 3 (derivative 0); bottom is \\(x\\) (derivative 1).</p>\\[\\displaystyle e^{9}\\cdot0-e^{x^2}\\cdot1=-e^{x^2}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(-e^{x^2}\\)</li></ul><p><strong>Note:</strong> \\(e^{t^2}\\) has no elementary antiderivative, so FTC part 1 is the <em>only</em> way to do this.</p></div>"
        },
        {
         "label": "Full solution",
@@ -15607,12 +15823,24 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "y=-\\int_3^{x}e^{t^2}dt",
-        "why": "Swapping the limits adds a minus."
+        "code": "y=\\int_x^3e^{t^2}\\,dt",
+        "why": "<strong>Problem: \\(x\\) is the bottom limit.</strong> FTC part 1 is stated with \\(x\\) on top."
        },
        {
-        "code": "y'=-e^{x^2}",
-        "why": "",
+        "code": "y=-\\int_3^xe^{t^2}\\,dt",
+        "why": "<strong>Flip the limits.</strong> Swapping the limits changes the sign."
+       },
+       {
+        "code": "\\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)",
+        "why": "<strong>FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate."
+       },
+       {
+        "code": "\\frac{dy}{dx}=-e^{x^2}",
+        "why": "<strong>Differentiate.</strong> Plug \\(x\\) in for \\(t\\); keep the minus."
+       },
+       {
+        "code": "e^{9}\\cdot0-e^{x^2}\\cdot1=-e^{x^2}\\ \\checkmark",
+        "why": "<strong>Same answer from the general rule.</strong> Top is the constant 3 (derivative 0); bottom is \\(x\\) (derivative 1).",
         "watch": [
          [
           "y'",
@@ -15630,11 +15858,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Split at a constant: \\(\\int_x^{0}+\\int_0^{x^2}\\).</p>"
+        "html": "<p>Both limits depend on \\(x\\): top in \\(\\times\\) top′ minus bottom in \\(\\times\\) bottom′.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Both limits move, so split at 0.</p>\\[\\displaystyle y=\\int_0^{x^2}t^3dt-\\int_0^{x}t^3dt\\]<p><strong>Step 2.</strong> Chain rule.</p>\\[\\displaystyle \\tfrac{d}{dx}\\int_0^{x^2}=(x^2)^3\\cdot2x=2x^7\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\tfrac{d}{dx}\\int_0^{x}=x^3\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y'=2x^7-x^3\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=2x^7-x^3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears.</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>Step 2. Pieces.</strong> </p>\\[\\displaystyle f(t)=t^3,\\qquad g(x)=x^2,\\ g'=2x,\\qquad h(x)=x,\\ h'=1\\]<p><strong>Step 3. Top part.</strong> Plug \\(x^2\\) into \\(t^3\\): \\((x^2)^3=x^6\\). Times \\(2x\\).</p>\\[\\displaystyle (x^2)^3\\cdot2x=x^6\\cdot2x=2x^7\\]<p><strong>Step 4. Bottom part.</strong> </p>\\[\\displaystyle x^3\\cdot1=x^3\\]<p><strong>Step 5. Top minus bottom.</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x^7-x^3\\]<p><strong>Step 6. Check the long way.</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\). Its derivative is \\(2x^7-x^3\\ \\checkmark\\).</p>\\[\\displaystyle \\Big(\\tfrac{x^8}4-\\tfrac{x^4}4\\Big)'=2x^7-x^3\\]<p><strong>What you found:</strong></p><ul><li>\\(2x^7-x^3\\)</li></ul><p><strong>Common mistakes:</strong> \\((x^2)^3=x^6\\), not \\(x^5\\). Forgetting the bottom part when the bottom isn't a constant.</p></div>"
        },
        {
         "label": "Full solution",
@@ -15643,20 +15871,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "y=\\int_0^{x^2}t^3dt-\\int_0^{x}t^3dt",
-        "why": "Both limits move, so split at 0."
+        "code": "\\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)",
+        "why": "<strong>With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears."
        },
        {
-        "code": "\\tfrac{d}{dx}\\int_0^{x^2}=(x^2)^3\\cdot2x=2x^7",
-        "why": "Chain rule."
+        "code": "f(t)=t^3,\\qquad g(x)=x^2,\\ g'=2x,\\qquad h(x)=x,\\ h'=1",
+        "why": "<strong>Pieces.</strong> "
        },
        {
-        "code": "\\tfrac{d}{dx}\\int_0^{x}=x^3",
-        "why": ""
+        "code": "(x^2)^3\\cdot2x=x^6\\cdot2x=2x^7",
+        "why": "<strong>Top part.</strong> Plug \\(x^2\\) into \\(t^3\\): \\((x^2)^3=x^6\\). Times \\(2x\\)."
        },
        {
-        "code": "y'=2x^7-x^3",
-        "why": "",
+        "code": "x^3\\cdot1=x^3",
+        "why": "<strong>Bottom part.</strong> "
+       },
+       {
+        "code": "\\frac{dy}{dx}=2x^7-x^3",
+        "why": "<strong>Top minus bottom.</strong> "
+       },
+       {
+        "code": "\\Big(\\tfrac{x^8}4-\\tfrac{x^4}4\\Big)'=2x^7-x^3",
+        "why": "<strong>Check the long way.</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\). Its derivative is \\(2x^7-x^3\\ \\checkmark\\).",
         "watch": [
          [
           "y'",
@@ -15674,11 +15910,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Antiderivative \\(\\frac{x^3}3-x^2\\). Top minus bottom.</p>"
+        "html": "<p>Antiderivative \\(\\frac{x^3}3-x^2\\). Then \\(F(3)-F(1)\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle F(x)=\\tfrac{x^3}{3}-x^2\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle F(3)=9-9=0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle F(1)=\\tfrac13-1=-\\tfrac23\\]<p><strong>Step 4.</strong> Careful with the double negative.</p>\\[\\displaystyle F(3)-F(1)=0-(-\\tfrac23)=\\tfrac23\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=2/3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> Power rule backwards on each term.</p>\\[\\displaystyle F(x)=\\frac{x^3}3-x^2\\]<p><strong>Step 3. Top: \\(x=3\\).</strong> </p>\\[\\displaystyle F(3)=\\frac{27}3-9=9-9=0\\]<p><strong>Step 4. Bottom: \\(x=1\\).</strong> </p>\\[\\displaystyle F(1)=\\frac13-1=-\\frac23\\]<p><strong>Step 5. Top minus bottom.</strong> Minus a negative is plus.</p>\\[\\displaystyle 0-\\Big(-\\frac23\\Big)=\\frac23\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac23\\)</li></ul><p><strong>Common mistake:</strong> \\(0-(-\\frac23)\\) is \\(+\\frac23\\). Use brackets around \\(F(1)\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15687,24 +15923,36 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "F(x)=\\tfrac{x^3}{3}-x^2",
-        "why": ""
+        "code": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+        "why": "<strong>FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel."
        },
        {
-        "code": "F(3)=9-9=0",
-        "why": ""
+        "code": "F(x)=\\frac{x^3}3-x^2",
+        "why": "<strong>Antiderivative.</strong> Power rule backwards on each term."
        },
        {
-        "code": "F(1)=\\tfrac13-1=-\\tfrac23",
-        "why": ""
+        "code": "F(3)=\\frac{27}3-9=9-9=0",
+        "why": "<strong>Top: \\(x=3\\).</strong> "
        },
        {
-        "code": "F(3)-F(1)=0-(-\\tfrac23)=\\tfrac23",
-        "why": "Careful with the double negative.",
+        "code": "F(1)=\\frac13-1=-\\frac23",
+        "why": "<strong>Bottom: \\(x=1\\).</strong> "
+       },
+       {
+        "code": "0-\\Big(-\\frac23\\Big)=\\frac23",
+        "why": "<strong>Top minus bottom.</strong> Minus a negative is plus.",
         "watch": [
          [
-          "\\int",
-          "2/3"
+          "F(3)",
+          "0"
+         ],
+         [
+          "F(1)",
+          "-\\tfrac23"
+         ],
+         [
+          "\\text{value}",
+          "\\tfrac23"
          ]
         ]
        }
@@ -15718,11 +15966,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\int\\cos=\\sin\\).</p>"
+        "html": "<p>\\(\\int\\cos x=\\sin x\\). \\(\\sin\\frac\\pi2=1\\), \\(\\sin0=0\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle F=\\sin x\\]<p><strong>Step 2.</strong> Unit circle values.</p>\\[\\displaystyle \\sin\\tfrac\\pi2-\\sin0=1-0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=1\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> \\((\\sin x)'=\\cos x\\).</p>\\[\\displaystyle F(x)=\\sin x\\]<p><strong>Step 3. Top and bottom.</strong> From the unit circle.</p>\\[\\displaystyle \\sin\\tfrac\\pi2=1,\\qquad\\sin0=0\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle 1-0=1\\]<p><strong>Step 5. Meaning.</strong> The area under one hump-quarter of \\(\\cos x\\) from 0 to \\(\\frac\\pi2\\) is exactly 1.</p>\\[\\displaystyle \\int_0^{\\pi/2}\\cos x\\,dx=1\\]<p><strong>What you found:</strong></p><ul><li>\\(1\\)</li></ul><p><strong>Common mistake:</strong> using \\(-\\sin x\\) (that's the <em>derivative</em> of \\(\\cos x\\), not its antiderivative).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15731,15 +15979,27 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "F=\\sin x",
-        "why": ""
+        "code": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+        "why": "<strong>FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel."
        },
        {
-        "code": "\\sin\\tfrac\\pi2-\\sin0=1-0",
-        "why": "Unit circle values.",
+        "code": "F(x)=\\sin x",
+        "why": "<strong>Antiderivative.</strong> \\((\\sin x)'=\\cos x\\)."
+       },
+       {
+        "code": "\\sin\\tfrac\\pi2=1,\\qquad\\sin0=0",
+        "why": "<strong>Top and bottom.</strong> From the unit circle."
+       },
+       {
+        "code": "1-0=1",
+        "why": "<strong>Top minus bottom.</strong> "
+       },
+       {
+        "code": "\\int_0^{\\pi/2}\\cos x\\,dx=1",
+        "why": "<strong>Meaning.</strong> The area under one hump-quarter of \\(\\cos x\\) from 0 to \\(\\frac\\pi2\\) is exactly 1.",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "1"
          ]
         ]
@@ -15754,11 +16014,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(x^{-1/2}\\to2x^{1/2}\\).</p>"
+        "html": "<p>\\(\\frac1{\\sqrt x}=x^{-1/2}\\to\\frac{x^{1/2}}{1/2}=2\\sqrt x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle x^{-1/2}\\to\\frac{x^{1/2}}{1/2}=2\\sqrt x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle 2(2)-2(1)=2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=2\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Rewrite as a power.</strong> Root on the bottom: exponent \\(-\\frac12\\).</p>\\[\\displaystyle \\frac1{\\sqrt x}=x^{-1/2}\\]<p><strong>Step 3. Antiderivative.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2.</p>\\[\\displaystyle F(x)=\\frac{x^{1/2}}{1/2}=2x^{1/2}=2\\sqrt x\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle 2\\sqrt4-2\\sqrt1=4-2=2\\]<p><strong>What you found:</strong></p><ul><li>\\(2\\)</li></ul><p><strong>Common mistake:</strong> \\(-\\frac12+1=\\frac12\\), not \\(-\\frac32\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15767,15 +16027,23 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "x^{-1/2}\\to\\frac{x^{1/2}}{1/2}=2\\sqrt x",
-        "why": ""
+        "code": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+        "why": "<strong>FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel."
        },
        {
-        "code": "2(2)-2(1)=2",
-        "why": "",
+        "code": "\\frac1{\\sqrt x}=x^{-1/2}",
+        "why": "<strong>Rewrite as a power.</strong> Root on the bottom: exponent \\(-\\frac12\\)."
+       },
+       {
+        "code": "F(x)=\\frac{x^{1/2}}{1/2}=2x^{1/2}=2\\sqrt x",
+        "why": "<strong>Antiderivative.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2."
+       },
+       {
+        "code": "2\\sqrt4-2\\sqrt1=4-2=2",
+        "why": "<strong>Top minus bottom.</strong> ",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "2"
          ]
         ]
@@ -15790,11 +16058,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\int\\frac1{1+x^2}=\\tan^{-1}x\\).</p>"
+        "html": "<p>\\(\\int e^x=e^x\\), \\(\\int\\frac1{1+x^2}=\\tan^{-1}x\\). \\(\\tan^{-1}1=\\frac\\pi4\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle F=e^x+\\tan^{-1}x\\]<p><strong>Step 2.</strong> \\(\\tan^{-1}1=\\frac\\pi4\\).</p>\\[\\displaystyle F(1)=e+\\tfrac\\pi4\\]<p><strong>Step 3.</strong> \\(e^0=1\\).</p>\\[\\displaystyle F(0)=1+0\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle e-1+\\tfrac\\pi4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=e-1+\\pi/4\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> Two table rules.</p>\\[\\displaystyle F(x)=e^x+\\tan^{-1}x\\]<p><strong>Step 3. Top: \\(x=1\\).</strong> \\(\\tan^{-1}1\\) asks: which angle has tangent 1? That's \\(\\frac\\pi4\\) (45°).</p>\\[\\displaystyle F(1)=e+\\tan^{-1}1=e+\\frac\\pi4\\]<p><strong>Step 4. Bottom: \\(x=0\\).</strong> \\(e^0=1\\) and \\(\\tan^{-1}0=0\\).</p>\\[\\displaystyle F(0)=1+0=1\\]<p><strong>Step 5. Top minus bottom.</strong> </p>\\[\\displaystyle e+\\frac\\pi4-1=e-1+\\frac\\pi4\\approx2.50\\]<p><strong>What you found:</strong></p><ul><li>\\(e-1+\\tfrac\\pi4\\)</li></ul><p><strong>Common mistakes:</strong> \\(e^0=1\\), not 0. \\(\\tan^{-1}1=\\frac\\pi4\\), not 1 or 45 (use radians).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15803,24 +16071,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "F=e^x+\\tan^{-1}x",
-        "why": ""
+        "code": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+        "why": "<strong>FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel."
        },
        {
-        "code": "F(1)=e+\\tfrac\\pi4",
-        "why": "\\(\\tan^{-1}1=\\frac\\pi4\\)."
+        "code": "F(x)=e^x+\\tan^{-1}x",
+        "why": "<strong>Antiderivative.</strong> Two table rules."
        },
        {
-        "code": "F(0)=1+0",
-        "why": "\\(e^0=1\\)."
+        "code": "F(1)=e+\\tan^{-1}1=e+\\frac\\pi4",
+        "why": "<strong>Top: \\(x=1\\).</strong> \\(\\tan^{-1}1\\) asks: which angle has tangent 1? That's \\(\\frac\\pi4\\) (45°)."
        },
        {
-        "code": "e-1+\\tfrac\\pi4",
-        "why": "",
+        "code": "F(0)=1+0=1",
+        "why": "<strong>Bottom: \\(x=0\\).</strong> \\(e^0=1\\) and \\(\\tan^{-1}0=0\\)."
+       },
+       {
+        "code": "e+\\frac\\pi4-1=e-1+\\frac\\pi4\\approx2.50",
+        "why": "<strong>Top minus bottom.</strong> ",
         "watch": [
          [
-          "\\int",
-          "e-1+\\pi/4"
+          "\\text{value}",
+          "e-1+\\tfrac\\pi4"
          ]
         ]
        }
@@ -15905,11 +16177,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Term by term.</p>"
+        "html": "<p>Term by term: power rule, \\(\\int\\frac1x=\\ln|x|\\), \\(\\int\\sec^2x=\\tan x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle x^3\\to\\tfrac{x^4}4\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle -\\tfrac4x\\to-4\\ln|x|\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\sec^2x\\to\\tan x\\]<p><strong>Step 4.</strong> Indefinite, so add \\(C\\).</p>\\[\\displaystyle +C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Indefinite integral.</strong> No limits means: find the general antiderivative, with \\(+C\\). Work term by term.</p>\\[\\displaystyle \\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx\\]<p><strong>Step 2. First term.</strong> Power rule: \\(3+1=4\\), divide by 4.</p>\\[\\displaystyle \\int x^3\\,dx=\\frac{x^4}4\\]<p><strong>Step 3. Second term.</strong> \\(\\frac1x\\) is the power-rule exception: it gives \\(\\ln|x|\\). Keep the \\(-4\\).</p>\\[\\displaystyle \\int-\\frac4x\\,dx=-4\\ln|x|\\]<p><strong>Step 4. Third term.</strong> \\((\\tan x)'=\\sec^2x\\).</p>\\[\\displaystyle \\int\\sec^2x\\,dx=\\tan x\\]<p><strong>Step 5. Together.</strong> </p>\\[\\displaystyle \\frac{x^4}4-4\\ln|x|+\\tan x+C\\]<p><strong>Step 6. Check.</strong> Differentiate: \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\).</p>\\[\\displaystyle \\Big(\\tfrac{x^4}4-4\\ln|x|+\\tan x\\Big)'=x^3-\\tfrac4x+\\sec^2x\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{x^4}{4}-4\\ln|x|+\\tan x+C\\)</li></ul><p><strong>Common mistake:</strong> writing \\(\\frac{x^0}0\\) or \\(-4x^{-2}\\) for \\(\\int\\frac4x\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15918,20 +16190,34 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "x^3\\to\\tfrac{x^4}4",
-        "why": ""
+        "code": "\\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx",
+        "why": "<strong>Indefinite integral.</strong> No limits means: find the general antiderivative, with \\(+C\\). Work term by term."
        },
        {
-        "code": "-\\tfrac4x\\to-4\\ln|x|",
-        "why": ""
+        "code": "\\int x^3\\,dx=\\frac{x^4}4",
+        "why": "<strong>First term.</strong> Power rule: \\(3+1=4\\), divide by 4."
        },
        {
-        "code": "\\sec^2x\\to\\tan x",
-        "why": ""
+        "code": "\\int-\\frac4x\\,dx=-4\\ln|x|",
+        "why": "<strong>Second term.</strong> \\(\\frac1x\\) is the power-rule exception: it gives \\(\\ln|x|\\). Keep the \\(-4\\)."
        },
        {
-        "code": "+C",
-        "why": "Indefinite, so add \\(C\\)."
+        "code": "\\int\\sec^2x\\,dx=\\tan x",
+        "why": "<strong>Third term.</strong> \\((\\tan x)'=\\sec^2x\\)."
+       },
+       {
+        "code": "\\frac{x^4}4-4\\ln|x|+\\tan x+C",
+        "why": "<strong>Together.</strong> "
+       },
+       {
+        "code": "\\Big(\\tfrac{x^4}4-4\\ln|x|+\\tan x\\Big)'=x^3-\\tfrac4x+\\sec^2x",
+        "why": "<strong>Check.</strong> Differentiate: \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "\\tfrac{x^4}4-4\\ln|x|+\\tan x+C"
+         ]
+        ]
        }
       ]
      },
@@ -15943,11 +16229,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Expand first: \\(1+2\\sqrt x+x\\).</p>"
+        "html": "<p>Expand first: \\((1+\\sqrt x)^2=1+2\\sqrt x+x\\). Then integrate term by term.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> There's no chain rule backwards here, so expand.</p>\\[\\displaystyle (1+\\sqrt x)^2=1+2x^{1/2}+x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle 2x^{1/2}\\to2\\cdot\\tfrac{x^{3/2}}{3/2}=\\tfrac43x^{3/2}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x+\\tfrac43x^{3/2}+\\tfrac{x^2}2+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Expand the square.</strong> \\((a+b)^2=a^2+2ab+b^2\\), and \\((\\sqrt x)^2=x\\). There's no \"chain rule backwards\" shortcut here, so multiply it out.</p>\\[\\displaystyle (1+\\sqrt x)^2=1+2\\sqrt x+x\\]<p><strong>Step 2. Rewrite as powers.</strong> </p>\\[\\displaystyle 1+2x^{1/2}+x\\]<p><strong>Step 3. Term by term.</strong> \\(1\\to x\\). \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\). \\(x\\to\\frac{x^2}2\\).</p>\\[\\displaystyle \\int(1+2x^{1/2}+x)\\,dx=x+\\frac43x^{3/2}+\\frac{x^2}2\\]<p><strong>Step 4. Add \\(+C\\).</strong> </p>\\[\\displaystyle x+\\frac43x^{3/2}+\\frac{x^2}{2}+C\\]<p><strong>Step 5. Check.</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\).</p>\\[\\displaystyle 1+2\\sqrt x+x=(1+\\sqrt x)^2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(x+\\tfrac43x^{3/2}+\\tfrac{x^2}{2}+C\\)</li></ul><p><strong>Common mistakes:</strong> \\((1+\\sqrt x)^2\\ne1+x\\) (don't forget the middle term \\(2\\sqrt x\\)). Writing \\(\\frac{(1+\\sqrt x)^3}3\\): that only works if the inside's derivative is there (substitution).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15956,16 +16242,30 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "(1+\\sqrt x)^2=1+2x^{1/2}+x",
-        "why": "There's no chain rule backwards here, so expand."
+        "code": "(1+\\sqrt x)^2=1+2\\sqrt x+x",
+        "why": "<strong>Expand the square.</strong> \\((a+b)^2=a^2+2ab+b^2\\), and \\((\\sqrt x)^2=x\\). There's no \"chain rule backwards\" shortcut here, so multiply it out."
        },
        {
-        "code": "2x^{1/2}\\to2\\cdot\\tfrac{x^{3/2}}{3/2}=\\tfrac43x^{3/2}",
-        "why": ""
+        "code": "1+2x^{1/2}+x",
+        "why": "<strong>Rewrite as powers.</strong> "
        },
        {
-        "code": "x+\\tfrac43x^{3/2}+\\tfrac{x^2}2+C",
-        "why": ""
+        "code": "\\int(1+2x^{1/2}+x)\\,dx=x+\\frac43x^{3/2}+\\frac{x^2}2",
+        "why": "<strong>Term by term.</strong> \\(1\\to x\\). \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\). \\(x\\to\\frac{x^2}2\\)."
+       },
+       {
+        "code": "x+\\frac43x^{3/2}+\\frac{x^2}{2}+C",
+        "why": "<strong>Add \\(+C\\).</strong> "
+       },
+       {
+        "code": "1+2\\sqrt x+x=(1+\\sqrt x)^2\\ \\checkmark",
+        "why": "<strong>Check.</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "x+\\tfrac43x^{3/2}+\\tfrac{x^2}2+C"
+         ]
+        ]
        }
       ]
      },
@@ -15977,11 +16277,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Rewrite as \\(\\frac{1}{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}\\).</p>"
+        "html": "<p>Split \\(\\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac1{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Trig rewrite.</p>\\[\\displaystyle \\frac{\\sin\\theta}{\\cos^2\\theta}=\\sec\\theta\\tan\\theta\\]<p><strong>Step 2.</strong> Because \\((\\sec)'=\\sec\\tan\\).</p>\\[\\displaystyle \\int\\sec\\theta\\tan\\theta=\\sec\\theta+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite with trig identities.</strong> Split \\(\\cos^2\\theta\\) into \\(\\cos\\theta\\cdot\\cos\\theta\\) and pair each with something.</p>\\[\\displaystyle \\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac{1}{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}\\]<p><strong>Step 2. Name the pieces.</strong> \\(\\frac1{\\cos}=\\sec\\) and \\(\\frac{\\sin}{\\cos}=\\tan\\).</p>\\[\\displaystyle =\\sec\\theta\\tan\\theta\\]<p><strong>Step 3. Recognize a derivative.</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\), so read it backwards.</p>\\[\\displaystyle \\int\\sec\\theta\\tan\\theta\\,d\\theta=\\sec\\theta+C\\]<p><strong>Step 4. Other way: substitution.</strong> \\(u=\\cos\\theta\\), \\(du=-\\sin\\theta\\,d\\theta\\): \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\).</p>\\[\\displaystyle -\\int u^{-2}\\,du=\\frac1u+C=\\sec\\theta+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\sec\\theta+C\\)</li></ul><p><strong>Trig derivatives to read backwards:</strong> \\((\\sec)'=\\sec\\tan\\), \\((\\tan)'=\\sec^2\\), \\((\\csc)'=-\\csc\\cot\\), \\((\\cot)'=-\\csc^2\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -15990,12 +16290,26 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\frac{\\sin\\theta}{\\cos^2\\theta}=\\sec\\theta\\tan\\theta",
-        "why": "Trig rewrite."
+        "code": "\\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac{1}{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}",
+        "why": "<strong>Rewrite with trig identities.</strong> Split \\(\\cos^2\\theta\\) into \\(\\cos\\theta\\cdot\\cos\\theta\\) and pair each with something."
        },
        {
-        "code": "\\int\\sec\\theta\\tan\\theta=\\sec\\theta+C",
-        "why": "Because \\((\\sec)'=\\sec\\tan\\)."
+        "code": "=\\sec\\theta\\tan\\theta",
+        "why": "<strong>Name the pieces.</strong> \\(\\frac1{\\cos}=\\sec\\) and \\(\\frac{\\sin}{\\cos}=\\tan\\)."
+       },
+       {
+        "code": "\\int\\sec\\theta\\tan\\theta\\,d\\theta=\\sec\\theta+C",
+        "why": "<strong>Recognize a derivative.</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\), so read it backwards."
+       },
+       {
+        "code": "-\\int u^{-2}\\,du=\\frac1u+C=\\sec\\theta+C",
+        "why": "<strong>Other way: substitution.</strong> \\(u=\\cos\\theta\\), \\(du=-\\sin\\theta\\,d\\theta\\): \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "\\sec\\theta+C"
+         ]
+        ]
        }
       ]
      },
@@ -16007,11 +16321,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Split at 0, where \\(|x|\\) changes formula.</p>"
+        "html": "<p>\\(|x|=-x\\) for \\(x<0\\) and \\(x\\) for \\(x\\ge0\\). Split at 0.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle |x|=-x\\ (x<0)\\\\\\displaystyle x\\ (x\\ge0)\\end{gathered}\\]<p><strong>Step 2.</strong> A triangle with area \\(\\frac12\\).</p>\\[\\displaystyle \\int_{-1}^0-x\\,dx=\\tfrac12\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\int_0^2x\\,dx=2\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=5/2\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. What \\(|x|\\) means.</strong> It makes negatives positive. So it's two different formulas, switching at 0.</p>\\[\\displaystyle |x|=\\begin{cases}-x,&x<0\\\\ x,&x\\ge0\\end{cases}\\]<p><strong>Step 2. Split at 0.</strong> Use the right formula on each piece.</p>\\[\\displaystyle \\int_{-1}^2|x|\\,dx=\\int_{-1}^0(-x)\\,dx+\\int_0^2x\\,dx\\]<p><strong>Step 3. Left piece.</strong> \\(\\int-x=-\\frac{x^2}2\\). Top minus bottom.</p>\\[\\displaystyle \\Big[-\\tfrac{x^2}2\\Big]_{-1}^0=0-\\Big(-\\tfrac12\\Big)=\\tfrac12\\]<p><strong>Step 4. Right piece.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2\\Big]_0^2=2-0=2\\]<p><strong>Step 5. Add.</strong> </p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\]<p><strong>Step 6. Check with geometry.</strong> \\(y=|x|\\) is a V: two triangles above the axis, \\(\\frac12\\cdot1\\cdot1\\) and \\(\\frac12\\cdot2\\cdot2\\).</p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>Common mistake:</strong> \\(\\int|x|\\,dx=\\frac{|x|^2}2\\) evaluated straight across happens to work here, but split at 0 to be safe; for other absolute values it doesn't.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16020,24 +16334,32 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "|x|=-x\\ (x<0),\\ x\\ (x\\ge0)",
-        "why": ""
+        "code": "|x|=\\begin{cases}-x,&x<0\\\\ x,&x\\ge0\\end{cases}",
+        "why": "<strong>What \\(|x|\\) means.</strong> It makes negatives positive. So it's two different formulas, switching at 0."
        },
        {
-        "code": "\\int_{-1}^0-x\\,dx=\\tfrac12",
-        "why": "A triangle with area \\(\\frac12\\)."
+        "code": "\\int_{-1}^2|x|\\,dx=\\int_{-1}^0(-x)\\,dx+\\int_0^2x\\,dx",
+        "why": "<strong>Split at 0.</strong> Use the right formula on each piece."
        },
        {
-        "code": "\\int_0^2x\\,dx=2",
-        "why": ""
+        "code": "\\Big[-\\tfrac{x^2}2\\Big]_{-1}^0=0-\\Big(-\\tfrac12\\Big)=\\tfrac12",
+        "why": "<strong>Left piece.</strong> \\(\\int-x=-\\frac{x^2}2\\). Top minus bottom."
+       },
+       {
+        "code": "\\Big[\\tfrac{x^2}2\\Big]_0^2=2-0=2",
+        "why": "<strong>Right piece.</strong> "
        },
        {
         "code": "\\tfrac12+2=\\tfrac52",
-        "why": "",
+        "why": "<strong>Add.</strong> "
+       },
+       {
+        "code": "\\tfrac12+2=\\tfrac52\\ \\checkmark",
+        "why": "<strong>Check with geometry.</strong> \\(y=|x|\\) is a V: two triangles above the axis, \\(\\frac12\\cdot1\\cdot1\\) and \\(\\frac12\\cdot2\\cdot2\\).",
         "watch": [
          [
-          "\\int",
-          "5/2"
+          "\\text{value}",
+          "\\tfrac52"
          ]
         ]
        }
@@ -16051,11 +16373,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(v=(t-3)(t+1)\\): negative on \\([2,3)\\), positive on \\((3,4]\\).</p>"
+        "html": "<p>(a) \\(\\int_2^4v\\). (b) \\(v=(t-3)(t+1)\\) changes sign at \\(t=3\\): split there and add absolute values.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle F(t)=\\tfrac{t^3}3-t^2-3t\\]<p><strong>Step 2.</strong> \\(F(4)=\\frac{64}3-28\\), \\(F(2)=\\frac83-10\\).</p>\\[\\displaystyle F(4)-F(2)=-\\tfrac{20}{3}-(-\\tfrac{22}{3})=\\tfrac23\\]<p><strong>Step 3.</strong> Where it turns around.</p>\\[\\displaystyle v=(t-3)(t+1)=0\\Rightarrow t=3\\]<p><strong>Step 4.</strong> Moving backwards.</p>\\[\\displaystyle \\int_2^3v=F(3)-F(2)=-9+\\tfrac{22}3=-\\tfrac53\\]<p><strong>Step 5.</strong> Moving forwards.</p>\\[\\displaystyle \\int_3^4v=-\\tfrac{20}3+9=\\tfrac73\\]<p><strong>Step 6.</strong> Distance adds the sizes.</p>\\[\\displaystyle \\tfrac53+\\tfrac73=4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{disp}:\\ 2/3\\)</li><li>\\(\\text{dist}:\\ 4\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Two questions.</strong> Displacement: net change in position (backwards cancels forwards). Distance: odometer (everything counts).</p>\\[\\displaystyle \\text{disp.}=\\int_2^4v\\,dt,\\qquad\\text{dist.}=\\int_2^4|v|\\,dt\\]<p><strong>Step 2. Antiderivative.</strong> </p>\\[\\displaystyle s(t)=\\frac{t^3}3-t^2-3t\\]<p><strong>Step 3. Values you'll need.</strong> Compute \\(s\\) at 2, 3 and 4.</p>\\[\\displaystyle s(2)=\\tfrac83-4-6=-\\tfrac{22}3,\\quad s(3)=9-9-9=-9,\\quad s(4)=\\tfrac{64}3-16-12=-\\tfrac{20}3\\]<p><strong>Step 4. (a) Displacement.</strong> </p>\\[\\displaystyle s(4)-s(2)=-\\tfrac{20}3-\\Big(-\\tfrac{22}3\\Big)=\\tfrac23\\text{ m}\\]<p><strong>Step 5. Where does it turn around?</strong> Factor: numbers multiplying to \\(-3\\), adding to \\(-2\\). Only \\(t=3\\) is in \\([2,4]\\).</p>\\[\\displaystyle v=t^2-2t-3=(t-3)(t+1)=0\\ \\Rightarrow\\ t=3\\]<p><strong>Step 6. Sign of \\(v\\).</strong> Test \\(t=2.5\\): \\((-)(+)=-\\), backward. Test \\(t=3.5\\): \\((+)(+)=+\\), forward.</p>\\[\\displaystyle v<0\\text{ on }(2,3),\\qquad v>0\\text{ on }(3,4)\\]<p><strong>Step 7. Each piece.</strong> </p>\\[\\displaystyle \\int_2^3v=s(3)-s(2)=-9+\\tfrac{22}3=-\\tfrac53,\\qquad\\int_3^4v=s(4)-s(3)=-\\tfrac{20}3+9=\\tfrac73\\]<p><strong>Step 8. (b) Distance.</strong> Make each piece positive and add.</p>\\[\\displaystyle \\tfrac53+\\tfrac73=\\tfrac{12}3=4\\text{ m}\\]<p><strong>Step 9. Check.</strong> With signs, the pieces give the displacement.</p>\\[\\displaystyle -\\tfrac53+\\tfrac73=\\tfrac23\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{(a) }\\tfrac23\\text{ m}\\)</li><li>\\(\\text{(b) }4\\text{ m}\\)</li></ul><p><strong>The story:</strong> it moves back \\(\\frac53\\) m, then forward \\(\\frac73\\) m: net \\(\\frac23\\) m forward, 4 m total.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16064,37 +16386,47 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "F(t)=\\tfrac{t^3}3-t^2-3t",
-        "why": ""
+        "code": "\\text{disp.}=\\int_2^4v\\,dt,\\qquad\\text{dist.}=\\int_2^4|v|\\,dt",
+        "why": "<strong>Two questions.</strong> Displacement: net change in position (backwards cancels forwards). Distance: odometer (everything counts)."
        },
        {
-        "code": "F(4)-F(2)=-\\tfrac{20}{3}-(-\\tfrac{22}{3})=\\tfrac23",
-        "why": "\\(F(4)=\\frac{64}3-28\\), \\(F(2)=\\frac83-10\\).",
+        "code": "s(t)=\\frac{t^3}3-t^2-3t",
+        "why": "<strong>Antiderivative.</strong> "
+       },
+       {
+        "code": "s(2)=\\tfrac83-4-6=-\\tfrac{22}3,\\quad s(3)=9-9-9=-9,\\quad s(4)=\\tfrac{64}3-16-12=-\\tfrac{20}3",
+        "why": "<strong>Values you'll need.</strong> Compute \\(s\\) at 2, 3 and 4."
+       },
+       {
+        "code": "s(4)-s(2)=-\\tfrac{20}3-\\Big(-\\tfrac{22}3\\Big)=\\tfrac23\\text{ m}",
+        "why": "<strong>(a) Displacement.</strong> "
+       },
+       {
+        "code": "v=t^2-2t-3=(t-3)(t+1)=0\\ \\Rightarrow\\ t=3",
+        "why": "<strong>Where does it turn around?</strong> Factor: numbers multiplying to \\(-3\\), adding to \\(-2\\). Only \\(t=3\\) is in \\([2,4]\\)."
+       },
+       {
+        "code": "v<0\\text{ on }(2,3),\\qquad v>0\\text{ on }(3,4)",
+        "why": "<strong>Sign of \\(v\\).</strong> Test \\(t=2.5\\): \\((-)(+)=-\\), backward. Test \\(t=3.5\\): \\((+)(+)=+\\), forward."
+       },
+       {
+        "code": "\\int_2^3v=s(3)-s(2)=-9+\\tfrac{22}3=-\\tfrac53,\\qquad\\int_3^4v=s(4)-s(3)=-\\tfrac{20}3+9=\\tfrac73",
+        "why": "<strong>Each piece.</strong> "
+       },
+       {
+        "code": "\\tfrac53+\\tfrac73=\\tfrac{12}3=4\\text{ m}",
+        "why": "<strong>(b) Distance.</strong> Make each piece positive and add."
+       },
+       {
+        "code": "-\\tfrac53+\\tfrac73=\\tfrac23\\ \\checkmark",
+        "why": "<strong>Check.</strong> With signs, the pieces give the displacement.",
         "watch": [
          [
-          "\\text{disp}",
-          "2/3"
-         ]
-        ]
-       },
-       {
-        "code": "v=(t-3)(t+1)=0\\Rightarrow t=3",
-        "why": "Where it turns around."
-       },
-       {
-        "code": "\\int_2^3v=F(3)-F(2)=-9+\\tfrac{22}3=-\\tfrac53",
-        "why": "Moving backwards."
-       },
-       {
-        "code": "\\int_3^4v=-\\tfrac{20}3+9=\\tfrac73",
-        "why": "Moving forwards."
-       },
-       {
-        "code": "\\tfrac53+\\tfrac73=4",
-        "why": "Distance adds the sizes.",
-        "watch": [
+          "\\text{disp.}",
+          "\\tfrac23"
+         ],
          [
-          "\\text{dist}",
+          "\\text{dist.}",
           "4"
          ]
         ]
@@ -16109,11 +16441,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Net change = ∫ rate.</p>"
+        "html": "<p>Net change theorem: the integral of a rate is the total change. \\(\\int_0^{10}(100-4t)\\,dt\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Net Change Theorem.</p>\\[\\displaystyle \\int_0^{10}r(t)\\,dt\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle [100t-2t^2]_0^{10}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 1000-200=800\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{water}:\\ 800\\text{ L}\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Net change theorem.</strong> If \\(r(t)\\) is a rate (liters per minute), integrating it over time gives the total amount (liters).</p>\\[\\displaystyle \\text{amount}=\\int_a^br(t)\\,dt\\]<p><strong>Step 2. Units check.</strong> L/min times min = L.</p>\\[\\displaystyle \\frac{\\text{L}}{\\text{min}}\\cdot\\text{min}=\\text{L}\\]<p><strong>Step 3. Antiderivative.</strong> \\(100\\to100t\\), \\(-4t\\to-2t^2\\).</p>\\[\\displaystyle \\int(100-4t)\\,dt=100t-2t^2\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle \\Big[100t-2t^2\\Big]_0^{10}=(1000-200)-0=800\\]<p><strong>Step 5. Answer.</strong> The rate is positive the whole time (\\(100-4t\\ge60\\)), so water only flows in.</p>\\[\\displaystyle 800\\text{ L}\\]<p><strong>What you found:</strong></p><ul><li>\\(800\\text{ L}\\)</li></ul><p><strong>Check with geometry:</strong> the rate graph is a trapezoid with sides 100 and 60, width 10: \\(\\frac{100+60}2\\cdot10=800\\ \\checkmark\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16122,20 +16454,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\int_0^{10}r(t)\\,dt",
-        "why": "Net Change Theorem."
+        "code": "\\text{amount}=\\int_a^br(t)\\,dt",
+        "why": "<strong>Net change theorem.</strong> If \\(r(t)\\) is a rate (liters per minute), integrating it over time gives the total amount (liters)."
        },
        {
-        "code": "[100t-2t^2]_0^{10}",
-        "why": ""
+        "code": "\\frac{\\text{L}}{\\text{min}}\\cdot\\text{min}=\\text{L}",
+        "why": "<strong>Units check.</strong> L/min times min = L."
        },
        {
-        "code": "1000-200=800",
-        "why": "",
+        "code": "\\int(100-4t)\\,dt=100t-2t^2",
+        "why": "<strong>Antiderivative.</strong> \\(100\\to100t\\), \\(-4t\\to-2t^2\\)."
+       },
+       {
+        "code": "\\Big[100t-2t^2\\Big]_0^{10}=(1000-200)-0=800",
+        "why": "<strong>Top minus bottom.</strong> "
+       },
+       {
+        "code": "800\\text{ L}",
+        "why": "<strong>Answer.</strong> The rate is positive the whole time (\\(100-4t\\ge60\\)), so water only flows in.",
         "watch": [
          [
-          "\\text{water}",
-          "800\\text{ L}"
+          "\\text{amount}",
+          "800"
          ]
         ]
        }
@@ -16216,11 +16556,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=x^2+1\\), \\(du=2x\\,dx\\).</p>"
+        "html": "<p>\\(u=x^2+1\\), \\(du=2x\\,dx\\): the \\(2x\\,dx\\) is exactly there.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> The \\(2x\\,dx\\) is exactly \\(du\\).</p>\\[\\begin{gathered}\\displaystyle u=x^2+1\\\\\\displaystyle du=2x\\,dx\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\int u^5\\,du=\\tfrac{u^6}{6}+C\\]<p><strong>Step 3.</strong> Put \\(x\\) back.</p>\\[\\displaystyle =\\tfrac{(x^2+1)^6}{6}+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The inside of the 5th power is \\(x^2+1\\), and its derivative \\(2x\\) sits in front.</p>\\[\\displaystyle u=x^2+1\\]<p><strong>Step 3. Find \\(du\\).</strong> </p>\\[\\displaystyle du=2x\\,dx\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> \\((x^2+1)^5\\to u^5\\) and \\(2x\\,dx\\to du\\). No \\(x\\) left.</p>\\[\\displaystyle \\int2x(x^2+1)^5\\,dx=\\int u^5\\,du\\]<p><strong>Step 5. Integrate.</strong> Power rule.</p>\\[\\displaystyle \\int u^5\\,du=\\frac{u^6}6+C\\]<p><strong>Step 6. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac{(x^2+1)^6}{6}+C\\]<p><strong>Step 7. Check.</strong> Chain rule: \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\).</p>\\[\\displaystyle \\Big(\\tfrac{(x^2+1)^6}6\\Big)'=(x^2+1)^5\\cdot2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{(x^2+1)^6}{6}+C\\)</li></ul><p><strong>Substitution recipe:</strong> 1) pick \\(u\\); 2) find \\(du\\); 3) solve for what's in the integral; 4) rewrite all in \\(u\\); 5) integrate; 6) back to \\(x\\) (or change the limits).</p><p><strong>Why it works:</strong> substitution is the chain rule run backwards.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16229,16 +16569,42 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=x^2+1,\\ du=2x\\,dx",
-        "why": "The \\(2x\\,dx\\) is exactly \\(du\\)."
+        "code": "u=\\text{inside},\\quad du=u'\\,dx",
+        "why": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction."
        },
        {
-        "code": "\\int u^5\\,du=\\tfrac{u^6}{6}+C",
-        "why": ""
+        "code": "u=x^2+1",
+        "why": "<strong>Pick \\(u\\).</strong> The inside of the 5th power is \\(x^2+1\\), and its derivative \\(2x\\) sits in front."
        },
        {
-        "code": "=\\tfrac{(x^2+1)^6}{6}+C",
-        "why": "Put \\(x\\) back."
+        "code": "du=2x\\,dx",
+        "why": "<strong>Find \\(du\\).</strong> "
+       },
+       {
+        "code": "\\int2x(x^2+1)^5\\,dx=\\int u^5\\,du",
+        "why": "<strong>Rewrite in \\(u\\).</strong> \\((x^2+1)^5\\to u^5\\) and \\(2x\\,dx\\to du\\). No \\(x\\) left."
+       },
+       {
+        "code": "\\int u^5\\,du=\\frac{u^6}6+C",
+        "why": "<strong>Integrate.</strong> Power rule."
+       },
+       {
+        "code": "\\frac{(x^2+1)^6}{6}+C",
+        "why": "<strong>Back to \\(x\\).</strong> "
+       },
+       {
+        "code": "\\Big(\\tfrac{(x^2+1)^6}6\\Big)'=(x^2+1)^5\\cdot2x\\ \\checkmark",
+        "why": "<strong>Check.</strong> Chain rule: \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\).",
+        "watch": [
+         [
+          "u",
+          "x^2+1"
+         ],
+         [
+          "\\text{answer}",
+          "\\tfrac{(x^2+1)^6}6+C"
+         ]
+        ]
        }
       ]
      },
@@ -16250,11 +16616,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=x^3+1\\), \\(du=3x^2dx\\Rightarrow x^2dx=\\frac13du\\).</p>"
+        "html": "<p>\\(u=x^3+1\\), \\(du=3x^2dx\\), so \\(x^2dx=\\frac13du\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=x^3+1\\\\\\displaystyle du=3x^2dx\\end{gathered}\\]<p><strong>Step 2.</strong> Fix the missing constant.</p>\\[\\displaystyle x^2dx=\\tfrac13du\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\tfrac13\\int u^{1/2}du=\\tfrac13\\cdot\\tfrac23u^{3/2}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle =\\tfrac29(x^3+1)^{3/2}+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> Inside the root: \\(x^3+1\\). Its derivative \\(3x^2\\) matches the \\(x^2\\) up to a 3.</p>\\[\\displaystyle u=x^3+1\\]<p><strong>Step 3. Find \\(du\\).</strong> </p>\\[\\displaystyle du=3x^2\\,dx\\]<p><strong>Step 4. Solve for what's there.</strong> The integral has \\(x^2\\,dx\\), not \\(3x^2\\,dx\\): divide by 3.</p>\\[\\displaystyle x^2\\,dx=\\tfrac13\\,du\\]<p><strong>Step 5. Rewrite in \\(u\\).</strong> \\(\\sqrt{u}=u^{1/2}\\).</p>\\[\\displaystyle \\int x^2\\sqrt{x^3+1}\\,dx=\\frac13\\int u^{1/2}\\,du\\]<p><strong>Step 6. Integrate.</strong> \\(\\frac12+1=\\frac32\\); dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).</p>\\[\\displaystyle \\frac13\\cdot\\frac{u^{3/2}}{3/2}=\\frac13\\cdot\\frac23u^{3/2}=\\frac29u^{3/2}\\]<p><strong>Step 7. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac29(x^3+1)^{3/2}+C\\]<p><strong>Step 8. Check.</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)</p>\\[\\displaystyle \\Big(\\tfrac29(x^3+1)^{3/2}\\Big)'=x^2\\sqrt{x^3+1}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac29(x^3+1)^{3/2}+C\\)</li></ul><p><strong>Substitution recipe:</strong> 1) pick \\(u\\); 2) find \\(du\\); 3) solve for what's in the integral; 4) rewrite all in \\(u\\); 5) integrate; 6) back to \\(x\\) (or change the limits).</p><p><strong>Common mistake:</strong> forgetting the \\(\\frac13\\) from solving for \\(x^2dx\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16263,20 +16629,46 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=x^3+1,\\ du=3x^2dx",
-        "why": ""
+        "code": "u=\\text{inside},\\quad du=u'\\,dx",
+        "why": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction."
        },
        {
-        "code": "x^2dx=\\tfrac13du",
-        "why": "Fix the missing constant."
+        "code": "u=x^3+1",
+        "why": "<strong>Pick \\(u\\).</strong> Inside the root: \\(x^3+1\\). Its derivative \\(3x^2\\) matches the \\(x^2\\) up to a 3."
        },
        {
-        "code": "\\tfrac13\\int u^{1/2}du=\\tfrac13\\cdot\\tfrac23u^{3/2}",
-        "why": ""
+        "code": "du=3x^2\\,dx",
+        "why": "<strong>Find \\(du\\).</strong> "
        },
        {
-        "code": "=\\tfrac29(x^3+1)^{3/2}+C",
-        "why": ""
+        "code": "x^2\\,dx=\\tfrac13\\,du",
+        "why": "<strong>Solve for what's there.</strong> The integral has \\(x^2\\,dx\\), not \\(3x^2\\,dx\\): divide by 3."
+       },
+       {
+        "code": "\\int x^2\\sqrt{x^3+1}\\,dx=\\frac13\\int u^{1/2}\\,du",
+        "why": "<strong>Rewrite in \\(u\\).</strong> \\(\\sqrt{u}=u^{1/2}\\)."
+       },
+       {
+        "code": "\\frac13\\cdot\\frac{u^{3/2}}{3/2}=\\frac13\\cdot\\frac23u^{3/2}=\\frac29u^{3/2}",
+        "why": "<strong>Integrate.</strong> \\(\\frac12+1=\\frac32\\); dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\)."
+       },
+       {
+        "code": "\\frac29(x^3+1)^{3/2}+C",
+        "why": "<strong>Back to \\(x\\).</strong> "
+       },
+       {
+        "code": "\\Big(\\tfrac29(x^3+1)^{3/2}\\Big)'=x^2\\sqrt{x^3+1}",
+        "why": "<strong>Check.</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)",
+        "watch": [
+         [
+          "u",
+          "x^3+1"
+         ],
+         [
+          "\\text{answer}",
+          "\\tfrac29(x^3+1)^{3/2}+C"
+         ]
+        ]
        }
       ]
      },
@@ -16288,11 +16680,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=3x\\) and \\(u=5x\\): you divide by the constant.</p>"
+        "html": "<p>\\(u=3x\\) (\\(dx=\\frac13du\\)) and \\(u=5x\\) (\\(dx=\\frac15du\\)). Shortcut: divide by the inside's coefficient.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=3x\\\\\\displaystyle dx=\\tfrac13du\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\tfrac13\\int\\cos u\\,du=\\tfrac13\\sin3x+C\\]<p><strong>Step 3.</strong> Same idea. Check: differentiating gives back \\(e^{5x}\\).</p>\\[\\displaystyle \\int e^{5x}dx=\\tfrac15e^{5x}+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. First: pick \\(u\\).</strong> The inside of \\(\\cos\\) is \\(3x\\).</p>\\[\\displaystyle u=3x,\\quad du=3\\,dx\\ \\Rightarrow\\ dx=\\tfrac13du\\]<p><strong>Step 2. Rewrite and integrate.</strong> \\(\\int\\cos u=\\sin u\\).</p>\\[\\displaystyle \\int\\cos(3x)\\,dx=\\frac13\\int\\cos u\\,du=\\frac13\\sin u+C\\]<p><strong>Step 3. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac13\\sin(3x)+C\\]<p><strong>Step 4. Second: pick \\(u\\).</strong> The exponent \\(5x\\).</p>\\[\\displaystyle u=5x,\\quad dx=\\tfrac15du\\]<p><strong>Step 5. Rewrite and integrate.</strong> \\(\\int e^u=e^u\\).</p>\\[\\displaystyle \\int e^{5x}\\,dx=\\frac15\\int e^u\\,du=\\frac15e^{5x}+C\\]<p><strong>Step 6. Shortcut for a linear inside \\(ax\\).</strong> Integrate as usual, then divide by \\(a\\). (Differentiating would multiply by \\(a\\), so integrating divides.)</p>\\[\\displaystyle \\int f(ax)\\,dx=\\frac1aF(ax)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac13\\sin3x+C\\)</li><li>\\(\\tfrac15e^{5x}+C\\)</li></ul><p><strong>Common mistakes:</strong> multiplying by 3 or 5 instead of dividing. Check: \\((\\frac13\\sin3x)'=\\frac13\\cdot3\\cos3x=\\cos3x\\ \\checkmark\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16301,16 +16693,38 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=3x,\\ dx=\\tfrac13du",
-        "why": ""
+        "code": "u=3x,\\quad du=3\\,dx\\ \\Rightarrow\\ dx=\\tfrac13du",
+        "why": "<strong>First: pick \\(u\\).</strong> The inside of \\(\\cos\\) is \\(3x\\)."
        },
        {
-        "code": "\\tfrac13\\int\\cos u\\,du=\\tfrac13\\sin3x+C",
-        "why": ""
+        "code": "\\int\\cos(3x)\\,dx=\\frac13\\int\\cos u\\,du=\\frac13\\sin u+C",
+        "why": "<strong>Rewrite and integrate.</strong> \\(\\int\\cos u=\\sin u\\)."
        },
        {
-        "code": "\\int e^{5x}dx=\\tfrac15e^{5x}+C",
-        "why": "Same idea. Check: differentiating gives back \\(e^{5x}\\)."
+        "code": "\\frac13\\sin(3x)+C",
+        "why": "<strong>Back to \\(x\\).</strong> "
+       },
+       {
+        "code": "u=5x,\\quad dx=\\tfrac15du",
+        "why": "<strong>Second: pick \\(u\\).</strong> The exponent \\(5x\\)."
+       },
+       {
+        "code": "\\int e^{5x}\\,dx=\\frac15\\int e^u\\,du=\\frac15e^{5x}+C",
+        "why": "<strong>Rewrite and integrate.</strong> \\(\\int e^u=e^u\\)."
+       },
+       {
+        "code": "\\int f(ax)\\,dx=\\frac1aF(ax)+C",
+        "why": "<strong>Shortcut for a linear inside \\(ax\\).</strong> Integrate as usual, then divide by \\(a\\). (Differentiating would multiply by \\(a\\), so integrating divides.)",
+        "watch": [
+         [
+          "\\int\\cos3x",
+          "\\tfrac13\\sin3x+C"
+         ],
+         [
+          "\\int e^{5x}",
+          "\\tfrac15e^{5x}+C"
+         ]
+        ]
        }
       ]
      },
@@ -16322,11 +16736,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=\\ln x\\), \\(du=\\frac1xdx\\).</p>"
+        "html": "<p>\\(u=\\ln x\\), \\(du=\\frac1x\\,dx\\). It becomes \\(\\int u\\,du\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=\\ln x\\\\\\displaystyle du=\\tfrac{dx}{x}\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\int u\\,du=\\tfrac{u^2}2+C\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =\\tfrac{(\\ln x)^2}{2}+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. See the pieces.</strong> Split: \\(\\ln x\\) times \\(\\frac1x\\,dx\\).</p>\\[\\displaystyle \\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> \\((\\ln x)'=\\frac1x\\), which is right there.</p>\\[\\displaystyle u=\\ln x,\\qquad du=\\frac1x\\,dx\\]<p><strong>Step 3. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int u\\,du\\]<p><strong>Step 4. Integrate.</strong> </p>\\[\\displaystyle \\frac{u^2}2+C\\]<p><strong>Step 5. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac{(\\ln x)^2}2+C\\]<p><strong>Step 6. Check.</strong> Chain rule.</p>\\[\\displaystyle \\Big(\\tfrac{(\\ln x)^2}2\\Big)'=\\ln x\\cdot\\tfrac1x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{(\\ln x)^2}{2}+C\\)</li></ul><p><strong>Common mistake:</strong> \\((\\ln x)^2\\) is not \\(\\ln(x^2)\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16335,16 +16749,34 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=\\ln x,\\ du=\\tfrac{dx}{x}",
-        "why": ""
+        "code": "\\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx",
+        "why": "<strong>See the pieces.</strong> Split: \\(\\ln x\\) times \\(\\frac1x\\,dx\\)."
        },
        {
-        "code": "\\int u\\,du=\\tfrac{u^2}2+C",
-        "why": ""
+        "code": "u=\\ln x,\\qquad du=\\frac1x\\,dx",
+        "why": "<strong>Pick \\(u\\).</strong> \\((\\ln x)'=\\frac1x\\), which is right there."
        },
        {
-        "code": "=\\tfrac{(\\ln x)^2}{2}+C",
-        "why": ""
+        "code": "\\int u\\,du",
+        "why": "<strong>Rewrite in \\(u\\).</strong> "
+       },
+       {
+        "code": "\\frac{u^2}2+C",
+        "why": "<strong>Integrate.</strong> "
+       },
+       {
+        "code": "\\frac{(\\ln x)^2}2+C",
+        "why": "<strong>Back to \\(x\\).</strong> "
+       },
+       {
+        "code": "\\Big(\\tfrac{(\\ln x)^2}2\\Big)'=\\ln x\\cdot\\tfrac1x\\ \\checkmark",
+        "why": "<strong>Check.</strong> Chain rule.",
+        "watch": [
+         [
+          "u",
+          "\\ln x"
+         ]
+        ]
        }
       ]
      },
@@ -16356,11 +16788,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=x^2+4\\), \\(x\\,dx=\\frac12du\\).</p>"
+        "html": "<p>\\(u=x^2+4\\), \\(du=2x\\,dx\\), so \\(x\\,dx=\\frac12du\\). Then \\(\\int\\frac{du}u=\\ln|u|\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2+4\\\\\\displaystyle du=2x\\,dx\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\tfrac12\\int\\tfrac1u\\,du=\\tfrac12\\ln|u|+C\\]<p><strong>Step 3.</strong> \\(x^2+4>0\\), so no absolute value is needed.</p>\\[\\displaystyle =\\tfrac12\\ln(x^2+4)+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The bottom \\(x^2+4\\); its derivative \\(2x\\) matches the \\(x\\) on top.</p>\\[\\displaystyle u=x^2+4,\\qquad du=2x\\,dx\\]<p><strong>Step 3. Solve for what's there.</strong> </p>\\[\\displaystyle x\\,dx=\\tfrac12\\,du\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int\\frac{x}{x^2+4}\\,dx=\\frac12\\int\\frac{du}{u}\\]<p><strong>Step 5. Integrate.</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\).</p>\\[\\displaystyle \\frac12\\ln|u|+C\\]<p><strong>Step 6. Back to \\(x\\).</strong> \\(x^2+4\\) is always positive, so the absolute value can go.</p>\\[\\displaystyle \\frac12\\ln(x^2+4)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12\\ln(x^2+4)+C\\)</li></ul><p><strong>Pattern:</strong> when the top is (a multiple of) the derivative of the bottom, the answer is a \\(\\ln\\). <strong>Don't confuse with</strong> \\(\\int\\frac{1}{x^2+4}dx\\) (no \\(x\\) on top): that one is an arctan.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16369,16 +16801,38 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=x^2+4,\\ du=2x\\,dx",
-        "why": ""
+        "code": "u=\\text{inside},\\quad du=u'\\,dx",
+        "why": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction."
        },
        {
-        "code": "\\tfrac12\\int\\tfrac1u\\,du=\\tfrac12\\ln|u|+C",
-        "why": ""
+        "code": "u=x^2+4,\\qquad du=2x\\,dx",
+        "why": "<strong>Pick \\(u\\).</strong> The bottom \\(x^2+4\\); its derivative \\(2x\\) matches the \\(x\\) on top."
        },
        {
-        "code": "=\\tfrac12\\ln(x^2+4)+C",
-        "why": "\\(x^2+4>0\\), so no absolute value is needed."
+        "code": "x\\,dx=\\tfrac12\\,du",
+        "why": "<strong>Solve for what's there.</strong> "
+       },
+       {
+        "code": "\\int\\frac{x}{x^2+4}\\,dx=\\frac12\\int\\frac{du}{u}",
+        "why": "<strong>Rewrite in \\(u\\).</strong> "
+       },
+       {
+        "code": "\\frac12\\ln|u|+C",
+        "why": "<strong>Integrate.</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\)."
+       },
+       {
+        "code": "\\frac12\\ln(x^2+4)+C",
+        "why": "<strong>Back to \\(x\\).</strong> \\(x^2+4\\) is always positive, so the absolute value can go.",
+        "watch": [
+         [
+          "u",
+          "x^2+4"
+         ],
+         [
+          "\\text{answer}",
+          "\\tfrac12\\ln(x^2+4)+C"
+         ]
+        ]
        }
       ]
      },
@@ -16390,11 +16844,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\tan x=\\frac{\\sin x}{\\cos x}\\). Let \\(u=\\cos x\\).</p>"
+        "html": "<p>\\(\\tan x=\\frac{\\sin x}{\\cos x}\\). \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\int\\frac{\\sin x}{\\cos x}dx\\]<p><strong>Step 2.</strong> Note the minus.</p>\\[\\begin{gathered}\\displaystyle u=\\cos x\\\\\\displaystyle du=-\\sin x\\,dx\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle -\\int\\tfrac{du}{u}=-\\ln|\\cos x|+C\\]<p><strong>Step 4.</strong> Log rule: \\(-\\ln a=\\ln\\frac1a\\).</p>\\[\\displaystyle =\\ln|\\sec x|+C\\]</div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite.</strong> There's no table rule for \\(\\tan\\), so write it as sine over cosine.</p>\\[\\displaystyle \\int\\tan x\\,dx=\\int\\frac{\\sin x}{\\cos x}\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The bottom \\(\\cos x\\); its derivative \\(-\\sin x\\) matches the top up to a sign.</p>\\[\\displaystyle u=\\cos x,\\qquad du=-\\sin x\\,dx\\ \\Rightarrow\\ \\sin x\\,dx=-du\\]<p><strong>Step 3. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int\\frac{\\sin x\\,dx}{\\cos x}=-\\int\\frac{du}{u}\\]<p><strong>Step 4. Integrate.</strong> </p>\\[\\displaystyle -\\ln|u|+C=-\\ln|\\cos x|+C\\]<p><strong>Step 5. Nicer form.</strong> \\(-\\ln a=\\ln\\frac1a\\), and \\(\\frac1{\\cos x}=\\sec x\\).</p>\\[\\displaystyle -\\ln|\\cos x|=\\ln\\Big|\\frac1{\\cos x}\\Big|=\\ln|\\sec x|\\]<p><strong>What you found:</strong></p><ul><li>\\(\\ln|\\sec x|+C\\ \\ (=-\\ln|\\cos x|+C)\\)</li></ul><p>Both forms are correct. <strong>Common mistake:</strong> losing the minus from \\(du=-\\sin x\\,dx\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16403,20 +16857,34 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\int\\frac{\\sin x}{\\cos x}dx",
-        "why": ""
+        "code": "\\int\\tan x\\,dx=\\int\\frac{\\sin x}{\\cos x}\\,dx",
+        "why": "<strong>Rewrite.</strong> There's no table rule for \\(\\tan\\), so write it as sine over cosine."
        },
        {
-        "code": "u=\\cos x,\\ du=-\\sin x\\,dx",
-        "why": "Note the minus."
+        "code": "u=\\cos x,\\qquad du=-\\sin x\\,dx\\ \\Rightarrow\\ \\sin x\\,dx=-du",
+        "why": "<strong>Pick \\(u\\).</strong> The bottom \\(\\cos x\\); its derivative \\(-\\sin x\\) matches the top up to a sign."
        },
        {
-        "code": "-\\int\\tfrac{du}{u}=-\\ln|\\cos x|+C",
-        "why": ""
+        "code": "\\int\\frac{\\sin x\\,dx}{\\cos x}=-\\int\\frac{du}{u}",
+        "why": "<strong>Rewrite in \\(u\\).</strong> "
        },
        {
-        "code": "=\\ln|\\sec x|+C",
-        "why": "Log rule: \\(-\\ln a=\\ln\\frac1a\\)."
+        "code": "-\\ln|u|+C=-\\ln|\\cos x|+C",
+        "why": "<strong>Integrate.</strong> "
+       },
+       {
+        "code": "-\\ln|\\cos x|=\\ln\\Big|\\frac1{\\cos x}\\Big|=\\ln|\\sec x|",
+        "why": "<strong>Nicer form.</strong> \\(-\\ln a=\\ln\\frac1a\\), and \\(\\frac1{\\cos x}=\\sec x\\).",
+        "watch": [
+         [
+          "u",
+          "\\cos x"
+         ],
+         [
+          "\\text{answer}",
+          "\\ln|\\sec x|+C"
+         ]
+        ]
        }
       ]
      },
@@ -16428,11 +16896,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=x^2\\). Change the limits: \\(x=0\\to u=0\\), \\(x=1\\to u=1\\).</p>"
+        "html": "<p>\\(u=x^2\\), \\(x\\,dx=\\frac12du\\). New limits: \\(0\\to0\\), \\(1\\to1\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2\\\\\\displaystyle x\\,dx=\\tfrac12du\\end{gathered}\\]<p><strong>Step 2.</strong> New limits, so you never go back to \\(x\\).</p>\\[\\displaystyle x:0\\to1\\ \\Rightarrow\\ u:0\\to1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\tfrac12[e^u]_0^1=\\tfrac12(e-1)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=(e-1)/2\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The exponent \\(x^2\\); its derivative \\(2x\\) matches the \\(x\\) in front.</p>\\[\\displaystyle u=x^2,\\qquad du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\tfrac12du\\]<p><strong>Step 3. Change the limits.</strong> Plug the \\(x\\)-limits into \\(u=x^2\\). Then you never go back to \\(x\\).</p>\\[\\displaystyle x=0\\to u=0,\\qquad x=1\\to u=1\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int_0^1xe^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du\\]<p><strong>Step 5. Integrate and evaluate.</strong> \\(e^0=1\\).</p>\\[\\displaystyle \\frac12\\Big[e^u\\Big]_0^1=\\frac12(e-1)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12(e-1)\\)</li></ul><p><strong>Definite substitution:</strong> either change the limits to \\(u\\)-values (as here), or go back to \\(x\\) and use the old limits. Never mix the two.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16441,20 +16909,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=x^2,\\ x\\,dx=\\tfrac12du",
-        "why": ""
+        "code": "u=\\text{inside},\\quad du=u'\\,dx",
+        "why": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction."
        },
        {
-        "code": "x:0\\to1\\ \\Rightarrow\\ u:0\\to1",
-        "why": "New limits, so you never go back to \\(x\\)."
+        "code": "u=x^2,\\qquad du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\tfrac12du",
+        "why": "<strong>Pick \\(u\\).</strong> The exponent \\(x^2\\); its derivative \\(2x\\) matches the \\(x\\) in front."
        },
        {
-        "code": "\\tfrac12[e^u]_0^1=\\tfrac12(e-1)",
-        "why": "",
+        "code": "x=0\\to u=0,\\qquad x=1\\to u=1",
+        "why": "<strong>Change the limits.</strong> Plug the \\(x\\)-limits into \\(u=x^2\\). Then you never go back to \\(x\\)."
+       },
+       {
+        "code": "\\int_0^1xe^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du",
+        "why": "<strong>Rewrite in \\(u\\).</strong> "
+       },
+       {
+        "code": "\\frac12\\Big[e^u\\Big]_0^1=\\frac12(e-1)",
+        "why": "<strong>Integrate and evaluate.</strong> \\(e^0=1\\).",
         "watch": [
          [
-          "\\int",
-          "(e-1)/2"
+          "\\text{value}",
+          "\\tfrac12(e-1)"
          ]
         ]
        }
@@ -16468,11 +16944,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=\\tan x\\), \\(du=\\sec^2x\\,dx\\).</p>"
+        "html": "<p>\\(u=\\tan x\\), \\(du=\\sec^2x\\,dx\\). Limits: \\(\\tan0=0\\), \\(\\tan\\frac\\pi4=1\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=\\tan x\\\\\\displaystyle du=\\sec^2x\\,dx\\end{gathered}\\]<p><strong>Step 2.</strong> \\(\\tan\\frac\\pi4=1\\).</p>\\[\\displaystyle x:0\\to\\tfrac\\pi4\\Rightarrow u:0\\to1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\int_0^1u\\,du=\\tfrac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=1/2\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> \\((\\tan x)'=\\sec^2x\\), which is right there.</p>\\[\\displaystyle u=\\tan x,\\qquad du=\\sec^2x\\,dx\\]<p><strong>Step 3. Change the limits.</strong> </p>\\[\\displaystyle x=0\\to u=\\tan0=0,\\qquad x=\\tfrac\\pi4\\to u=\\tan\\tfrac\\pi4=1\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> \\(\\tan x\\to u\\), \\(\\sec^2x\\,dx\\to du\\).</p>\\[\\displaystyle \\int_0^{\\pi/4}\\tan x\\,\\sec^2x\\,dx=\\int_0^1u\\,du\\]<p><strong>Step 5. Integrate and evaluate.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{u^2}2\\Big]_0^1=\\tfrac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12\\)</li></ul><p><strong>Note:</strong> \\(u=\\sec x\\) also works (\\(du=\\sec x\\tan x\\,dx\\)), giving \\(\\big[\\frac{\\sec^2x}2\\big]_0^{\\pi/4}=\\frac22-\\frac12=\\frac12\\ \\checkmark\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -16481,20 +16957,28 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=\\tan x,\\ du=\\sec^2x\\,dx",
-        "why": ""
+        "code": "u=\\text{inside},\\quad du=u'\\,dx",
+        "why": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction."
        },
        {
-        "code": "x:0\\to\\tfrac\\pi4\\Rightarrow u:0\\to1",
-        "why": "\\(\\tan\\frac\\pi4=1\\)."
+        "code": "u=\\tan x,\\qquad du=\\sec^2x\\,dx",
+        "why": "<strong>Pick \\(u\\).</strong> \\((\\tan x)'=\\sec^2x\\), which is right there."
        },
        {
-        "code": "\\int_0^1u\\,du=\\tfrac12",
-        "why": "",
+        "code": "x=0\\to u=\\tan0=0,\\qquad x=\\tfrac\\pi4\\to u=\\tan\\tfrac\\pi4=1",
+        "why": "<strong>Change the limits.</strong> "
+       },
+       {
+        "code": "\\int_0^{\\pi/4}\\tan x\\,\\sec^2x\\,dx=\\int_0^1u\\,du",
+        "why": "<strong>Rewrite in \\(u\\).</strong> \\(\\tan x\\to u\\), \\(\\sec^2x\\,dx\\to du\\)."
+       },
+       {
+        "code": "\\Big[\\tfrac{u^2}2\\Big]_0^1=\\tfrac12",
+        "why": "<strong>Integrate and evaluate.</strong> ",
         "watch": [
          [
-          "\\int",
-          "1/2"
+          "\\text{value}",
+          "\\tfrac12"
          ]
         ]
        }
@@ -16508,11 +16992,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Is the integrand odd or even?</p>"
+        "html": "<p>Check if the function is odd: \\(f(-x)=-f(x)\\). An odd function on \\([-a,a]\\) integrates to 0.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\cos\\) is even, \\(x^3\\) is odd: the product is odd.</p>\\[\\displaystyle f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x\\]<p><strong>Step 2.</strong> The positive and negative areas cancel.</p>\\[\\displaystyle \\int_{-a}^a\\text{odd}=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int=0\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Don't integrate yet: check symmetry.</strong> The interval \\([-2,2]\\) is symmetric. That's the signal to check odd/even.</p>\\[\\displaystyle [-a,a]=[-2,2]\\]<p><strong>Step 2. Plug in \\(-x\\).</strong> \\((-x)^3=-x^3\\) (odd power), \\(\\cos(-x)=\\cos x\\) (cosine is even).</p>\\[\\displaystyle f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)\\]<p><strong>Step 3. So \\(f\\) is odd.</strong> Odd means the graph is symmetric through the origin: every bit of area on the right has a matching bit below on the left.</p>\\[\\displaystyle f(-x)=-f(x)\\]<p><strong>Step 4. Odd on a symmetric interval.</strong> The signed areas cancel exactly.</p>\\[\\displaystyle \\int_{-a}^af(x)\\,dx=0\\]<p><strong>Step 5. Answer.</strong> </p>\\[\\displaystyle \\int_{-2}^2x^3\\cos x\\,dx=0\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul><p><strong>Rules:</strong> odd \\(\\Rightarrow\\int_{-a}^a=0\\). Even (\\(f(-x)=f(x)\\)) \\(\\Rightarrow\\int_{-a}^a=2\\int_0^a\\). Odd \\(\\times\\) even = odd.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16521,15 +17005,27 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x",
-        "why": "\\(\\cos\\) is even, \\(x^3\\) is odd: the product is odd."
+        "code": "[-a,a]=[-2,2]",
+        "why": "<strong>Don't integrate yet: check symmetry.</strong> The interval \\([-2,2]\\) is symmetric. That's the signal to check odd/even."
        },
        {
-        "code": "\\int_{-a}^a\\text{odd}=0",
-        "why": "The positive and negative areas cancel.",
+        "code": "f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)",
+        "why": "<strong>Plug in \\(-x\\).</strong> \\((-x)^3=-x^3\\) (odd power), \\(\\cos(-x)=\\cos x\\) (cosine is even)."
+       },
+       {
+        "code": "f(-x)=-f(x)",
+        "why": "<strong>So \\(f\\) is odd.</strong> Odd means the graph is symmetric through the origin: every bit of area on the right has a matching bit below on the left."
+       },
+       {
+        "code": "\\int_{-a}^af(x)\\,dx=0",
+        "why": "<strong>Odd on a symmetric interval.</strong> The signed areas cancel exactly."
+       },
+       {
+        "code": "\\int_{-2}^2x^3\\cos x\\,dx=0",
+        "why": "<strong>Answer.</strong> ",
         "watch": [
          [
-          "\\int",
+          "\\text{value}",
           "0"
          ]
         ]
