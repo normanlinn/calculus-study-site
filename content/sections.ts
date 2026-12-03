@@ -16816,11 +16816,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Long division: \\(\\frac{x^2}{x+1}=x-1+\\frac1{x+1}\\). That form makes \\(y'\\) and \\(y''\\) easy.</p>"
+        "html": "<p>Long division (or add and subtract 1 on top): \\(\\frac{x^2}{x+1}=x-1+\\frac1{x+1}\\). The quotient \\(x-1\\) is the slant asymptote, and this form makes \\(y'\\) and \\(y''\\) easy.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Bottom zero, top \\(=1\\ne0\\).</p>\\[\\displaystyle \\text{domain }x\\ne-1;\\ \\text{VA }x=-1\\]<p><strong>Step 2.</strong> Long division.</p>\\[\\displaystyle \\frac{x^2}{x+1}=x-1+\\frac{1}{x+1}\\Rightarrow\\text{slant }y=x-1\\]<p><strong>Step 3.</strong> CN \\(x=0,-2\\).</p>\\[\\displaystyle y'=1-\\frac1{(x+1)^2}=\\frac{x(x+2)}{(x+1)^2}\\]<p><strong>Step 4.</strong> Sign map of \\(y'\\).</p>\\[\\displaystyle +\\ (-\\infty,-2),\\ -\\ (-2,-1),\\ -\\ (-1,0),\\ +\\ (0,\\infty)\\]<p><strong>Step 5.</strong> \\(y(-2)=\\frac{4}{-1}=-4\\).</p>\\[\\displaystyle \\text{max }(-2,-4),\\ \\text{min }(0,0)\\]<p><strong>Step 6.</strong> Derivative of \\(-(x+1)^{-2}\\).</p>\\[\\displaystyle y''=\\frac{2}{(x+1)^3}\\]<p><strong>Step 7.</strong> The sign changes only at the asymptote.</p>\\[\\displaystyle \\text{CD }(-\\infty,-1),\\ \\text{CU }(-1,\\infty),\\ \\text{no IP}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{VA }x=-1,\\ \\text{slant }y=x-1\\)</li><li>\\(\\max(-2,-4),\\ \\min(0,0)\\)</li><li>\\(\\text{CD }x<-1,\\ \\text{CU }x>-1\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Domain.</strong> You can't divide by zero, so the bottom can't be 0.</p>\\[\\displaystyle x+1\\ne0\\ \\Rightarrow\\ x\\ne-1\\]<p><strong>Step 2. Vertical asymptote.</strong> Plug \\(x=-1\\) into the top: it's \\(1\\), not 0. Bottom 0 and top not 0 means the graph shoots to \\(\\pm\\infty\\): a vertical asymptote. (If the top were 0 too, it would be a hole.)</p>\\[\\displaystyle \\text{top at }x=-1:\\ (-1)^2=1\\ne0\\ \\Rightarrow\\ \\text{VA }x=-1\\]<p><strong>Step 3. Why a slant asymptote?</strong> The top has degree 2, the bottom degree 1: exactly one higher. That always means a slant asymptote, found by long division. First write the top with <em>every</em> power, using 0 for the missing ones, so the columns line up.</p>\\[\\displaystyle x^2=x^2+0x+0\\]<p><strong>Step 4. Long division, round 1.</strong> <em>Divide</em> the first terms: \\(x^2\\div x=x\\) (write \\(x\\) on top). <em>Multiply</em> \\(x\\) by the whole divisor. <em>Subtract</em>: flip every sign and add; the first term always cancels.</p>\\[\\displaystyle \\frac{x^2}{x}=x,\\qquad x(x+1)=x^2+x,\\qquad (x^2+0x)-(x^2+x)=-x\\]<p><strong>Step 5. Long division, round 2.</strong> Bring down the \\(+0\\). <em>Divide</em>: \\(-x\\div x=-1\\) (write \\(-1\\) on top). <em>Multiply</em>, then <em>subtract</em>. What's left is \\(1\\), lower degree than \\(x+1\\), so stop: it's the remainder.</p>\\[\\displaystyle \\frac{-x}{x}=-1,\\qquad -1(x+1)=-x-1,\\qquad (-x+0)-(-x-1)=1\\]<p><strong>Step 6. The whole thing on paper.</strong> Quotient on top, remainder at the bottom. Memory: <em>Divide, Multiply, Subtract, Bring down</em>, like grade-school long division.</p>\\[\\displaystyle \\begin{array}{rrrr} & x & -1 & \\\\ \\hline x+1\\,\\big) & x^2 & +\\,0x & +\\,0 \\\\ & -(x^2 & +\\,x) & \\\\ \\hline & & -x & +\\,0 \\\\ & & -(-x & -\\,1) \\\\ \\hline & & & 1\\end{array}\\]<p><strong>Step 7. Write the answer.</strong> Like \\(7\\div2=3\\tfrac12\\): quotient \\(+\\) remainder over divisor. Check by multiplying back.</p>\\[\\displaystyle \\frac{x^2}{x+1}=x-1+\\frac{1}{x+1}\\qquad\\text{check: }(x+1)(x-1)+1=x^2-1+1=x^2\\ \\checkmark\\]<p><strong>Step 8. Faster trick (same answer).</strong> Make the top contain the bottom: subtract 1 and add 1 back, since \\(x^2-1=(x-1)(x+1)\\).</p>\\[\\displaystyle \\frac{x^2-1+1}{x+1}=\\frac{(x-1)(x+1)}{x+1}+\\frac1{x+1}=x-1+\\frac1{x+1}\\]<p><strong>Step 9. Slant asymptote.</strong> For huge \\(x\\) the remainder part \\(\\frac1{x+1}\\) is almost 0, so the graph hugs the quotient line. <em>The quotient is the slant asymptote; throw the remainder away.</em></p>\\[\\displaystyle \\frac1{x+1}\\to0\\ \\Rightarrow\\ y\\approx x-1\\quad(\\text{slant asymptote})\\]<p><strong>Step 10. First derivative.</strong> Use the divided form: it's easier than the quotient rule. \\((x-1)'=1\\) and \\(\\big((x+1)^{-1}\\big)'=-(x+1)^{-2}\\).</p>\\[\\displaystyle y'=1-(x+1)^{-2}=1-\\frac{1}{(x+1)^2}\\]<p><strong>Step 11. One fraction.</strong> Write \\(1\\) as \\(\\frac{(x+1)^2}{(x+1)^2}\\), subtract, then factor the top.</p>\\[\\displaystyle y'=\\frac{(x+1)^2-1}{(x+1)^2}=\\frac{x^2+2x}{(x+1)^2}=\\frac{x(x+2)}{(x+1)^2}\\]<p><strong>Step 12. Critical numbers.</strong> Top \\(=0\\). The bottom is 0 at \\(x=-1\\), but \\(-1\\) is not in the domain, so it's <em>not</em> a critical number. It still goes on the sign map as a break.</p>\\[\\displaystyle x(x+2)=0\\ \\Rightarrow\\ x=0,\\ x=-2\\]<p><strong>Step 13. Sign map of \\(y'\\).</strong> Put \\(-2,-1,0\\) on a number line and test one point in each piece. \\((x+1)^2\\) is always positive, so only \\(x(x+2)\\) decides the sign.</p>\\[\\displaystyle \\begin{array}{c|cccc} & (-\\infty,-2) & (-2,-1) & (-1,0) & (0,\\infty)\\\\\\hline \\text{test }x & -3 & -1.5 & -0.5 & 1\\\\ x(x+2) & 3 & -0.75 & -0.75 & 3\\\\ y' & + & - & - & +\\\\ & \\nearrow & \\searrow & \\searrow & \\nearrow\\end{array}\\]<p><strong>Step 14. Local max.</strong> At \\(x=-2\\), \\(y'\\) goes \\(+\\to-\\) (up, then down): a max. Plug into the <em>original</em> \\(y\\).</p>\\[\\displaystyle y(-2)=\\frac{(-2)^2}{-2+1}=\\frac{4}{-1}=-4\\ \\Rightarrow\\ \\max(-2,-4)\\]<p><strong>Step 15. Local min.</strong> At \\(x=0\\), \\(y'\\) goes \\(-\\to+\\) (down, then up): a min. The max value \\(-4\\) is below the min value \\(0\\): that's fine, they're on different branches on opposite sides of the asymptote, and \"local\" only means \"nearby\".</p>\\[\\displaystyle y(0)=\\frac{0}{1}=0\\ \\Rightarrow\\ \\min(0,0)\\]<p><strong>Step 16. Second derivative.</strong> Differentiate \\(y'=1-(x+1)^{-2}\\): \\(1\\to0\\), and \\(-(x+1)^{-2}\\to-(-2)(x+1)^{-3}=+2(x+1)^{-3}\\).</p>\\[\\displaystyle y''=\\frac{2}{(x+1)^3}\\]<p><strong>Step 17. Concavity.</strong> The top 2 is always positive. A <em>cube</em> keeps the sign of what's inside, so \\(y''\\) has the sign of \\(x+1\\).</p>\\[\\displaystyle x<-1:\\ y''<0\\ (\\text{CD }\\cap)\\qquad x>-1:\\ y''>0\\ (\\text{CU }\\cup)\\]<p><strong>Step 18. Inflection point?</strong> The concavity flips at \\(x=-1\\), but there's no point on the graph there (not in the domain). So no inflection point.</p>\\[\\displaystyle x=-1\\notin\\text{domain}\\ \\Rightarrow\\ \\text{no IP}\\]<p><strong>Step 19. The picture.</strong> Left of \\(x=-1\\): rises to the max \\((-2,-4)\\), then dives to \\(-\\infty\\) at the asymptote, concave down. Right of \\(x=-1\\): comes down from \\(+\\infty\\), bottoms out at \\((0,0)\\), then rises along \\(y=x-1\\), concave up. See <em>Graph sketch</em>.</p>\\[\\displaystyle \\text{VA }x=-1,\\ \\text{slant }y=x-1,\\ \\max(-2,-4),\\ \\min(0,0)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{VA }x=-1,\\ \\text{slant }y=x-1\\)</li><li>\\(\\text{inc }(-\\infty,-2),(0,\\infty);\\ \\text{dec }(-2,-1),(-1,0)\\)</li><li>\\(\\max(-2,-4),\\ \\min(0,0)\\)</li><li>\\(\\text{CD }x<-1,\\ \\text{CU }x>-1,\\ \\text{no IP}\\)</li></ul><p><strong>Remember:</strong> a critical number or inflection point must be <em>in the domain</em>. Points like \\(x=-1\\) still go on the sign maps as breaks.</p></div>"
        },
        {
         "label": "Graph sketch",
@@ -16833,25 +16833,89 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\text{domain }x\\ne-1;\\ \\text{VA }x=-1",
-        "why": "Bottom zero, top \\(=1\\ne0\\)."
+        "code": "x+1\\ne0\\ \\Rightarrow\\ x\\ne-1",
+        "why": "<strong>Domain.</strong> You can't divide by zero, so the bottom can't be 0."
        },
        {
-        "code": "\\frac{x^2}{x+1}=x-1+\\frac{1}{x+1}\\Rightarrow\\text{slant }y=x-1",
-        "why": "Long division."
+        "code": "\\text{top at }x=-1:\\ (-1)^2=1\\ne0\\ \\Rightarrow\\ \\text{VA }x=-1",
+        "why": "<strong>Vertical asymptote.</strong> Plug \\(x=-1\\) into the top: it's \\(1\\), not 0. Bottom 0 and top not 0 means the graph shoots to \\(\\pm\\infty\\): a vertical asymptote. (If the top were 0 too, it would be a hole.)"
        },
        {
-        "code": "y'=1-\\frac1{(x+1)^2}=\\frac{x(x+2)}{(x+1)^2}",
-        "why": "CN \\(x=0,-2\\)."
+        "code": "x^2=x^2+0x+0",
+        "why": "<strong>Why a slant asymptote?</strong> The top has degree 2, the bottom degree 1: exactly one higher. That always means a slant asymptote, found by long division. First write the top with <em>every</em> power, using 0 for the missing ones, so the columns line up."
        },
        {
-        "code": "+\\ (-\\infty,-2),\\ -\\ (-2,-1),\\ -\\ (-1,0),\\ +\\ (0,\\infty)",
-        "why": "Sign map of \\(y'\\)."
+        "code": "\\frac{x^2}{x}=x,\\qquad x(x+1)=x^2+x,\\qquad (x^2+0x)-(x^2+x)=-x",
+        "why": "<strong>Long division, round 1.</strong> <em>Divide</em> the first terms: \\(x^2\\div x=x\\) (write \\(x\\) on top). <em>Multiply</em> \\(x\\) by the whole divisor. <em>Subtract</em>: flip every sign and add; the first term always cancels."
        },
        {
-        "code": "\\text{max }(-2,-4),\\ \\text{min }(0,0)",
-        "why": "\\(y(-2)=\\frac{4}{-1}=-4\\).",
+        "code": "\\frac{-x}{x}=-1,\\qquad -1(x+1)=-x-1,\\qquad (-x+0)-(-x-1)=1",
+        "why": "<strong>Long division, round 2.</strong> Bring down the \\(+0\\). <em>Divide</em>: \\(-x\\div x=-1\\) (write \\(-1\\) on top). <em>Multiply</em>, then <em>subtract</em>. What's left is \\(1\\), lower degree than \\(x+1\\), so stop: it's the remainder."
+       },
+       {
+        "code": "\\begin{array}{rrrr} & x & -1 & \\\\ \\hline x+1\\,\\big) & x^2 & +\\,0x & +\\,0 \\\\ & -(x^2 & +\\,x) & \\\\ \\hline & & -x & +\\,0 \\\\ & & -(-x & -\\,1) \\\\ \\hline & & & 1\\end{array}",
+        "why": "<strong>The whole thing on paper.</strong> Quotient on top, remainder at the bottom. Memory: <em>Divide, Multiply, Subtract, Bring down</em>, like grade-school long division."
+       },
+       {
+        "code": "\\frac{x^2}{x+1}=x-1+\\frac{1}{x+1}\\qquad\\text{check: }(x+1)(x-1)+1=x^2-1+1=x^2\\ \\checkmark",
+        "why": "<strong>Write the answer.</strong> Like \\(7\\div2=3\\tfrac12\\): quotient \\(+\\) remainder over divisor. Check by multiplying back."
+       },
+       {
+        "code": "\\frac{x^2-1+1}{x+1}=\\frac{(x-1)(x+1)}{x+1}+\\frac1{x+1}=x-1+\\frac1{x+1}",
+        "why": "<strong>Faster trick (same answer).</strong> Make the top contain the bottom: subtract 1 and add 1 back, since \\(x^2-1=(x-1)(x+1)\\)."
+       },
+       {
+        "code": "\\frac1{x+1}\\to0\\ \\Rightarrow\\ y\\approx x-1\\quad(\\text{slant asymptote})",
+        "why": "<strong>Slant asymptote.</strong> For huge \\(x\\) the remainder part \\(\\frac1{x+1}\\) is almost 0, so the graph hugs the quotient line. <em>The quotient is the slant asymptote; throw the remainder away.</em>"
+       },
+       {
+        "code": "y'=1-(x+1)^{-2}=1-\\frac{1}{(x+1)^2}",
+        "why": "<strong>First derivative.</strong> Use the divided form: it's easier than the quotient rule. \\((x-1)'=1\\) and \\(\\big((x+1)^{-1}\\big)'=-(x+1)^{-2}\\)."
+       },
+       {
+        "code": "y'=\\frac{(x+1)^2-1}{(x+1)^2}=\\frac{x^2+2x}{(x+1)^2}=\\frac{x(x+2)}{(x+1)^2}",
+        "why": "<strong>One fraction.</strong> Write \\(1\\) as \\(\\frac{(x+1)^2}{(x+1)^2}\\), subtract, then factor the top."
+       },
+       {
+        "code": "x(x+2)=0\\ \\Rightarrow\\ x=0,\\ x=-2",
+        "why": "<strong>Critical numbers.</strong> Top \\(=0\\). The bottom is 0 at \\(x=-1\\), but \\(-1\\) is not in the domain, so it's <em>not</em> a critical number. It still goes on the sign map as a break."
+       },
+       {
+        "code": "\\begin{array}{c|cccc} & (-\\infty,-2) & (-2,-1) & (-1,0) & (0,\\infty)\\\\\\hline \\text{test }x & -3 & -1.5 & -0.5 & 1\\\\ x(x+2) & 3 & -0.75 & -0.75 & 3\\\\ y' & + & - & - & +\\\\ & \\nearrow & \\searrow & \\searrow & \\nearrow\\end{array}",
+        "why": "<strong>Sign map of \\(y'\\).</strong> Put \\(-2,-1,0\\) on a number line and test one point in each piece. \\((x+1)^2\\) is always positive, so only \\(x(x+2)\\) decides the sign."
+       },
+       {
+        "code": "y(-2)=\\frac{(-2)^2}{-2+1}=\\frac{4}{-1}=-4\\ \\Rightarrow\\ \\max(-2,-4)",
+        "why": "<strong>Local max.</strong> At \\(x=-2\\), \\(y'\\) goes \\(+\\to-\\) (up, then down): a max. Plug into the <em>original</em> \\(y\\)."
+       },
+       {
+        "code": "y(0)=\\frac{0}{1}=0\\ \\Rightarrow\\ \\min(0,0)",
+        "why": "<strong>Local min.</strong> At \\(x=0\\), \\(y'\\) goes \\(-\\to+\\) (down, then up): a min. The max value \\(-4\\) is below the min value \\(0\\): that's fine, they're on different branches on opposite sides of the asymptote, and \"local\" only means \"nearby\"."
+       },
+       {
+        "code": "y''=\\frac{2}{(x+1)^3}",
+        "why": "<strong>Second derivative.</strong> Differentiate \\(y'=1-(x+1)^{-2}\\): \\(1\\to0\\), and \\(-(x+1)^{-2}\\to-(-2)(x+1)^{-3}=+2(x+1)^{-3}\\)."
+       },
+       {
+        "code": "x<-1:\\ y''<0\\ (\\text{CD }\\cap)\\qquad x>-1:\\ y''>0\\ (\\text{CU }\\cup)",
+        "why": "<strong>Concavity.</strong> The top 2 is always positive. A <em>cube</em> keeps the sign of what's inside, so \\(y''\\) has the sign of \\(x+1\\)."
+       },
+       {
+        "code": "x=-1\\notin\\text{domain}\\ \\Rightarrow\\ \\text{no IP}",
+        "why": "<strong>Inflection point?</strong> The concavity flips at \\(x=-1\\), but there's no point on the graph there (not in the domain). So no inflection point."
+       },
+       {
+        "code": "\\text{VA }x=-1,\\ \\text{slant }y=x-1,\\ \\max(-2,-4),\\ \\min(0,0)",
+        "why": "<strong>The picture.</strong> Left of \\(x=-1\\): rises to the max \\((-2,-4)\\), then dives to \\(-\\infty\\) at the asymptote, concave down. Right of \\(x=-1\\): comes down from \\(+\\infty\\), bottoms out at \\((0,0)\\), then rises along \\(y=x-1\\), concave up. See <em>Graph sketch</em>.",
         "watch": [
+         [
+          "\\text{VA}",
+          "x=-1"
+         ],
+         [
+          "\\text{slant}",
+          "y=x-1"
+         ],
          [
           "\\max",
           "(-2,-4)"
@@ -16861,14 +16925,6 @@ export const sections: Section[] = [
           "(0,0)"
          ]
         ]
-       },
-       {
-        "code": "y''=\\frac{2}{(x+1)^3}",
-        "why": "Derivative of \\(-(x+1)^{-2}\\)."
-       },
-       {
-        "code": "\\text{CD }(-\\infty,-1),\\ \\text{CU }(-1,\\infty),\\ \\text{no IP}",
-        "why": "The sign changes only at the asymptote."
        }
       ]
      },
@@ -16941,11 +16997,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(f'(x)=3x^2-2\\).</p>"
+        "html": "<p>\\(f(x)=x^3-2x-5\\), \\(f'(x)=3x^2-2\\). New = old \\(-\\frac{f(\\text{old})}{f'(\\text{old})}\\), with old \\(=2\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(2)=8-4-5=-1\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'(2)=12-2=10\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x_2=2-\\frac{-1}{10}=2.1\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=2.1\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Newton's method finds where a graph crosses the \\(x\\)-axis when algebra can't. From a guess, draw the tangent line; where the tangent hits the \\(x\\)-axis is the next, better guess. The formula does that for you. Memory: <em>new = old \\(-\\) f over f′</em>.</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p><strong>Step 2. Set up \\(f\\).</strong> Everything on one side, \"= 0\" on the other. That side is \\(f(x)\\).</p>\\[\\displaystyle f(x)=x^3-2x-5\\]<p><strong>Step 3. Find \\(f'\\).</strong> Power rule on each term.</p>\\[\\displaystyle f'(x)=3x^2-2\\]<p><strong>Step 4. Plug the old guess into \\(f\\).</strong> \\(x_1=2\\). The result \\(-1\\) is close to 0, so 2 is near the root, a little low (\\(f\\) is still negative).</p>\\[\\displaystyle f(2)=2^3-2(2)-5=8-4-5=-1\\]<p><strong>Step 5. Plug the old guess into \\(f'\\).</strong> This is the slope of the tangent line at \\(x=2\\).</p>\\[\\displaystyle f'(2)=3(2)^2-2=12-2=10\\]<p><strong>Step 6. Use the formula.</strong> Old guess minus \\(f\\) over \\(f'\\), both at the old guess.</p>\\[\\displaystyle x_2=2-\\frac{f(2)}{f'(2)}=2-\\frac{-1}{10}\\]<p><strong>Step 7. Watch the signs.</strong> \\(\\frac{-1}{10}=-0.1\\), and minus a negative is plus. (Not 1.9!)</p>\\[\\displaystyle x_2=2-(-0.1)=2+0.1=2.1\\]<p><strong>Step 8. Does it make sense?</strong> \\(f(2)<0\\) and the slope is positive (the graph goes up), so the root is a bit to the <em>right</em> of 2. Check: \\(f(2.1)\\) is much closer to 0 than \\(-1\\) was. (True root \\(\\approx2.0946\\).)</p>\\[\\displaystyle f(2.1)=9.261-4.2-5=0.061\\approx0\\ \\checkmark\\]<p><strong>Step 9. Where the formula comes from.</strong> Tangent line at \\(x_1\\): \\(y=f(x_1)+f'(x_1)(x-x_1)\\). Set \\(y=0\\) (it crosses the \\(x\\)-axis) and solve for \\(x\\).</p>\\[\\displaystyle 0=f(x_1)+f'(x_1)(x-x_1)\\ \\Rightarrow\\ x=x_1-\\frac{f(x_1)}{f'(x_1)}\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=2.1\\)</li></ul><p><strong>Common mistakes:</strong> \\(2-(-\\frac1{10})\\) is \\(2.1\\), not \\(1.9\\). Plug in the <em>old</em> guess (2), not the answer. Rewrite as \"\\(=0\\)\" first (\\(x^3=2x+5\\) becomes \\(x^3-2x-5\\)). For \\(x_3\\), repeat with \\(2.1\\) as the old guess.</p></div>"
        },
        {
         "label": "Full solution",
@@ -16954,17 +17010,49 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f(2)=8-4-5=-1",
-        "why": ""
+        "code": "x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}",
+        "why": "<strong>The idea.</strong> Newton's method finds where a graph crosses the \\(x\\)-axis when algebra can't. From a guess, draw the tangent line; where the tangent hits the \\(x\\)-axis is the next, better guess. The formula does that for you. Memory: <em>new = old \\(-\\) f over f′</em>."
        },
        {
-        "code": "f'(2)=12-2=10",
-        "why": ""
+        "code": "f(x)=x^3-2x-5",
+        "why": "<strong>Set up \\(f\\).</strong> Everything on one side, \"= 0\" on the other. That side is \\(f(x)\\)."
        },
        {
-        "code": "x_2=2-\\frac{-1}{10}=2.1",
-        "why": "",
+        "code": "f'(x)=3x^2-2",
+        "why": "<strong>Find \\(f'\\).</strong> Power rule on each term."
+       },
+       {
+        "code": "f(2)=2^3-2(2)-5=8-4-5=-1",
+        "why": "<strong>Plug the old guess into \\(f\\).</strong> \\(x_1=2\\). The result \\(-1\\) is close to 0, so 2 is near the root, a little low (\\(f\\) is still negative)."
+       },
+       {
+        "code": "f'(2)=3(2)^2-2=12-2=10",
+        "why": "<strong>Plug the old guess into \\(f'\\).</strong> This is the slope of the tangent line at \\(x=2\\)."
+       },
+       {
+        "code": "x_2=2-\\frac{f(2)}{f'(2)}=2-\\frac{-1}{10}",
+        "why": "<strong>Use the formula.</strong> Old guess minus \\(f\\) over \\(f'\\), both at the old guess."
+       },
+       {
+        "code": "x_2=2-(-0.1)=2+0.1=2.1",
+        "why": "<strong>Watch the signs.</strong> \\(\\frac{-1}{10}=-0.1\\), and minus a negative is plus. (Not 1.9!)"
+       },
+       {
+        "code": "f(2.1)=9.261-4.2-5=0.061\\approx0\\ \\checkmark",
+        "why": "<strong>Does it make sense?</strong> \\(f(2)<0\\) and the slope is positive (the graph goes up), so the root is a bit to the <em>right</em> of 2. Check: \\(f(2.1)\\) is much closer to 0 than \\(-1\\) was. (True root \\(\\approx2.0946\\).)"
+       },
+       {
+        "code": "0=f(x_1)+f'(x_1)(x-x_1)\\ \\Rightarrow\\ x=x_1-\\frac{f(x_1)}{f'(x_1)}",
+        "why": "<strong>Where the formula comes from.</strong> Tangent line at \\(x_1\\): \\(y=f(x_1)+f'(x_1)(x-x_1)\\). Set \\(y=0\\) (it crosses the \\(x\\)-axis) and solve for \\(x\\).",
         "watch": [
+         [
+          "f(2)",
+          "-1"
+         ],
+         [
+          "f'(2)",
+          "10"
+         ],
          [
           "x_2",
           "2.1"

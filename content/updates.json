@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "Midterm 3 practice #4 (sketch x²/(x+1)) and #6 (Newton's method) now have detailed walkthroughs: long division round by round with the full layout, the add-and-subtract shortcut, a sign-map table, why x = −1 can't be a max/min/IP, and for Newton the idea, every plug-in, the sign trap and a check."
+  },
+  {
+    "date": "2026-12-03",
     "text": "Midterm 3 practice exam #3 (the e⁶ limit) now has a full 7-step walkthrough: why ∞·0 becomes a fraction, each derivative in l'Hospital, why −1/x² cancels, and why the answer is e⁶ and not 6."
   },
   {
