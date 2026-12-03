@@ -29,6 +29,7 @@ const SHORT: Record<string, string> = {
   "2-7": "2.7",
   "midterm-3": "Midterm 3 plan",
   "midterm-3-practice": "Practice exam",
+  "quiz-6": "Quiz 6",
   "final-practice": "Practice final",
   "5-1": "5.1",
   "5-2": "5.2",

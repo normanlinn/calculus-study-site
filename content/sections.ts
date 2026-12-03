@@ -13580,7 +13580,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Check the coverage in class.</strong> The syllabus said Dec 1; it moved to Thu, Dec 3 because of the weather. This plan assumes it covers §4.3–4.9 and §5.1–5.5 (everything after Midterm 2; §4.2 was read-only and §4.6 is skipped). If the review day says otherwise, drop what isn't on it.</p>"
+    "html": "<p class=\"callout\"><strong>Today:</strong> Midterm 3. Last review: <a href=\"/quiz-6/\">Quiz 6, solved step by step</a>, then the 8 things to memorize at the bottom.</p><p class=\"callout\"><strong>Check the coverage in class.</strong> The syllabus said Dec 1; it moved to Thu, Dec 3 because of the weather. This plan assumes it covers §4.3–4.9 and §5.1–5.5 (everything after Midterm 2; §4.2 was read-only and §4.6 is skipped). If the review day says otherwise, drop what isn't on it.</p>"
    },
    {
     "type": "heading",
@@ -13603,7 +13603,7 @@ export const sections: Section[] = [
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.</p>"
+      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Quiz 6, solved</a></strong>: 6 problems with the answer key, step by step.</p>"
      }
     ]
    },
@@ -13613,7 +13613,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Tue Nov 24 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Wed Nov 25 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Thu Nov 26 (Thanksgiving) · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Fri Nov 27 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Sat Nov 28 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Sun Nov 29 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Mon Nov 30 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Tue Dec 1 · Ch. 5, again.</strong> The midterm moved, so use today: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish Quiz 6.</li><li><strong>Wed Dec 2 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Thu Dec 3 · Midterm 3.</strong> 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">Quiz 6 (take-home) is due with the midterm. Its problems are the same skills, so it doubles as practice.</p>"
+    "html": "<ol class=\"steps\"><li><strong>Tue Nov 24 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Wed Nov 25 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Thu Nov 26 (Thanksgiving) · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Fri Nov 27 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Sat Nov 28 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Sun Nov 29 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Mon Nov 30 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Tue Dec 1 · Ch. 5, again.</strong> The midterm moved, so use today: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish Quiz 6.</li><li><strong>Wed Dec 2 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Thu Dec 3 · Midterm 3 (today).</strong> Morning: redo <a href=\"/quiz-6/\">Quiz 6</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">Quiz 6 (take-home) is due with the midterm. Its problems are the same skills, so it doubles as practice.</p>"
    },
    {
     "type": "heading",
@@ -17307,6 +17307,372 @@ export const sections: Section[] = [
    {
     "type": "prose",
     "html": "<p class=\"callout\">Missed one? Go back to that section: <a href=\"/4-3/\">§4.3</a>, <a href=\"/4-4/\">§4.4</a>, <a href=\"/4-5/\">§4.5</a>, <a href=\"/4-7/\">§4.7</a>, <a href=\"/4-8/\">§4.8</a>, <a href=\"/4-9/\">§4.9</a>, <a href=\"/5-1/\">§5.1</a>, <a href=\"/5-2/\">§5.2</a>, <a href=\"/5-3/\">§5.3</a>, <a href=\"/5-4/\">§5.4</a>, <a href=\"/5-5/\">§5.5</a>.</p>"
+   }
+  ]
+ },
+ {
+  "id": "q6",
+  "slug": "quiz-6",
+  "num": "Quiz 6 · answer key",
+  "title": "Quiz 6, solved step by step",
+  "lede": "The take-home Quiz 6 with the answer key: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it's your last review before the exam.",
+  "unit": "m3",
+  "blocks": [
+   {
+    "type": "prose",
+    "html": "<p class=\"callout\"><strong>Midterm 3 is today.</strong> Cover each answer and redo the problem on paper (about 30 minutes for all 6). Then open <strong>Full solution</strong> to check. If you miss one, use <strong>Step through it like a debugger</strong> to find the exact line where it went wrong.</p>"
+   },
+   {
+    "type": "heading",
+    "text": "§4.8–4.9 · Newton's method and antiderivatives"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "q6-1",
+      "source": "§4.8 · Newton",
+      "href": "4-8",
+      "question": "<b>1.</b> Use Newton's method to find the third approximation \\(x_3\\) (as a fraction) of \\(\\sqrt[3]{2}\\) with initial approximation \\(x_1=1\\). (Hint: use \\(f(x)=x^3-2\\).)",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}\\) with \\(f'(x)=3x^2\\). Keep everything as fractions.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Derivative and the Newton formula.</p>\\[\\displaystyle f'(x)=3x^2,\\quad x_{n+1}=x_n-\\frac{x_n^3-2}{3x_n^2}\\]<p><strong>Step 2.</strong> First step from \\(x_1=1\\).</p>\\[\\displaystyle x_2=1-\\frac{1^3-2}{3(1)^2}=1+\\frac13=\\frac43\\]<p><strong>Step 3.</strong> Top of the fraction at \\(x_2\\).</p>\\[\\displaystyle \\left(\\tfrac43\\right)^3-2=\\tfrac{64}{27}-\\tfrac{54}{27}=\\tfrac{10}{27}\\]<p><strong>Step 4.</strong> Bottom of the fraction at \\(x_2\\).</p>\\[\\displaystyle 3\\left(\\tfrac43\\right)^2=3\\cdot\\tfrac{16}{9}=\\tfrac{16}{3}\\]<p><strong>Step 5.</strong> Divide: multiply by the flip.</p>\\[\\displaystyle \\frac{10/27}{16/3}=\\frac{10}{27}\\cdot\\frac{3}{16}=\\frac{5}{72}\\]<p><strong>Step 6.</strong> Subtract with a common denominator: \\(\\tfrac43=\\tfrac{96}{72}\\).</p>\\[\\displaystyle x_3=\\frac{96}{72}-\\frac{5}{72}=\\frac{91}{72}\\]<p><strong>What you found:</strong></p><ul><li>\\(x_3=\\dfrac{91}{72}\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(x_2=1-\\frac{-1}{3}=\\frac43\\). Then \\(x_3=\\frac43-\\frac{10/27}{16/3}=\\frac43-\\frac{5}{72}=\\frac{91}{72}\\approx1.2639\\) (true value \\(\\sqrt[3]2\\approx1.2599\\)).</p><p class=\"ans\">\\(x_3=\\dfrac{91}{72}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f'(x)=3x^2,\\quad x_{n+1}=x_n-\\frac{x_n^3-2}{3x_n^2}",
+        "why": "Derivative and the Newton formula."
+       },
+       {
+        "code": "x_2=1-\\frac{1^3-2}{3(1)^2}=1+\\frac13=\\frac43",
+        "why": "First step from \\(x_1=1\\)."
+       },
+       {
+        "code": "\\left(\\tfrac43\\right)^3-2=\\tfrac{64}{27}-\\tfrac{54}{27}=\\tfrac{10}{27}",
+        "why": "Top of the fraction at \\(x_2\\)."
+       },
+       {
+        "code": "3\\left(\\tfrac43\\right)^2=3\\cdot\\tfrac{16}{9}=\\tfrac{16}{3}",
+        "why": "Bottom of the fraction at \\(x_2\\)."
+       },
+       {
+        "code": "\\frac{10/27}{16/3}=\\frac{10}{27}\\cdot\\frac{3}{16}=\\frac{5}{72}",
+        "why": "Divide: multiply by the flip."
+       },
+       {
+        "code": "x_3=\\frac{96}{72}-\\frac{5}{72}=\\frac{91}{72}",
+        "why": "Subtract with a common denominator: \\(\\tfrac43=\\tfrac{96}{72}\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "x_3=\\dfrac{91}{72}"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "q6-2",
+      "source": "§4.9 · antiderivatives",
+      "href": "4-9",
+      "question": "<b>2.</b> Find \\(f\\): \\(f''(x)=e^x-2\\sin x\\), \\(f(0)=3\\), \\(f(\\pi/2)=0\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Antidifferentiate twice: two constants \\(C\\) and \\(D\\). Use \\(f(0)\\) first (it kills \\(Cx\\)), then \\(f(\\pi/2)\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Antiderivative of \\(-2\\sin x\\) is \\(+2\\cos x\\).</p>\\[\\displaystyle f'(x)=e^x+2\\cos x+C\\]<p><strong>Step 2.</strong> Antidifferentiate again: \\(\\int C\\,dx=Cx\\).</p>\\[\\displaystyle f(x)=e^x+2\\sin x+Cx+D\\]<p><strong>Step 3.</strong> Plug in \\(x=0\\): \\(e^0=1\\), \\(\\sin0=0\\).</p>\\[\\displaystyle f(0)=1+0+0+D=3\\Rightarrow D=2\\]<p><strong>Step 4.</strong> Plug in \\(x=\\pi/2\\): \\(\\sin\\frac\\pi2=1\\).</p>\\[\\displaystyle f(\\tfrac\\pi2)=e^{\\pi/2}+2+C\\tfrac\\pi2+2=0\\]<p><strong>Step 5.</strong> Solve for \\(C\\).</p>\\[\\displaystyle C\\tfrac\\pi2=-(e^{\\pi/2}+4)\\Rightarrow C=-\\frac{2(e^{\\pi/2}+4)}{\\pi}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=e^x+2\\sin x-\\dfrac{2(e^{\\pi/2}+4)}{\\pi}\\,x+2\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(f'=e^x+2\\cos x+C\\), \\(f=e^x+2\\sin x+Cx+D\\). \\(f(0)=1+D=3\\Rightarrow D=2\\). \\(f(\\pi/2)=e^{\\pi/2}+2+\\frac{\\pi}{2}C+2=0\\Rightarrow C=-\\frac{2(e^{\\pi/2}+4)}{\\pi}\\).</p><p class=\"ans\">\\(f(x)=e^x+2\\sin x-\\dfrac{2(e^{\\pi/2}+4)}{\\pi}\\,x+2\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f'(x)=e^x+2\\cos x+C",
+        "why": "Antiderivative of \\(-2\\sin x\\) is \\(+2\\cos x\\)."
+       },
+       {
+        "code": "f(x)=e^x+2\\sin x+Cx+D",
+        "why": "Antidifferentiate again: \\(\\int C\\,dx=Cx\\)."
+       },
+       {
+        "code": "f(0)=1+0+0+D=3\\Rightarrow D=2",
+        "why": "Plug in \\(x=0\\): \\(e^0=1\\), \\(\\sin0=0\\)."
+       },
+       {
+        "code": "f(\\tfrac\\pi2)=e^{\\pi/2}+2+C\\tfrac\\pi2+2=0",
+        "why": "Plug in \\(x=\\pi/2\\): \\(\\sin\\frac\\pi2=1\\)."
+       },
+       {
+        "code": "C\\tfrac\\pi2=-(e^{\\pi/2}+4)\\Rightarrow C=-\\frac{2(e^{\\pi/2}+4)}{\\pi}",
+        "why": "Solve for \\(C\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "f(x)=e^x+2\\sin x-\\dfrac{2(e^{\\pi/2}+4)}{\\pi}\\,x+2"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "§5.3, 5.5 · Evaluate the integral"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "q6-3a",
+      "source": "§5.3 · FTC",
+      "href": "5-3",
+      "question": "<b>3a.</b> Evaluate \\(\\displaystyle\\int_1^4\\frac{2+x^2}{\\sqrt x}\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Split the fraction first: divide each term on top by \\(x^{1/2}\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Split and rewrite as powers.</p>\\[\\displaystyle \\frac{2+x^2}{\\sqrt x}=2x^{-1/2}+x^{3/2}\\]<p><strong>Step 2.</strong> Power rule: add 1, divide by the new power.</p>\\[\\displaystyle \\int(2x^{-1/2}+x^{3/2})dx=4\\sqrt x+\\tfrac25x^{5/2}\\]<p><strong>Step 3.</strong> Top limit: \\(\\sqrt4=2\\), \\(4^{5/2}=32\\).</p>\\[\\displaystyle F(4)=8+\\tfrac{64}{5}\\]<p><strong>Step 4.</strong> Bottom limit.</p>\\[\\displaystyle F(1)=4+\\tfrac25\\]<p><strong>Step 5.</strong> Subtract.</p>\\[\\displaystyle \\left(8+\\tfrac{64}5\\right)-\\left(4+\\tfrac25\\right)=4+\\tfrac{62}5=\\tfrac{82}{5}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac{82}{5}\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\int_1^4(2x^{-1/2}+x^{3/2})dx=\\left[4\\sqrt x+\\tfrac25x^{5/2}\\right]_1^4=\\left(8+\\tfrac{64}5\\right)-\\left(4+\\tfrac25\\right)=\\tfrac{82}5\\).</p><p class=\"ans\">\\(\\dfrac{82}{5}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\frac{2+x^2}{\\sqrt x}=2x^{-1/2}+x^{3/2}",
+        "why": "Split and rewrite as powers."
+       },
+       {
+        "code": "\\int(2x^{-1/2}+x^{3/2})dx=4\\sqrt x+\\tfrac25x^{5/2}",
+        "why": "Power rule: add 1, divide by the new power."
+       },
+       {
+        "code": "F(4)=8+\\tfrac{64}{5}",
+        "why": "Top limit: \\(\\sqrt4=2\\), \\(4^{5/2}=32\\)."
+       },
+       {
+        "code": "F(1)=4+\\tfrac25",
+        "why": "Bottom limit."
+       },
+       {
+        "code": "\\left(8+\\tfrac{64}5\\right)-\\left(4+\\tfrac25\\right)=4+\\tfrac{62}5=\\tfrac{82}{5}",
+        "why": "Subtract.",
+        "watch": [
+         [
+          "\\text{answer}",
+          "\\dfrac{82}{5}"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "q6-3b",
+      "source": "§5.3 · FTC",
+      "href": "5-3",
+      "question": "<b>3b.</b> Evaluate \\(\\displaystyle\\int_0^1(x^e+e^x)\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(x^e\\) is a <em>power</em> (\\(e\\) is just a number, about 2.718): use the power rule. \\(e^x\\) is its own antiderivative.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Power rule on \\(x^e\\); \\(e^x\\) stays \\(e^x\\).</p>\\[\\displaystyle \\int(x^e+e^x)dx=\\frac{x^{e+1}}{e+1}+e^x\\]<p><strong>Step 2.</strong> Top limit \\(x=1\\).</p>\\[\\displaystyle F(1)=\\frac{1}{e+1}+e\\]<p><strong>Step 3.</strong> Bottom limit \\(x=0\\): \\(0^{e+1}=0\\), \\(e^0=1\\).</p>\\[\\displaystyle F(0)=0+1=1\\]<p><strong>Step 4.</strong> Subtract.</p>\\[\\displaystyle \\frac1{e+1}+e-1\\]<p><strong>Step 5.</strong> Combine: \\((e-1)(e+1)=e^2-1\\).</p>\\[\\displaystyle \\frac{1+(e^2-1)}{e+1}=\\frac{e^2}{e+1}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac{e^2}{e+1}\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\left[\\frac{x^{e+1}}{e+1}+e^x\\right]_0^1=\\frac1{e+1}+e-1=\\frac{e^2}{e+1}\\).</p><p class=\"ans\">\\(\\dfrac{e^2}{e+1}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\int(x^e+e^x)dx=\\frac{x^{e+1}}{e+1}+e^x",
+        "why": "Power rule on \\(x^e\\); \\(e^x\\) stays \\(e^x\\)."
+       },
+       {
+        "code": "F(1)=\\frac{1}{e+1}+e",
+        "why": "Top limit \\(x=1\\)."
+       },
+       {
+        "code": "F(0)=0+1=1",
+        "why": "Bottom limit \\(x=0\\): \\(0^{e+1}=0\\), \\(e^0=1\\)."
+       },
+       {
+        "code": "\\frac1{e+1}+e-1",
+        "why": "Subtract."
+       },
+       {
+        "code": "\\frac{1+(e^2-1)}{e+1}=\\frac{e^2}{e+1}",
+        "why": "Combine: \\((e-1)(e+1)=e^2-1\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "\\dfrac{e^2}{e+1}"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "q6-3c",
+      "source": "§5.5 · substitution",
+      "href": "5-5",
+      "question": "<b>3c.</b> Evaluate \\(\\displaystyle\\int\\frac{\\sin 2x}{1+\\cos^2x}\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Let \\(u=1+\\cos^2x\\). Remember \\(\\sin2x=2\\sin x\\cos x\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick \\(u\\) = the bottom.</p>\\[\\displaystyle u=1+\\cos^2x\\]<p><strong>Step 2.</strong> Chain rule, then the double-angle identity.</p>\\[\\displaystyle du=-2\\sin x\\cos x\\,dx=-\\sin2x\\,dx\\]<p><strong>Step 3.</strong> So the top \\(\\sin2x\\,dx=-du\\).</p>\\[\\displaystyle \\int\\frac{\\sin2x}{1+\\cos^2x}dx=-\\int\\frac{du}{u}\\]<p><strong>Step 4.</strong> Integrate \\(1/u\\).</p>\\[\\displaystyle =-\\ln|u|+C\\]<p><strong>Step 5.</strong> Back to \\(x\\). \\(1+\\cos^2x>0\\), so drop the bars.</p>\\[\\displaystyle =-\\ln(1+\\cos^2x)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\ln(1+\\cos^2x)+C\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(u=1+\\cos^2x\\), \\(du=-\\sin2x\\,dx\\): \\(-\\int\\frac{du}u=-\\ln|u|+C=-\\ln(1+\\cos^2x)+C\\).</p><p class=\"ans\">\\(-\\ln(1+\\cos^2x)+C\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "u=1+\\cos^2x",
+        "why": "Pick \\(u\\) = the bottom."
+       },
+       {
+        "code": "du=-2\\sin x\\cos x\\,dx=-\\sin2x\\,dx",
+        "why": "Chain rule, then the double-angle identity."
+       },
+       {
+        "code": "\\int\\frac{\\sin2x}{1+\\cos^2x}dx=-\\int\\frac{du}{u}",
+        "why": "So the top \\(\\sin2x\\,dx=-du\\)."
+       },
+       {
+        "code": "=-\\ln|u|+C",
+        "why": "Integrate \\(1/u\\)."
+       },
+       {
+        "code": "=-\\ln(1+\\cos^2x)+C",
+        "why": "Back to \\(x\\). \\(1+\\cos^2x>0\\), so drop the bars.",
+        "watch": [
+         [
+          "\\text{answer}",
+          "-\\ln(1+\\cos^2x)+C"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "§5.2 · Integral as a limit of sums"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "q6-4",
+      "source": "§5.2 · limit of sums",
+      "href": "5-2",
+      "question": "<b>4.</b> Use \\(\\displaystyle\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\Delta x\\) (right endpoints) to evaluate \\(\\displaystyle\\int_0^2(2-x^2)\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(\\Delta x=\\frac2n\\), \\(x_i=\\frac{2i}n\\). You need \\(\\sum1=n\\) and \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Width and right endpoints.</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{n}=\\frac2n,\\quad x_i=0+i\\Delta x=\\frac{2i}{n}\\]<p><strong>Step 2.</strong> Plug \\(x_i\\) into \\(f\\) and multiply by \\(\\Delta x\\).</p>\\[\\displaystyle \\sum_{i=1}^n\\left(2-\\frac{4i^2}{n^2}\\right)\\frac2n\\]<p><strong>Step 3.</strong> Distribute and split the sum.</p>\\[\\displaystyle \\frac4n\\sum_{i=1}^n1-\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>Step 4.</strong> Use the sum formulas.</p>\\[\\displaystyle \\frac4n\\cdot n-\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>Step 5.</strong> Simplify: one \\(n\\) goes into each factor.</p>\\[\\displaystyle 4-\\frac43\\left(1+\\frac1n\\right)\\left(2+\\frac1n\\right)\\]<p><strong>Step 6.</strong> Let \\(n\\to\\infty\\): \\(\\frac1n\\to0\\).</p>\\[\\displaystyle 4-\\frac43(1)(2)=4-\\frac83=\\frac43\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac43\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\lim\\left(4-\\frac43(1+\\frac1n)(2+\\frac1n)\\right)=4-\\frac83=\\frac43\\). Check with the FTC: \\(\\left[2x-\\frac{x^3}3\\right]_0^2=4-\\frac83=\\frac43\\). ✓</p><p class=\"ans\">\\(\\dfrac43\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\Delta x=\\frac{2-0}{n}=\\frac2n,\\quad x_i=0+i\\Delta x=\\frac{2i}{n}",
+        "why": "Width and right endpoints."
+       },
+       {
+        "code": "\\sum_{i=1}^n\\left(2-\\frac{4i^2}{n^2}\\right)\\frac2n",
+        "why": "Plug \\(x_i\\) into \\(f\\) and multiply by \\(\\Delta x\\)."
+       },
+       {
+        "code": "\\frac4n\\sum_{i=1}^n1-\\frac8{n^3}\\sum_{i=1}^ni^2",
+        "why": "Distribute and split the sum."
+       },
+       {
+        "code": "\\frac4n\\cdot n-\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6",
+        "why": "Use the sum formulas."
+       },
+       {
+        "code": "4-\\frac43\\left(1+\\frac1n\\right)\\left(2+\\frac1n\\right)",
+        "why": "Simplify: one \\(n\\) goes into each factor."
+       },
+       {
+        "code": "4-\\frac43(1)(2)=4-\\frac83=\\frac43",
+        "why": "Let \\(n\\to\\infty\\): \\(\\frac1n\\to0\\).",
+        "watch": [
+         [
+          "\\text{answer}",
+          "\\dfrac43"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Traps"
+   },
+   {
+    "type": "traps",
+    "items": [
+     {
+      "title": "x^e is a power, e^x is not",
+      "html": "<p>\\(\\int x^e\\,dx=\\frac{x^{e+1}}{e+1}\\) (power rule). \\(\\int e^x\\,dx=e^x\\). Don't mix them up.</p>"
+     },
+     {
+      "title": "Two constants for f″",
+      "html": "<p>Going from \\(f''\\) to \\(f\\) gives \\(Cx+D\\), not just \\(+C\\). Use the condition at \\(x=0\\) first, because it makes \\(Cx\\) vanish.</p>"
+     },
+     {
+      "title": "Sign of the cosine antiderivative",
+      "html": "<p>\\(\\int\\sin x=-\\cos x\\) and \\(\\int\\cos x=\\sin x\\). So \\(\\int-2\\sin x=+2\\cos x\\).</p>"
+     },
+     {
+      "title": "Split before integrating",
+      "html": "<p>\\(\\frac{2+x^2}{\\sqrt x}\\) has no quotient rule for integrals. Divide each term by \\(x^{1/2}\\) first.</p>"
+     },
+     {
+      "title": "Limit of sums: finish the limit",
+      "html": "<p>After the sum formulas, write it in terms of \\(\\frac1n\\), then let \\(n\\to\\infty\\). Check the answer with the FTC.</p>"
+     }
+    ]
    }
   ]
  },
