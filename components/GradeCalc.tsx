@@ -10,7 +10,7 @@ const W = { quiz: 0.1, mid: 0.5 / 3, fin: 0.4 };
 const LETTERS: [string, number][] = [["A", 90], ["B", 80], ["C", 70], ["D", 60]];
 
 const blank = (out = ""): Score => ({ got: "", out });
-const INITIAL: State = { quizzes: [blank("10"), blank("10"), blank("10"), blank("10")], mids: [blank(), blank(), blank()], fin: blank(), future: 85 };
+const INITIAL: State = { quizzes: [blank("10"), blank("10"), blank("10"), blank("10")], mids: [blank(), blank(), blank()], fin: blank(), future: 85, extra: "" };
 
 const pct = (s: Score) => {
   const g = parseFloat(s.got), o = parseFloat(s.out);
@@ -38,20 +38,24 @@ export default function GradeCalc() {
     if (quizAvg !== null) { wSum += W.quiz; pts += W.quiz * quizAvg; }
     known.forEach((m) => { wSum += W.mid; pts += W.mid * m; });
     if (fin !== null) { wSum += W.fin; pts += W.fin * fin; }
-    const sofar = wSum ? pts / wSum : null;
+    // extra credit: percentage points added to the final course grade
+    const ecRaw = parseFloat(s.extra);
+    const ec = Number.isFinite(ecRaw) ? ecRaw : 0;
+    const sofar = wSum ? pts / wSum + ec : null;
 
     // what's needed on every remaining exam (same score x on each), quizzes staying at their average
     const q = quizAvg ?? s.future;
     const unknownMids = mids.filter((v) => v === null).length;
     const fixed = W.quiz * q + W.mid * known.reduce((a, b) => a + b, 0) + (fin !== null ? W.fin * fin : 0);
     const slope = W.mid * unknownMids + (fin === null ? W.fin : 0);
-    const need = LETTERS.slice(0, 3).map(([L, T]) => ({ L, T, x: slope > 0 ? (T - fixed) / slope : null }));
+    // extra credit lowers the target: you need T − ec before it's added
+    const need = LETTERS.slice(0, 3).map(([L, T]) => ({ L, T: T - ec, x: slope > 0 ? (T - ec - fixed) / slope : null }));
 
     // projection: score `future` on everything left
     const weighted = fixed + slope * s.future;
     const finalScore = fin ?? s.future;
-    const projected = Math.max(weighted, finalScore);
-    return { quizAvg, dropped: qs.length >= 2, sofar, need, weighted, finalScore, projected, finTaken: fin !== null, remaining: unknownMids + (fin === null ? 1 : 0) };
+    const projected = Math.max(weighted, finalScore) + ec;
+    return { quizAvg, dropped: qs.length >= 2, sofar, need, weighted, finalScore, projected, ec, finTaken: fin !== null, remaining: unknownMids + (fin === null ? 1 : 0) };
   }, [s]);
 
   const upd = (fn: (d: State) => void) => { const d = structuredClone(s); fn(d); setS(d); };
@@ -83,6 +87,18 @@ export default function GradeCalc() {
           <legend>Final <small>40% · or 100% if higher</small></legend>
           {field(s.fin, (v) => upd((d) => { d.fin = v; }), "Final exam", "gc-f")}
         </fieldset>
+        <fieldset>
+          <legend>Extra credit <small>added to your final grade</small></legend>
+          <div className="gc-score">
+            <label htmlFor="gc-ec">Extra credit</label>
+            <span>
+              <i>+</i>
+              <input id="gc-ec" inputMode="decimal" placeholder="0" value={s.extra} onChange={(e) => upd((d) => { d.extra = e.target.value; })} />
+              <i>%</i>
+            </span>
+          </div>
+          <p className="note">Percentage points your teacher adds to your overall grade (for example, attendance bonus). Leave it empty if you're not sure how it counts: your grade then shows the lowest it could be.</p>
+        </fieldset>
       </div>
 
       <div className="gc-results">
@@ -91,7 +107,7 @@ export default function GradeCalc() {
           {calc.sofar === null ? <b>–</b> : (
             <motion.b key={r1(calc.sofar)} initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}>{r1(calc.sofar)}% <small>{letter(calc.sofar)}</small></motion.b>
           )}
-          <span>{calc.sofar === null ? "Enter a score to start." : `From what's graded so far${calc.dropped ? ", with your lowest quiz dropped" : ""}.`}</span>
+          <span>{calc.sofar === null ? "Enter a score to start." : `From what's graded so far${calc.dropped ? ", with your lowest quiz dropped" : ""}${calc.ec ? `, plus ${calc.ec}% extra credit` : ""}.`}</span>
         </div>
 
         {calc.remaining > 0 && (
@@ -114,7 +130,7 @@ export default function GradeCalc() {
           <label htmlFor="gc-future">If I score <b>{s.future}%</b> on everything left</label>
           <input id="gc-future" type="range" min="40" max="100" step="1" value={s.future} onChange={(e) => upd((d) => { d.future = +e.target.value; })} />
           <p>
-            Weighted grade <b>{r1(calc.weighted)}%</b> · final-only <b>{r1(calc.finalScore)}%</b> → you'd get{" "}
+            Weighted grade <b>{r1(calc.weighted)}%</b> · final-only <b>{r1(calc.finalScore)}%</b>{calc.ec ? <> · extra credit <b>+{calc.ec}%</b></> : null} → you'd get{" "}
             <motion.strong key={letter(calc.projected)} initial={{ scale: 1.4 }} animate={{ scale: 1 }} className={"gc-letter l-" + letter(calc.projected)}>{letter(calc.projected)}</motion.strong>{" "}
             ({r1(calc.projected)}%)
           </p>

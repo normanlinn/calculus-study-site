@@ -5,7 +5,8 @@ import { useSyncExternalStore } from "react";
 export const GRADES_KEY = "deriv-guide-grades";
 
 export interface Score { got: string; out: string }
-export interface GradeState { quizzes: Score[]; mids: Score[]; fin: Score; future: number }
+/** `extra` is extra credit in percentage points added to the final course grade (as typed, may be ""). */
+export interface GradeState { quizzes: Score[]; mids: Score[]; fin: Score; future: number; extra: string }
 /** What is stored: the scores plus when they were last changed (ms), so the newer copy wins when syncing. */
 export type StoredGrades = Partial<GradeState> & { at?: number };
 
@@ -29,7 +30,7 @@ export function writeGrades(next: StoredGrades) {
 export function hasScores(g: StoredGrades | undefined): boolean {
   if (!g) return false;
   const cells = [...(g.quizzes ?? []), ...(g.mids ?? []), ...(g.fin ? [g.fin] : [])];
-  return cells.some((c) => c && c.got.trim() !== "");
+  return cells.some((c) => c && c.got.trim() !== "") || !!g.extra?.trim();
 }
 
 /**
@@ -48,6 +49,7 @@ export function mergeGrades(local: StoredGrades, remote: StoredGrades | undefine
     quizzes: fill(base.quizzes, other.quizzes),
     mids: fill(base.mids, other.mids),
     fin: base.fin?.got.trim() ? base.fin : other.fin ?? base.fin,
+    extra: base.extra?.trim() ? base.extra : other.extra ?? base.extra,
   };
 }
 

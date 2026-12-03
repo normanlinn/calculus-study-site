@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "New in the grade calculator: an Extra credit box (percentage points added to your final grade, like an attendance bonus). Your grade so far, the scores you need for an A/B/C, and the projection all include it, and it saves to your account."
+  },
+  {
+    "date": "2026-12-03",
     "text": "The grade calculator now saves your quiz and midterm scores to your account when you're signed in, so they show up on every device. Scores already saved in this browser are kept and uploaded the next time you sign in here."
   },
   {
