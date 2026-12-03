@@ -17069,11 +17069,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Rewrite \\(\\frac3{x^2}=3x^{-2}\\) before integrating.</p>"
+        "html": "<p>Write \\(\\frac3{x^2}=3x^{-2}\\). Power rule backwards: add 1 to the exponent, divide by the new exponent. Then use \\(f(1)=2\\) to find \\(C\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Power rule backwards.</p>\\[\\displaystyle f(x)=x^4-3\\cdot\\frac{x^{-1}}{-1}+C=x^4+\\frac3x+C\\]<p><strong>Step 2.</strong> Use the point.</p>\\[\\displaystyle f(1)=1+3+C=2\\Rightarrow C=-2\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f(x)=x^4+\\frac3x-2\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=x^4+\\frac3x-2\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> You're given \\(f'\\) and want \\(f\\): go <em>backwards</em> (antiderivative). Every antiderivative has a \\(+C\\), and the point \\(f(1)=2\\) is what pins down \\(C\\).</p>\\[\\displaystyle f'(x)=4x^3-\\frac{3}{x^2}\\ \\longrightarrow\\ f(x)=\\ ?\\]<p><strong>Step 2. Rewrite as powers.</strong> The power rule only works on \\(x^n\\), so move \\(x^2\\) up from the bottom: the exponent flips sign.</p>\\[\\displaystyle \\frac{3}{x^2}=3x^{-2}\\ \\Rightarrow\\ f'(x)=4x^3-3x^{-2}\\]<p><strong>Step 3. Power rule backwards.</strong> <em>Add 1 to the exponent, then divide by the new exponent.</em> (The opposite of the derivative's \"bring down, subtract 1\".)</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>Step 4. First term.</strong> \\(3+1=4\\), divide by 4. The 4s cancel.</p>\\[\\displaystyle \\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4\\]<p><strong>Step 5. Second term.</strong> \\(-2+1=-1\\) (not \\(-3\\)!). Divide by the new exponent \\(-1\\). Two negatives make a plus.</p>\\[\\displaystyle \\int-3x^{-2}\\,dx=-3\\cdot\\frac{x^{-1}}{-1}=+3x^{-1}=\\frac{3}{x}\\]<p><strong>Step 6. Put it together, with \\(+C\\).</strong> Don't forget \\(C\\): it's worth points, and you need it for the next step.</p>\\[\\displaystyle f(x)=x^4+\\frac{3}{x}+C\\]<p><strong>Step 7. Check by differentiating.</strong> Take the derivative of your answer; you should get \\(f'\\) back.</p>\\[\\displaystyle \\big(x^4+3x^{-1}+C\\big)'=4x^3-3x^{-2}=4x^3-\\frac3{x^2}\\ \\checkmark\\]<p><strong>Step 8. Use the point \\(f(1)=2\\).</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\)) and set it equal to 2.</p>\\[\\displaystyle f(1)=1^4+\\frac31+C=1+3+C=4+C=2\\]<p><strong>Step 9. Solve for \\(C\\).</strong> Subtract 4 from both sides.</p>\\[\\displaystyle C=2-4=-2\\]<p><strong>Step 10. Final answer.</strong> Put \\(C=-2\\) back in. Check: \\(f(1)=1+3-2=2\\ \\checkmark\\).</p>\\[\\displaystyle f(x)=x^4+\\frac{3}{x}-2\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=x^4+\\frac{3}{x}-2\\)</li></ul><p><strong>Common mistakes:</strong> \\(-2+1=-1\\), not \\(-3\\) (that's the derivative direction). Dividing by \\(-1\\) flips the sign, so \\(-3/x^2\\) becomes \\(+3/x\\). Forgetting \\(+C\\). Plugging the point into \\(f'\\) instead of \\(f\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17082,20 +17082,52 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "f(x)=x^4-3\\cdot\\frac{x^{-1}}{-1}+C=x^4+\\frac3x+C",
-        "why": "Power rule backwards."
+        "code": "f'(x)=4x^3-\\frac{3}{x^2}\\ \\longrightarrow\\ f(x)=\\ ?",
+        "why": "<strong>The idea.</strong> You're given \\(f'\\) and want \\(f\\): go <em>backwards</em> (antiderivative). Every antiderivative has a \\(+C\\), and the point \\(f(1)=2\\) is what pins down \\(C\\)."
        },
        {
-        "code": "f(1)=1+3+C=2\\Rightarrow C=-2",
-        "why": "Use the point."
+        "code": "\\frac{3}{x^2}=3x^{-2}\\ \\Rightarrow\\ f'(x)=4x^3-3x^{-2}",
+        "why": "<strong>Rewrite as powers.</strong> The power rule only works on \\(x^n\\), so move \\(x^2\\) up from the bottom: the exponent flips sign."
        },
        {
-        "code": "f(x)=x^4+\\frac3x-2",
-        "why": "",
+        "code": "\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)",
+        "why": "<strong>Power rule backwards.</strong> <em>Add 1 to the exponent, then divide by the new exponent.</em> (The opposite of the derivative's \"bring down, subtract 1\".)"
+       },
+       {
+        "code": "\\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4",
+        "why": "<strong>First term.</strong> \\(3+1=4\\), divide by 4. The 4s cancel."
+       },
+       {
+        "code": "\\int-3x^{-2}\\,dx=-3\\cdot\\frac{x^{-1}}{-1}=+3x^{-1}=\\frac{3}{x}",
+        "why": "<strong>Second term.</strong> \\(-2+1=-1\\) (not \\(-3\\)!). Divide by the new exponent \\(-1\\). Two negatives make a plus."
+       },
+       {
+        "code": "f(x)=x^4+\\frac{3}{x}+C",
+        "why": "<strong>Put it together, with \\(+C\\).</strong> Don't forget \\(C\\): it's worth points, and you need it for the next step."
+       },
+       {
+        "code": "\\big(x^4+3x^{-1}+C\\big)'=4x^3-3x^{-2}=4x^3-\\frac3{x^2}\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> Take the derivative of your answer; you should get \\(f'\\) back."
+       },
+       {
+        "code": "f(1)=1^4+\\frac31+C=1+3+C=4+C=2",
+        "why": "<strong>Use the point \\(f(1)=2\\).</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\)) and set it equal to 2."
+       },
+       {
+        "code": "C=2-4=-2",
+        "why": "<strong>Solve for \\(C\\).</strong> Subtract 4 from both sides."
+       },
+       {
+        "code": "f(x)=x^4+\\frac{3}{x}-2",
+        "why": "<strong>Final answer.</strong> Put \\(C=-2\\) back in. Check: \\(f(1)=1+3-2=2\\ \\checkmark\\).",
         "watch": [
          [
+          "C",
+          "-2"
+         ],
+         [
           "f(x)",
-          "x^4+\\frac3x-2"
+          "x^4+\\tfrac3x-2"
          ]
         ]
        }
