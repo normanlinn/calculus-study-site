@@ -17150,11 +17150,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta x=1\\); left endpoints \\(0,1,2\\).</p>"
+        "html": "<p>\\(\\Delta x=\\frac{3-0}{3}=1\\). Left endpoints are \\(0,1,2\\) (not 3). Add the heights \\(f(0),f(1),f(2)\\) and multiply by \\(\\Delta x\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\Delta x=\\frac{3-0}{3}=1\\]<p><strong>Step 2.</strong> Left endpoints only.</p>\\[\\displaystyle f(0)+f(1)+f(2)=1+2+5\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle L_3=8\\cdot1=8\\]<p><strong>What you found:</strong></p><ul><li>\\(L_3=8\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> You can't measure the area under a curve directly, so you fill it with rectangles and add up their areas. \\(L_3\\) means: <em>3</em> rectangles, each as tall as the curve at its <em>Left</em> edge.</p>\\[\\displaystyle \\text{area}\\approx\\sum(\\text{width})\\times(\\text{height})\\]<p><strong>Step 2. Width of each rectangle.</strong> Split \\([a,b]=[0,3]\\) into \\(n=3\\) equal pieces.</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{3-0}{3}=1\\]<p><strong>Step 3. The cut points.</strong> Start at \\(a=0\\) and keep adding \\(\\Delta x=1\\) until you reach \\(b=3\\). That makes 3 strips.</p>\\[\\displaystyle x_0=0,\\ x_1=1,\\ x_2=2,\\ x_3=3\\qquad[0,1],\\ [1,2],\\ [2,3]\\]<p><strong>Step 4. Pick the left endpoints.</strong> The left edge of each strip: \\(0,1,2\\). Drop the last point, 3: it's a <em>right</em> edge only. (For \\(R_3\\) you'd drop the first point and use \\(1,2,3\\).)</p>\\[\\displaystyle \\text{left endpoints: }0,\\ 1,\\ 2\\]<p><strong>Step 5. Heights: plug into \\(f(x)=x^2+1\\).</strong> Each height is the curve's value at that left endpoint.</p>\\[\\displaystyle \\begin{array}{c|ccc} x & 0 & 1 & 2\\\\\\hline f(x)=x^2+1 & 0+1=1 & 1+1=2 & 4+1=5\\end{array}\\]<p><strong>Step 6. Area of each rectangle.</strong> Width \\(\\times\\) height, and every width is 1.</p>\\[\\displaystyle 1\\cdot1=1,\\qquad 1\\cdot2=2,\\qquad 1\\cdot5=5\\]<p><strong>Step 7. Add them up.</strong> Since all widths are equal, you can factor \\(\\Delta x\\) out: add the heights, then multiply once.</p>\\[\\displaystyle L_3=\\Delta x\\,[f(0)+f(1)+f(2)]=1\\cdot(1+2+5)=8\\]<p><strong>Step 8. Is 8 too low or too high?</strong> \\(f(x)=x^2+1\\) is <em>increasing</em> on \\([0,3]\\), so the left edge is the <em>lowest</em> point of each strip. Every rectangle sits under the curve: \\(L_3\\) is an <em>underestimate</em>.</p>\\[\\displaystyle f\\ \\text{increasing}\\ \\Rightarrow\\ L_n<\\text{true area}<R_n\\]<p><strong>Step 9. Check against the exact area.</strong> With the FTC (§5.3): the true area is 12, and 8 is below it, as expected.</p>\\[\\displaystyle \\int_0^3(x^2+1)\\,dx=\\Big[\\tfrac{x^3}{3}+x\\Big]_0^3=9+3=12>8\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(L_3=8\\ \\text{(underestimate; exact area }12)\\)</li></ul><p><strong>Compare the other sums</strong> (same \\(\\Delta x=1\\)):</p><ul><li>\\(R_3\\) (right endpoints \\(1,2,3\\)): \\(1\\cdot(2+5+10)=17\\), an overestimate.</li><li>\\(M_3\\) (midpoints \\(0.5,1.5,2.5\\)): \\(1.25+3.25+7.25=11.75\\), much closer to 12.</li><li>More rectangles (bigger \\(n\\)) get closer to 12. The exact area is the limit as \\(n\\to\\infty\\) (§5.2).</li></ul><p><strong>Common mistakes:</strong> using 4 heights (0, 1, 2 <em>and</em> 3): \\(L_3\\) has exactly 3. Forgetting to multiply by \\(\\Delta x\\) (here it's 1, so it hides, but on \\([0,6]\\) with \\(n=3\\) it would be 2). Plugging into \\(x^2\\) and forgetting the \\(+1\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17163,17 +17163,45 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\frac{3-0}{3}=1",
-        "why": ""
+        "code": "\\text{area}\\approx\\sum(\\text{width})\\times(\\text{height})",
+        "why": "<strong>The idea.</strong> You can't measure the area under a curve directly, so you fill it with rectangles and add up their areas. \\(L_3\\) means: <em>3</em> rectangles, each as tall as the curve at its <em>Left</em> edge."
        },
        {
-        "code": "f(0)+f(1)+f(2)=1+2+5",
-        "why": "Left endpoints only."
+        "code": "\\Delta x=\\frac{b-a}{n}=\\frac{3-0}{3}=1",
+        "why": "<strong>Width of each rectangle.</strong> Split \\([a,b]=[0,3]\\) into \\(n=3\\) equal pieces."
        },
        {
-        "code": "L_3=8\\cdot1=8",
-        "why": "",
+        "code": "x_0=0,\\ x_1=1,\\ x_2=2,\\ x_3=3\\qquad[0,1],\\ [1,2],\\ [2,3]",
+        "why": "<strong>The cut points.</strong> Start at \\(a=0\\) and keep adding \\(\\Delta x=1\\) until you reach \\(b=3\\). That makes 3 strips."
+       },
+       {
+        "code": "\\text{left endpoints: }0,\\ 1,\\ 2",
+        "why": "<strong>Pick the left endpoints.</strong> The left edge of each strip: \\(0,1,2\\). Drop the last point, 3: it's a <em>right</em> edge only. (For \\(R_3\\) you'd drop the first point and use \\(1,2,3\\).)"
+       },
+       {
+        "code": "\\begin{array}{c|ccc} x & 0 & 1 & 2\\\\\\hline f(x)=x^2+1 & 0+1=1 & 1+1=2 & 4+1=5\\end{array}",
+        "why": "<strong>Heights: plug into \\(f(x)=x^2+1\\).</strong> Each height is the curve's value at that left endpoint."
+       },
+       {
+        "code": "1\\cdot1=1,\\qquad 1\\cdot2=2,\\qquad 1\\cdot5=5",
+        "why": "<strong>Area of each rectangle.</strong> Width \\(\\times\\) height, and every width is 1."
+       },
+       {
+        "code": "L_3=\\Delta x\\,[f(0)+f(1)+f(2)]=1\\cdot(1+2+5)=8",
+        "why": "<strong>Add them up.</strong> Since all widths are equal, you can factor \\(\\Delta x\\) out: add the heights, then multiply once."
+       },
+       {
+        "code": "f\\ \\text{increasing}\\ \\Rightarrow\\ L_n<\\text{true area}<R_n",
+        "why": "<strong>Is 8 too low or too high?</strong> \\(f(x)=x^2+1\\) is <em>increasing</em> on \\([0,3]\\), so the left edge is the <em>lowest</em> point of each strip. Every rectangle sits under the curve: \\(L_3\\) is an <em>underestimate</em>."
+       },
+       {
+        "code": "\\int_0^3(x^2+1)\\,dx=\\Big[\\tfrac{x^3}{3}+x\\Big]_0^3=9+3=12>8\\ \\checkmark",
+        "why": "<strong>Check against the exact area.</strong> With the FTC (§5.3): the true area is 12, and 8 is below it, as expected.",
         "watch": [
+         [
+          "\\Delta x",
+          "1"
+         ],
          [
           "L_3",
           "8"
@@ -17190,11 +17218,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(\\Delta x=\\frac3n\\) and \\(x_i=1+\\frac{3i}n\\): start 1, width 3.</p>"
+        "html": "<p>Match the pattern \\(\\sum f(x_i)\\Delta x\\) with \\(x_i=a+i\\Delta x\\). Spot \\(\\Delta x=\\frac3n\\) and \\(x_i=1+\\frac{3i}n\\), so \\(a=1\\) and \\(f(x)=x^2\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> So \\(a=1\\), \\(b=1+3=4\\), \\(f(x)=x^2\\).</p>\\[\\displaystyle \\Delta x=\\tfrac3n,\\ x_i=1+i\\Delta x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\int_1^4x^2\\,dx\\]<p><strong>Step 3.</strong> FTC.</p>\\[\\displaystyle =\\Big[\\tfrac{x^3}3\\Big]_1^4=\\tfrac{64}3-\\tfrac13=21\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_1^4x^2\\,dx=21\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The pattern to match.</strong> A limit of a Riemann sum (right endpoints) always looks like this. Your job: read off \\(\\Delta x\\), \\(a\\), \\(b\\) and \\(f\\).</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\qquad \\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\,\\Delta x\\]<p><strong>Step 2. Find \\(\\Delta x\\).</strong> The piece multiplying everything, with \\(n\\) on the bottom and no \\(i\\), is \\(\\Delta x\\).</p>\\[\\displaystyle \\frac3n\\Big(1+\\frac{3i}n\\Big)^2\\ \\Rightarrow\\ \\Delta x=\\frac3n\\]<p><strong>Step 3. Find \\(x_i\\) and \\(a\\).</strong> The part with \\(i\\) in it is \\(x_i\\). It's \\(1+i\\cdot\\frac3n\\), which is \\(a+i\\,\\Delta x\\) with \\(a=1\\).</p>\\[\\displaystyle x_i=1+\\frac{3i}n=1+i\\cdot\\frac3n\\ \\Rightarrow\\ a=1\\]<p><strong>Step 4. Find \\(b\\).</strong> \\(\\Delta x=\\frac{b-a}n\\), so \\(b-a=3\\).</p>\\[\\displaystyle \\frac{b-1}{n}=\\frac3n\\ \\Rightarrow\\ b-1=3\\ \\Rightarrow\\ b=4\\]<p><strong>Step 5. Find \\(f\\).</strong> What's done to \\(x_i\\)? It's squared. So \\(f(x)=x^2\\).</p>\\[\\displaystyle f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2=(x_i)^2\\ \\Rightarrow\\ f(x)=x^2\\]<p><strong>Step 6. Write the integral.</strong> Put \\(a\\), \\(b\\), \\(f\\) together.</p>\\[\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\frac3n\\Big(1+\\frac{3i}n\\Big)^2=\\int_1^4x^2\\,dx\\]<p><strong>Step 7. Evaluate with the FTC.</strong> Power rule backwards: \\(x^2\\to\\frac{x^3}3\\). Top minus bottom.</p>\\[\\displaystyle \\Big[\\frac{x^3}{3}\\Big]_1^4=\\frac{64}3-\\frac13=\\frac{63}3=21\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_1^4x^2\\,dx=21\\)</li></ul><p><strong>Other correct answer:</strong> \\(\\int_0^3(1+x)^2\\,dx\\) (taking \\(a=0\\), \\(x_i=\\frac{3i}n\\), \\(f(x)=(1+x)^2\\)) also equals 21. Both are right.</p><p><strong>Common mistakes:</strong> reading \\(b=3\\) (that's \\(b-a\\), the width). Forgetting the \\(\\frac3n\\) is \\(\\Delta x\\), not part of \\(f\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17203,17 +17231,41 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\Delta x=\\tfrac3n,\\ x_i=1+i\\Delta x",
-        "why": "So \\(a=1\\), \\(b=1+3=4\\), \\(f(x)=x^2\\)."
+        "code": "\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\qquad \\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\,\\Delta x",
+        "why": "<strong>The pattern to match.</strong> A limit of a Riemann sum (right endpoints) always looks like this. Your job: read off \\(\\Delta x\\), \\(a\\), \\(b\\) and \\(f\\)."
        },
        {
-        "code": "=\\int_1^4x^2\\,dx",
-        "why": ""
+        "code": "\\frac3n\\Big(1+\\frac{3i}n\\Big)^2\\ \\Rightarrow\\ \\Delta x=\\frac3n",
+        "why": "<strong>Find \\(\\Delta x\\).</strong> The piece multiplying everything, with \\(n\\) on the bottom and no \\(i\\), is \\(\\Delta x\\)."
        },
        {
-        "code": "=\\Big[\\tfrac{x^3}3\\Big]_1^4=\\tfrac{64}3-\\tfrac13=21",
-        "why": "FTC.",
+        "code": "x_i=1+\\frac{3i}n=1+i\\cdot\\frac3n\\ \\Rightarrow\\ a=1",
+        "why": "<strong>Find \\(x_i\\) and \\(a\\).</strong> The part with \\(i\\) in it is \\(x_i\\). It's \\(1+i\\cdot\\frac3n\\), which is \\(a+i\\,\\Delta x\\) with \\(a=1\\)."
+       },
+       {
+        "code": "\\frac{b-1}{n}=\\frac3n\\ \\Rightarrow\\ b-1=3\\ \\Rightarrow\\ b=4",
+        "why": "<strong>Find \\(b\\).</strong> \\(\\Delta x=\\frac{b-a}n\\), so \\(b-a=3\\)."
+       },
+       {
+        "code": "f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2=(x_i)^2\\ \\Rightarrow\\ f(x)=x^2",
+        "why": "<strong>Find \\(f\\).</strong> What's done to \\(x_i\\)? It's squared. So \\(f(x)=x^2\\)."
+       },
+       {
+        "code": "\\lim_{n\\to\\infty}\\sum_{i=1}^n\\frac3n\\Big(1+\\frac{3i}n\\Big)^2=\\int_1^4x^2\\,dx",
+        "why": "<strong>Write the integral.</strong> Put \\(a\\), \\(b\\), \\(f\\) together."
+       },
+       {
+        "code": "\\Big[\\frac{x^3}{3}\\Big]_1^4=\\frac{64}3-\\frac13=\\frac{63}3=21",
+        "why": "<strong>Evaluate with the FTC.</strong> Power rule backwards: \\(x^2\\to\\frac{x^3}3\\). Top minus bottom.",
         "watch": [
+         [
+          "a,\\ b",
+          "1,\\ 4"
+         ],
+         [
+          "f(x)",
+          "x^2"
+         ],
          [
           "\\text{value}",
           "21"
@@ -17230,11 +17282,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Top limit: plug in and multiply by its derivative. Bottom limit: same, with a minus sign.</p>"
+        "html": "<p>FTC part 1 with the chain rule: plug the top into \\(\\cos\\) times its derivative, minus the bottom plugged in times its derivative.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> FTC part 1 with chain rule at both ends.</p>\\[\\displaystyle \\frac{d}{dx}\\int_{a(x)}^{b(x)}f(t)\\,dt=f(b)\\,b'-f(a)\\,a'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\cos(x^2)\\cdot2x-\\cos x\\cdot1\\]<p><strong>What you found:</strong></p><ul><li>\\(2x\\cos(x^2)-\\cos x\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. The rule (FTC part 1).</strong> The derivative of an integral with a variable top limit just plugs the top into the function.</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>Step 2. With functions as limits: chain rule.</strong> If the limits are functions \\(g(x)\\) and \\(h(x)\\): <em>top in, times top′, minus bottom in, times bottom′.</em></p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f\\big(g(x)\\big)\\,g'(x)-f\\big(h(x)\\big)\\,h'(x)\\]<p><strong>Step 3. Identify the pieces.</strong> Function inside, top limit, bottom limit.</p>\\[\\displaystyle f(t)=\\cos t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad h(x)=x,\\ h'(x)=1\\]<p><strong>Step 4. Top part.</strong> Plug the top \\(x^2\\) in for \\(t\\), times the top's derivative.</p>\\[\\displaystyle \\cos(x^2)\\cdot2x\\]<p><strong>Step 5. Bottom part.</strong> Plug the bottom \\(x\\) in, times its derivative 1.</p>\\[\\displaystyle \\cos(x)\\cdot1\\]<p><strong>Step 6. Top minus bottom.</strong> Don't integrate anything: FTC part 1 is a derivative shortcut.</p>\\[\\displaystyle \\frac{d}{dx}\\int_x^{x^2}\\cos t\\,dt=2x\\cos(x^2)-\\cos x\\]<p><strong>Step 7. Why it works (check).</strong> Do it the long way: \\(\\int_x^{x^2}\\cos t\\,dt=\\sin(x^2)-\\sin x\\). Its derivative (chain rule) is the same.</p>\\[\\displaystyle \\frac{d}{dx}\\big[\\sin(x^2)-\\sin x\\big]=2x\\cos(x^2)-\\cos x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(2x\\cos(x^2)-\\cos x\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the \\(2x\\) (chain rule). Forgetting the bottom part when the bottom limit is not a constant. Writing \\(\\cos t\\): the answer must be in \\(x\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17243,12 +17295,32 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\frac{d}{dx}\\int_{a(x)}^{b(x)}f(t)\\,dt=f(b)\\,b'-f(a)\\,a'",
-        "why": "FTC part 1 with chain rule at both ends."
+        "code": "\\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)",
+        "why": "<strong>The rule (FTC part 1).</strong> The derivative of an integral with a variable top limit just plugs the top into the function."
        },
        {
-        "code": "=\\cos(x^2)\\cdot2x-\\cos x\\cdot1",
-        "why": "",
+        "code": "\\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f\\big(g(x)\\big)\\,g'(x)-f\\big(h(x)\\big)\\,h'(x)",
+        "why": "<strong>With functions as limits: chain rule.</strong> If the limits are functions \\(g(x)\\) and \\(h(x)\\): <em>top in, times top′, minus bottom in, times bottom′.</em>"
+       },
+       {
+        "code": "f(t)=\\cos t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad h(x)=x,\\ h'(x)=1",
+        "why": "<strong>Identify the pieces.</strong> Function inside, top limit, bottom limit."
+       },
+       {
+        "code": "\\cos(x^2)\\cdot2x",
+        "why": "<strong>Top part.</strong> Plug the top \\(x^2\\) in for \\(t\\), times the top's derivative."
+       },
+       {
+        "code": "\\cos(x)\\cdot1",
+        "why": "<strong>Bottom part.</strong> Plug the bottom \\(x\\) in, times its derivative 1."
+       },
+       {
+        "code": "\\frac{d}{dx}\\int_x^{x^2}\\cos t\\,dt=2x\\cos(x^2)-\\cos x",
+        "why": "<strong>Top minus bottom.</strong> Don't integrate anything: FTC part 1 is a derivative shortcut."
+       },
+       {
+        "code": "\\frac{d}{dx}\\big[\\sin(x^2)-\\sin x\\big]=2x\\cos(x^2)-\\cos x\\ \\checkmark",
+        "why": "<strong>Why it works (check).</strong> Do it the long way: \\(\\int_x^{x^2}\\cos t\\,dt=\\sin(x^2)-\\sin x\\). Its derivative (chain rule) is the same.",
         "watch": [
          [
           "\\text{answer}",
@@ -17266,11 +17338,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Powers: \\(2x^{1/2}-x^{-1/2}\\).</p>"
+        "html": "<p>Rewrite as powers: \\(2x^{1/2}-x^{-1/2}\\). Power rule backwards, then top minus bottom.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Power rule backwards.</p>\\[\\displaystyle \\int(2x^{1/2}-x^{-1/2})\\,dx=\\tfrac43x^{3/2}-2x^{1/2}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle x=4:\\ \\tfrac43\\cdot8-2\\cdot2=\\tfrac{32}3-4=\\tfrac{20}3\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x=1:\\ \\tfrac43-2=-\\tfrac23\\]<p><strong>Step 4.</strong> Top minus bottom.</p>\\[\\displaystyle \\tfrac{20}3-\\big(-\\tfrac23\\big)=\\tfrac{22}3\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{22}3\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\), and \\(\\frac1{\\sqrt x}=x^{-1/2}\\) (bottom moves up, exponent flips sign).</p>\\[\\displaystyle 2\\sqrt x-\\frac1{\\sqrt x}=2x^{1/2}-x^{-1/2}\\]<p><strong>Step 2. First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).</p>\\[\\displaystyle \\int2x^{1/2}dx=2\\cdot\\frac{x^{3/2}}{3/2}=2\\cdot\\frac23x^{3/2}=\\frac43x^{3/2}\\]<p><strong>Step 3. Second term.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2.</p>\\[\\displaystyle \\int-x^{-1/2}dx=-\\frac{x^{1/2}}{1/2}=-2x^{1/2}\\]<p><strong>Step 4. Antiderivative.</strong> No \\(+C\\) needed for a definite integral: it cancels.</p>\\[\\displaystyle F(x)=\\frac43x^{3/2}-2x^{1/2}\\]<p><strong>Step 5. Top limit \\(x=4\\).</strong> \\(4^{1/2}=2\\) and \\(4^{3/2}=(\\sqrt4)^3=8\\).</p>\\[\\displaystyle F(4)=\\frac43\\cdot8-2\\cdot2=\\frac{32}3-\\frac{12}3=\\frac{20}3\\]<p><strong>Step 6. Bottom limit \\(x=1\\).</strong> Every power of 1 is 1.</p>\\[\\displaystyle F(1)=\\frac43-2=\\frac43-\\frac63=-\\frac23\\]<p><strong>Step 7. Top minus bottom.</strong> Minus a negative is plus.</p>\\[\\displaystyle F(4)-F(1)=\\frac{20}3-\\Big(-\\frac23\\Big)=\\frac{22}3\\]<p><strong>What you found:</strong></p><ul><li>\\(\\frac{22}3\\)</li></ul><p><strong>Common mistakes:</strong> \\(4^{3/2}\\): take the root first, \\(\\sqrt4=2\\), then cube: 8. Dividing by a fraction: flip and multiply. Losing the minus sign in \\(F(4)-F(1)\\) when \\(F(1)\\) is negative.</p></div>"
        },
        {
         "label": "Full solution",
@@ -17279,21 +17351,41 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\int(2x^{1/2}-x^{-1/2})\\,dx=\\tfrac43x^{3/2}-2x^{1/2}",
-        "why": "Power rule backwards."
+        "code": "2\\sqrt x-\\frac1{\\sqrt x}=2x^{1/2}-x^{-1/2}",
+        "why": "<strong>Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\), and \\(\\frac1{\\sqrt x}=x^{-1/2}\\) (bottom moves up, exponent flips sign)."
        },
        {
-        "code": "x=4:\\ \\tfrac43\\cdot8-2\\cdot2=\\tfrac{32}3-4=\\tfrac{20}3",
-        "why": ""
+        "code": "\\int2x^{1/2}dx=2\\cdot\\frac{x^{3/2}}{3/2}=2\\cdot\\frac23x^{3/2}=\\frac43x^{3/2}",
+        "why": "<strong>First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\)."
        },
        {
-        "code": "x=1:\\ \\tfrac43-2=-\\tfrac23",
-        "why": ""
+        "code": "\\int-x^{-1/2}dx=-\\frac{x^{1/2}}{1/2}=-2x^{1/2}",
+        "why": "<strong>Second term.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2."
        },
        {
-        "code": "\\tfrac{20}3-\\big(-\\tfrac23\\big)=\\tfrac{22}3",
-        "why": "Top minus bottom.",
+        "code": "F(x)=\\frac43x^{3/2}-2x^{1/2}",
+        "why": "<strong>Antiderivative.</strong> No \\(+C\\) needed for a definite integral: it cancels."
+       },
+       {
+        "code": "F(4)=\\frac43\\cdot8-2\\cdot2=\\frac{32}3-\\frac{12}3=\\frac{20}3",
+        "why": "<strong>Top limit \\(x=4\\).</strong> \\(4^{1/2}=2\\) and \\(4^{3/2}=(\\sqrt4)^3=8\\)."
+       },
+       {
+        "code": "F(1)=\\frac43-2=\\frac43-\\frac63=-\\frac23",
+        "why": "<strong>Bottom limit \\(x=1\\).</strong> Every power of 1 is 1."
+       },
+       {
+        "code": "F(4)-F(1)=\\frac{20}3-\\Big(-\\frac23\\Big)=\\frac{22}3",
+        "why": "<strong>Top minus bottom.</strong> Minus a negative is plus.",
         "watch": [
+         [
+          "F(4)",
+          "\\tfrac{20}3"
+         ],
+         [
+          "F(1)",
+          "-\\tfrac23"
+         ],
          [
           "\\text{value}",
           "\\tfrac{22}3"
@@ -17310,11 +17402,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=x^2\\), \\(du=2x\\,dx\\). Change the limits too.</p>"
+        "html": "<p>\\(u=x^2\\), \\(du=2x\\,dx\\), so \\(x\\,dx=\\frac12du\\). Change the limits: \\(x=0\\to u=0\\), \\(x=1\\to u=1\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle u=x^2,\\ du=2x\\,dx\\Rightarrow x\\,dx=\\tfrac12du\\]<p><strong>Step 2.</strong> New limits.</p>\\[\\displaystyle x=0\\to u=0,\\ x=1\\to u=1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\tfrac12\\int_0^1e^u\\,du=\\tfrac12(e-1)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12(e-1)\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Spot the substitution.</strong> Look for a function whose derivative is also there. Inside \\(e^{x^2}\\) is \\(x^2\\), and its derivative \\(2x\\) matches the \\(x\\) in front (up to a constant).</p>\\[\\displaystyle \\int_0^1x\\,e^{x^2}\\,dx\\qquad u=x^2\\]<p><strong>Step 2. Find \\(du\\).</strong> Differentiate \\(u\\) and attach \\(dx\\).</p>\\[\\displaystyle du=2x\\,dx\\]<p><strong>Step 3. Solve for what's in the integral.</strong> The integral has \\(x\\,dx\\), not \\(2x\\,dx\\): divide by 2.</p>\\[\\displaystyle x\\,dx=\\tfrac12\\,du\\]<p><strong>Step 4. Change the limits.</strong> The limits 0 and 1 are \\(x\\)-values. Plug them into \\(u=x^2\\) to get \\(u\\)-values. (Then you never go back to \\(x\\).)</p>\\[\\displaystyle x=0\\to u=0^2=0,\\qquad x=1\\to u=1^2=1\\]<p><strong>Step 5. Rewrite everything in \\(u\\).</strong> \\(e^{x^2}\\) becomes \\(e^u\\); \\(x\\,dx\\) becomes \\(\\frac12du\\). Pull the \\(\\frac12\\) out.</p>\\[\\displaystyle \\int_0^1x\\,e^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du\\]<p><strong>Step 6. Integrate.</strong> \\(e^u\\) is its own antiderivative.</p>\\[\\displaystyle \\frac12\\Big[e^u\\Big]_0^1=\\frac12\\big(e^1-e^0\\big)\\]<p><strong>Step 7. Simplify.</strong> \\(e^0=1\\).</p>\\[\\displaystyle \\frac12(e-1)=\\frac{e-1}{2}\\approx0.859\\]<p><strong>What you found:</strong></p><ul><li>\\(\\frac{e-1}2\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the \\(\\frac12\\). Keeping the old limits 0 and 1 <em>and</em> going back to \\(x\\) (pick one: new limits in \\(u\\), or back to \\(x\\) with old limits). \\(e^0=1\\), not 0.</p></div>"
        },
        {
         "label": "Full solution",
@@ -17323,20 +17415,40 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=x^2,\\ du=2x\\,dx\\Rightarrow x\\,dx=\\tfrac12du",
-        "why": ""
+        "code": "\\int_0^1x\\,e^{x^2}\\,dx\\qquad u=x^2",
+        "why": "<strong>Spot the substitution.</strong> Look for a function whose derivative is also there. Inside \\(e^{x^2}\\) is \\(x^2\\), and its derivative \\(2x\\) matches the \\(x\\) in front (up to a constant)."
        },
        {
-        "code": "x=0\\to u=0,\\ x=1\\to u=1",
-        "why": "New limits."
+        "code": "du=2x\\,dx",
+        "why": "<strong>Find \\(du\\).</strong> Differentiate \\(u\\) and attach \\(dx\\)."
        },
        {
-        "code": "\\tfrac12\\int_0^1e^u\\,du=\\tfrac12(e-1)",
-        "why": "",
+        "code": "x\\,dx=\\tfrac12\\,du",
+        "why": "<strong>Solve for what's in the integral.</strong> The integral has \\(x\\,dx\\), not \\(2x\\,dx\\): divide by 2."
+       },
+       {
+        "code": "x=0\\to u=0^2=0,\\qquad x=1\\to u=1^2=1",
+        "why": "<strong>Change the limits.</strong> The limits 0 and 1 are \\(x\\)-values. Plug them into \\(u=x^2\\) to get \\(u\\)-values. (Then you never go back to \\(x\\).)"
+       },
+       {
+        "code": "\\int_0^1x\\,e^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du",
+        "why": "<strong>Rewrite everything in \\(u\\).</strong> \\(e^{x^2}\\) becomes \\(e^u\\); \\(x\\,dx\\) becomes \\(\\frac12du\\). Pull the \\(\\frac12\\) out."
+       },
+       {
+        "code": "\\frac12\\Big[e^u\\Big]_0^1=\\frac12\\big(e^1-e^0\\big)",
+        "why": "<strong>Integrate.</strong> \\(e^u\\) is its own antiderivative."
+       },
+       {
+        "code": "\\frac12(e-1)=\\frac{e-1}{2}\\approx0.859",
+        "why": "<strong>Simplify.</strong> \\(e^0=1\\).",
         "watch": [
          [
+          "u",
+          "x^2"
+         ],
+         [
           "\\text{value}",
-          "\\tfrac12(e-1)"
+          "\\tfrac{e-1}2"
          ]
         ]
        }
@@ -17350,11 +17462,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(u=\\ln x\\) because \\(du=\\frac1x\\,dx\\) is sitting right there.</p>"
+        "html": "<p>\\(u=\\ln x\\), \\(du=\\frac1x\\,dx\\). The integral becomes \\(\\int u\\,du\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle u=\\ln x,\\ du=\\frac{dx}{x}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\int u\\,du=\\frac{u^2}2+C\\]<p><strong>Step 3.</strong> Put \\(x\\) back.</p>\\[\\displaystyle =\\frac{(\\ln x)^2}{2}+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\frac{(\\ln x)^2}2+C\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite to see the pieces.</strong> Split the fraction: \\(\\ln x\\) times \\(\\frac1x\\,dx\\).</p>\\[\\displaystyle \\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> \\(\\ln x\\) has derivative \\(\\frac1x\\), which is right there. So \\(u=\\ln x\\).</p>\\[\\displaystyle u=\\ln x\\]<p><strong>Step 3. Find \\(du\\).</strong> Derivative of \\(\\ln x\\) is \\(\\frac1x\\).</p>\\[\\displaystyle du=\\frac1x\\,dx\\]<p><strong>Step 4. Substitute.</strong> \\(\\ln x\\to u\\) and \\(\\frac1x\\,dx\\to du\\). Everything with \\(x\\) is gone.</p>\\[\\displaystyle \\int u\\,du\\]<p><strong>Step 5. Integrate.</strong> Power rule backwards: \\(u^1\\to\\frac{u^2}2\\). Indefinite, so \\(+C\\).</p>\\[\\displaystyle \\int u\\,du=\\frac{u^2}2+C\\]<p><strong>Step 6. Back to \\(x\\).</strong> Put \\(u=\\ln x\\) back. Indefinite integrals must end in \\(x\\).</p>\\[\\displaystyle \\frac{(\\ln x)^2}{2}+C\\]<p><strong>Step 7. Check by differentiating.</strong> Chain rule: bring down the 2, times the derivative of \\(\\ln x\\).</p>\\[\\displaystyle \\Big(\\frac{(\\ln x)^2}2\\Big)'=\\frac{2\\ln x}{2}\\cdot\\frac1x=\\frac{\\ln x}x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\frac{(\\ln x)^2}2+C\\)</li></ul><p><strong>Common mistakes:</strong> \\((\\ln x)^2\\) is not \\(\\ln(x^2)\\). Picking \\(u=x\\) (then \\(du=dx\\) and nothing simplifies). Forgetting \\(+C\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17363,20 +17475,40 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "u=\\ln x,\\ du=\\frac{dx}{x}",
-        "why": ""
+        "code": "\\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx",
+        "why": "<strong>Rewrite to see the pieces.</strong> Split the fraction: \\(\\ln x\\) times \\(\\frac1x\\,dx\\)."
+       },
+       {
+        "code": "u=\\ln x",
+        "why": "<strong>Pick \\(u\\).</strong> \\(\\ln x\\) has derivative \\(\\frac1x\\), which is right there. So \\(u=\\ln x\\)."
+       },
+       {
+        "code": "du=\\frac1x\\,dx",
+        "why": "<strong>Find \\(du\\).</strong> Derivative of \\(\\ln x\\) is \\(\\frac1x\\)."
+       },
+       {
+        "code": "\\int u\\,du",
+        "why": "<strong>Substitute.</strong> \\(\\ln x\\to u\\) and \\(\\frac1x\\,dx\\to du\\). Everything with \\(x\\) is gone."
        },
        {
         "code": "\\int u\\,du=\\frac{u^2}2+C",
-        "why": ""
+        "why": "<strong>Integrate.</strong> Power rule backwards: \\(u^1\\to\\frac{u^2}2\\). Indefinite, so \\(+C\\)."
        },
        {
-        "code": "=\\frac{(\\ln x)^2}{2}+C",
-        "why": "Put \\(x\\) back.",
+        "code": "\\frac{(\\ln x)^2}{2}+C",
+        "why": "<strong>Back to \\(x\\).</strong> Put \\(u=\\ln x\\) back. Indefinite integrals must end in \\(x\\)."
+       },
+       {
+        "code": "\\Big(\\frac{(\\ln x)^2}2\\Big)'=\\frac{2\\ln x}{2}\\cdot\\frac1x=\\frac{\\ln x}x\\ \\checkmark",
+        "why": "<strong>Check by differentiating.</strong> Chain rule: bring down the 2, times the derivative of \\(\\ln x\\).",
         "watch": [
          [
+          "u",
+          "\\ln x"
+         ],
+         [
           "\\text{answer}",
-          "\\frac{(\\ln x)^2}2+C"
+          "\\tfrac{(\\ln x)^2}2+C"
          ]
         ]
        }
@@ -17390,11 +17522,11 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>Displacement \\(=\\int v\\). Distance \\(=\\int|v|\\): split where \\(v=(t-1)(t-3)\\) changes sign.</p>"
+        "html": "<p>Displacement \\(=\\int_0^3v\\,dt\\) (signs count). Distance \\(=\\int_0^3|v|\\,dt\\): factor \\(v=(t-1)(t-3)\\), split at \\(t=1\\), and make each piece positive.</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Displacement.</p>\\[\\displaystyle \\begin{aligned}\\int_0^3(t^2-4t+3)\\,dt&=\\Big[\\tfrac{t^3}3-2t^2+3t\\Big]_0^3\\\\&=9-18+9=0\\end{aligned}\\]<p><strong>Step 2.</strong> Sign of \\(v\\).</p>\\[\\displaystyle v=(t-1)(t-3):\\ +\\text{ on }(0,1),\\ -\\text{ on }(1,3)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\int_0^1v\\,dt=\\tfrac13-2+3=\\tfrac43\\]<p><strong>Step 4.</strong> Whole integral minus the first part.</p>\\[\\displaystyle \\int_1^3v\\,dt=0-\\tfrac43=-\\tfrac43\\]<p><strong>Step 5.</strong> Add absolute values.</p>\\[\\displaystyle \\text{distance}=\\tfrac43+\\tfrac43=\\tfrac83\\text{ m}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{displacement }0\\)</li><li>\\(\\text{distance }\\tfrac83\\text{ m}\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1. Two different questions.</strong> <em>Displacement</em> = where you end up minus where you started; going backwards cancels going forwards. <em>Distance</em> = how far you actually moved (an odometer): backwards counts too.</p>\\[\\displaystyle \\text{displacement}=\\int_0^3v(t)\\,dt,\\qquad \\text{distance}=\\int_0^3|v(t)|\\,dt\\]<p><strong>Step 2. Antiderivative of \\(v\\).</strong> Power rule backwards on each term. Call it \\(s(t)\\) (position).</p>\\[\\displaystyle s(t)=\\int(t^2-4t+3)\\,dt=\\frac{t^3}3-2t^2+3t\\]<p><strong>Step 3. Displacement.</strong> Top minus bottom. \\(s(0)=0\\).</p>\\[\\displaystyle s(3)-s(0)=\\Big(\\frac{27}3-18+9\\Big)-0=9-18+9=0\\]<p><strong>Step 4. What 0 means.</strong> The particle ends where it started. It did move: it went forward, then came back the same amount. So the distance is <em>not</em> 0.</p>\\[\\displaystyle \\text{displacement}=0\\ \\text{m}\\]<p><strong>Step 5. When does it turn around?</strong> It turns around where \\(v=0\\). Factor: two numbers that multiply to 3 and add to \\(-4\\).</p>\\[\\displaystyle v=t^2-4t+3=(t-1)(t-3)=0\\ \\Rightarrow\\ t=1,\\ t=3\\]<p><strong>Step 6. Sign of \\(v\\) on each piece.</strong> Test a point: \\(t=0.5\\) gives \\((-)(-)=+\\) (moving forward); \\(t=2\\) gives \\((+)(-)=-\\) (moving backward).</p>\\[\\displaystyle v>0\\text{ on }(0,1),\\qquad v<0\\text{ on }(1,3)\\]<p><strong>Step 7. Forward part, \\(0\\) to \\(1\\).</strong> \\(s(1)-s(0)\\).</p>\\[\\displaystyle \\int_0^1v\\,dt=s(1)-s(0)=\\Big(\\frac13-2+3\\Big)-0=\\frac43\\]<p><strong>Step 8. Backward part, \\(1\\) to \\(3\\).</strong> \\(s(3)-s(1)\\). Negative, because it's moving backward.</p>\\[\\displaystyle \\int_1^3v\\,dt=s(3)-s(1)=0-\\frac43=-\\frac43\\]<p><strong>Step 9. Distance: make each piece positive.</strong> Absolute value of each piece, then add.</p>\\[\\displaystyle \\text{distance}=\\Big|\\frac43\\Big|+\\Big|-\\frac43\\Big|=\\frac43+\\frac43=\\frac83\\ \\text{m}\\]<p><strong>Step 10. Check: they match.</strong> Adding the pieces <em>with</em> signs gives back the displacement.</p>\\[\\displaystyle \\frac43+\\Big(-\\frac43\\Big)=0\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{displacement }0\\text{ m}\\)</li><li>\\(\\text{distance }\\tfrac83\\text{ m}\\)</li></ul><p><strong>The story:</strong> from \\(t=0\\) to 1 the particle moves forward \\(\\frac43\\) m, then from \\(t=1\\) to 3 it moves back \\(\\frac43\\) m to where it started.</p><p><strong>Common mistakes:</strong> answering distance \\(=0\\). Taking \\(|\\int v|\\) instead of \\(\\int|v|\\) (absolute value of each piece, not of the total). Forgetting to split at \\(t=1\\).</p></div>"
        },
        {
         "label": "Full solution",
@@ -17403,24 +17535,44 @@ export const sections: Section[] = [
       ],
       "debug": [
        {
-        "code": "\\begin{aligned}\\int_0^3(t^2-4t+3)\\,dt&=\\Big[\\tfrac{t^3}3-2t^2+3t\\Big]_0^3\\\\&=9-18+9=0\\end{aligned}",
-        "why": "Displacement."
+        "code": "\\text{displacement}=\\int_0^3v(t)\\,dt,\\qquad \\text{distance}=\\int_0^3|v(t)|\\,dt",
+        "why": "<strong>Two different questions.</strong> <em>Displacement</em> = where you end up minus where you started; going backwards cancels going forwards. <em>Distance</em> = how far you actually moved (an odometer): backwards counts too."
        },
        {
-        "code": "v=(t-1)(t-3):\\ +\\text{ on }(0,1),\\ -\\text{ on }(1,3)",
-        "why": "Sign of \\(v\\)."
+        "code": "s(t)=\\int(t^2-4t+3)\\,dt=\\frac{t^3}3-2t^2+3t",
+        "why": "<strong>Antiderivative of \\(v\\).</strong> Power rule backwards on each term. Call it \\(s(t)\\) (position)."
        },
        {
-        "code": "\\int_0^1v\\,dt=\\tfrac13-2+3=\\tfrac43",
-        "why": ""
+        "code": "s(3)-s(0)=\\Big(\\frac{27}3-18+9\\Big)-0=9-18+9=0",
+        "why": "<strong>Displacement.</strong> Top minus bottom. \\(s(0)=0\\)."
        },
        {
-        "code": "\\int_1^3v\\,dt=0-\\tfrac43=-\\tfrac43",
-        "why": "Whole integral minus the first part."
+        "code": "\\text{displacement}=0\\ \\text{m}",
+        "why": "<strong>What 0 means.</strong> The particle ends where it started. It did move: it went forward, then came back the same amount. So the distance is <em>not</em> 0."
        },
        {
-        "code": "\\text{distance}=\\tfrac43+\\tfrac43=\\tfrac83\\text{ m}",
-        "why": "Add absolute values.",
+        "code": "v=t^2-4t+3=(t-1)(t-3)=0\\ \\Rightarrow\\ t=1,\\ t=3",
+        "why": "<strong>When does it turn around?</strong> It turns around where \\(v=0\\). Factor: two numbers that multiply to 3 and add to \\(-4\\)."
+       },
+       {
+        "code": "v>0\\text{ on }(0,1),\\qquad v<0\\text{ on }(1,3)",
+        "why": "<strong>Sign of \\(v\\) on each piece.</strong> Test a point: \\(t=0.5\\) gives \\((-)(-)=+\\) (moving forward); \\(t=2\\) gives \\((+)(-)=-\\) (moving backward)."
+       },
+       {
+        "code": "\\int_0^1v\\,dt=s(1)-s(0)=\\Big(\\frac13-2+3\\Big)-0=\\frac43",
+        "why": "<strong>Forward part, \\(0\\) to \\(1\\).</strong> \\(s(1)-s(0)\\)."
+       },
+       {
+        "code": "\\int_1^3v\\,dt=s(3)-s(1)=0-\\frac43=-\\frac43",
+        "why": "<strong>Backward part, \\(1\\) to \\(3\\).</strong> \\(s(3)-s(1)\\). Negative, because it's moving backward."
+       },
+       {
+        "code": "\\text{distance}=\\Big|\\frac43\\Big|+\\Big|-\\frac43\\Big|=\\frac43+\\frac43=\\frac83\\ \\text{m}",
+        "why": "<strong>Distance: make each piece positive.</strong> Absolute value of each piece, then add."
+       },
+       {
+        "code": "\\frac43+\\Big(-\\frac43\\Big)=0\\ \\checkmark",
+        "why": "<strong>Check: they match.</strong> Adding the pieces <em>with</em> signs gives back the displacement.",
         "watch": [
          [
           "\\text{displacement}",

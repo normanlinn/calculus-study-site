@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "Every integral problem on the Midterm 3 practice exam (#8–#14) now has a detailed walkthrough: Riemann sums (L₃ and reading a limit of sums as an integral), FTC part 1 with the chain rule, FTC part 2 with roots, substitution with and without limits, and displacement vs. distance. Each ends with a check and the common mistakes."
+  },
+  {
+    "date": "2026-12-03",
     "text": "Practice #7 now ends with \"Going deeper\": why +C (a family of shifted curves), why the point picks one, why the backwards power rule works, why n ≠ −1, and why −3/x² becomes +3/x."
   },
   {
