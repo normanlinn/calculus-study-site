@@ -1,15 +1,13 @@
 "use client";
 import { motion } from "motion/react";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
+import { useAccount } from "@/components/AuthProvider";
+import { useGrades, writeGrades, type GradeState as State, type Score } from "@/lib/grades";
 
 // Math 190 (Martinez, Fall 2026): quizzes 10% (lowest dropped), midterms 50%, final 40%,
 // or the final alone if that is higher. A 90, B 80, C 70, D 60.
-const KEY = "deriv-guide-grades";
 const W = { quiz: 0.1, mid: 0.5 / 3, fin: 0.4 };
 const LETTERS: [string, number][] = [["A", 90], ["B", 80], ["C", 70], ["D", 60]];
-
-interface Score { got: string; out: string }
-interface State { quizzes: Score[]; mids: Score[]; fin: Score; future: number }
 
 const blank = (out = ""): Score => ({ got: "", out });
 const INITIAL: State = { quizzes: [blank("10"), blank("10"), blank("10"), blank("10")], mids: [blank(), blank(), blank()], fin: blank(), future: 85 };
@@ -22,14 +20,10 @@ const letter = (p: number) => LETTERS.find(([, min]) => p >= min)?.[0] ?? "F";
 const r1 = (v: number) => (Math.round(v * 10) / 10).toFixed(1);
 
 export default function GradeCalc() {
-  const [s, setS] = useState<State>(INITIAL);
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    try { const raw = localStorage.getItem(KEY); if (raw) setS({ ...INITIAL, ...JSON.parse(raw) }); } catch {}
-    setLoaded(true);
-  }, []);
-  useEffect(() => { if (loaded) try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} }, [s, loaded]);
+  const stored = useGrades();
+  const account = useAccount();
+  const s: State = useMemo(() => ({ ...INITIAL, ...(stored ?? {}) }), [stored]);
+  const setS = (next: State) => writeGrades({ ...next, at: Date.now() });
 
   const calc = useMemo(() => {
     const qs = s.quizzes.map(pct).filter((v): v is number => v !== null);
@@ -60,7 +54,7 @@ export default function GradeCalc() {
     return { quizAvg, dropped: qs.length >= 2, sofar, need, weighted, finalScore, projected, finTaken: fin !== null, remaining: unknownMids + (fin === null ? 1 : 0) };
   }, [s]);
 
-  const upd = (fn: (d: State) => void) => setS((p) => { const d = structuredClone(p); fn(d); return d; });
+  const upd = (fn: (d: State) => void) => { const d = structuredClone(s); fn(d); setS(d); };
   const field = (val: Score, set: (v: Score) => void, label: string, id: string) => (
     <div className="gc-score">
       <label htmlFor={id}>{label}</label>
@@ -125,7 +119,7 @@ export default function GradeCalc() {
             ({r1(calc.projected)}%)
           </p>
         </div>
-        <p className="note">Saved in this browser only. Nothing you type here is uploaded. <button type="button" className="linkish" onClick={() => setS(INITIAL)}>Clear everything</button></p>
+        <p className="note">{account.user ? "Saved to your account, so your scores show up on every device you sign in on." : account.enabled ? "Saved in this browser only. Sign in to save your scores to your account and see them on any device." : "Saved in this browser only. Nothing you type here is uploaded."} <button type="button" className="linkish" onClick={() => setS(INITIAL)}>Clear everything</button></p>
       </div>
     </div>
   );

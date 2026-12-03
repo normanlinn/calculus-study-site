@@ -5,6 +5,7 @@ import type { Firestore } from "firebase/firestore";
 import { firebaseConfig } from "@/lib/firebase-config";
 import { readDone, replaceDone, subscribeDone } from "@/lib/progress";
 import { readGen, writeGen, subscribeGen, type GenStats } from "@/lib/genstats";
+import { readGrades, writeGrades, subscribeGrades, mergeGrades, type StoredGrades } from "@/lib/grades";
 
 export interface Account {
   enabled: boolean;
@@ -26,7 +27,7 @@ const AccountContext = createContext<Account>({
 export const useAccount = () => useContext(AccountContext);
 
 type Done = Record<string, boolean>;
-interface Remote { done?: Done; gen?: GenStats }
+interface Remote { done?: Done; gen?: GenStats; grades?: StoredGrades }
 
 /** Combine progress from this device with the account's: a tick on either side stays ticked; scores keep the larger count. */
 function merge(localDone: Done, localGen: GenStats, remote: Remote) {
@@ -37,7 +38,7 @@ function merge(localDone: Done, localGen: GenStats, remote: Remote) {
     const r = gen[k];
     gen[k] = r ? { tried: Math.max(r.tried, v.tried), right: Math.max(r.right, v.right) } : v;
   }
-  return { done, gen };
+  return { done, gen, grades: mergeGrades(readGrades(), remote.grades) };
 }
 
 export default function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -73,7 +74,7 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
     let stopLocal = () => {};
     let cancelled = false;
 
-    const snapshot = () => JSON.stringify({ done: readDone(), gen: readGen() });
+    const snapshot = () => JSON.stringify({ done: readDone(), gen: readGen(), grades: readGrades() });
     const push = () => {
       const body = snapshot();
       if (body === lastSent) return;
@@ -92,6 +93,7 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
         const merged = merge(readDone(), readGen(), (snap.data() as Remote) ?? {});
         replaceDone(merged.done);
         writeGen(merged.gen);
+        writeGrades(merged.grades);
         push();
       } finally {
         setSyncing(false);
@@ -100,16 +102,17 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
       stopRemote = f.fs.onSnapshot(ref, (s) => {
         if (s.metadata.hasPendingWrites) return;
         const r = (s.data() as Remote) ?? {};
-        const body = JSON.stringify({ done: r.done ?? {}, gen: r.gen ?? {} });
+        const body = JSON.stringify({ done: r.done ?? {}, gen: r.gen ?? {}, grades: r.grades ?? {} });
         if (body === snapshot()) return;
         lastSent = body;
         replaceDone(r.done ?? {});
         writeGen(r.gen ?? {});
+        writeGrades(r.grades ?? {});
       });
       // changes made here
       const onLocal = () => { clearTimeout(timer); timer = setTimeout(push, 800); };
-      const a = subscribeDone(onLocal), b = subscribeGen(onLocal);
-      stopLocal = () => { a(); b(); };
+      const a = subscribeDone(onLocal), b = subscribeGen(onLocal), c = subscribeGrades(onLocal);
+      stopLocal = () => { a(); b(); c(); };
     })();
 
     return () => { cancelled = true; clearTimeout(timer); stopRemote(); stopLocal(); };

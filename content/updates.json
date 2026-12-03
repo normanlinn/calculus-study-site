@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "The grade calculator now saves your quiz and midterm scores to your account when you're signed in, so they show up on every device. Scores already saved in this browser are kept and uploaded the next time you sign in here."
+  },
+  {
+    "date": "2026-12-03",
     "text": "All 44 practice problems on the §4.9 and §5.1–5.5 pages now have detailed walkthroughs (antiderivatives, Riemann sums, area by geometry, the limit definition, both parts of the FTC, net change, displacement vs. distance, and substitution). Every problem explains each step, ends with a check, and lists the common mistakes; the debugger step-through follows the same steps."
   },
   {
