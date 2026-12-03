@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-03",
+    "text": "Midterm 3 practice exam #3 (the e⁶ limit) now has a full 7-step walkthrough: why ∞·0 becomes a fraction, each derivative in l'Hospital, why −1/x² cancels, and why the answer is e⁶ and not 6."
+  },
+  {
+    "date": "2026-12-03",
     "text": "New: Quiz 6, solved step by step (Newton's method, antiderivatives, FTC, substitution, limit of sums), with a debugger step-through on all 6 problems. It's linked from the Midterm 3 plan as today's last review."
   },
   {

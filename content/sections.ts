@@ -16760,33 +16760,45 @@ export const sections: Section[] = [
       "reveals": [
        {
         "label": "Hint",
-        "html": "<p>\\(1^\\infty\\): take \\(\\ln\\), find the limit \\(L\\), answer \\(e^L\\).</p>"
+        "html": "<p>\\(1^\\infty\\): take \\(\\ln\\), turn \\(\\infty\\cdot0\\) into a fraction, use l'Hospital to get \\(L\\), answer \\(e^L\\).</p>"
        },
        {
         "label": "Step-by-step walkthrough",
-        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Take \\(\\ln\\); rewrite \\(\\infty\\cdot0\\) as a fraction: \\(\\frac00\\).</p>\\[\\displaystyle \\ln y=2x\\ln\\!\\Big(1+\\frac3x\\Big)=\\frac{2\\ln(1+3/x)}{1/x}\\]<p><strong>Step 2.</strong> l'Hospital; the \\(-\\frac1{x^2}\\) cancel.</p>\\[\\displaystyle \\frac{2\\cdot\\frac{-3/x^2}{1+3/x}}{-1/x^2}=\\frac{6}{1+3/x}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\to6\\]<p><strong>Step 4.</strong> Undo the \\(\\ln\\).</p>\\[\\displaystyle y\\to e^6\\]<p><strong>What you found:</strong></p><ul><li>\\(e^6\\)</li></ul></div>"
+        "html": "<div class=\"walk\"><p><strong>Step 1.</strong> Call the answer \\(y\\) and take \\(\\ln\\). The rule \\(\\ln(a^b)=b\\ln a\\) brings the exponent \\(2x\\) down in front.</p>\\[\\displaystyle y=\\Big(1+\\frac3x\\Big)^{2x}\\ \\Rightarrow\\ \\ln y=2x\\ln\\!\\Big(1+\\frac3x\\Big)\\]<p><strong>Step 2.</strong> Check the form: \\(2x\\to\\infty\\) and \\(\\ln(1+\\frac3x)\\to\\ln1=0\\). That's \\(\\infty\\cdot0\\), and l'Hospital can't be used on a product. <em>Flip one into the basement:</em> multiplying by \\(x\\) is dividing by \\(\\frac1x\\). Now it's \\(\\frac00\\).</p>\\[\\displaystyle \\ln y=\\frac{2\\ln(1+3/x)}{1/x}\\]<p><strong>Step 3.</strong> l'Hospital: derivative of the top. Chain rule for ln: \\(\\frac{d}{dx}\\ln u=\\frac{u'}{u}\\), with \\(u=1+3x^{-1}\\) and \\(u'=-3x^{-2}=-\\frac3{x^2}\\).</p>\\[\\displaystyle \\text{top}'=2\\cdot\\frac{-3/x^2}{1+3/x}\\]<p><strong>Step 4.</strong> Derivative of the bottom: \\(\\frac1x=x^{-1}\\).</p>\\[\\displaystyle \\text{bottom}'=-x^{-2}=-\\frac1{x^2}\\]<p><strong>Step 5.</strong> Divide top\\(\\,'\\) by bottom\\(\\,'\\). \\(-\\frac3{x^2}\\) is \\(3\\times\\big(-\\frac1{x^2}\\big)\\), so the \\(-\\frac1{x^2}\\) cancels and leaves 3.</p>\\[\\displaystyle \\frac{2\\cdot\\frac{-3/x^2}{1+3/x}}{-1/x^2}=\\frac{2\\cdot3}{1+3/x}=\\frac{6}{1+3/x}\\]<p><strong>Step 6.</strong> Let \\(x\\to\\infty\\): \\(\\frac3x\\to0\\).</p>\\[\\displaystyle \\frac{6}{1+0}=6\\ \\Rightarrow\\ \\ln y\\to6\\]<p><strong>Step 7.</strong> Undo the \\(\\ln\\). You found \\(\\ln y\\), but the question asks for \\(y\\), and the opposite of \\(\\ln\\) is \\(e^{(\\ )}\\). Don't stop at 6!</p>\\[\\displaystyle \\ln y\\to6\\ \\Rightarrow\\ y\\to e^6\\]<p><strong>What you found:</strong></p><ul><li>\\(e^6\\)</li></ul><p><strong>Check with the shortcut:</strong> \\(\\big(1+\\frac ax\\big)^{bx}\\to e^{ab}\\). Here \\(a=3,\\ b=2\\), so \\(e^{6}\\) ✓. On the test, still show the steps.</p></div>"
        },
        {
         "label": "Full solution",
-        "html": "<p>\\(\\ln y=\\frac{2\\ln(1+3/x)}{1/x}\\to6\\), so the limit is \\(e^6\\).</p><p class=\"ans\">\\(e^6\\)</p>"
+        "html": "<p>\\(\\ln y=2x\\ln(1+\\frac3x)\\) is \\(\\infty\\cdot0\\); rewrite as \\(\\frac{2\\ln(1+3/x)}{1/x}\\) (\\(\\frac00\\)). l'Hospital: \\(\\dfrac{2\\cdot\\frac{-3/x^2}{1+3/x}}{-1/x^2}=\\dfrac{6}{1+3/x}\\to6\\). So \\(\\ln y\\to6\\) and the limit is \\(e^6\\).</p><p class=\"ans\">\\(e^6\\)</p>"
        }
       ],
       "debug": [
        {
-        "code": "\\ln y=2x\\ln\\!\\Big(1+\\frac3x\\Big)=\\frac{2\\ln(1+3/x)}{1/x}",
-        "why": "Take \\(\\ln\\); rewrite \\(\\infty\\cdot0\\) as a fraction: \\(\\frac00\\)."
+        "code": "y=\\Big(1+\\frac3x\\Big)^{2x}\\ \\Rightarrow\\ \\ln y=2x\\ln\\!\\Big(1+\\frac3x\\Big)",
+        "why": "Call the answer \\(y\\) and take \\(\\ln\\). The rule \\(\\ln(a^b)=b\\ln a\\) brings the exponent \\(2x\\) down in front."
        },
        {
-        "code": "\\frac{2\\cdot\\frac{-3/x^2}{1+3/x}}{-1/x^2}=\\frac{6}{1+3/x}",
-        "why": "l'Hospital; the \\(-\\frac1{x^2}\\) cancel."
+        "code": "\\ln y=\\frac{2\\ln(1+3/x)}{1/x}",
+        "why": "Check the form: \\(2x\\to\\infty\\) and \\(\\ln(1+\\frac3x)\\to\\ln1=0\\). That's \\(\\infty\\cdot0\\), and l'Hospital can't be used on a product. <em>Flip one into the basement:</em> multiplying by \\(x\\) is dividing by \\(\\frac1x\\). Now it's \\(\\frac00\\)."
        },
        {
-        "code": "\\to6",
-        "why": ""
+        "code": "\\text{top}'=2\\cdot\\frac{-3/x^2}{1+3/x}",
+        "why": "l'Hospital: derivative of the top. Chain rule for ln: \\(\\frac{d}{dx}\\ln u=\\frac{u'}{u}\\), with \\(u=1+3x^{-1}\\) and \\(u'=-3x^{-2}=-\\frac3{x^2}\\)."
        },
        {
-        "code": "y\\to e^6",
-        "why": "Undo the \\(\\ln\\).",
+        "code": "\\text{bottom}'=-x^{-2}=-\\frac1{x^2}",
+        "why": "Derivative of the bottom: \\(\\frac1x=x^{-1}\\)."
+       },
+       {
+        "code": "\\frac{2\\cdot\\frac{-3/x^2}{1+3/x}}{-1/x^2}=\\frac{2\\cdot3}{1+3/x}=\\frac{6}{1+3/x}",
+        "why": "Divide top\\(\\,'\\) by bottom\\(\\,'\\). \\(-\\frac3{x^2}\\) is \\(3\\times\\big(-\\frac1{x^2}\\big)\\), so the \\(-\\frac1{x^2}\\) cancels and leaves 3."
+       },
+       {
+        "code": "\\frac{6}{1+0}=6\\ \\Rightarrow\\ \\ln y\\to6",
+        "why": "Let \\(x\\to\\infty\\): \\(\\frac3x\\to0\\)."
+       },
+       {
+        "code": "\\ln y\\to6\\ \\Rightarrow\\ y\\to e^6",
+        "why": "Undo the \\(\\ln\\). You found \\(\\ln y\\), but the question asks for \\(y\\), and the opposite of \\(\\ln\\) is \\(e^{(\\ )}\\). Don't stop at 6!",
         "watch": [
          [
           "\\lim",
