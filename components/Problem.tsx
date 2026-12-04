@@ -16,6 +16,7 @@ function Burst() {
   );
 }
 import type { Problem as P } from "@/content/types";
+import { YOUTUBE_REFS } from "@/content/youtube";
 import { setDone, useDone } from "@/lib/progress";
 import DebugStepper from "./DebugStepper";
 
@@ -128,6 +129,21 @@ export default function Problem({ p }: { p: P }) {
       <div className="reveals">
         {p.debug && <DebugToggle lines={p.debug} />}
         {p.reveals.map((r, i) => <Disclosure key={i} label={r.label} html={r.html} />)}
+        {YOUTUBE_REFS[p.id] && (
+          <a
+            href={YOUTUBE_REFS[p.id].url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="reveal-btn yt-ref-btn"
+            title={`${YOUTUBE_REFS[p.id].title} — ${YOUTUBE_REFS[p.id].channel} (${YOUTUBE_REFS[p.id].duration})`}
+          >
+            <span aria-hidden>▶</span>
+            <span>
+              YouTube ({YOUTUBE_REFS[p.id].match}): {YOUTUBE_REFS[p.id].channel}
+              {YOUTUBE_REFS[p.id].duration ? ` · ${YOUTUBE_REFS[p.id].duration}` : ""} ↗
+            </span>
+          </a>
+        )}
       </div>
     </motion.div>
   );

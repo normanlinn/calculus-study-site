@@ -30037,5 +30037,18 @@ export const sections: Section[] = [
     ]
    }
   ]
+ },
+ {
+  "id": "studio",
+  "slug": "studio",
+  "num": "Visual + Audio",
+  "title": "Final & Integrals Video Studio",
+  "lede": "Interactive step-by-step animated graphs, spoken audio walkthroughs, and verified YouTube references in exact study order: §5.1–§5.5, Quiz 5, Quiz 6, Midterm 3, and the Practice Final.",
+  "unit": "later",
+  "blocks": [
+   {
+    "type": "studio"
+   }
+  ]
  }
 ];

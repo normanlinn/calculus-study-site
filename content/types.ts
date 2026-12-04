@@ -19,6 +19,7 @@ export type Block =
   | { type: "gradecalc" }
   | { type: "invtrig" }
   | { type: "unitcircle" }
+  | { type: "studio" }
   | { type: "examscore"; items: { id: string; points: number }[]; total: number };
 
 export interface Problem {

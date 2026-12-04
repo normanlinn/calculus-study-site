@@ -54,6 +54,7 @@ const SHORT: Record<string, string> = {
   "memory-tricks": "Memorize",
   "unit-circle": "Unit circle",
   "cheat-sheet": "Cheat sheet",
+  "studio": "Video studio",
 };
 
 export const UNITS: { id: Unit; label: string; long: string; date: string | null }[] = [
@@ -65,7 +66,67 @@ export const UNITS: { id: Unit; label: string; long: string; date: string | null
 ];
 export const LATEST_UNIT: Unit = "later";
 
-export const navItems = sections.map((s) => ({ slug: s.slug, label: SHORT[s.slug] ?? s.num, title: s.title, unit: s.unit, also: s.also ?? [] }));
+export const navItems = sections.map((s) => ({
+  slug: s.slug,
+  label: SHORT[s.slug] ?? s.num,
+  num: s.num,
+  title: s.title,
+  unit: s.unit,
+  also: s.also ?? [],
+  problemIds: s.blocks.flatMap((b) => (b.type === "practice" ? b.items.map((p) => p.id) : [])),
+}));
+
+export interface NavGroup {
+  id: string;
+  label: string;
+  badge?: string;
+  slugs: string[];
+}
+
+export const NAV_GROUPS: NavGroup[] = [
+  {
+    id: "exams",
+    label: "Exams",
+    slugs: [
+      "final",
+      "final-practice",
+      "midterm-3-solved",
+      "midterm-3-practice",
+      "midterm-3",
+      "quiz-6",
+      "quiz-5-practice",
+      "quiz-5",
+      "midterm-practice",
+      "midterm-2",
+      "quiz-review",
+      "quiz-4",
+      "practice-quiz",
+      "crash-course",
+      "warmup",
+    ],
+  },
+  {
+    id: "ch2",
+    label: "Ch. 2",
+    slugs: ["2-1", "2-2", "2-3", "2-4", "2-5", "2-6", "2-7", "2-8"],
+  },
+  {
+    id: "ch3",
+    label: "Ch. 3",
+    slugs: ["3-1", "3-2", "3-3", "3-4", "3-5", "3-6", "3-9", "3-10", "3-11"],
+  },
+  {
+    id: "ch4",
+    label: "Ch. 4",
+    slugs: ["4-1", "4-2", "4-3", "4-4", "4-5", "4-7", "4-8", "4-9"],
+  },
+  {
+    id: "ch5",
+    label: "Ch. 5",
+    badge: "Integrals",
+    slugs: ["5-1", "5-2", "5-3", "5-4", "5-5"],
+  },
+];
 
 const idsOf = (pred: (u: Unit | undefined) => boolean) =>
   sections.filter((s) => pred(s.unit) || (s.also ?? []).some(pred)).flatMap((s) => s.blocks.flatMap((b) => (b.type === "practice" ? b.items.map((p) => p.id) : [])));

@@ -57,6 +57,7 @@ function renderBlock(b: Block): Block {
     case "gradecalc":
     case "invtrig":
     case "unitcircle":
+    case "studio":
       return b;
     case "examscore":
       return b;

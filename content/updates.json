@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-04",
+    "text": "New: animated chapter & exam navigation bar with Chapter 5 (§5.1–5.5) and all sections always one click away, verified YouTube tutorial links on all 461 problems, and the new Visual + Audio Video Studio (/studio/) covering §5.1–5.5, Quiz 5, Quiz 6, Midterm 3, and the Practice Final in order."
+  },
+  {
+    "date": "2026-12-04",
     "text": "New: the real Midterm 3, solved step by step in the Final tab, with a hint, a detailed walkthrough, a debugger and a graph sketch for every part. The final plan now starts with redoing it."
   },
   {

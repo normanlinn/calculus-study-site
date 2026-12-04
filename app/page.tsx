@@ -55,6 +55,7 @@ export default function Home() {
         <HeroFade delay={0.5}>
           <div className="cta-row">
             <Link className="cta" href="/final/#plan">Final plan →</Link>
+            <Link className="cta ghost" href="/studio/">Video &amp; audio studio</Link>
             <Link className="cta ghost" href="/midterm-3-solved/">Midterm 3 solved</Link>
             <Link className="cta ghost" href="/final-practice/">Practice final</Link>
             <Link className="cta ghost" href="/warmup/">Warm-up</Link>
