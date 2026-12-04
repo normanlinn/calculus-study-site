@@ -30,6 +30,7 @@ const SHORT: Record<string, string> = {
   "midterm-3": "Midterm 3 plan",
   "midterm-3-practice": "Practice exam",
   "quiz-6": "Quiz 6",
+  "midterm-3-solved": "Midterm 3 solved",
   "final-practice": "Practice final",
   "5-1": "5.1",
   "5-2": "5.2",
@@ -62,7 +63,7 @@ export const UNITS: { id: Unit; label: string; long: string; date: string | null
   { id: "q4", label: "Q4", long: "Quiz 4 · §3.6–4.1", date: "2026-10-27" },
   { id: "q3", label: "Q3", long: "Quiz 3 · §2.8–3.5", date: null },
 ];
-export const LATEST_UNIT: Unit = "m3";
+export const LATEST_UNIT: Unit = "later";
 
 export const navItems = sections.map((s) => ({ slug: s.slug, label: SHORT[s.slug] ?? s.num, title: s.title, unit: s.unit, also: s.also ?? [] }));
 

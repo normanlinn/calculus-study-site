@@ -18470,11 +18470,6 @@ export const sections: Section[] = [
     "label": "Final exam"
    },
    {
-    "type": "countdown",
-    "target": "2026-12-03",
-    "label": "Midterm 3"
-   },
-   {
     "type": "heading",
     "text": "What the syllabus says"
    },
@@ -18510,7 +18505,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\">The final-only rule is your safety net: <strong>score 80% on the final and you get at least a B. Score 90% and you get an A</strong>, no matter what happened earlier. Every point on Midterm 3 and the quizzes still helps, because the weighted grade might beat the final.</p><p>Put your real scores into the <a href=\"/grades/\">grade calculator</a> to see exactly what you need on each remaining exam. It stays in your browser only.</p>"
+    "html": "<p class=\"callout\">The final-only rule is your safety net: <strong>score 80% on the final and you get at least a B. Score 90% and you get an A</strong>, no matter what happened earlier. Whatever happened on the midterms, the final can still decide your grade.</p><p>Put your real scores into the <a href=\"/grades/\">grade calculator</a> to see exactly what you need on each remaining exam. Sign in and it saves to your account.</p>"
    },
    {
     "type": "heading",
@@ -18519,7 +18514,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Now → Thu Dec 3:</strong> follow the <a href=\"/midterm-3/\">Midterm 3 plan</a> (§4.3–5.5, plus the <a href=\"/warmup/\">warm-up</a> on day one). That covers a third of the final.</li><li><strong>Fri Dec 4 · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Sat Dec 5 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Sat Dec 5 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Sun Dec 6 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Sun Dec 6 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Mon Dec 7 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Tue Dec 8 · final, 2:25 pm.</strong> Do the problems you are sure of first, then come back.</li></ol>"
+    "html": "<ol class=\"steps\"><li><strong>Fri Dec 4 · redo Midterm 3:</strong> work the <a href=\"/midterm-3-solved/\">real Midterm 3</a> again on paper, then open the walkthrough for every part you missed. Redo those parts once more before bed. Midterm 3 topics are a big part of the final.</li><li><strong>Fri Dec 4 (evening) · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Sat Dec 5 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Sat Dec 5 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Sun Dec 6 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Sun Dec 6 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Mon Dec 7 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Tue Dec 8 · final, 2:25 pm.</strong> Do the problems you are sure of first, then come back.</li></ol>"
    },
    {
     "type": "heading",
@@ -18577,6 +18572,883 @@ export const sections: Section[] = [
      {
       "title": "Arithmetic by hand",
       "html": "<p>Newton's method and Riemann sums will use friendly numbers. Write each step; most lost points are arithmetic slips.</p>"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3s",
+  "slug": "midterm-3-solved",
+  "num": "Midterm 3 · solved",
+  "title": "Midterm 3, solved step by step",
+  "lede": "The real Midterm 3 (Dec 3): 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is on the final too.",
+  "unit": "later",
+  "blocks": [
+   {
+    "type": "prose",
+    "html": "<ol class=\"steps\"><li>Redo the whole exam on paper first, without looking: about 1 hour 45 minutes.</li><li>Check each part with <strong>Full solution</strong> and tick <strong>I can do this</strong> when you got it fully right. The score bar adds up your points out of 56.</li><li>For every miss, open the <strong>Step-by-step walkthrough</strong> or <strong>Step through it like a debugger</strong> to find the exact step, then redo that part the next day.</li></ol><p class=\"callout\"><strong>Why this matters for the final:</strong> the final is comprehensive, and if your final exam percentage is higher than your weighted grade, the final alone counts. A strong final can make up for any midterm.</p>"
+   },
+   {
+    "type": "examscore",
+    "items": [
+     {
+      "id": "mt3-1a",
+      "points": 4
+     },
+     {
+      "id": "mt3-1b",
+      "points": 4
+     },
+     {
+      "id": "mt3-1c",
+      "points": 4
+     },
+     {
+      "id": "mt3-1d",
+      "points": 4
+     },
+     {
+      "id": "mt3-2a",
+      "points": 4
+     },
+     {
+      "id": "mt3-2b",
+      "points": 4
+     },
+     {
+      "id": "mt3-2c",
+      "points": 4
+     },
+     {
+      "id": "mt3-3",
+      "points": 4
+     },
+     {
+      "id": "mt3-4",
+      "points": 4
+     },
+     {
+      "id": "mt3-5",
+      "points": 4
+     },
+     {
+      "id": "mt3-6a",
+      "points": 4
+     },
+     {
+      "id": "mt3-6b",
+      "points": 4
+     },
+     {
+      "id": "mt3-6c",
+      "points": 4
+     },
+     {
+      "id": "mt3-7",
+      "points": 4
+     }
+    ],
+    "total": 56
+   },
+   {
+    "type": "heading",
+    "text": "Problem 1 · Curve sketching f(x) = xe⁻ˣ (§4.3, 4.5)"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "mt3-1a",
+      "source": "§4.3 · 4 pts",
+      "href": null,
+      "question": "<b>1a.</b> (4) For \\(f(x)=xe^{-x}\\): find the intervals on which \\(f\\) is increasing or decreasing.",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Product rule: \\(f'(x)=e^{-x}(1-x)\\). Since \\(e^{-x}>0\\) always, only \\(1-x\\) decides the sign.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Domain.</strong> \\(x\\) and \\(e^{-x}\\) are defined everywhere.</p>\\[\\displaystyle (-\\infty,\\infty)\\]<p><strong>Step 2. Derivative with the product rule.</strong> \\(f=x\\cdot e^{-x}\\). Product rule: (first)′(second) + (first)(second)′. The chain rule gives \\((e^{-x})'=-e^{-x}\\).</p>\\[\\displaystyle f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=e^{-x}-xe^{-x}\\]<p><strong>Step 3. Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read.</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 4. Critical numbers.</strong> \\(e^{-x}\\) is never 0 (an exponential is always positive), so only \\(1-x=0\\).</p>\\[\\displaystyle 1-x=0\\ \\Rightarrow\\ x=1\\]<p><strong>Step 5. Sign map of \\(f'\\).</strong> Test \\(x=0\\): \\(e^0(1-0)=1>0\\). Test \\(x=2\\): \\(e^{-2}(1-2)<0\\).</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,1) & (1,\\infty)\\\\\\hline \\text{test} & x=0 & x=2\\\\ f' & + & -\\\\ f & \\nearrow & \\searrow\\end{array}\\]<p><strong>Step 6. Answer.</strong> </p>\\[\\displaystyle \\text{increasing on }(-\\infty,1),\\qquad\\text{decreasing on }(1,\\infty)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{inc }(-\\infty,1),\\ \\text{dec }(1,\\infty)\\)</li></ul><p><strong>Common mistakes:</strong> \\((e^{-x})'=-e^{-x}\\), not \\(e^{-x}\\) (chain rule). Setting \\(e^{-x}=0\\): it never is.</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(f'(x)=e^{-x}(1-x)\\). \\(e^{-x}>0\\), so the sign is the sign of \\(1-x\\).</p><p class=\"ans\">Increasing \\((-\\infty,1)\\), decreasing \\((1,\\infty)\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "(-\\infty,\\infty)",
+        "why": "<strong>Domain.</strong> \\(x\\) and \\(e^{-x}\\) are defined everywhere."
+       },
+       {
+        "code": "f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=e^{-x}-xe^{-x}",
+        "why": "<strong>Derivative with the product rule.</strong> \\(f=x\\cdot e^{-x}\\). Product rule: (first)′(second) + (first)(second)′. The chain rule gives \\((e^{-x})'=-e^{-x}\\)."
+       },
+       {
+        "code": "f'(x)=e^{-x}(1-x)",
+        "why": "<strong>Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read."
+       },
+       {
+        "code": "1-x=0\\ \\Rightarrow\\ x=1",
+        "why": "<strong>Critical numbers.</strong> \\(e^{-x}\\) is never 0 (an exponential is always positive), so only \\(1-x=0\\)."
+       },
+       {
+        "code": "\\begin{array}{c|cc} & (-\\infty,1) & (1,\\infty)\\\\\\hline \\text{test} & x=0 & x=2\\\\ f' & + & -\\\\ f & \\nearrow & \\searrow\\end{array}",
+        "why": "<strong>Sign map of \\(f'\\).</strong> Test \\(x=0\\): \\(e^0(1-0)=1>0\\). Test \\(x=2\\): \\(e^{-2}(1-2)<0\\)."
+       },
+       {
+        "code": "\\text{increasing on }(-\\infty,1),\\qquad\\text{decreasing on }(1,\\infty)",
+        "why": "<strong>Answer.</strong> ",
+        "watch": [
+         [
+          "f'",
+          "e^{-x}(1-x)"
+         ],
+         [
+          "\\text{CN}",
+          "x=1"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-1b",
+      "source": "§4.3 · 4 pts",
+      "href": null,
+      "question": "<b>1b.</b> (4) Find the local maximum and minimum values of \\(f(x)=xe^{-x}\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Use the sign map from (a): \\(+\\to-\\) at \\(x=1\\). Plug into the original \\(f\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read.</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 2. First derivative test.</strong> At \\(x=1\\), \\(f'\\) changes from \\(+\\) (rising) to \\(-\\) (falling): a peak.</p>\\[\\displaystyle x=1:\\ +\\to-\\ \\Rightarrow\\ \\text{local max}\\]<p><strong>Step 3. Max value: plug into \\(f\\), not \\(f'\\).</strong> \\(e^{-1}=\\frac1e\\approx0.37\\).</p>\\[\\displaystyle f(1)=1\\cdot e^{-1}=\\frac1e\\]<p><strong>Step 4. Any min?</strong> \\(x=1\\) is the only critical number, so there's no local minimum.</p>\\[\\displaystyle \\text{no local min}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{local max }f(1)=\\tfrac1e\\)</li><li>\\(\\text{no local min}\\)</li></ul><p><strong>Common mistake:</strong> giving only \\(x=1\\). The question asks for the max <em>value</em>: \\(\\frac1e\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(f'\\) goes \\(+\\to-\\) at \\(x=1\\): local max \\(f(1)=\\frac1e\\). No other critical numbers, so no local min.</p><p class=\"ans\">Local max \\(\\frac1e\\) at \\(x=1\\); no local min</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f'(x)=e^{-x}(1-x)",
+        "why": "<strong>Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read."
+       },
+       {
+        "code": "x=1:\\ +\\to-\\ \\Rightarrow\\ \\text{local max}",
+        "why": "<strong>First derivative test.</strong> At \\(x=1\\), \\(f'\\) changes from \\(+\\) (rising) to \\(-\\) (falling): a peak."
+       },
+       {
+        "code": "f(1)=1\\cdot e^{-1}=\\frac1e",
+        "why": "<strong>Max value: plug into \\(f\\), not \\(f'\\).</strong> \\(e^{-1}=\\frac1e\\approx0.37\\)."
+       },
+       {
+        "code": "\\text{no local min}",
+        "why": "<strong>Any min?</strong> \\(x=1\\) is the only critical number, so there's no local minimum.",
+        "watch": [
+         [
+          "\\max",
+          "\\tfrac1e"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-1c",
+      "source": "§4.3 · 4 pts",
+      "href": null,
+      "question": "<b>1c.</b> (4) Find the intervals of concavity and the inflection points of \\(f(x)=xe^{-x}\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Differentiate \\(f'=e^{-x}(1-x)\\) again with the product rule: \\(f''=e^{-x}(x-2)\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Start from \\(f'\\).</strong> </p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 2. Product rule again.</strong> \\((e^{-x})'=-e^{-x}\\) and \\((1-x)'=-1\\).</p>\\[\\displaystyle f''(x)=-e^{-x}(1-x)+e^{-x}(-1)\\]<p><strong>Step 3. Factor out \\(e^{-x}\\) and simplify.</strong> \\(-(1-x)-1=-1+x-1=x-2\\).</p>\\[\\displaystyle f''(x)=e^{-x}\\big(-(1-x)-1\\big)=e^{-x}(x-2)\\]<p><strong>Step 4. Where \\(f''=0\\).</strong> Only \\(x-2=0\\).</p>\\[\\displaystyle x=2\\]<p><strong>Step 5. Sign map of \\(f''\\).</strong> Test \\(x=0\\): \\(-2<0\\). Test \\(x=3\\): \\(e^{-3}(1)>0\\).</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,2) & (2,\\infty)\\\\\\hline f'' & - & +\\\\ & \\cap\\ \\text{CD} & \\cup\\ \\text{CU}\\end{array}\\]<p><strong>Step 6. Inflection point.</strong> Concavity flips at \\(x=2\\), and 2 is in the domain. Plug into \\(f\\).</p>\\[\\displaystyle f(2)=2e^{-2}=\\frac2{e^2}\\approx0.27\\ \\Rightarrow\\ \\text{IP }\\Big(2,\\frac2{e^2}\\Big)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{CD }(-\\infty,2),\\ \\text{CU }(2,\\infty)\\)</li><li>\\(\\text{IP }\\big(2,\\tfrac2{e^2}\\big)\\)</li></ul><p><strong>Common mistakes:</strong> sign errors in the second product rule. Write every piece out, then factor. Give the IP as a point (both coordinates).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(f''(x)=e^{-x}(x-2)\\): negative for \\(x<2\\), positive for \\(x>2\\). IP at \\((2,\\frac2{e^2})\\).</p><p class=\"ans\">CD \\((-\\infty,2)\\), CU \\((2,\\infty)\\), IP \\(\\big(2,\\frac2{e^2}\\big)\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f'(x)=e^{-x}(1-x)",
+        "why": "<strong>Start from \\(f'\\).</strong> "
+       },
+       {
+        "code": "f''(x)=-e^{-x}(1-x)+e^{-x}(-1)",
+        "why": "<strong>Product rule again.</strong> \\((e^{-x})'=-e^{-x}\\) and \\((1-x)'=-1\\)."
+       },
+       {
+        "code": "f''(x)=e^{-x}\\big(-(1-x)-1\\big)=e^{-x}(x-2)",
+        "why": "<strong>Factor out \\(e^{-x}\\) and simplify.</strong> \\(-(1-x)-1=-1+x-1=x-2\\)."
+       },
+       {
+        "code": "x=2",
+        "why": "<strong>Where \\(f''=0\\).</strong> Only \\(x-2=0\\)."
+       },
+       {
+        "code": "\\begin{array}{c|cc} & (-\\infty,2) & (2,\\infty)\\\\\\hline f'' & - & +\\\\ & \\cap\\ \\text{CD} & \\cup\\ \\text{CU}\\end{array}",
+        "why": "<strong>Sign map of \\(f''\\).</strong> Test \\(x=0\\): \\(-2<0\\). Test \\(x=3\\): \\(e^{-3}(1)>0\\)."
+       },
+       {
+        "code": "f(2)=2e^{-2}=\\frac2{e^2}\\approx0.27\\ \\Rightarrow\\ \\text{IP }\\Big(2,\\frac2{e^2}\\Big)",
+        "why": "<strong>Inflection point.</strong> Concavity flips at \\(x=2\\), and 2 is in the domain. Plug into \\(f\\).",
+        "watch": [
+         [
+          "f''",
+          "e^{-x}(x-2)"
+         ],
+         [
+          "\\text{IP}",
+          "(2,\\tfrac2{e^2})"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-1d",
+      "source": "§4.5 · 4 pts",
+      "href": null,
+      "question": "<b>1d.</b> (4) Using parts a–c, sketch the graph of \\(f(x)=xe^{-x}\\). Label the important points.",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Plot the intercept, max, IP; check the ends: \\(x\\to\\infty\\Rightarrow f\\to0\\); \\(x\\to-\\infty\\Rightarrow f\\to-\\infty\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Intercept.</strong> \\(f(0)=0\\), and \\(f=0\\) only when \\(x=0\\).</p>\\[\\displaystyle (0,0)\\]<p><strong>Step 2. Right end (\\(x\\to\\infty\\)).</strong> \\(\\frac{x}{e^x}\\) is \\(\\frac\\infty\\infty\\); l'Hospital gives \\(\\frac1{e^x}\\to0\\). So \\(y=0\\) is a horizontal asymptote on the right.</p>\\[\\displaystyle \\lim_{x\\to\\infty}\\frac{x}{e^x}=\\lim\\frac1{e^x}=0\\]<p><strong>Step 3. Left end (\\(x\\to-\\infty\\)).</strong> \\(x\\to-\\infty\\) and \\(e^{-x}\\to\\infty\\): their product goes to \\(-\\infty\\).</p>\\[\\displaystyle \\lim_{x\\to-\\infty}xe^{-x}=-\\infty\\]<p><strong>Step 4. Key points.</strong> From (b) and (c).</p>\\[\\displaystyle \\max(1,\\tfrac1e)\\approx(1,0.37),\\qquad\\text{IP }(2,\\tfrac2{e^2})\\approx(2,0.27)\\]<p><strong>Step 5. Put it together.</strong> Come up from \\(-\\infty\\), concave down, through \\((0,0)\\), peak at \\((1,0.37)\\), go down, switch to concave up at \\((2,0.27)\\), and flatten toward \\(y=0\\) without touching it. See <em>Graph sketch</em>.</p>\\[\\displaystyle \\nearrow\\ \\cap\\ \\text{to max, then}\\ \\searrow\\ \\cap\\ \\text{to IP, then}\\ \\searrow\\ \\cup\\ \\to0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{see the graph sketch}\\)</li></ul><p><strong>Tip:</strong> the graph is tiny (max height 0.37). On the exam grid, exaggerate the bump slightly but label the exact points.</p></div>"
+       },
+       {
+        "label": "Graph sketch",
+        "html": "<svg class=\"sketch\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Graph sketch of x e^(−x): rises from −∞ through (0, 0) to the max (1, 1/e), falls, inflection point (2, 2/e²), then flattens toward the asymptote y = 0\"><line x1=\"30.0\" y1=\"10\" x2=\"30.0\" y2=\"218\" class=\"sk-grid\"/><text x=\"30.0\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">−1</text><line x1=\"121.4\" y1=\"10\" x2=\"121.4\" y2=\"218\" class=\"sk-grid\"/><text x=\"121.4\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">1</text><line x1=\"167.1\" y1=\"10\" x2=\"167.1\" y2=\"218\" class=\"sk-grid\"/><text x=\"167.1\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">2</text><line x1=\"212.9\" y1=\"10\" x2=\"212.9\" y2=\"218\" class=\"sk-grid\"/><text x=\"212.9\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">3</text><line x1=\"258.6\" y1=\"10\" x2=\"258.6\" y2=\"218\" class=\"sk-grid\"/><text x=\"258.6\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">4</text><line x1=\"304.3\" y1=\"10\" x2=\"304.3\" y2=\"218\" class=\"sk-grid\"/><text x=\"304.3\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">5</text><line x1=\"350.0\" y1=\"10\" x2=\"350.0\" y2=\"218\" class=\"sk-grid\"/><text x=\"350.0\" y=\"88.4\" class=\"sk-tick\" text-anchor=\"middle\">6</text><line x1=\"30\" y1=\"194.2\" x2=\"350\" y2=\"194.2\" class=\"sk-grid\"/><text x=\"70.7\" y=\"197.7\" class=\"sk-tick\" text-anchor=\"end\">−1</text><line x1=\"30\" y1=\"134.8\" x2=\"350\" y2=\"134.8\" class=\"sk-grid\"/><text x=\"70.7\" y=\"138.3\" class=\"sk-tick\" text-anchor=\"end\">−0.5</text><line x1=\"30\" y1=\"15.9\" x2=\"350\" y2=\"15.9\" class=\"sk-grid\"/><text x=\"70.7\" y=\"19.4\" class=\"sk-tick\" text-anchor=\"end\">0.5</text><line x1=\"30\" y1=\"75.4\" x2=\"350\" y2=\"75.4\" class=\"sk-axis\"/><line x1=\"75.7\" y1=\"10\" x2=\"75.7\" y2=\"218\" class=\"sk-axis\"/><text x=\"346\" y=\"103.4\" class=\"sk-asym-t\" text-anchor=\"end\">HA y = 0 as x → ∞</text><polyline points=\"46.7,218.0 47.1,214.3 47.6,210.6 48.1,207.0 48.5,203.5 49.0,200.0 49.5,196.6 49.9,193.2 50.4,189.9 50.9,186.6 51.3,183.4 51.8,180.3 52.3,177.2 52.7,174.1 53.2,171.1 53.7,168.2 54.1,165.3 54.6,162.5 55.1,159.7 55.5,156.9 56.0,154.2 56.5,151.6 56.9,149.0 57.4,146.4 57.9,143.9 58.3,141.4 58.8,139.0 59.3,136.6 59.7,134.3 60.2,132.0 60.7,129.7 61.1,127.5 61.6,125.3 62.1,123.1 62.5,121.0 63.0,119.0 63.5,116.9 64.0,114.9 64.4,113.0 64.9,111.1 65.4,109.2 65.8,107.3 66.3,105.5 66.8,103.7 67.2,102.0 67.7,100.2 68.2,98.6 68.6,96.9 69.1,95.3 69.6,93.7 70.0,92.1 70.5,90.6 71.0,89.1 71.4,87.6 71.9,86.2 72.4,84.8 72.8,83.4 73.3,82.0 73.8,80.7 74.2,79.4 74.7,78.1 75.2,76.8 75.6,75.6 76.1,74.4 76.6,73.2 77.0,72.0 77.5,70.9 78.0,69.8 78.4,68.7 78.9,67.6 79.4,66.6 79.8,65.6 80.3,64.6 80.8,63.6 81.2,62.6 81.7,61.7 82.2,60.8 82.6,59.9 83.1,59.0 83.6,58.2 84.0,57.3 84.5,56.5 85.0,55.7 85.4,54.9 85.9,54.2 86.4,53.4 86.8,52.7 87.3,52.0 87.8,51.3 88.2,50.6 88.7,49.9 89.2,49.3 89.7,48.7 90.1,48.0 90.6,47.4 91.1,46.9 91.5,46.3 92.0,45.7 92.5,45.2 92.9,44.7 93.4,44.2 93.9,43.7 94.3,43.2 94.8,42.7 95.3,42.2 95.7,41.8 96.2,41.4 96.7,40.9 97.1,40.5 97.6,40.1 98.1,39.7 98.5,39.4 99.0,39.0 99.5,38.6 99.9,38.3 100.4,38.0 100.9,37.6 101.3,37.3 101.8,37.0 102.3,36.7 102.7,36.5 103.2,36.2 103.7,35.9 104.1,35.7 104.6,35.4 105.1,35.2 105.5,35.0 106.0,34.8 106.5,34.6 106.9,34.4 107.4,34.2 107.9,34.0 108.3,33.8 108.8,33.7 109.3,33.5 109.7,33.3 110.2,33.2 110.7,33.1 111.1,32.9 111.6,32.8 112.1,32.7 112.5,32.6 113.0,32.5 113.5,32.4 114.0,32.3 114.4,32.2 114.9,32.1 115.4,32.1 115.8,32.0 116.3,31.9 116.8,31.9 117.2,31.8 117.7,31.8 118.2,31.8 118.6,31.7 119.1,31.7 119.6,31.7 120.0,31.7 120.5,31.7 121.0,31.6 121.4,31.6\" class=\"sk-curve sk-up\"/><polyline points=\"121.4,31.6 122.9,31.7 124.3,31.7 125.7,31.8 127.1,32.0 128.6,32.1 130.0,32.3 131.4,32.6 132.9,32.8 134.3,33.1 135.7,33.4 137.1,33.7 138.6,34.1 140.0,34.4 141.4,34.8 142.9,35.2 144.3,35.6 145.7,36.0 147.1,36.4 148.6,36.9 150.0,37.3 151.4,37.8 152.9,38.3 154.3,38.7 155.7,39.2 157.1,39.7 158.6,40.2 160.0,40.7 161.4,41.2 162.9,41.7 164.3,42.2 165.7,42.7 167.1,43.2 168.6,43.7 170.0,44.2 171.4,44.7 172.9,45.2 174.3,45.7 175.7,46.2 177.1,46.7 178.6,47.2 180.0,47.7 181.4,48.2 182.9,48.6 184.3,49.1 185.7,49.6 187.1,50.1 188.6,50.5 190.0,51.0 191.4,51.4 192.9,51.9 194.3,52.3 195.7,52.8 197.1,53.2 198.6,53.6 200.0,54.1 201.4,54.5 202.9,54.9 204.3,55.3 205.7,55.7 207.1,56.1 208.6,56.5 210.0,56.9 211.4,57.2 212.9,57.6 214.3,58.0 215.7,58.3 217.1,58.7 218.6,59.1 220.0,59.4 221.4,59.7 222.9,60.1 224.3,60.4 225.7,60.7 227.1,61.0 228.6,61.3 230.0,61.6 231.4,61.9 232.9,62.2 234.3,62.5 235.7,62.8 237.1,63.1 238.6,63.4 240.0,63.6 241.4,63.9 242.9,64.1 244.3,64.4 245.7,64.6 247.1,64.9 248.6,65.1 250.0,65.4 251.4,65.6 252.9,65.8 254.3,66.0 255.7,66.2 257.1,66.5 258.6,66.7 260.0,66.9 261.4,67.1 262.9,67.3 264.3,67.4 265.7,67.6 267.1,67.8 268.6,68.0 270.0,68.2 271.4,68.3 272.9,68.5 274.3,68.7 275.7,68.8 277.1,69.0 278.6,69.1 280.0,69.3 281.4,69.4 282.9,69.6 284.3,69.7 285.7,69.8 287.1,70.0 288.6,70.1 290.0,70.2 291.4,70.4 292.9,70.5 294.3,70.6 295.7,70.7 297.1,70.8 298.6,70.9 300.0,71.1 301.4,71.2 302.9,71.3 304.3,71.4 305.7,71.5 307.1,71.6 308.6,71.7 310.0,71.7 311.4,71.8 312.9,71.9 314.3,72.0 315.7,72.1 317.1,72.2 318.6,72.3 320.0,72.3 321.4,72.4 322.9,72.5 324.3,72.6 325.7,72.6 327.1,72.7 328.6,72.8 330.0,72.8 331.4,72.9 332.9,73.0 334.3,73.0 335.7,73.1 337.1,73.1 338.6,73.2 340.0,73.3 341.4,73.3 342.9,73.4 344.3,73.4 345.7,73.5 347.1,73.5 348.6,73.6 350.0,73.6\" class=\"sk-curve sk-down\"/><circle cx=\"121.4\" cy=\"31.6\" r=\"4.5\" class=\"sk-ext\"/><text x=\"121.4\" y=\"21.6\" class=\"sk-lab\" text-anchor=\"middle\">max (1, 1/e)</text><circle cx=\"167.1\" cy=\"43.2\" r=\"4.5\" class=\"sk-ip\"/><text x=\"175.1\" y=\"34.2\" class=\"sk-lab sk-lab-ip\">IP (2, 2/e²)</text><circle cx=\"75.7\" cy=\"75.4\" r=\"3.5\" class=\"sk-pt\"/><text x=\"82.7\" y=\"91.4\" class=\"sk-lab sk-lab-pt\">(0, 0)</text><text x=\"54.7\" y=\"214\" class=\"sk-lab\">↓ −∞</text></svg>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>Through \\((0,0)\\); rises to the max \\((1,\\frac1e)\\approx(1,0.37)\\); falls, bending at \\((2,\\frac2{e^2})\\approx(2,0.27)\\); flattens toward \\(y=0\\) as \\(x\\to\\infty\\); dives to \\(-\\infty\\) as \\(x\\to-\\infty\\).</p><p class=\"ans\">See the graph sketch</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "(0,0)",
+        "why": "<strong>Intercept.</strong> \\(f(0)=0\\), and \\(f=0\\) only when \\(x=0\\)."
+       },
+       {
+        "code": "\\lim_{x\\to\\infty}\\frac{x}{e^x}=\\lim\\frac1{e^x}=0",
+        "why": "<strong>Right end (\\(x\\to\\infty\\)).</strong> \\(\\frac{x}{e^x}\\) is \\(\\frac\\infty\\infty\\); l'Hospital gives \\(\\frac1{e^x}\\to0\\). So \\(y=0\\) is a horizontal asymptote on the right."
+       },
+       {
+        "code": "\\lim_{x\\to-\\infty}xe^{-x}=-\\infty",
+        "why": "<strong>Left end (\\(x\\to-\\infty\\)).</strong> \\(x\\to-\\infty\\) and \\(e^{-x}\\to\\infty\\): their product goes to \\(-\\infty\\)."
+       },
+       {
+        "code": "\\max(1,\\tfrac1e)\\approx(1,0.37),\\qquad\\text{IP }(2,\\tfrac2{e^2})\\approx(2,0.27)",
+        "why": "<strong>Key points.</strong> From (b) and (c)."
+       },
+       {
+        "code": "\\nearrow\\ \\cap\\ \\text{to max, then}\\ \\searrow\\ \\cap\\ \\text{to IP, then}\\ \\searrow\\ \\cup\\ \\to0",
+        "why": "<strong>Put it together.</strong> Come up from \\(-\\infty\\), concave down, through \\((0,0)\\), peak at \\((1,0.37)\\), go down, switch to concave up at \\((2,0.27)\\), and flatten toward \\(y=0\\) without touching it. See <em>Graph sketch</em>.",
+        "watch": [
+         [
+          "\\max",
+          "(1,0.37)"
+         ],
+         [
+          "\\text{IP}",
+          "(2,0.27)"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Problem 2 · Limits with l'Hospital (§4.4)"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "mt3-2a",
+      "source": "§4.4 · 4 pts",
+      "href": null,
+      "question": "<b>2a.</b> (4) Find \\(\\displaystyle\\lim_{\\theta\\to\\pi/2}\\frac{1-\\sin\\theta}{1+\\cos2\\theta}\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Plug in: \\(\\frac{1-1}{1+\\cos\\pi}=\\frac00\\). l'Hospital, check again, l'Hospital again. (Or use \\(1+\\cos2\\theta=2\\cos^2\\theta\\).)</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Plug in first.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).</p>\\[\\displaystyle \\frac{1-1}{1+(-1)}=\\frac00\\]<p><strong>Step 2. l'Hospital once.</strong> Derivative of the top and of the bottom separately. \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule).</p>\\[\\displaystyle \\frac{-\\cos\\theta}{-2\\sin2\\theta}\\]<p><strong>Step 3. Plug in again.</strong> \\(\\cos\\frac\\pi2=0\\), \\(\\sin\\pi=0\\): still \\(\\frac00\\).</p>\\[\\displaystyle \\frac{0}{0}\\]<p><strong>Step 4. l'Hospital again.</strong> \\((-\\cos\\theta)'=\\sin\\theta\\); \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\).</p>\\[\\displaystyle \\frac{\\sin\\theta}{-4\\cos2\\theta}\\]<p><strong>Step 5. Plug in.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).</p>\\[\\displaystyle \\frac{1}{-4(-1)}=\\frac14\\]<p><strong>Step 6. Check with algebra.</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\), so the fraction is \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\).</p>\\[\\displaystyle \\frac{1-\\sin\\theta}{2(1-\\sin\\theta)(1+\\sin\\theta)}=\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac14\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the chain-rule 2 in \\((\\cos2\\theta)'\\). Stopping after one l'Hospital when it's still \\(\\frac00\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\frac00\\). l'Hospital twice: \\(\\frac{-\\cos\\theta}{-2\\sin2\\theta}\\) is still \\(\\frac00\\); then \\(\\frac{\\sin\\theta}{-4\\cos2\\theta}\\to\\frac{1}{-4(-1)}=\\frac14\\).</p><p class=\"ans\">\\(\\tfrac14\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\frac{1-1}{1+(-1)}=\\frac00",
+        "why": "<strong>Plug in first.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\)."
+       },
+       {
+        "code": "\\frac{-\\cos\\theta}{-2\\sin2\\theta}",
+        "why": "<strong>l'Hospital once.</strong> Derivative of the top and of the bottom separately. \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule)."
+       },
+       {
+        "code": "\\frac{0}{0}",
+        "why": "<strong>Plug in again.</strong> \\(\\cos\\frac\\pi2=0\\), \\(\\sin\\pi=0\\): still \\(\\frac00\\)."
+       },
+       {
+        "code": "\\frac{\\sin\\theta}{-4\\cos2\\theta}",
+        "why": "<strong>l'Hospital again.</strong> \\((-\\cos\\theta)'=\\sin\\theta\\); \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\)."
+       },
+       {
+        "code": "\\frac{1}{-4(-1)}=\\frac14",
+        "why": "<strong>Plug in.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\)."
+       },
+       {
+        "code": "\\frac{1-\\sin\\theta}{2(1-\\sin\\theta)(1+\\sin\\theta)}=\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\ \\checkmark",
+        "why": "<strong>Check with algebra.</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\), so the fraction is \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\).",
+        "watch": [
+         [
+          "\\lim",
+          "\\tfrac14"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-2b",
+      "source": "§4.4 · 4 pts",
+      "href": null,
+      "question": "<b>2b.</b> (4) Find \\(\\displaystyle\\lim_{x\\to1^+}\\ln x\\,\\tan\\!\\Big(\\frac{\\pi x}2\\Big)\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(0\\cdot(-\\infty)\\). Write \\(\\tan=\\frac1{\\cot}\\): \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) is \\(\\frac00\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Check the form.</strong> \\(\\ln1=0\\). As \\(x\\to1^+\\), \\(\\frac{\\pi x}2\\to\\frac\\pi2\\) from above, where \\(\\tan\\) goes to \\(-\\infty\\).</p>\\[\\displaystyle 0\\cdot(-\\infty)\\]<p><strong>Step 2. Make it a fraction.</strong> Flip one into the basement: \\(\\tan=\\frac1{\\cot}\\). Keep \\(\\ln x\\) on top.</p>\\[\\displaystyle \\ln x\\tan\\tfrac{\\pi x}2=\\frac{\\ln x}{\\cot(\\pi x/2)}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>Step 3. Derivative of the top.</strong> </p>\\[\\displaystyle (\\ln x)'=\\frac1x\\]<p><strong>Step 4. Derivative of the bottom.</strong> \\((\\cot u)'=-\\csc^2u\\cdot u'\\) with \\(u=\\frac{\\pi x}2\\), \\(u'=\\frac\\pi2\\).</p>\\[\\displaystyle \\big(\\cot\\tfrac{\\pi x}2\\big)'=-\\tfrac\\pi2\\csc^2\\tfrac{\\pi x}2\\]<p><strong>Step 5. Plug in \\(x=1\\).</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\).</p>\\[\\displaystyle \\frac{1/1}{-\\frac\\pi2\\cdot1}=-\\frac2\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\tfrac2\\pi\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the \\(\\frac\\pi2\\) from the chain rule. Using l'Hospital on a product (rewrite as a fraction first).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(0\\cdot\\infty\\). Rewrite \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) (\\(\\frac00\\)). l'Hospital: \\(\\frac{1/x}{-\\frac\\pi2\\csc^2(\\pi x/2)}\\to\\frac{1}{-\\pi/2}=-\\frac2\\pi\\).</p><p class=\"ans\">\\(-\\tfrac{2}{\\pi}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "0\\cdot(-\\infty)",
+        "why": "<strong>Check the form.</strong> \\(\\ln1=0\\). As \\(x\\to1^+\\), \\(\\frac{\\pi x}2\\to\\frac\\pi2\\) from above, where \\(\\tan\\) goes to \\(-\\infty\\)."
+       },
+       {
+        "code": "\\ln x\\tan\\tfrac{\\pi x}2=\\frac{\\ln x}{\\cot(\\pi x/2)}\\qquad\\Big(\\frac00\\Big)",
+        "why": "<strong>Make it a fraction.</strong> Flip one into the basement: \\(\\tan=\\frac1{\\cot}\\). Keep \\(\\ln x\\) on top."
+       },
+       {
+        "code": "(\\ln x)'=\\frac1x",
+        "why": "<strong>Derivative of the top.</strong> "
+       },
+       {
+        "code": "\\big(\\cot\\tfrac{\\pi x}2\\big)'=-\\tfrac\\pi2\\csc^2\\tfrac{\\pi x}2",
+        "why": "<strong>Derivative of the bottom.</strong> \\((\\cot u)'=-\\csc^2u\\cdot u'\\) with \\(u=\\frac{\\pi x}2\\), \\(u'=\\frac\\pi2\\)."
+       },
+       {
+        "code": "\\frac{1/1}{-\\frac\\pi2\\cdot1}=-\\frac2\\pi",
+        "why": "<strong>Plug in \\(x=1\\).</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\).",
+        "watch": [
+         [
+          "\\lim",
+          "-\\tfrac2\\pi"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-2c",
+      "source": "§4.4 · 4 pts",
+      "href": null,
+      "question": "<b>2c.</b> (4) Find \\(\\displaystyle\\lim_{x\\to0^+}(1+\\sin3x)^{1/x}\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(1^\\infty\\): take \\(\\ln\\), get \\(\\frac{\\ln(1+\\sin3x)}{x}\\), l'Hospital, then \\(e^{(\\ )}\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Check the form.</strong> Base \\(\\to1+0=1\\), exponent \\(\\frac1x\\to\\infty\\).</p>\\[\\displaystyle 1^\\infty\\]<p><strong>Step 2. Take \\(\\ln\\).</strong> \\(\\ln(a^b)=b\\ln a\\). It's already a fraction.</p>\\[\\displaystyle \\ln y=\\frac1x\\ln(1+\\sin3x)=\\frac{\\ln(1+\\sin3x)}{x}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>Step 3. l'Hospital.</strong> Top: \\(\\frac{u'}u\\) with \\(u=1+\\sin3x\\), \\(u'=3\\cos3x\\). Bottom: 1.</p>\\[\\displaystyle \\frac{\\frac{3\\cos3x}{1+\\sin3x}}{1}\\]<p><strong>Step 4. Plug in \\(x=0\\).</strong> </p>\\[\\displaystyle \\frac{3\\cdot1}{1+0}=3\\ \\Rightarrow\\ \\ln y\\to3\\]<p><strong>Step 5. Undo the \\(\\ln\\).</strong> Don't stop at 3.</p>\\[\\displaystyle y\\to e^3\\]<p><strong>What you found:</strong></p><ul><li>\\(e^3\\)</li></ul><p><strong>Shortcut check:</strong> near 0, \\(\\sin3x\\approx3x\\), so it's like \\((1+3x)^{1/x}\\to e^3\\ \\checkmark\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(1^\\infty\\). \\(\\ln y=\\frac{\\ln(1+\\sin3x)}{x}\\) (\\(\\frac00\\)). l'Hospital: \\(\\frac{3\\cos3x}{1+\\sin3x}\\to3\\). So \\(y\\to e^3\\).</p><p class=\"ans\">\\(e^3\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "1^\\infty",
+        "why": "<strong>Check the form.</strong> Base \\(\\to1+0=1\\), exponent \\(\\frac1x\\to\\infty\\)."
+       },
+       {
+        "code": "\\ln y=\\frac1x\\ln(1+\\sin3x)=\\frac{\\ln(1+\\sin3x)}{x}\\qquad\\Big(\\frac00\\Big)",
+        "why": "<strong>Take \\(\\ln\\).</strong> \\(\\ln(a^b)=b\\ln a\\). It's already a fraction."
+       },
+       {
+        "code": "\\frac{\\frac{3\\cos3x}{1+\\sin3x}}{1}",
+        "why": "<strong>l'Hospital.</strong> Top: \\(\\frac{u'}u\\) with \\(u=1+\\sin3x\\), \\(u'=3\\cos3x\\). Bottom: 1."
+       },
+       {
+        "code": "\\frac{3\\cdot1}{1+0}=3\\ \\Rightarrow\\ \\ln y\\to3",
+        "why": "<strong>Plug in \\(x=0\\).</strong> "
+       },
+       {
+        "code": "y\\to e^3",
+        "why": "<strong>Undo the \\(\\ln\\).</strong> Don't stop at 3.",
+        "watch": [
+         [
+          "\\ln y",
+          "3"
+         ],
+         [
+          "\\lim",
+          "e^3"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Problems 3–5 · Optimization, Newton, antiderivative (§4.7–4.9)"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "mt3-3",
+      "source": "§4.7 · 4 pts",
+      "href": null,
+      "question": "<b>3.</b> (4) Find the point on the line \\(y=2x+3\\) that is closest to the origin.",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Minimize the <em>squared</em> distance \\(D=x^2+y^2\\) with \\(y=2x+3\\). (Same minimum point, no square root.)</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Objective.</strong> Distance from \\((x,y)\\) to \\((0,0)\\) is \\(\\sqrt{x^2+y^2}\\). Minimizing its square gives the same point and avoids the root.</p>\\[\\displaystyle D=x^2+y^2\\]<p><strong>Step 2. Use the constraint.</strong> The point is on the line, so \\(y=2x+3\\). Now one variable.</p>\\[\\displaystyle D=x^2+(2x+3)^2\\]<p><strong>Step 3. Expand.</strong> \\((2x+3)^2=4x^2+12x+9\\).</p>\\[\\displaystyle D=5x^2+12x+9\\]<p><strong>Step 4. Derivative \\(=0\\).</strong> </p>\\[\\displaystyle D'=10x+12=0\\ \\Rightarrow\\ x=-\\frac{12}{10}=-\\frac65\\]<p><strong>Step 5. Justify it's a minimum.</strong> \\(D''=10>0\\): concave up, so it's a minimum.</p>\\[\\displaystyle D''=10>0\\]<p><strong>Step 6. Find \\(y\\).</strong> Plug into the line.</p>\\[\\displaystyle y=2\\Big(-\\frac65\\Big)+3=-\\frac{12}5+\\frac{15}5=\\frac35\\]<p><strong>Step 7. Answer.</strong> The question asks for the <em>point</em>.</p>\\[\\displaystyle \\Big(-\\frac65,\\ \\frac35\\Big)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\big(-\\tfrac65,\\tfrac35\\big)\\)</li></ul><p><strong>Check:</strong> the segment from the origin to the point has slope \\(\\frac{3/5}{-6/5}=-\\frac12\\), perpendicular to the line's slope 2 ✓.</p><p><strong>Common mistake:</strong> giving only \\(x\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>Minimize \\(D=x^2+(2x+3)^2=5x^2+12x+9\\). \\(D'=10x+12=0\\Rightarrow x=-\\frac65\\), \\(y=\\frac35\\).</p><p class=\"ans\">\\(\\big(-\\tfrac65,\\ \\tfrac35\\big)\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "D=x^2+y^2",
+        "why": "<strong>Objective.</strong> Distance from \\((x,y)\\) to \\((0,0)\\) is \\(\\sqrt{x^2+y^2}\\). Minimizing its square gives the same point and avoids the root."
+       },
+       {
+        "code": "D=x^2+(2x+3)^2",
+        "why": "<strong>Use the constraint.</strong> The point is on the line, so \\(y=2x+3\\). Now one variable."
+       },
+       {
+        "code": "D=5x^2+12x+9",
+        "why": "<strong>Expand.</strong> \\((2x+3)^2=4x^2+12x+9\\)."
+       },
+       {
+        "code": "D'=10x+12=0\\ \\Rightarrow\\ x=-\\frac{12}{10}=-\\frac65",
+        "why": "<strong>Derivative \\(=0\\).</strong> "
+       },
+       {
+        "code": "D''=10>0",
+        "why": "<strong>Justify it's a minimum.</strong> \\(D''=10>0\\): concave up, so it's a minimum."
+       },
+       {
+        "code": "y=2\\Big(-\\frac65\\Big)+3=-\\frac{12}5+\\frac{15}5=\\frac35",
+        "why": "<strong>Find \\(y\\).</strong> Plug into the line."
+       },
+       {
+        "code": "\\Big(-\\frac65,\\ \\frac35\\Big)",
+        "why": "<strong>Answer.</strong> The question asks for the <em>point</em>.",
+        "watch": [
+         [
+          "x",
+          "-\\tfrac65"
+         ],
+         [
+          "y",
+          "\\tfrac35"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-4",
+      "source": "§4.8 · 4 pts",
+      "href": null,
+      "question": "<b>4.</b> (4) Use Newton's method with \\(x_1=1\\) to find \\(x_3\\) (as a fraction) for \\(x^3-x^2-1=0\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(f=x^3-x^2-1\\), \\(f'=3x^2-2x\\). New = old \\(-\\frac{f}{f'}\\), twice.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Set up.</strong> </p>\\[\\displaystyle f(x)=x^3-x^2-1,\\qquad f'(x)=3x^2-2x\\]<p><strong>Step 2. At \\(x_1=1\\).</strong> </p>\\[\\displaystyle f(1)=1-1-1=-1,\\qquad f'(1)=3-2=1\\]<p><strong>Step 3. \\(x_2\\).</strong> Minus a negative is plus.</p>\\[\\displaystyle x_2=1-\\frac{-1}{1}=1+1=2\\]<p><strong>Step 4. At \\(x_2=2\\).</strong> </p>\\[\\displaystyle f(2)=8-4-1=3,\\qquad f'(2)=12-4=8\\]<p><strong>Step 5. \\(x_3\\).</strong> Common denominator: \\(2=\\frac{16}8\\).</p>\\[\\displaystyle x_3=2-\\frac38=\\frac{16}8-\\frac38=\\frac{13}8\\]<p><strong>What you found:</strong></p><ul><li>\\(x_3=\\tfrac{13}8\\)</li></ul><p><strong>Common mistakes:</strong> stopping at \\(x_2\\) (it asks for \\(x_3\\)). Sign error in \\(1-\\frac{-1}1\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(f'=3x^2-2x\\). \\(x_2=1-\\frac{-1}{1}=2\\). \\(x_3=2-\\frac{3}{8}=\\frac{13}8\\).</p><p class=\"ans\">\\(x_3=\\tfrac{13}{8}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f(x)=x^3-x^2-1,\\qquad f'(x)=3x^2-2x",
+        "why": "<strong>Set up.</strong> "
+       },
+       {
+        "code": "f(1)=1-1-1=-1,\\qquad f'(1)=3-2=1",
+        "why": "<strong>At \\(x_1=1\\).</strong> "
+       },
+       {
+        "code": "x_2=1-\\frac{-1}{1}=1+1=2",
+        "why": "<strong>\\(x_2\\).</strong> Minus a negative is plus."
+       },
+       {
+        "code": "f(2)=8-4-1=3,\\qquad f'(2)=12-4=8",
+        "why": "<strong>At \\(x_2=2\\).</strong> "
+       },
+       {
+        "code": "x_3=2-\\frac38=\\frac{16}8-\\frac38=\\frac{13}8",
+        "why": "<strong>\\(x_3\\).</strong> Common denominator: \\(2=\\frac{16}8\\).",
+        "watch": [
+         [
+          "x_2",
+          "2"
+         ],
+         [
+          "x_3",
+          "\\tfrac{13}8"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-5",
+      "source": "§4.9 · 4 pts",
+      "href": null,
+      "question": "<b>5.</b> (4) Find the most general antiderivative of \\(f(x)=3+\\dfrac2x+\\dfrac1{x^2}\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Three rules: constant \\(k\\to kx\\); \\(\\frac1x\\to\\ln|x|\\); \\(x^{-2}\\to\\frac{x^{-1}}{-1}\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Rewrite.</strong> </p>\\[\\displaystyle f(x)=3+2\\cdot\\frac1x+x^{-2}\\]<p><strong>Step 2. Constant.</strong> </p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>Step 3. The \\(\\frac1x\\) term.</strong> The power-rule exception.</p>\\[\\displaystyle \\int\\frac2x\\,dx=2\\ln|x|\\]<p><strong>Step 4. The \\(x^{-2}\\) term.</strong> \\(-2+1=-1\\); divide by \\(-1\\).</p>\\[\\displaystyle \\int x^{-2}\\,dx=\\frac{x^{-1}}{-1}=-\\frac1x\\]<p><strong>Step 5. Most general: add \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=3x+2\\ln|x|-\\frac1x+C\\]<p><strong>Step 6. Check.</strong> </p>\\[\\displaystyle F'(x)=3+\\frac2x+\\frac1{x^2}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(3x+2\\ln|x|-\\tfrac1x+C\\)</li></ul><p><strong>Common mistakes:</strong> power rule on \\(\\frac1x\\). \\(+\\frac1x\\) instead of \\(-\\frac1x\\). Forgetting \\(C\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(3\\to3x\\); \\(\\frac2x\\to2\\ln|x|\\); \\(x^{-2}\\to-x^{-1}\\).</p><p class=\"ans\">\\(F(x)=3x+2\\ln|x|-\\dfrac1x+C\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "f(x)=3+2\\cdot\\frac1x+x^{-2}",
+        "why": "<strong>Rewrite.</strong> "
+       },
+       {
+        "code": "\\int3\\,dx=3x",
+        "why": "<strong>Constant.</strong> "
+       },
+       {
+        "code": "\\int\\frac2x\\,dx=2\\ln|x|",
+        "why": "<strong>The \\(\\frac1x\\) term.</strong> The power-rule exception."
+       },
+       {
+        "code": "\\int x^{-2}\\,dx=\\frac{x^{-1}}{-1}=-\\frac1x",
+        "why": "<strong>The \\(x^{-2}\\) term.</strong> \\(-2+1=-1\\); divide by \\(-1\\)."
+       },
+       {
+        "code": "F(x)=3x+2\\ln|x|-\\frac1x+C",
+        "why": "<strong>Most general: add \\(+C\\).</strong> "
+       },
+       {
+        "code": "F'(x)=3+\\frac2x+\\frac1{x^2}\\ \\checkmark",
+        "why": "<strong>Check.</strong> ",
+        "watch": [
+         [
+          "F",
+          "3x+2\\ln|x|-\\tfrac1x+C"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Problems 6–7 · Integrals (§5.2–5.5)"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "mt3-6a",
+      "source": "§5.3 · 4 pts",
+      "href": null,
+      "question": "<b>6a.</b> (4) Evaluate \\(\\displaystyle\\int_0^1(u+2)(u-3)\\,du\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>Multiply out first: \\((u+2)(u-3)=u^2-u-6\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Expand (FOIL).</strong> No product rule for integrals.</p>\\[\\displaystyle (u+2)(u-3)=u^2-3u+2u-6=u^2-u-6\\]<p><strong>Step 2. Antiderivative.</strong> </p>\\[\\displaystyle F(u)=\\frac{u^3}3-\\frac{u^2}2-6u\\]<p><strong>Step 3. Top minus bottom.</strong> \\(F(0)=0\\).</p>\\[\\displaystyle F(1)-F(0)=\\frac13-\\frac12-6\\]<p><strong>Step 4. Common denominator 6.</strong> </p>\\[\\displaystyle \\frac26-\\frac36-\\frac{36}6=-\\frac{37}6\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\tfrac{37}6\\)</li></ul><p>A negative answer is fine: the parabola is below the axis on \\([0,1]\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>Expand: \\(u^2-u-6\\). \\(\\big[\\frac{u^3}3-\\frac{u^2}2-6u\\big]_0^1=\\frac13-\\frac12-6=-\\frac{37}6\\).</p><p class=\"ans\">\\(-\\tfrac{37}{6}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "(u+2)(u-3)=u^2-3u+2u-6=u^2-u-6",
+        "why": "<strong>Expand (FOIL).</strong> No product rule for integrals."
+       },
+       {
+        "code": "F(u)=\\frac{u^3}3-\\frac{u^2}2-6u",
+        "why": "<strong>Antiderivative.</strong> "
+       },
+       {
+        "code": "F(1)-F(0)=\\frac13-\\frac12-6",
+        "why": "<strong>Top minus bottom.</strong> \\(F(0)=0\\)."
+       },
+       {
+        "code": "\\frac26-\\frac36-\\frac{36}6=-\\frac{37}6",
+        "why": "<strong>Common denominator 6.</strong> ",
+        "watch": [
+         [
+          "\\text{value}",
+          "-\\tfrac{37}6"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-6b",
+      "source": "§5.3 · 4 pts",
+      "href": null,
+      "question": "<b>6b.</b> (4) Evaluate \\(\\displaystyle\\int_1^2\\Big(\\frac x2-\\frac2x\\Big)dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(\\frac x2\\to\\frac{x^2}4\\); \\(\\frac2x\\to2\\ln x\\). \\(\\ln1=0\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Antiderivative.</strong> \\(\\frac12x\\to\\frac12\\cdot\\frac{x^2}2=\\frac{x^2}4\\).</p>\\[\\displaystyle F(x)=\\frac{x^2}4-2\\ln x\\]<p><strong>Step 2. Top.</strong> </p>\\[\\displaystyle F(2)=\\frac44-2\\ln2=1-2\\ln2\\]<p><strong>Step 3. Bottom.</strong> \\(\\ln1=0\\).</p>\\[\\displaystyle F(1)=\\frac14-0=\\frac14\\]<p><strong>Step 4. Subtract.</strong> </p>\\[\\displaystyle 1-2\\ln2-\\frac14=\\frac34-2\\ln2\\approx-0.64\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac34-2\\ln2\\)</li></ul><p>You can also write \\(\\frac34-\\ln4\\) (since \\(2\\ln2=\\ln4\\)).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\big[\\frac{x^2}4-2\\ln x\\big]_1^2=(1-2\\ln2)-\\frac14=\\frac34-2\\ln2\\).</p><p class=\"ans\">\\(\\tfrac34-2\\ln2\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "F(x)=\\frac{x^2}4-2\\ln x",
+        "why": "<strong>Antiderivative.</strong> \\(\\frac12x\\to\\frac12\\cdot\\frac{x^2}2=\\frac{x^2}4\\)."
+       },
+       {
+        "code": "F(2)=\\frac44-2\\ln2=1-2\\ln2",
+        "why": "<strong>Top.</strong> "
+       },
+       {
+        "code": "F(1)=\\frac14-0=\\frac14",
+        "why": "<strong>Bottom.</strong> \\(\\ln1=0\\)."
+       },
+       {
+        "code": "1-2\\ln2-\\frac14=\\frac34-2\\ln2\\approx-0.64",
+        "why": "<strong>Subtract.</strong> ",
+        "watch": [
+         [
+          "\\text{value}",
+          "\\tfrac34-2\\ln2"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-6c",
+      "source": "§5.5 · 4 pts",
+      "href": null,
+      "question": "<b>6c.</b> (4) Evaluate \\(\\displaystyle\\int e^x\\sqrt{1+e^x}\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(u=1+e^x\\), \\(du=e^x\\,dx\\): exactly the \\(e^x\\,dx\\) in front.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Pick \\(u\\).</strong> Inside the root. Its derivative \\(e^x\\) is in front.</p>\\[\\displaystyle u=1+e^x,\\qquad du=e^x\\,dx\\]<p><strong>Step 2. Rewrite.</strong> </p>\\[\\displaystyle \\int e^x\\sqrt{1+e^x}\\,dx=\\int\\sqrt u\\,du=\\int u^{1/2}\\,du\\]<p><strong>Step 3. Integrate.</strong> \\(\\frac12+1=\\frac32\\); divide by \\(\\frac32\\) = times \\(\\frac23\\).</p>\\[\\displaystyle \\frac23u^{3/2}+C\\]<p><strong>Step 4. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac23(1+e^x)^{3/2}+C\\]<p><strong>Step 5. Check.</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\).</p>\\[\\displaystyle e^x\\sqrt{1+e^x}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac23(1+e^x)^{3/2}+C\\)</li></ul></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(u=1+e^x\\), \\(du=e^xdx\\): \\(\\int u^{1/2}du=\\frac23u^{3/2}\\).</p><p class=\"ans\">\\(\\tfrac23(1+e^x)^{3/2}+C\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "u=1+e^x,\\qquad du=e^x\\,dx",
+        "why": "<strong>Pick \\(u\\).</strong> Inside the root. Its derivative \\(e^x\\) is in front."
+       },
+       {
+        "code": "\\int e^x\\sqrt{1+e^x}\\,dx=\\int\\sqrt u\\,du=\\int u^{1/2}\\,du",
+        "why": "<strong>Rewrite.</strong> "
+       },
+       {
+        "code": "\\frac23u^{3/2}+C",
+        "why": "<strong>Integrate.</strong> \\(\\frac12+1=\\frac32\\); divide by \\(\\frac32\\) = times \\(\\frac23\\)."
+       },
+       {
+        "code": "\\frac23(1+e^x)^{3/2}+C",
+        "why": "<strong>Back to \\(x\\).</strong> "
+       },
+       {
+        "code": "e^x\\sqrt{1+e^x}\\ \\checkmark",
+        "why": "<strong>Check.</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\).",
+        "watch": [
+         [
+          "u",
+          "1+e^x"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mt3-7",
+      "source": "§5.2 · 4 pts",
+      "href": null,
+      "question": "<b>7.</b> (4) Use the limit definition with right endpoints to evaluate \\(\\displaystyle\\int_0^1(1+3x)\\,dx\\).",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>\\(\\Delta x=\\frac1n\\), \\(x_i=\\frac in\\). Use \\(\\sum1=n\\), \\(\\sum i=\\frac{n(n+1)}2\\).</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Width and endpoints.</strong> </p>\\[\\displaystyle \\Delta x=\\frac{1-0}n=\\frac1n,\\qquad x_i=\\frac in\\]<p><strong>Step 2. Heights.</strong> </p>\\[\\displaystyle f(x_i)=1+\\frac{3i}n\\]<p><strong>Step 3. Height \\(\\times\\) width, split the sum.</strong> </p>\\[\\displaystyle \\sum_{i=1}^n\\Big(1+\\frac{3i}n\\Big)\\frac1n=\\frac1n\\sum1+\\frac3{n^2}\\sum i\\]<p><strong>Step 4. Sum formulas.</strong> </p>\\[\\displaystyle \\frac1n\\cdot n+\\frac3{n^2}\\cdot\\frac{n(n+1)}2=1+\\frac32\\cdot\\frac{n+1}n\\]<p><strong>Step 5. Simplify.</strong> </p>\\[\\displaystyle 1+\\frac32\\Big(1+\\frac1n\\Big)\\]<p><strong>Step 6. Limit.</strong> \\(\\frac1n\\to0\\).</p>\\[\\displaystyle 1+\\frac32=\\frac52\\]<p><strong>Step 7. Check (FTC or trapezoid).</strong> </p>\\[\\displaystyle \\Big[x+\\tfrac32x^2\\Big]_0^1=\\tfrac52\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>Common mistake:</strong> forgetting the limit (an answer with \\(n\\) isn't finished).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>\\(\\Delta x=\\frac1n\\), \\(x_i=\\frac in\\). \\(\\sum(1+\\frac{3i}n)\\frac1n=1+\\frac3{n^2}\\cdot\\frac{n(n+1)}2=1+\\frac32(1+\\frac1n)\\to\\frac52\\).</p><p class=\"ans\">\\(\\tfrac52\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\Delta x=\\frac{1-0}n=\\frac1n,\\qquad x_i=\\frac in",
+        "why": "<strong>Width and endpoints.</strong> "
+       },
+       {
+        "code": "f(x_i)=1+\\frac{3i}n",
+        "why": "<strong>Heights.</strong> "
+       },
+       {
+        "code": "\\sum_{i=1}^n\\Big(1+\\frac{3i}n\\Big)\\frac1n=\\frac1n\\sum1+\\frac3{n^2}\\sum i",
+        "why": "<strong>Height \\(\\times\\) width, split the sum.</strong> "
+       },
+       {
+        "code": "\\frac1n\\cdot n+\\frac3{n^2}\\cdot\\frac{n(n+1)}2=1+\\frac32\\cdot\\frac{n+1}n",
+        "why": "<strong>Sum formulas.</strong> "
+       },
+       {
+        "code": "1+\\frac32\\Big(1+\\frac1n\\Big)",
+        "why": "<strong>Simplify.</strong> "
+       },
+       {
+        "code": "1+\\frac32=\\frac52",
+        "why": "<strong>Limit.</strong> \\(\\frac1n\\to0\\)."
+       },
+       {
+        "code": "\\Big[x+\\tfrac32x^2\\Big]_0^1=\\tfrac52\\ \\checkmark",
+        "why": "<strong>Check (FTC or trapezoid).</strong> ",
+        "watch": [
+         [
+          "\\text{value}",
+          "\\tfrac52"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "text": "Extra credit"
+   },
+   {
+    "type": "practice",
+    "items": [
+     {
+      "id": "mt3-ec",
+      "source": "Extra credit",
+      "href": null,
+      "question": "<b>Extra credit.</b> \\(\\displaystyle\\sum_{i=1}^n i\\,p=\\ ?\\) (\\(p\\) is a constant)",
+      "reveals": [
+       {
+        "label": "Hint",
+        "html": "<p>A constant can come out of a sum.</p>"
+       },
+       {
+        "label": "Step-by-step walkthrough",
+        "html": "<div class=\"walk\"><p><strong>Step 1. Pull out the constant.</strong> \\(p\\) doesn't depend on \\(i\\).</p>\\[\\displaystyle \\sum_{i=1}^n ip=p\\sum_{i=1}^n i\\]<p><strong>Step 2. Sum formula.</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss).</p>\\[\\displaystyle p\\cdot\\frac{n(n+1)}2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{p\\,n(n+1)}2\\)</li></ul><p><strong>Know all three:</strong> \\(\\sum1=n\\), \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p></div>"
+       },
+       {
+        "label": "Full solution",
+        "html": "<p>Pull the constant out: \\(p\\sum i=p\\cdot\\frac{n(n+1)}2\\).</p><p class=\"ans\">\\(\\dfrac{p\\,n(n+1)}{2}\\)</p>"
+       }
+      ],
+      "debug": [
+       {
+        "code": "\\sum_{i=1}^n ip=p\\sum_{i=1}^n i",
+        "why": "<strong>Pull out the constant.</strong> \\(p\\) doesn't depend on \\(i\\)."
+       },
+       {
+        "code": "p\\cdot\\frac{n(n+1)}2",
+        "why": "<strong>Sum formula.</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss).",
+        "watch": [
+         [
+          "\\text{sum}",
+          "\\tfrac{pn(n+1)}2"
+         ]
+        ]
+       }
+      ]
      }
     ]
    }

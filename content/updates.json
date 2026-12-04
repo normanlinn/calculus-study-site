@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-04",
+    "text": "New: the real Midterm 3, solved step by step in the Final tab, with a hint, a detailed walkthrough, a debugger and a graph sketch for every part. The final plan now starts with redoing it."
+  },
+  {
     "date": "2026-12-03",
     "text": "New in the grade calculator: an Extra credit box (percentage points added to your final grade, like an attendance bonus). Your grade so far, the scores you need for an A/B/C, and the projection all include it, and it saves to your account."
   },

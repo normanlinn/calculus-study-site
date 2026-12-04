@@ -42,31 +42,30 @@ export default function Home() {
         <HeroTitle />
         <HeroFade delay={0.35}>
           <p className="lede">
-            Midterm 3 is today, Thu, Dec 3 (§4.3–5.5; moved from Dec 1 because of the weather) and the final is Tue, Dec 8 (everything, Ch. 1–5).
+            Midterm 3 is done. Next is the final on Tue, Dec 8 (everything, Ch. 1–5). Start by redoing the real Midterm 3, now solved step by step.
             Every section has a short lesson and practice problems you can step through line by line, plus a practice exam for each test and a day-by-day plan.
           </p>
         </HeroFade>
         <HeroFade delay={0.45}>
           <div className="countdowns">
-            <Link href="/midterm-3/"><Countdown target="2026-12-03" label="Midterm 3" /></Link>
-            <Link href="/final/"><Countdown target="2026-12-08" label="Final" /></Link>
+                        <Link href="/final/"><Countdown target="2026-12-08" label="Final" /></Link>
           </div>
         </HeroFade>
         <HeroGraph />
         <HeroFade delay={0.5}>
           <div className="cta-row">
-            <Link className="cta" href="/midterm-3/">Midterm 3 plan →</Link>
-            <Link className="cta ghost" href="/quiz-6/">Quiz 6 solved</Link>
-            <Link className="cta ghost" href="/final/#checklist">Final checklist</Link>
+            <Link className="cta" href="/final/#plan">Final plan →</Link>
+            <Link className="cta ghost" href="/midterm-3-solved/">Midterm 3 solved</Link>
+            <Link className="cta ghost" href="/final-practice/">Practice final</Link>
             <Link className="cta ghost" href="/warmup/">Warm-up</Link>
-            <Ring ids={unitProblemIds("m3")} />
+            <Ring ids={unitProblemIds("later")} />
           </div>
         </HeroFade>
       </section>
-      <h2 className="unit-head">Midterm 3 · §4.3–5.5 <span>Thu, Dec 3</span></h2>
-      <Cards list={m3} />
       <h2 className="unit-head">Final · Ch. 1–5, plus Midterm 1 material <span>Tue, Dec 8</span></h2>
       <Cards list={later} />
+      <h2 className="unit-head">Midterm 3 · §4.3–5.5 <span>Done · Dec 3</span></h2>
+      <Cards list={m3} />
       <h2 className="unit-head">Quiz 5 · §4.3–4.5, 4.7 <span>Done · Nov 17</span></h2>
       <Cards list={q5} />
       <h2 className="unit-head">Quiz 4 · §3.6–4.1 <span>Midterm 2 review</span></h2>
