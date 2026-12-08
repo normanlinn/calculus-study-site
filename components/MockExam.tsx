@@ -5,9 +5,16 @@ import { generate, parseNumber, type GenProblem, type GenSection } from "@/lib/m
 import { tex } from "@/lib/tex";
 import { recordGen } from "@/lib/genstats";
 
-// One problem from every Midterm 2 section; the full exam adds a second from the heavier ones.
+// Midterm 2: one problem from every section on it; the full exam adds a second from the heavier ones.
 const SHORT: GenSection[] = ["2.8", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.9", "3.10", "3.11", "4.1"];
 const FULL: GenSection[] = [...SHORT, "3.4", "3.5", "3.9", "4.1"];
+// Final: everything, weighted toward Ch. 4–5.
+const FINAL: GenSection[] = ["3.1", "3.2", "3.4", "3.5", "3.6", "3.9", "4.1", "4.3", "4.4", "4.7", "4.9", "5.1", "5.3", "5.4", "5.5", "5.5"];
+const LENGTHS = {
+  final: { list: FINAL, label: `Final · ${FINAL.length} problems · ${FINAL.length * 5} min` },
+  short: { list: SHORT, label: `Midterm 2 · ${SHORT.length} problems · ${SHORT.length * 5} min` },
+  full: { list: FULL, label: `Midterm 2 long · ${FULL.length} problems · ${FULL.length * 5} min` },
+};
 const MIN_PER_PROBLEM = 5;
 
 type Phase = "ready" | "running" | "review";
@@ -17,12 +24,12 @@ const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, s) % 60
 
 export default function MockExam() {
   const [phase, setPhase] = useState<Phase>("ready");
-  const [length, setLength] = useState<"short" | "full">("short");
+  const [length, setLength] = useState<keyof typeof LENGTHS>("final");
   const [items, setItems] = useState<Item[]>([]);
   const [left, setLeft] = useState(0);
 
   const start = () => {
-    const list = (length === "short" ? SHORT : FULL).map((s) => ({ p: generate(s), typed: "", mark: null, open: false }));
+    const list = LENGTHS[length].list.map((s) => ({ p: generate(s), typed: "", mark: null, open: false }));
     setItems(list);
     setLeft(list.length * MIN_PER_PROBLEM * 60);
     setPhase("running");
@@ -66,13 +73,14 @@ export default function MockExam() {
     <div className="mock">
       {phase === "ready" && (
         <div className="mock-start">
-          <p>A practice midterm with fresh problems from every section on Midterm 2. No calculator, just like the real exam: work on paper, then type number answers or mark the others yourself at the end.</p>
+          <p>A timed practice exam with fresh problems every time. No calculator, just like the real exam: work on paper, then type number answers or mark the others yourself at the end.</p>
           <div className="controls">
-            <div className="seg" role="group" aria-label="Length">
-              <button type="button" className={length === "short" ? "on" : ""} aria-pressed={length === "short"} onClick={() => setLength("short")}>11 problems · 55 min</button>
-              <button type="button" className={length === "full" ? "on" : ""} aria-pressed={length === "full"} onClick={() => setLength("full")}>15 problems · 75 min</button>
+            <div className="seg" role="group" aria-label="Which exam">
+              {(Object.keys(LENGTHS) as (keyof typeof LENGTHS)[]).map((k) => (
+                <button key={k} type="button" className={length === k ? "on" : ""} aria-pressed={length === k} onClick={() => setLength(k)}>{LENGTHS[k].label}</button>
+              ))}
             </div>
-            <button type="button" className="cta" onClick={start}>Start the mock midterm →</button>
+            <button type="button" className="cta" onClick={start}>Start the mock exam →</button>
           </div>
         </div>
       )}

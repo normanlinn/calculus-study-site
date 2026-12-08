@@ -48,7 +48,7 @@ function BlockView({ b }: { b: Block }) {
     case "practice":
       return <Stagger className="practice">{b.items.map((p) => <Problem key={p.id} p={p} />)}</Stagger>;
     case "traps":
-      return <Stagger className="traps">{b.items.map((t, i) => <div key={i} className="trap"><b>{t.title}</b><H html={t.html} /></div>)}</Stagger>;
+      return <Stagger className="traps">{b.items.map((t, i) => <div key={i} className="trap"><b dangerouslySetInnerHTML={{ __html: t.title }} /><H html={t.html} /></div>)}</Stagger>;
     case "quiz":
       return <Quiz items={b.items} />;
     case "flashcards":

@@ -2,10 +2,13 @@ import { compile } from "./expr";
 
 // Random practice problems with worked solutions. Text uses TeX between \( \) and \[ \]; render with tex().
 
-export type GenSection = "2.8" | "3.1" | "3.2" | "3.3" | "3.4" | "3.5" | "3.6" | "3.9" | "3.10" | "3.11" | "4.1";
-export type GenMix = "mixed" | "mixed-q3" | "mixed-q4";
+export type GenSection = "2.8" | "3.1" | "3.2" | "3.3" | "3.4" | "3.5" | "3.6" | "3.9" | "3.10" | "3.11" | "4.1"
+  | "4.3" | "4.4" | "4.7" | "4.9" | "5.1" | "5.2" | "5.3" | "5.4" | "5.5";
+export type GenMix = "mixed" | "mixed-q3" | "mixed-q4" | "mixed-ch4" | "mixed-ch5" | "mixed-final";
 const Q3: GenSection[] = ["2.8", "3.1", "3.2", "3.3", "3.4", "3.5"];
 const Q4: GenSection[] = ["3.6", "3.9", "3.10", "3.11", "4.1"];
+const CH4: GenSection[] = ["4.1", "4.3", "4.4", "4.7", "4.9"];
+const CH5: GenSection[] = ["5.1", "5.2", "5.3", "5.4", "5.5"];
 
 export interface GenProblem {
   section: GenSection;
@@ -800,6 +803,307 @@ function closedInterval(): GenProblem {
   };
 }
 
+/* ---------- §4.3 ---------- */
+function incDec(): GenProblem {
+  let r1 = 0, r2 = 0;
+  while (r1 === r2) { r1 = ri(-3, 1); r2 = ri(r1 + 1, 4); }
+  const d = ri(-6, 6);
+  const f = P([[2, 3], [-3 * (r1 + r2), 2], [6 * r1 * r2, 1], [d, 0]]);
+  const mx = evalPoly(f, r1), mn = evalPoly(f, r2);
+  return {
+    section: "4.3", kind: "Increasing / decreasing, local extrema",
+    question: `For \\(f(x)=${polyTeX(f)}\\), find where \\(f\\) is increasing and decreasing, and find its local maximum and minimum values.`,
+    hint: `<p>Find the critical numbers from \\(f'(x)=0\\), then check the sign of \\(f'\\) on each interval between them (First Derivative Test).</p>`,
+    steps: [
+      `<p><strong>Derivative.</strong> \\(f'(x)=${polyTeX(deriv(f))}=6(x-(${r1}))(x-(${r2}))\\), so the critical numbers are \\(x=${r1}\\) and \\(x=${r2}\\).</p>`,
+      `<p><strong>Sign chart.</strong> \\(f'>0\\) on \\((-\\infty,${r1})\\), \\(f'<0\\) on \\((${r1},${r2})\\), \\(f'>0\\) on \\((${r2},\\infty)\\).</p>`,
+      `<p><strong>First Derivative Test.</strong> \\(f'\\) goes \\(+\\to-\\) at \\(x=${r1}\\) (local max) and \\(-\\to+\\) at \\(x=${r2}\\) (local min).</p>`,
+    ],
+    answer: `Increasing on \\((-\\infty,${r1})\\cup(${r2},\\infty)\\), decreasing on \\((${r1},${r2})\\). Local max \\(f(${r1})=${mx}\\); local min \\(f(${r2})=${mn}\\)`,
+    numeric: { value: mx, label: "Local maximum value" },
+  };
+}
+
+function concavity(): GenProblem {
+  const a = nz(-3, 3), k = ri(-3, 3), c = ri(-6, 6), e = ri(-9, 9);
+  // f = a x^3 - 3ak x^2 + c x + e, so f'' = 6a(x-k)
+  const f = P([[a, 3], [-3 * a * k, 2], [c, 1], [e, 0]]);
+  const y = evalPoly(f, k);
+  const up = a > 0 ? `(${k},\\infty)` : `(-\\infty,${k})`, down = a > 0 ? `(-\\infty,${k})` : `(${k},\\infty)`;
+  return {
+    section: "4.3", kind: "Concavity and inflection point",
+    question: `Find the intervals of concavity and the inflection point of \\(f(x)=${polyTeX(f)}\\).`,
+    hint: `<p>Concavity comes from the sign of \\(f''\\). An inflection point is where \\(f''\\) changes sign.</p>`,
+    steps: [
+      `<p><strong>Second derivative.</strong> \\(f'(x)=${polyTeX(deriv(f))}\\), \\(f''(x)=${polyTeX(deriv(deriv(f)))}\\).</p>`,
+      `<p><strong>Solve \\(f''=0\\).</strong> \\(x=${k}\\).</p>`,
+      `<p><strong>Signs.</strong> \\(f''>0\\) (concave up) on \\(${up}\\); \\(f''<0\\) (concave down) on \\(${down}\\).</p>`,
+      `<p><strong>Point.</strong> \\(f(${k})=${y}\\).</p>`,
+    ],
+    answer: `Concave up on \\(${up}\\), concave down on \\(${down}\\); inflection point \\((${k},\\,${y})\\)`,
+    numeric: { value: k, label: "x-coordinate of the inflection point" },
+  };
+}
+
+/* ---------- §4.4 ---------- */
+function lhospital(): GenProblem {
+  const a = nz(-6, 6), b = nz(1, 7);
+  const kind = ri(0, 3);
+  if (kind === 0) return {
+    section: "4.4", kind: "L'Hôpital's Rule, 0/0",
+    question: `Evaluate \\(\\displaystyle\\lim_{x\\to0}\\frac{e^{${a}x}-1}{${b}x}\\).`,
+    hint: `<p>Plugging in gives \\(\\frac00\\). Differentiate the top and bottom separately.</p>`,
+    steps: [
+      `<p><strong>Check the form.</strong> \\(\\frac{e^0-1}{0}=\\frac00\\), so L'Hôpital's Rule applies.</p>`,
+      `<p><strong>Differentiate top and bottom.</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{${a}e^{${a}x}}{${b}}\\)</p>`,
+      `<p><strong>Plug in.</strong> \\(\\frac{${a}\\cdot1}{${b}}=${frac(a, b)}\\)</p>`,
+    ],
+    answer: `\\(${frac(a, b)}\\)`, numeric: { value: a / b, label: "Limit" },
+  };
+  if (kind === 1) {
+    const A = Math.abs(a);
+    return {
+      section: "4.4", kind: "L'Hôpital's Rule, twice",
+      question: `Evaluate \\(\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos(${A}x)}{x^2}\\).`,
+      hint: `<p>It's \\(\\frac00\\). After one round of L'Hôpital it is still \\(\\frac00\\), so apply it again.</p>`,
+      steps: [
+        `<p><strong>First round.</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{${A}\\sin(${A}x)}{2x}\\), still \\(\\frac00\\).</p>`,
+        `<p><strong>Second round.</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{${A * A}\\cos(${A}x)}{2}=\\frac{${A * A}}{2}\\)</p>`,
+      ],
+      answer: `\\(${frac(A * A, 2)}\\)`, numeric: { value: (A * A) / 2, label: "Limit" },
+    };
+  }
+  if (kind === 2) {
+    const p = ri(-9, 9), q = ri(-9, 9);
+    return {
+      section: "4.4", kind: "L'Hôpital's Rule, ∞/∞",
+      question: `Evaluate \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{${poly([[a, 2], [p, 1], [1, 0]])}}{${poly([[b, 2], [q, 0]])}}\\).`,
+      hint: `<p>Both go to \\(\\pm\\infty\\). Apply L'Hôpital twice, or divide top and bottom by \\(x^2\\).</p>`,
+      steps: [
+        `<p><strong>Once.</strong> \\(\\displaystyle\\lim\\frac{${poly([[2 * a, 1], [p, 0]])}}{${2 * b}x}\\), still \\(\\frac{\\infty}{\\infty}\\).</p>`,
+        `<p><strong>Twice.</strong> \\(\\frac{${2 * a}}{${2 * b}}=${frac(a, b)}\\)</p>`,
+      ],
+      answer: `\\(${frac(a, b)}\\)`, numeric: { value: a / b, label: "Limit" },
+    };
+  }
+  const n = ri(2, 4);
+  return {
+    section: "4.4", kind: "Indeterminate product 0·∞",
+    question: `Evaluate \\(\\displaystyle\\lim_{x\\to0^+}x^{${n}}\\ln x\\).`,
+    hint: `<p>This is \\(0\\cdot(-\\infty)\\). Rewrite it as \\(\\frac{\\ln x}{x^{-${n}}}\\) to get \\(\\frac{\\infty}{\\infty}\\).</p>`,
+    steps: [
+      `<p><strong>Rewrite.</strong> \\(x^{${n}}\\ln x=\\dfrac{\\ln x}{x^{-${n}}}\\), form \\(\\frac{-\\infty}{\\infty}\\).</p>`,
+      `<p><strong>L'Hôpital.</strong> \\(\\dfrac{1/x}{-${n}x^{-${n + 1}}}=-\\dfrac{x^{${n}}}{${n}}\\to0\\).</p>`,
+    ],
+    answer: `\\(0\\)`, numeric: { value: 0, label: "Limit" },
+  };
+}
+
+/* ---------- §4.7 ---------- */
+function optimize(): GenProblem {
+  const kind = ri(0, 2);
+  if (kind === 0) {
+    const L = 8 * ri(10, 60);
+    return {
+      section: "4.7", kind: "Optimization: fence by a river",
+      question: `A farmer has ${L} ft of fencing to fence a rectangular field along a straight river. No fence is needed along the river. What is the largest area the field can have?`,
+      hint: `<p>Let \\(x\\) be each side perpendicular to the river. Then the side parallel to the river is \\(${L}-2x\\). Maximize \\(A(x)=x(${L}-2x)\\).</p>`,
+      steps: [
+        `<p><strong>Area.</strong> \\(A(x)=x(${L}-2x)=${L}x-2x^2\\), for \\(0\\le x\\le ${L / 2}\\).</p>`,
+        `<p><strong>Critical number.</strong> \\(A'(x)=${L}-4x=0\\Rightarrow x=${L / 4}\\).</p>`,
+        `<p><strong>Check.</strong> \\(A''=-4<0\\), so it's a max (and \\(A=0\\) at the endpoints).</p>`,
+        `<p><strong>Area.</strong> \\(A(${L / 4})=${L / 4}\\cdot${L / 2}=${(L * L) / 8}\\)</p>`,
+      ],
+      answer: `\\(${(L * L) / 8}\\ \\text{ft}^2\\) (sides \\(${L / 4}\\) by \\(${L / 2}\\))`,
+      numeric: { value: (L * L) / 8, label: "Largest area (ft²)" },
+    };
+  }
+  if (kind === 1) {
+    const s = 6 * ri(1, 5), x = s / 6, V = x * (s - 2 * x) ** 2;
+    return {
+      section: "4.7", kind: "Optimization: open box",
+      question: `An open box is made from a ${s} in by ${s} in square of cardboard by cutting equal squares of side \\(x\\) from each corner and folding up the sides. Find the largest possible volume.`,
+      hint: `<p>\\(V(x)=x(${s}-2x)^2\\) on \\(0\\le x\\le ${s / 2}\\). Set \\(V'(x)=0\\).</p>`,
+      steps: [
+        `<p><strong>Volume.</strong> \\(V(x)=x(${s}-2x)^2\\).</p>`,
+        `<p><strong>Derivative.</strong> \\(V'(x)=(${s}-2x)^2-4x(${s}-2x)=(${s}-2x)(${s}-6x)\\).</p>`,
+        `<p><strong>Critical numbers.</strong> \\(x=${s / 2}\\) (volume 0) or \\(x=${x}\\).</p>`,
+        `<p><strong>Volume.</strong> \\(V(${x})=${x}\\cdot${s - 2 * x}^2=${V}\\)</p>`,
+      ],
+      answer: `\\(${V}\\ \\text{in}^3\\) at \\(x=${x}\\)`,
+      numeric: { value: V, label: "Largest volume (in³)" },
+    };
+  }
+  const S = 2 * ri(5, 40);
+  return {
+    section: "4.7", kind: "Optimization: numbers",
+    question: `Two positive numbers add up to ${S}. What is the largest possible value of their product?`,
+    hint: `<p>Call them \\(x\\) and \\(${S}-x\\). Maximize \\(P(x)=x(${S}-x)\\).</p>`,
+    steps: [
+      `<p><strong>Product.</strong> \\(P(x)=${S}x-x^2\\).</p>`,
+      `<p><strong>Critical number.</strong> \\(P'(x)=${S}-2x=0\\Rightarrow x=${S / 2}\\). \\(P''=-2<0\\), so it's a max.</p>`,
+      `<p><strong>Product.</strong> \\(${S / 2}\\cdot${S / 2}=${(S * S) / 4}\\)</p>`,
+    ],
+    answer: `\\(${(S * S) / 4}\\)`, numeric: { value: (S * S) / 4, label: "Largest product" },
+  };
+}
+
+/* ---------- §4.9 ---------- */
+function antiderivIVP(): GenProblem {
+  const m = nz(-3, 3), n = nz(-4, 4), c = ri(-6, 6), k = ri(-9, 9);
+  // f'(x) = 3m x^2 + 2n x + c, f(1) = k
+  const F = P([[m, 3], [n, 2], [c, 1]]);
+  const C = k - (m + n + c);
+  const f2 = 8 * m + 4 * n + 2 * c + C;
+  return {
+    section: "4.9", kind: "Antiderivative with an initial condition",
+    question: `Find \\(f\\) if \\(f'(x)=${poly([[3 * m, 2], [2 * n, 1], [c, 0]])}\\) and \\(f(1)=${k}\\). Then find \\(f(2)\\).`,
+    hint: `<p>Reverse the power rule: \\(\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\). Then use \\(f(1)=${k}\\) to find \\(C\\).</p>`,
+    steps: [
+      `<p><strong>Antiderivative.</strong> \\(f(x)=${polyTeX(F)}+C\\)</p>`,
+      `<p><strong>Use \\(f(1)=${k}\\).</strong> \\(${m + n + c}+C=${k}\\Rightarrow C=${C}\\)</p>`,
+      `<p><strong>So</strong> \\(f(x)=${polyTeX(P([[m, 3], [n, 2], [c, 1], [C, 0]]))}\\), and \\(f(2)=${f2}\\).</p>`,
+    ],
+    answer: `\\(f(x)=${polyTeX(P([[m, 3], [n, 2], [c, 1], [C, 0]]))}\\), \\(f(2)=${f2}\\)`,
+    numeric: { value: f2, label: "f(2)" },
+  };
+}
+
+function antiderivMixed(): GenProblem {
+  const a = nz(-6, 6), b = nz(-5, 5), c = nz(-4, 4), n = ri(2, 4);
+  return {
+    section: "4.9", kind: "General antiderivative",
+    question: `Find the most general antiderivative of \\(f(x)=${a}\\sqrt{x}${b < 0 ? "-" : "+"}\\frac{${Math.abs(b) * n}}{x^{${n + 1}}}${c < 0 ? "-" : "+"}${Math.abs(c) === 1 ? "" : Math.abs(c)}\\cos x\\).`,
+    hint: `<p>Rewrite as powers: \\(\\sqrt{x}=x^{1/2}\\), \\(\\frac{1}{x^{${n + 1}}}=x^{-${n + 1}}\\). And \\(\\int\\cos x\\,dx=\\sin x\\).</p>`,
+    steps: [
+      `<p><strong>Rewrite.</strong> \\(f(x)=${a}x^{1/2}${b < 0 ? "-" : "+"}${Math.abs(b) * n}x^{-${n + 1}}${c < 0 ? "-" : "+"}${Math.abs(c) === 1 ? "" : Math.abs(c)}\\cos x\\)</p>`,
+      `<p><strong>Power rule backwards.</strong> \\(\\int x^{1/2}dx=\\frac23x^{3/2}\\), \\(\\int x^{-${n + 1}}dx=-\\frac{1}{${n}}x^{-${n}}\\).</p>`,
+      `<p class="why">Check by differentiating your answer: you should get \\(f(x)\\) back.</p>`,
+    ],
+    answer: `\\(F(x)=${frac(2 * a, 3)}x^{3/2}${-b < 0 ? "-" : "+"}\\frac{${Math.abs(b)}}{x^{${n}}}${c < 0 ? "-" : "+"}${Math.abs(c) === 1 ? "" : Math.abs(c)}\\sin x+C\\)`,
+  };
+}
+
+/* ---------- §5.1 ---------- */
+function riemann(): GenProblem {
+  const n = pick([3, 4]), dx = pick([1, 2]), c = ri(0, 5), side = pick(["left", "right"] as const);
+  const b = n * dx;
+  const xs = Array.from({ length: n }, (_, i) => (side === "left" ? i : i + 1) * dx);
+  const ys = xs.map((x) => x * x + c);
+  const sum = dx * ys.reduce((s, y) => s + y, 0);
+  return {
+    section: "5.1", kind: `${side === "left" ? "Left" : "Right"} Riemann sum`,
+    question: `Estimate the area under \\(f(x)=x^2${c ? "+" + c : ""}\\) from \\(x=0\\) to \\(x=${b}\\) using ${n} rectangles and ${side} endpoints (\\(${side === "left" ? "L" : "R"}_{${n}}\\)).`,
+    hint: `<p>\\(\\Delta x=\\frac{${b}-0}{${n}}=${dx}\\). Use the ${side} endpoint of each subinterval as the height.</p>`,
+    steps: [
+      `<p><strong>Width.</strong> \\(\\Delta x=${dx}\\). ${side === "left" ? "Left" : "Right"} endpoints: \\(${xs.join(",\\ ")}\\).</p>`,
+      `<p><strong>Heights.</strong> ${xs.map((x, i) => `\\(f(${x})=${ys[i]}\\)`).join(", ")}.</p>`,
+      `<p><strong>Sum.</strong> \\(${dx}\\,(${ys.join("+")})=${sum}\\)</p>`,
+      `<p class="why">\\(f\\) is increasing here, so the ${side} sum is an ${side === "left" ? "under" : "over"}estimate.</p>`,
+    ],
+    answer: `\\(${side === "left" ? "L" : "R"}_{${n}}=${sum}\\)`,
+    numeric: { value: sum, label: "Estimate" },
+  };
+}
+
+/* ---------- §5.2 / §5.4 ---------- */
+function definitePoly(section: "5.2" | "5.4"): GenProblem {
+  const m = nz(-3, 3), n = ri(-4, 4), c = ri(-6, 6);
+  const a = ri(-2, 1), b = ri(a + 1, 3);
+  const F = P([[m, 3], [n, 2], [c, 1]]);
+  const Fb = evalPoly(F, b), Fa = evalPoly(F, a), v = Fb - Fa;
+  return {
+    section, kind: section === "5.2" ? "Definite integral" : "Evaluate with FTC Part 2",
+    question: `Evaluate \\(\\displaystyle\\int_{${a}}^{${b}}\\left(${poly([[3 * m, 2], [2 * n, 1], [c, 0]])}\\right)dx\\).`,
+    hint: `<p>Find an antiderivative \\(F\\), then compute \\(F(${b})-F(${a})\\).</p>`,
+    steps: [
+      `<p><strong>Antiderivative.</strong> \\(F(x)=${polyTeX(F)}\\)</p>`,
+      `<p><strong>Top minus bottom.</strong> \\(F(${b})-F(${a})=${Fb}-(${Fa})=${v}\\)</p>`,
+    ],
+    answer: `\\(${v}\\)`, numeric: { value: v, label: "Value" },
+  };
+}
+
+/* ---------- §5.3 ---------- */
+function ftc1(): GenProblem {
+  const k = ri(2, 4), g = pick([
+    { t: "\\sqrt{1+t^3}", x: (u: string) => `\\sqrt{1+${u}^3}` },
+    { t: "\\cos(t^2)", x: (u: string) => `\\cos\\big(${u}^2\\big)` },
+    { t: "\\frac{1}{1+t^4}", x: (u: string) => `\\frac{1}{1+${u}^4}` },
+    { t: "e^{t^2}", x: (u: string) => `e^{${u}^2}` },
+  ]);
+  const up = pick([true, false]);
+  const u = `(x^{${k}})`;
+  return {
+    section: "5.3", kind: "FTC Part 1 with the Chain Rule",
+    question: up
+      ? `Find \\(\\dfrac{d}{dx}\\displaystyle\\int_{1}^{x^{${k}}}${g.t}\\,dt\\).`
+      : `Find \\(\\dfrac{d}{dx}\\displaystyle\\int_{x^{${k}}}^{5}${g.t}\\,dt\\).`,
+    hint: `<p>FTC 1: \\(\\frac{d}{dx}\\int_a^{u}f(t)\\,dt=f(u)\\cdot u'\\). ${up ? "" : "Flip the limits first, which adds a minus sign."}</p>`,
+    steps: [
+      ...(up ? [] : [`<p><strong>Flip.</strong> \\(\\int_{x^{${k}}}^{5}=-\\int_{5}^{x^{${k}}}\\)</p>`]),
+      `<p><strong>Plug in the upper limit.</strong> \\(f(x^{${k}})=${g.x(u)}\\)</p>`,
+      `<p><strong>Times its derivative.</strong> \\((x^{${k}})'=${k}x^{${k - 1}}\\)</p>`,
+    ],
+    answer: `\\(${up ? "" : "-"}${k}x^{${k - 1}}\\,${g.x(u)}\\)`,
+  };
+}
+
+function ftc2Trig(): GenProblem {
+  const v = pick([
+    { q: "\\int_0^{\\pi/2}\\cos x\\,dx", F: "\\sin x", w: "\\sin\\frac{\\pi}{2}-\\sin0", a: "1", n: 1 },
+    { q: "\\int_0^{\\pi}\\sin x\\,dx", F: "-\\cos x", w: "-\\cos\\pi+\\cos0", a: "2", n: 2 },
+    { q: "\\int_0^{\\pi/4}\\sec^2x\\,dx", F: "\\tan x", w: "\\tan\\frac{\\pi}{4}-\\tan0", a: "1", n: 1 },
+    { q: "\\int_1^{e^2}\\frac{1}{x}\\,dx", F: "\\ln|x|", w: "\\ln e^2-\\ln1", a: "2", n: 2 },
+    { q: "\\int_0^{1}\\frac{1}{1+x^2}\\,dx", F: "\\arctan x", w: "\\arctan1-\\arctan0", a: "\\frac{\\pi}{4}", n: Math.PI / 4 },
+    { q: "\\int_0^{\\ln 3}e^x\\,dx", F: "e^x", w: "e^{\\ln3}-e^0", a: "2", n: 2 },
+  ]);
+  return {
+    section: "5.3", kind: "FTC Part 2",
+    question: `Evaluate \\(\\displaystyle${v.q}\\).`,
+    hint: `<p>Find an antiderivative, then top minus bottom.</p>`,
+    steps: [`<p><strong>Antiderivative.</strong> \\(${v.F}\\)</p>`, `<p><strong>Evaluate.</strong> \\(${v.w}=${v.a}\\)</p>`],
+    answer: `\\(${v.a}\\)`, numeric: { value: v.n, label: "Value (pi is OK, e.g. pi/4)" },
+  };
+}
+
+/* ---------- §5.5 ---------- */
+function uSub(): GenProblem {
+  const n = ri(2, 5), a = ri(1, 4);
+  if (Math.random() < 0.5) {
+    const v = ((1 + a) ** (n + 1) - a ** (n + 1)) / (n + 1);
+    return {
+      section: "5.5", kind: "Substitution, definite",
+      question: `Evaluate \\(\\displaystyle\\int_0^1 2x\\,(x^2+${a})^{${n}}\\,dx\\).`,
+      hint: `<p>Let \\(u=x^2+${a}\\), so \\(du=2x\\,dx\\). Change the limits: \\(x=0\\Rightarrow u=${a}\\), \\(x=1\\Rightarrow u=${a + 1}\\).</p>`,
+      steps: [
+        `<p><strong>Substitute.</strong> \\(u=x^2+${a}\\), \\(du=2x\\,dx\\). New limits \\(${a}\\) to \\(${a + 1}\\).</p>`,
+        `<p><strong>Integrate.</strong> \\(\\displaystyle\\int_{${a}}^{${a + 1}}u^{${n}}\\,du=\\left[\\frac{u^{${n + 1}}}{${n + 1}}\\right]_{${a}}^{${a + 1}}\\)</p>`,
+        `<p><strong>Evaluate.</strong> \\(\\dfrac{${(a + 1) ** (n + 1)}-${a ** (n + 1)}}{${n + 1}}=${frac((a + 1) ** (n + 1) - a ** (n + 1), n + 1)}\\)</p>`,
+      ],
+      answer: `\\(${frac((a + 1) ** (n + 1) - a ** (n + 1), n + 1)}\\)`, numeric: { value: v, label: "Value" },
+    };
+  }
+  const k = nz(2, 6);
+  const f = pick([
+    { q: `x^{${n - 1}}\\cos(x^{${n}})`, u: `x^{${n}}`, du: `${n}x^{${n - 1}}`, r: `\\frac{1}{${n}}\\sin(x^{${n}})` },
+    { q: `x\\,e^{${k}x^2}`, u: `${k}x^2`, du: `${2 * k}x`, r: `\\frac{1}{${2 * k}}e^{${k}x^2}` },
+    { q: `\\frac{x}{x^2+${a}}`, u: `x^2+${a}`, du: `2x`, r: `\\frac12\\ln(x^2+${a})` },
+    { q: `\\sin^{${n}}x\\cos x`, u: `\\sin x`, du: `\\cos x`, r: `\\frac{\\sin^{${n + 1}}x}{${n + 1}}` },
+  ]);
+  return {
+    section: "5.5", kind: "Substitution, indefinite",
+    question: `Find \\(\\displaystyle\\int ${f.q}\\,dx\\).`,
+    hint: `<p>Look for an inside function whose derivative is also there (up to a constant). Try \\(u=${f.u}\\).</p>`,
+    steps: [
+      `<p><strong>Pick \\(u\\).</strong> \\(u=${f.u}\\), \\(du=${f.du}\\,dx\\).</p>`,
+      `<p><strong>Rewrite, integrate in \\(u\\), then put \\(x\\) back.</strong></p>`,
+      `<p class="why">Check by differentiating: the Chain Rule should give back the integrand.</p>`,
+    ],
+    answer: `\\(${f.r}+C\\)`,
+  };
+}
+
 export const GENERATORS: Record<GenSection, (() => GenProblem)[]> = {
   "2.8": [defQuadratic, slopeQuadratic],
   "3.1": [polyDeriv, rewritePowers, tangentCubic],
@@ -812,11 +1116,24 @@ export const GENERATORS: Record<GenSection, (() => GenProblem)[]> = {
   "3.10": [linSqrt, linCbrt, linearization, differential],
   "3.11": [hypDeriv, coshLn, hypIdentity],
   "4.1": [critCubic, closedInterval, closedInterval],
+  "4.3": [incDec, concavity],
+  "4.4": [lhospital],
+  "4.7": [optimize],
+  "4.9": [antiderivIVP, antiderivMixed],
+  "5.1": [riemann],
+  "5.2": [() => definitePoly("5.2")],
+  "5.3": [ftc1, ftc2Trig],
+  "5.4": [() => definitePoly("5.4")],
+  "5.5": [uSub, uSub],
 };
 
 export function generate(section: GenSection | GenMix): GenProblem {
-  const s =
-    section === "mixed" ? pick([...Q3, ...Q4]) : section === "mixed-q3" ? pick(Q3) : section === "mixed-q4" ? pick(Q4) : section;
+  const mixes: Record<GenMix, GenSection[]> = {
+    mixed: [...Q3, ...Q4], "mixed-q3": Q3, "mixed-q4": Q4, "mixed-ch4": CH4, "mixed-ch5": CH5,
+    // the final weights the newest chapters a bit more
+    "mixed-final": [...Q3, ...Q4, ...CH4, ...CH4, ...CH5, ...CH5],
+  };
+  const s = section in mixes ? pick(mixes[section as GenMix]) : (section as GenSection);
   return pick(GENERATORS[s])();
 }
 

@@ -35,7 +35,7 @@ function renderBlock(b: Block): Block {
     case "examples":
       return { ...b, items: b.items.map((i) => ({ ...i, html: tex(i.html) })) };
     case "traps":
-      return { ...b, items: b.items.map((i) => ({ ...i, html: tex(i.html) })) };
+      return { ...b, items: b.items.map((i) => ({ ...i, title: tex(i.title), html: tex(i.html) })) };
     case "practice":
       return {
         ...b,

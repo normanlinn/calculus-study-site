@@ -7,6 +7,9 @@ import { recordGen, useGenStats } from "@/lib/genstats";
 
 type Pick = GenSection | GenMix;
 const GROUPS: { label: string; items: { id: Pick; label: string }[] }[] = [
+  { label: "Final", items: [{ id: "mixed-final", label: "Everything, Ch. 2–5" }] },
+  { label: "Ch. 5", items: [{ id: "mixed-ch5", label: "Mix" }, { id: "5.1", label: "5.1" }, { id: "5.2", label: "5.2" }, { id: "5.3", label: "5.3" }, { id: "5.4", label: "5.4" }, { id: "5.5", label: "5.5" }] },
+  { label: "Ch. 4", items: [{ id: "mixed-ch4", label: "Mix" }, { id: "4.1", label: "4.1" }, { id: "4.3", label: "4.3" }, { id: "4.4", label: "4.4" }, { id: "4.7", label: "4.7" }, { id: "4.9", label: "4.9" }] },
   { label: "Midterm 2", items: [{ id: "mixed", label: "Everything" }] },
   { label: "Quiz 4", items: [{ id: "mixed-q4", label: "Mix" }, { id: "3.6", label: "3.6" }, { id: "3.9", label: "3.9" }, { id: "3.10", label: "3.10" }, { id: "3.11", label: "3.11" }, { id: "4.1", label: "4.1" }] },
   { label: "Quiz 3", items: [{ id: "mixed-q3", label: "Mix" }, { id: "2.8", label: "2.8" }, { id: "3.1", label: "3.1" }, { id: "3.2", label: "3.2" }, { id: "3.3", label: "3.3" }, { id: "3.4", label: "3.4" }, { id: "3.5", label: "3.5" }] },
@@ -15,7 +18,7 @@ const GROUPS: { label: string; items: { id: Pick; label: string }[] }[] = [
 type Verdict = "right" | "wrong" | null;
 
 export default function Generator() {
-  const [section, setSection] = useState<Pick>("mixed");
+  const [section, setSection] = useState<Pick>("mixed-final");
   const [prob, setProb] = useState<GenProblem | null>(null);
   const [n, setN] = useState(0);
   const [hint, setHint] = useState(false);
@@ -32,7 +35,7 @@ export default function Generator() {
   }, []);
 
   // first problem after mount, so the server and browser renders match
-  useEffect(() => next("mixed-q4"), [next]);
+  useEffect(() => next("mixed-final"), [next]);
 
   const html = useMemo(() => prob && {
     q: tex(prob.question), hint: tex(prob.hint), steps: prob.steps.map(tex), answer: tex(prob.answer),

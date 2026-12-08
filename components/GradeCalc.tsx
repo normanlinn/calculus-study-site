@@ -60,7 +60,7 @@ export default function GradeCalc() {
 
   const upd = (fn: (d: State) => void) => { const d = structuredClone(s); fn(d); setS(d); };
   const field = (val: Score, set: (v: Score) => void, label: string, id: string) => (
-    <div className="gc-score">
+    <div className="gc-score" key={id}>
       <label htmlFor={id}>{label}</label>
       <span>
         <input id={id} inputMode="decimal" placeholder="score" value={val.got} onChange={(e) => set({ ...val, got: e.target.value })} />

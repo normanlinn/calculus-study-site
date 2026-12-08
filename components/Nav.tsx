@@ -169,6 +169,14 @@ export default function Nav() {
   const navWrapRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => setOpenMenu(null), [path]);
+  // On phones the chapter row scrolls sideways: bring the current chapter into view.
+  useEffect(() => {
+    const nav = navWrapRef.current?.querySelector<HTMLElement>(".navlinks");
+    const on = nav?.querySelector<HTMLElement>(".navlink.active");
+    if (!nav || !on || nav.scrollWidth <= nav.clientWidth) return;
+    const a = on.getBoundingClientRect(), b = nav.getBoundingClientRect();
+    nav.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+  }, [path]);
   useEffect(() => {
     if (!openMenu) return;
     const onDown = (e: PointerEvent) => {
