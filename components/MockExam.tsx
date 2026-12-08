@@ -8,12 +8,18 @@ import { recordGen } from "@/lib/genstats";
 // Midterm 2: one problem from every section on it; the full exam adds a second from the heavier ones.
 const SHORT: GenSection[] = ["2.8", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.9", "3.10", "3.11", "4.1"];
 const FULL: GenSection[] = [...SHORT, "3.4", "3.5", "3.9", "4.1"];
+// Midterm 1: Ch. 2 (limits, continuity, the derivative's definition).
+const M1: GenSection[] = ["2.3", "2.3", "2.5", "2.6", "2.6", "2.7", "2.8", "2.8"];
+// Midterm 3: §4.3–5.5.
+const M3: GenSection[] = ["4.3", "4.3", "4.4", "4.4", "4.7", "4.9", "4.9", "5.1", "5.2", "5.3", "5.3", "5.4", "5.5", "5.5"];
 // Final: everything, weighted toward Ch. 4–5.
-const FINAL: GenSection[] = ["3.1", "3.2", "3.4", "3.5", "3.6", "3.9", "4.1", "4.3", "4.4", "4.7", "4.9", "5.1", "5.3", "5.4", "5.5", "5.5"];
+const FINAL: GenSection[] = ["2.3", "2.6", "3.1", "3.2", "3.4", "3.5", "3.6", "3.9", "4.1", "4.3", "4.4", "4.7", "4.9", "5.1", "5.3", "5.4", "5.5", "5.5"];
 const LENGTHS = {
   final: { list: FINAL, label: `Final · ${FINAL.length} problems · ${FINAL.length * 5} min` },
+  m1: { list: M1, label: `Midterm 1 · ${M1.length} problems · ${M1.length * 5} min` },
   short: { list: SHORT, label: `Midterm 2 · ${SHORT.length} problems · ${SHORT.length * 5} min` },
   full: { list: FULL, label: `Midterm 2 long · ${FULL.length} problems · ${FULL.length * 5} min` },
+  m3: { list: M3, label: `Midterm 3 · ${M3.length} problems · ${M3.length * 5} min` },
 };
 const MIN_PER_PROBLEM = 5;
 

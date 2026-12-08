@@ -2,11 +2,12 @@ import { compile } from "./expr";
 
 // Random practice problems with worked solutions. Text uses TeX between \( \) and \[ \]; render with tex().
 
-export type GenSection = "2.8" | "3.1" | "3.2" | "3.3" | "3.4" | "3.5" | "3.6" | "3.9" | "3.10" | "3.11" | "4.1"
+export type GenSection = "2.3" | "2.5" | "2.6" | "2.7" | "2.8" | "3.1" | "3.2" | "3.3" | "3.4" | "3.5" | "3.6" | "3.9" | "3.10" | "3.11" | "4.1"
   | "4.3" | "4.4" | "4.7" | "4.9" | "5.1" | "5.2" | "5.3" | "5.4" | "5.5";
-export type GenMix = "mixed" | "mixed-q3" | "mixed-q4" | "mixed-ch4" | "mixed-ch5" | "mixed-final";
+export type GenMix = "mixed" | "mixed-q3" | "mixed-q4" | "mixed-ch2" | "mixed-ch4" | "mixed-ch5" | "mixed-final";
 const Q3: GenSection[] = ["2.8", "3.1", "3.2", "3.3", "3.4", "3.5"];
 const Q4: GenSection[] = ["3.6", "3.9", "3.10", "3.11", "4.1"];
+const CH2: GenSection[] = ["2.3", "2.5", "2.6", "2.7", "2.8"];
 const CH4: GenSection[] = ["4.1", "4.3", "4.4", "4.7", "4.9"];
 const CH5: GenSection[] = ["5.1", "5.2", "5.3", "5.4", "5.5"];
 
@@ -83,6 +84,94 @@ const deriv = (a: Poly): Poly => {
 };
 const polyTeX = (a: Poly) => poly([...a.entries()].sort((x, y) => y[0] - x[0]).map(([p, c]) => [c, p]));
 const evalPoly = (a: Poly, x: number) => [...a.entries()].reduce((s, [p, c]) => s + c * x ** p, 0);
+
+/* ---------- §2.3 ---------- */
+function limitFactor(): GenProblem {
+  const a = nz(-5, 5);
+  let b = nz(-6, 6);
+  if (b === -a) b = a + 1;
+  if (Math.random() < 0.6) {
+    const num = poly([[1, 2], [b - a, 1], [-a * b, 0]]);
+    return {
+      section: "2.3", kind: "Limit by factoring (0/0)",
+      question: `Evaluate \\(\\displaystyle\\lim_{x\\to${a}}\\frac{${num}}{${poly([[1, 1], [-a, 0]])}}\\).`,
+      hint: `<p>Plugging in gives \\(\\frac00\\). Factor the top: one factor will cancel with the bottom.</p>`,
+      steps: [
+        `<p><strong>Check.</strong> At \\(x=${a}\\) the top and bottom are both \\(0\\).</p>`,
+        `<p><strong>Factor.</strong> \\(${num}=(${poly([[1, 1], [-a, 0]])})(${poly([[1, 1], [b, 0]])})\\)</p>`,
+        `<p><strong>Cancel, then plug in.</strong> \\(\\displaystyle\\lim_{x\\to${a}}(${poly([[1, 1], [b, 0]])})=${a + b}\\)</p>`,
+      ],
+      answer: `\\(${a + b}\\)`, numeric: { value: a + b, label: "Limit" },
+    };
+  }
+  const k = ri(1, 5);
+  return {
+    section: "2.3", kind: "Limit with a root (conjugate)",
+    question: `Evaluate \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+${k * k}}-${k}}{x}\\).`,
+    hint: `<p>It's \\(\\frac00\\). Multiply the top and bottom by the conjugate \\(\\sqrt{x+${k * k}}+${k}\\).</p>`,
+    steps: [
+      `<p><strong>Conjugate.</strong> \\(\\dfrac{(\\sqrt{x+${k * k}}-${k})(\\sqrt{x+${k * k}}+${k})}{x(\\sqrt{x+${k * k}}+${k})}=\\dfrac{x}{x(\\sqrt{x+${k * k}}+${k})}\\)</p>`,
+      `<p><strong>Cancel \\(x\\), then plug in.</strong> \\(\\dfrac{1}{\\sqrt{${k * k}}+${k}}=${frac(1, 2 * k)}\\)</p>`,
+    ],
+    answer: `\\(${frac(1, 2 * k)}\\)`, numeric: { value: 1 / (2 * k), label: "Limit" },
+  };
+}
+
+/* ---------- §2.5 ---------- */
+function continuityConst(): GenProblem {
+  const a = ri(1, 3), c = nz(-5, 5), p = ri(-6, 6);
+  const q = c * a + p - a * a;
+  return {
+    section: "2.5", kind: "Make a piecewise function continuous",
+    question: `For what value of \\(c\\) is \\(f(x)=\\begin{cases} cx${p < 0 ? "-" : "+"}${Math.abs(p)} & x<${a} \\\\ ${poly([[1, 2], [q, 0]])} & x\\ge ${a}\\end{cases}\\) continuous everywhere?`,
+    hint: `<p>Each piece is continuous on its own. At \\(x=${a}\\), the left limit must equal the right limit: set the pieces equal at \\(x=${a}\\).</p>`,
+    steps: [
+      `<p><strong>Left limit.</strong> \\(c(${a})${p < 0 ? "-" : "+"}${Math.abs(p)}=${a === 1 ? "" : a}c${p < 0 ? "-" : "+"}${Math.abs(p)}\\)</p>`,
+      `<p><strong>Right limit (and \\(f(${a})\\)).</strong> \\(${a}^2${q < 0 ? "-" : "+"}${Math.abs(q)}=${a * a + q}\\)</p>`,
+      `<p><strong>Set equal.</strong> \\(${a === 1 ? "" : a}c${p < 0 ? "-" : "+"}${Math.abs(p)}=${a * a + q}\\Rightarrow c=${c}\\)</p>`,
+    ],
+    answer: `\\(c=${c}\\)`, numeric: { value: c, label: "c" },
+  };
+}
+
+/* ---------- §2.6 ---------- */
+function limitInfinity(): GenProblem {
+  const a = nz(-6, 6), d = nz(1, 7), b = ri(-9, 9), e = ri(-9, 9);
+  const top = pick([2, 1]);
+  const num = top === 2 ? poly([[a, 2], [b, 1], [3, 0]]) : poly([[a, 1], [b, 0]]);
+  const den = poly([[d, 2], [e, 1], [1, 0]]);
+  const v = top === 2 ? a / d : 0;
+  return {
+    section: "2.6", kind: "Limit at infinity",
+    question: `Evaluate \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{${num}}{${den}}\\).`,
+    hint: `<p>Divide the top and bottom by the highest power of \\(x\\) in the denominator, \\(x^2\\). Terms like \\(\\frac{1}{x}\\) go to \\(0\\).</p>`,
+    steps: [
+      `<p><strong>Divide by \\(x^2\\).</strong> Every term with \\(x\\) left in a denominator goes to \\(0\\).</p>`,
+      top === 2
+        ? `<p><strong>Leading terms win.</strong> \\(\\dfrac{${a}}{${d}}=${frac(a, d)}\\). So \\(y=${frac(a, d)}\\) is a horizontal asymptote.</p>`
+        : `<p><strong>The top has a lower degree.</strong> \\(\\dfrac{0}{${d}}=0\\). So \\(y=0\\) is a horizontal asymptote.</p>`,
+    ],
+    answer: `\\(${top === 2 ? frac(a, d) : "0"}\\)`, numeric: { value: v, label: "Limit" },
+  };
+}
+
+/* ---------- §2.7 ---------- */
+function velocity(): GenProblem {
+  const a = nz(-5, 5), b = ri(-9, 9), k = ri(1, 4);
+  const s = poly([[a, 2], [b, 1]]).replace(/x/g, "t");
+  const v = 2 * a * k + b;
+  return {
+    section: "2.7", kind: "Instantaneous velocity (limit definition)",
+    question: `A particle's position is \\(s(t)=${s}\\) meters after \\(t\\) seconds. Use \\(\\displaystyle v(${k})=\\lim_{h\\to0}\\frac{s(${k}+h)-s(${k})}{h}\\) to find its velocity at \\(t=${k}\\).`,
+    hint: `<p>Expand \\(s(${k}+h)\\), subtract \\(s(${k})\\), factor out \\(h\\), cancel, then let \\(h\\to0\\).</p>`,
+    steps: [
+      `<p><strong>Compute.</strong> \\(s(${k})=${a * k * k + b * k}\\).</p>`,
+      `<p><strong>Difference.</strong> \\(s(${k}+h)-s(${k})=${join([{ c: 2 * a * k + b, body: "h" }, { c: a, body: "h^2" }])}\\)</p>`,
+      `<p><strong>Divide by \\(h\\), let \\(h\\to0\\).</strong> \\(${join([{ c: 2 * a * k + b, body: "" }, { c: a, body: "h" }])}\\to${v}\\)</p>`,
+    ],
+    answer: `\\(${v}\\ \\text{m/s}\\)`, numeric: { value: v, label: "Velocity (m/s)" },
+  };
+}
 
 /* ---------- §2.8 ---------- */
 function defQuadratic(): GenProblem {
@@ -1105,6 +1194,10 @@ function uSub(): GenProblem {
 }
 
 export const GENERATORS: Record<GenSection, (() => GenProblem)[]> = {
+  "2.3": [limitFactor],
+  "2.5": [continuityConst],
+  "2.6": [limitInfinity],
+  "2.7": [velocity],
   "2.8": [defQuadratic, slopeQuadratic],
   "3.1": [polyDeriv, rewritePowers, tangentCubic],
   "3.2": [productRule, quotientLinear, powerTimesExp],
@@ -1129,9 +1222,9 @@ export const GENERATORS: Record<GenSection, (() => GenProblem)[]> = {
 
 export function generate(section: GenSection | GenMix): GenProblem {
   const mixes: Record<GenMix, GenSection[]> = {
-    mixed: [...Q3, ...Q4], "mixed-q3": Q3, "mixed-q4": Q4, "mixed-ch4": CH4, "mixed-ch5": CH5,
+    mixed: [...Q3, ...Q4], "mixed-q3": Q3, "mixed-q4": Q4, "mixed-ch2": CH2, "mixed-ch4": CH4, "mixed-ch5": CH5,
     // the final weights the newest chapters a bit more
-    "mixed-final": [...Q3, ...Q4, ...CH4, ...CH4, ...CH5, ...CH5],
+    "mixed-final": [...CH2, ...Q3, ...Q4, ...CH4, ...CH4, ...CH5, ...CH5],
   };
   const s = section in mixes ? pick(mixes[section as GenMix]) : (section as GenSection);
   return pick(GENERATORS[s])();

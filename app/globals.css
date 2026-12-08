@@ -1213,3 +1213,11 @@ input, select, textarea { font-family: var(--font-body); }
 .countdowns a:hover .countdown { outline: none; border-color: var(--accent); }
 .unit-head { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 20px; }
 .unit-head span { font: 600 12px var(--font-mono); color: var(--muted); letter-spacing: .04em; }
+
+/* Primary buttons: solid accent with a text color that always contrasts.
+   Overrides the older animated ink gradient on .cta:not(.ghost), which made text unreadable in light mode. */
+.cta:not(.ghost) {
+  background: var(--accent); background-size: auto; animation: none;
+  color: var(--on-accent);
+}
+.cta:not(.ghost) * { color: inherit; }
