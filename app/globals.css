@@ -527,7 +527,7 @@ h3[id] { scroll-margin-top: 80px; }
 .mock-item.wrong { border-color: var(--bad); }
 .mock-item .gen-answer input { width: 180px; }
 .mock-review { display: grid; gap: 8px; border-top: 1px dashed var(--line); padding-top: 8px; }
-@media (max-width: 760px) { .mock-bar { top: calc(env(safe-area-inset-top, 0px) + 106px); } }
+@media (max-width: 760px) { .mock-bar { top: calc(env(safe-area-inset-top, 0px) + 104px); } }
 
 /* Grade calculator */
 .gc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
@@ -624,7 +624,7 @@ h3[id] { scroll-margin-top: 80px; }
 .es-grade.g-A, .es-grade.g-B { background: var(--good-soft); color: var(--good); box-shadow: 0 0 0 2px var(--good) inset; }
 .es-grade.g-C { background: var(--accent-soft); color: var(--accent); }
 .es-reset { border: 0; background: none; color: var(--muted); font: 600 12px var(--font-mono); text-decoration: underline; cursor: pointer; }
-@media (max-width: 760px) { .exam-score { top: 108px; gap: 10px; padding: 8px 10px; } .es-num b { font-size: 24px; } .es-reset { display: none; } }
+@media (max-width: 760px) { .exam-score { top: 104px; gap: 10px; padding: 8px 10px; } .es-num b { font-size: 24px; } .es-reset { display: none; } }
 
 /* Hero: drifting aurora and floating math symbols */
 .home-hero { isolation: isolate; }

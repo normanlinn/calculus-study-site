@@ -18555,6 +18555,18 @@ export const sections: Section[] = [
     ]
    },
    {
+     "type": "heading",
+     "text": "Timed mock final",
+     "id": "mock-final"
+   },
+   {
+     "type": "prose",
+     "html": "<p>Fresh problems from every chapter each time, weighted toward Ch. 4 and 5. Set a timer, work on paper with no calculator, then check. Missed sections are linked at the end. Want more of one kind? Use the <a href=\"/generate/\">problem generator</a>.</p>"
+   },
+   {
+     "type": "mock"
+   },
+   {
     "type": "heading",
     "text": "No calculator: what that changes"
    },
@@ -26972,9 +26984,9 @@ export const sections: Section[] = [
  {
   "id": "quiz",
   "slug": "quick-quiz",
-  "num": "Midterm 2 review",
+  "num": "Final review",
   "title": "Quick quiz",
-  "lede": "Fast multiple-choice questions with instant feedback. Pick Midterm 2 (all 28), Quiz 4 (§3.6–4.1) or Quiz 3 (§2.8–3.5).",
+  "lede": "Fast multiple-choice questions with instant feedback. Pick the Final set, one exam or quiz, or Everything for every question.",
   "blocks": [
    {
     "type": "quiz",
@@ -28334,7 +28346,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p>Pick a section, or <strong>Mixed</strong> for exam-style variety. Every problem is new: the numbers are random, but the steps are the same ones you'll use on the quiz. Number answers are checked for you. For the others, open the solution and mark whether you got it.</p>"
+    "html": "<p>Pick a section, or <strong>Everything, Ch. 2–5</strong> for final-exam variety. Every problem is new: the numbers are random, but the steps are the same ones you'll use on the quiz. Number answers are checked for you. For the others, open the solution and mark whether you got it.</p>"
    },
    {
     "type": "generator"
