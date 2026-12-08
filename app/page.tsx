@@ -26,6 +26,29 @@ function Cards({ list }: { list: Section[] }) {
   );
 }
 
+const studyPackets = [
+  {
+    file: "targeted-final-practice.pdf",
+    title: "Targeted final practice",
+    description: "20 new problems with worked answers, based on the mistakes marked on the quizzes and midterms.",
+  },
+  {
+    file: "blank-quizzes-and-midterms.pdf",
+    title: "Blank quizzes and midterms",
+    description: "Redo Quizzes 1–6 and Midterms 1 and 3 with blank graphs and space to show your work.",
+  },
+  {
+    file: "quiz-midterm-comparison.pdf",
+    title: "Quiz and midterm comparison",
+    description: "See which problem types repeat and how the midterms change them.",
+  },
+  {
+    file: "annotated-assessment-scans.pdf",
+    title: "Annotated assessment scans",
+    description: "Scans of Quizzes 1–6 and Midterms 1 and 3 with handwritten work and feedback. Names and total scores are covered. Midterm 2 is unavailable.",
+  },
+];
+
 export default function Home() {
   const m3Own = sections.filter((s) => s.unit === "m3");
   const m3 = [m3Own[0], ...sections.filter((s) => s.also?.includes("m3")), ...m3Own.slice(1)];
@@ -58,10 +81,24 @@ export default function Home() {
             <Link className="cta ghost" href="/studio/">Video &amp; audio studio</Link>
             <Link className="cta ghost" href="/midterm-3-solved/">Midterm 3 solved</Link>
             <Link className="cta ghost" href="/final-practice/">Practice final</Link>
+            <a className="cta ghost" href="#study-packets">Study PDFs</a>
             <Link className="cta ghost" href="/warmup/">Warm-up</Link>
             <Ring ids={unitProblemIds("later")} />
           </div>
         </HeroFade>
+      </section>
+      <section aria-labelledby="study-packets">
+        <h2 className="unit-head" id="study-packets">Study PDFs</h2>
+        <Stagger className="cards">
+          {studyPackets.map(({ file, title, description }) => (
+            <a key={file} className="card" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/study-packets/${file}`}>
+              <span className="num">PDF</span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+              <span className="go" aria-hidden>→</span>
+            </a>
+          ))}
+        </Stagger>
       </section>
       <h2 className="unit-head">Final · Ch. 1–5, plus Midterm 1 material <span>Tue, Dec 8</span></h2>
       <Cards list={later} />
