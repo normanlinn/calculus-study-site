@@ -2,5 +2,373 @@
   "cd08bb353760": {
     "en": "<p>Domain · intercepts · symmetry · asymptotes · \\(f'\\) · max/min · \\(f''\\) · sketch</p>",
     "my": "<p>domain (သတ်မှတ်နယ်) · intercept များ · symmetry · asymptote (ချဉ်းကပ်မျဉ်း) များ · \\(f'\\) · max/min · \\(f''\\) · ပုံကြမ်း</p>"
+  },
+  "fe726ec570f4": {
+    "en": "One-page cheat sheet",
+    "my": "စာမျက်နှာ တစ်ခုတည်း cheat sheet"
+  },
+  "ce58deb9b170": {
+    "en": "Everything to memorize for Quiz 5 (§4.3–4.9), plus Quiz 3 & 4 and later sections. Tap a card to open the full explanation with examples.",
+    "my": "Quiz 5 (§4.3–4.9) အတွက် ကျက်မှတ်ရမည့် အရာအားလုံး၊ Quiz 3 & 4 နှင့် နောက်ပိုင်း အပိုင်းများ ပါဝင်သည်။ ဥပမာများပါသော ရှင်းလင်းချက် အပြည့်ကို ဖွင့်ရန် ကတ်ကို နှိပ်ပါ။"
+  },
+  "0df06034fcce": {
+    "en": "Quiz 5 · §4.3, 4.4, 4.5, 4.7",
+    "my": "Quiz 5 · §4.3၊ 4.4၊ 4.5၊ 4.7"
+  },
+  "518183c91457": {
+    "en": "Unit circle",
+    "my": "unit circle (ယူနစ် စက်ဝိုင်း)"
+  },
+  "a00c6194606a": {
+    "en": "<p>Point \\(=(\\cos\\theta,\\sin\\theta)\\). sin: \\(\\tfrac{\\sqrt0}2,\\tfrac{\\sqrt1}2,\\tfrac{\\sqrt2}2,\\tfrac{\\sqrt3}2,\\tfrac{\\sqrt4}2\\)</p><p class='note'>cos = same list backwards · All Students Take Calculus</p>",
+    "my": "<p>အမှတ် \\(=(\\cos\\theta,\\sin\\theta)\\)။ sin— \\(\\tfrac{\\sqrt0}2,\\tfrac{\\sqrt1}2,\\tfrac{\\sqrt2}2,\\tfrac{\\sqrt3}2,\\tfrac{\\sqrt4}2\\)</p><p class='note'>cos = စာရင်း တူတူ နောက်ပြန် · All Students Take Calculus</p>"
+  },
+  "3079db0c9e3f": {
+    "en": "<p><strong>Quadrant I</strong> at \\(0,\\frac\\pi6,\\frac\\pi4,\\frac\\pi3,\\frac\\pi2\\):</p><ul><li>sin: \\(0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac{\\sqrt3}2,\\ 1\\)</li><li>cos: \\(1,\\ \\tfrac{\\sqrt3}2,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac12,\\ 0\\)</li><li>tan: \\(0,\\ \\tfrac{\\sqrt3}3,\\ 1,\\ \\sqrt3,\\) undefined</li></ul><p><strong>Other quadrants:</strong> use the reference angle (the angle to the nearest x-axis), then the sign. QI all positive, QII sin, QIII tan, QIV cos.</p><p><strong>Denominators:</strong> 6 → \\(\\frac\\pi6\\), 4 → \\(\\frac\\pi4\\), 3 → \\(\\frac\\pi3\\).</p><p><strong>Inverse ranges:</strong> \\(\\sin^{-1},\\tan^{-1}\\in[-\\frac\\pi2,\\frac\\pi2]\\); \\(\\cos^{-1}\\in[0,\\pi]\\).</p>",
+    "my": "<p>\\(0,\\frac\\pi6,\\frac\\pi4,\\frac\\pi3,\\frac\\pi2\\) ရှိ <strong>Quadrant I</strong>—</p><ul><li>sin— \\(0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac{\\sqrt3}2,\\ 1\\)</li><li>cos— \\(1,\\ \\tfrac{\\sqrt3}2,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac12,\\ 0\\)</li><li>tan— \\(0,\\ \\tfrac{\\sqrt3}3,\\ 1,\\ \\sqrt3,\\) မသတ်မှတ်ထား</li></ul><p><strong>အခြား quadrant များ—</strong> reference angle (အနီးဆုံး x-ဝင်ရိုးသို့ ထောင့်) ကို သုံး၍ လက္ခဏာ ထည့်ပါ။ QI အားလုံး အပေါင်း၊ QII sin၊ QIII tan၊ QIV cos။</p><p><strong>ပိုင်းခြေများ—</strong> 6 → \\(\\frac\\pi6\\)၊ 4 → \\(\\frac\\pi4\\)၊ 3 → \\(\\frac\\pi3\\)။</p><p><strong>inverse range များ—</strong> \\(\\sin^{-1},\\tan^{-1}\\in[-\\frac\\pi2,\\frac\\pi2]\\)၊ \\(\\cos^{-1}\\in[0,\\pi]\\)။</p>"
+  },
+  "32adc0848ec9": {
+    "en": "Shape from f′ (4.3)",
+    "my": "f′ မှ ပုံသဏ္ဌာန် (4.3)"
+  },
+  "df5ad665c83f": {
+    "en": "<p>\\(f'>0\\) increasing, \\(f'<0\\) decreasing.</p><p class='note'>\\(+\\to-\\) local max · \\(-\\to+\\) local min</p>",
+    "my": "<p>\\(f'>0\\) တက်၊ \\(f'<0\\) ကျ။</p><p class='note'>\\(+\\to-\\) local max (ဒေသတွင်း အမြင့်ဆုံး) · \\(-\\to+\\) local min (ဒေသတွင်း အနိမ့်ဆုံး)</p>"
+  },
+  "19d67f4f2762": {
+    "en": "<p><strong>Sign chart:</strong></p><ol class='steps'><li>Find \\(f'\\) and factor it.</li><li>Critical numbers: \\(f'=0\\) or undefined (in the domain).</li><li>Test one point in each interval.</li><li>Read off increasing/decreasing and max/min, then plug \\(c\\) into \\(f\\) for the <em>value</em>.</li></ol><p><strong>Example:</strong> \\(f=2x^3-3x^2-12x\\), \\(f'=6(x-2)(x+1)\\): \\(+,-,+\\), so local max \\(f(-1)=7\\) and local min \\(f(2)=-20\\).</p><p><strong>No sign change</strong> (like \\(x^3\\) at 0) means no max or min.</p>",
+    "my": "<p><strong>sign chart—</strong></p><ol class='steps'><li>\\(f'\\) ကို ရှာ၍ factor ခွဲပါ။</li><li>critical number (အရေးပါသော ကိန်း) များ— \\(f'=0\\) သို့မဟုတ် မသတ်မှတ်ထား (domain (သတ်မှတ်နယ်) အတွင်း)။</li><li>interval တစ်ခုစီတွင် အမှတ် တစ်ခု စမ်းပါ။</li><li>တက်/ကျ နှင့် max/min ကို ဖတ်ယူ၍ <em>တန်ဖိုး</em>အတွက် \\(c\\) ကို \\(f\\) ထဲ အစားသွင်းပါ။</li></ol><p><strong>ဥပမာ—</strong> \\(f=2x^3-3x^2-12x\\)၊ \\(f'=6(x-2)(x+1)\\)— \\(+,-,+\\)၊ ထို့ကြောင့် local max (ဒေသတွင်း အမြင့်ဆုံး) \\(f(-1)=7\\) နှင့် local min (ဒေသတွင်း အနိမ့်ဆုံး) \\(f(2)=-20\\)။</p><p><strong>လက္ခဏာ မပြောင်းလျှင်</strong> (0 တွင် \\(x^3\\) ကဲ့သို့) max သို့မဟုတ် min မရှိပါ။</p>"
+  },
+  "59e28b08bc33": {
+    "en": "Concavity from f″ (4.3)",
+    "my": "f″ မှ concavity (ခွက်ပုံ) (4.3)"
+  },
+  "ff61156339ed": {
+    "en": "<p>\\(f''>0\\) concave up ∪, \\(f''<0\\) concave down ∩.</p><p class='note'>Inflection point = where the sign of \\(f''\\) flips.</p>",
+    "my": "<p>\\(f''>0\\) concave up (အပေါ်သို့ ခွက်) ∪၊ \\(f''<0\\) concave down (အောက်သို့ ခွက်) ∩။</p><p class='note'>inflection point (ကွေးပြောင်း အမှတ်) = \\(f''\\) ၏ လက္ခဏာ ပြောင်းသည့်နေရာ။</p>"
+  },
+  "ad28b4a71025": {
+    "en": "<p><strong>Inflection points:</strong> solve \\(f''=0\\) (or undefined), then check that the sign really changes. \\(x^4\\) has \\(f''(0)=0\\) but no inflection point.</p><p>Give the <strong>point</strong> \\((c,f(c))\\), not just \\(c\\).</p><p><strong>Second Derivative Test</strong> at \\(f'(c)=0\\):</p><ul><li>\\(f''(c)>0\\): local min (cup)</li><li>\\(f''(c)<0\\): local max (cap)</li><li>\\(f''(c)=0\\): no conclusion, so use the first derivative test</li></ul>",
+    "my": "<p><strong>inflection point (ကွေးပြောင်း အမှတ်) များ—</strong> \\(f''=0\\) (သို့မဟုတ် မသတ်မှတ်ထား) ကို ဖြေရှင်း၍ လက္ခဏာ တကယ် ပြောင်းကြောင်း စစ်ပါ။ \\(x^4\\) တွင် \\(f''(0)=0\\) ရှိသော်လည်း inflection point မရှိပါ။</p><p>\\(c\\) ကိုသာ မဟုတ်ဘဲ <strong>အမှတ်</strong> \\((c,f(c))\\) ကို ပေးပါ။</p><p>\\(f'(c)=0\\) တွင် <strong>Second Derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) Test</strong>—</p><ul><li>\\(f''(c)>0\\)— local min (ဒေသတွင်း အနိမ့်ဆုံး) (ခွက်)</li><li>\\(f''(c)<0\\)— local max (ဒေသတွင်း အမြင့်ဆုံး) (ဦးထုပ်)</li><li>\\(f''(c)=0\\)— ကောက်ချက် မရ၊ ထို့ကြောင့် first derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) test ကို သုံးပါ</li></ul>"
+  },
+  "be902e23ea8a": {
+    "en": "l'Hospital (4.4)",
+    "my": "l'Hospital (4.4)"
+  },
+  "9623d9f098f6": {
+    "en": "\\[\\lim\\frac fg=\\lim\\frac{f'}{g'}\\]<p class='note'>Only for \\(\\frac00\\) or \\(\\frac\\infty\\infty\\). Differentiate the top and bottom separately.</p>",
+    "my": "\\[\\lim\\frac fg=\\lim\\frac{f'}{g'}\\]<p class='note'>\\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\) အတွက်သာ။ အပေါ်နှင့် အောက်ကို သီးခြားစီ differentiate လုပ်ပါ။</p>"
+  },
+  "6ee4397b4eaf": {
+    "en": "<p><strong>Check the form first</strong>, every time. \\(\\frac{0}{2}\\) is just 0.</p><p><strong>Example:</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}\\to\\frac{e^x-1}{2x}\\to\\frac{e^x}{2}=\\frac12\\) (used twice).</p><p><strong>Growth order:</strong> \\(\\ln x\\ll x^n\\ll e^x\\) as \\(x\\to\\infty\\), so \\(\\frac{\\ln x}{x}\\to0\\) and \\(\\frac{x^3}{e^x}\\to0\\).</p><p>It's <strong>not</strong> the quotient rule.</p>",
+    "my": "<p>အကြိမ်တိုင်း <strong>form ကို အရင် စစ်ပါ</strong>။ \\(\\frac{0}{2}\\) သည် 0 သာ ဖြစ်သည်။</p><p><strong>ဥပမာ—</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}\\to\\frac{e^x-1}{2x}\\to\\frac{e^x}{2}=\\frac12\\) (နှစ်ကြိမ် သုံး)။</p><p><strong>ကြီးထွားမှု အစီအစဉ်—</strong> \\(x\\to\\infty\\) ဖြစ်လာစဉ် \\(\\ln x\\ll x^n\\ll e^x\\)၊ ထို့ကြောင့် \\(\\frac{\\ln x}{x}\\to0\\) နှင့် \\(\\frac{x^3}{e^x}\\to0\\)။</p><p>၎င်းသည် quotient rule (စားလဒ် စည်းမျဉ်း) <strong>မဟုတ်</strong>ပါ။</p>"
+  },
+  "0e5003b37886": {
+    "en": "Other forms (4.4)",
+    "my": "အခြား form များ (4.4)"
+  },
+  "7d9dd44ec9ce": {
+    "en": "<p>\\(0\\cdot\\infty\\): make a fraction. \\(\\infty-\\infty\\): combine.</p><p class='note'>\\(1^\\infty,0^0,\\infty^0\\): \\(\\ln y\\to L\\), answer \\(e^L\\).</p>",
+    "my": "<p>\\(0\\cdot\\infty\\)— အပိုင်းကိန်း လုပ်ပါ။ \\(\\infty-\\infty\\)— ပေါင်းပါ။</p><p class='note'>\\(1^\\infty,0^0,\\infty^0\\)— \\(\\ln y\\to L\\)၊ အဖြေ \\(e^L\\)။</p>"
+  },
+  "13fa0a38e468": {
+    "en": "<p><strong>\\(0\\cdot\\infty\\):</strong> \\(x\\ln x=\\frac{\\ln x}{1/x}\\). Keep the \\(\\ln\\) on top.</p><p><strong>\\(\\infty-\\infty\\):</strong> \\(\\frac1x-\\frac1{e^x-1}=\\frac{e^x-1-x}{x(e^x-1)}\\).</p><p><strong>Powers:</strong> \\(y=f^g\\Rightarrow\\ln y=g\\ln f\\). Find \\(\\lim\\ln y=L\\), then \\(y\\to e^L\\). Don't stop at \\(L\\)!</p><p><strong>Memorize:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac ax\\Big)^x=e^a\\) and \\(\\displaystyle\\lim_{x\\to0^+}x^x=1\\).</p>",
+    "my": "<p><strong>\\(0\\cdot\\infty\\)—</strong> \\(x\\ln x=\\frac{\\ln x}{1/x}\\)။ \\(\\ln\\) ကို အပေါ်တွင် ထားပါ။</p><p><strong>\\(\\infty-\\infty\\):</strong> \\(\\frac1x-\\frac1{e^x-1}=\\frac{e^x-1-x}{x(e^x-1)}\\).</p><p><strong>ထပ်ကိန်းများ—</strong> \\(y=f^g\\Rightarrow\\ln y=g\\ln f\\)။ \\(\\lim\\ln y=L\\) ကို ရှာ၍ \\(y\\to e^L\\)။ \\(L\\) တွင် မရပ်ပါနှင့်!</p><p><strong>ကျက်မှတ်ပါ—</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac ax\\Big)^x=e^a\\) နှင့် \\(\\displaystyle\\lim_{x\\to0^+}x^x=1\\)။</p>"
+  },
+  "691637b85399": {
+    "en": "Curve sketching (4.5)",
+    "my": "မျဉ်းကွေး ပုံကြမ်း (4.5)"
+  },
+  "3f3ab7113842": {
+    "en": "<ol class='steps'><li><strong>Domain</strong></li><li><strong>Intercepts:</strong> \\(f(0)\\) and \\(f(x)=0\\)</li><li><strong>Symmetry:</strong> even \\(f(-x)=f(x)\\), odd \\(f(-x)=-f(x)\\)</li><li><strong>Asymptotes:</strong> VA where the bottom is 0; HA \\(\\lim_{x\\to\\pm\\infty}\\); slant when top degree = bottom + 1 (long divide)</li><li><strong>Inc/dec</strong> from \\(f'\\)</li><li><strong>Local max/min</strong></li><li><strong>Concavity and IPs</strong> from \\(f''\\)</li><li><strong>Sketch</strong></li></ol><p><strong>Slant example:</strong> \\(\\frac{x^2}{x-1}=x+1+\\frac1{x-1}\\), so \\(y=x+1\\).</p><p>A concavity flip at a vertical asymptote is <em>not</em> an inflection point.</p>",
+    "my": "<ol class='steps'><li><strong>domain (သတ်မှတ်နယ်)</strong></li><li><strong>intercept များ—</strong> \\(f(0)\\) နှင့် \\(f(x)=0\\)</li><li><strong>symmetry—</strong> even \\(f(-x)=f(x)\\)၊ odd \\(f(-x)=-f(x)\\)</li><li><strong>asymptote (ချဉ်းကပ်မျဉ်း) များ—</strong> အောက် 0 ဖြစ်သည့်နေရာတွင် VA၊ HA \\(\\lim_{x\\to\\pm\\infty}\\)၊ အပေါ် degree = အောက် + 1 ဖြစ်လျှင် စောင်း (long division)</li><li>\\(f'\\) မှ <strong>တက်/ကျ</strong></li><li><strong>local max (ဒေသတွင်း အမြင့်ဆုံး)/min</strong></li><li>\\(f''\\) မှ <strong>concavity (ခွက်ပုံ) နှင့် IP များ</strong></li><li><strong>ပုံကြမ်း</strong></li></ol><p><strong>စောင်း ဥပမာ—</strong> \\(\\frac{x^2}{x-1}=x+1+\\frac1{x-1}\\)၊ ထို့ကြောင့် \\(y=x+1\\)။</p><p>ဒေါင်လိုက် asymptote (ချဉ်းကပ်မျဉ်း) တွင် concavity (ခွက်ပုံ) ပြောင်းခြင်းသည် inflection point (ကွေးပြောင်း အမှတ်) <em>မဟုတ်</em>ပါ။</p>"
+  },
+  "3407f1c28df0": {
+    "en": "Optimization (4.7)",
+    "my": "optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) (4.7)"
+  },
+  "ffca373f8368": {
+    "en": "<p>Objective + constraint → one variable → \\(f'=0\\) → justify.</p><p class='note'>Distance? Minimize \\(d^2\\).</p>",
+    "my": "<p>objective + constraint → variable တစ်ခု → \\(f'=0\\) → အကြောင်းပြ။</p><p class='note'>အကွာအဝေးလား။ \\(d^2\\) ကို အနည်းဆုံး လုပ်ပါ။</p>"
+  },
+  "2edbe34ef5cf": {
+    "en": "<ol class='steps'><li>Draw and name the variables.</li><li><strong>Objective:</strong> what to maximize or minimize.</li><li><strong>Constraint:</strong> the fixed fact. Solve it for one variable and substitute.</li><li>Domain (closed interval? check the endpoints too).</li><li>\\(f'=0\\), then justify: \\(f''\\) sign or a first-derivative sign change.</li><li>Answer what was asked, with units.</li></ol><p><strong>Classics:</strong> sum fixed, so max product when the numbers are equal. Fence along a river, \\(2x+y=L\\): \\(x=\\frac L4\\). Rectangle in a circle: a square.</p>",
+    "my": "<ol class='steps'><li>ဆွဲ၍ variable များကို နာမည်ပေးပါ။</li><li><strong>objective—</strong> အများဆုံး သို့မဟုတ် အနည်းဆုံး လုပ်ရမည့်အရာ။</li><li><strong>constraint—</strong> ပုံသေ အချက်။ variable တစ်ခုအတွက် ဖြေရှင်း၍ အစားထိုးပါ။</li><li>domain (သတ်မှတ်နယ်) (closed interval လား။ အစွန်းများကိုလည်း စစ်ပါ)။</li><li>\\(f'=0\\)၊ ထို့နောက် အကြောင်းပြပါ— \\(f''\\) လက္ခဏာ သို့မဟုတ် first-derivative လက္ခဏာ ပြောင်းခြင်း။</li><li>မေးသည်ကို ယူနစ်နှင့်အတူ ဖြေပါ။</li></ol><p><strong>ဂန္ထဝင်များ—</strong> ပေါင်းလဒ် ပုံသေ ဖြစ်လျှင် ကိန်းများ ညီသည့်အခါ မြှောက်လဒ် အများဆုံး။ မြစ်တစ်လျှောက် ခြံစည်းရိုး၊ \\(2x+y=L\\)— \\(x=\\frac L4\\)။ စက်ဝိုင်းထဲရှိ ထောင့်မှန်စတုဂံ— စတုရန်း။</p>"
+  },
+  "6888ebd37eb4": {
+    "en": "Quiz 3 & 4 · §2.8–4.1",
+    "my": "Quiz 3 & 4 · §2.8–4.1"
+  },
+  "659fc483598a": {
+    "en": "Definition (2.8)",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက် (2.8)"
+  },
+  "5bc556549f7a": {
+    "en": "\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p class=\"note\">Tangent line: \\(y-f(a)=f'(a)(x-a)\\). Normal slope: \\(-1/f'(a)\\).</p>",
+    "my": "\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p class=\"note\">tangent line (ထိမျဉ်း)— \\(y-f(a)=f'(a)(x-a)\\)။ normal slope (လျှောစောက်)— \\(-1/f'(a)\\)။</p>"
+  },
+  "a6487cde68ba": {
+    "en": "<p><strong>What it means.</strong> \\(f'(x)\\) is the slope of the tangent line at \\(x\\). The fraction \\(\\frac{f(x+h)-f(x)}{h}\\) is the slope of a secant line through two points a distance \\(h\\) apart. As \\(h\\to0\\) the secant turns into the tangent.</p>\n<div>\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]</div>\n<p><strong>How to use it, every time:</strong></p>\n<ol class=\"steps\"><li>Write \\(f(x+h)\\) and expand it.</li><li>Subtract \\(f(x)\\). Everything without an \\(h\\) cancels.</li><li>Factor out \\(h\\) and cancel it with the denominator.</li><li>Only now set \\(h=0\\).</li></ol>\n<p><strong>Example.</strong> \\(f(x)=x^2\\): \\(\\dfrac{(x+h)^2-x^2}{h}=\\dfrac{2xh+h^2}{h}=2x+h\\to 2x\\).</p>\n<p><strong>Tricks:</strong> square roots → multiply by the conjugate. Fractions → combine over a common denominator.</p>\n<p><strong>Tangent line</strong> at \\(a\\): \\(y-f(a)=f'(a)(x-a)\\). <strong>Normal line</strong>: same point, slope \\(-\\dfrac{1}{f'(a)}\\).</p>\n<p><strong>Not differentiable</strong> at a corner (like \\(|x|\\) at 0), a jump or hole, or a vertical tangent (like \\(\\sqrt[3]{x}\\) at 0). Differentiable ⇒ continuous, but not the other way around.</p>",
+    "my": "<p><strong>ဆိုလိုရင်း။</strong> \\(f'(x)\\) သည် \\(x\\) ရှိ tangent line (ထိမျဉ်း) ၏ slope (လျှောစောက်) ဖြစ်သည်။ အပိုင်းကိန်း \\(\\frac{f(x+h)-f(x)}{h}\\) သည် \\(h\\) ကွာသော အမှတ် နှစ်ခုကို ဖြတ်သည့် secant line (ဖြတ်မျဉ်း) ၏ slope ဖြစ်သည်။ \\(h\\to0\\) ဖြစ်လာစဉ် secant သည် tangent ဖြစ်လာသည်။</p>\n<div>\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]</div>\n<p><strong>အကြိမ်တိုင်း သုံးနည်း—</strong></p>\n<ol class=\"steps\"><li>\\(f(x+h)\\) ကို ရေး၍ ဖြန့်ပါ။</li><li>\\(f(x)\\) ကို နုတ်ပါ။ \\(h\\) မပါသော အရာအားလုံး ချေပျက်သည်။</li><li>\\(h\\) ကို factor ထုတ်၍ ပိုင်းခြေနှင့် ချေပါ။</li><li>ယခုမှသာ \\(h=0\\) ထားပါ။</li></ol>\n<p><strong>ဥပမာ။</strong> \\(f(x)=x^2\\)— \\(\\dfrac{(x+h)^2-x^2}{h}=\\dfrac{2xh+h^2}{h}=2x+h\\to 2x\\)။</p>\n<p><strong>နည်းလမ်းများ—</strong> square root များ → conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ။ အပိုင်းကိန်းများ → ဘုံ ပိုင်းခြေဖြင့် ပေါင်းပါ။</p>\n<p>\\(a\\) ရှိ <strong>tangent line (ထိမျဉ်း)</strong>— \\(y-f(a)=f'(a)(x-a)\\)။ <strong>normal line</strong>— အမှတ် တူ၊ slope (လျှောစောက်) \\(-\\dfrac{1}{f'(a)}\\)။</p>\n<p>ထောင့် (0 တွင် \\(|x|\\) ကဲ့သို့)၊ ခုန်ခြင်း သို့မဟုတ် အပေါက်၊ သို့မဟုတ် ဒေါင်လိုက် tangent (ထိမျဉ်း) (0 တွင် \\(\\sqrt[3]{x}\\) ကဲ့သို့) တွင် <strong>differentiable မဖြစ်</strong>ပါ။ differentiable ⇒ continuous (ပြတ်တောက်မှုမရှိသော) ၊ ပြောင်းပြန် မမှန်ပါ။</p>"
+  },
+  "2a288c4dc6a4": {
+    "en": "Basic rules (3.1)",
+    "my": "အခြေခံ စည်းမျဉ်းများ (3.1)"
+  },
+  "c654a51893d6": {
+    "en": "<div>\\[(c)'=0\\]\\[(x^n)'=n\\,x^{n-1}\\]\\[(cf)'=c\\,f'\\]\\[(f\\pm g)'=f'\\pm g'\\]</div>\n<p><strong>Power rule works for any exponent</strong>, including negatives and fractions. Rewrite first:</p>\n<ul class=\"steps\"><li>\\(\\sqrt{x}=x^{1/2}\\to\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\)</li><li>\\(\\dfrac{1}{x^3}=x^{-3}\\to-3x^{-4}\\)</li><li>\\(\\dfrac{4}{\\sqrt[3]{x}}=4x^{-1/3}\\to-\\tfrac43x^{-4/3}\\)</li></ul>\n<p><strong>Exponentials:</strong></p>\n<div>\\[(e^x)'=e^x\\]\\[(a^x)'=a^x\\ln a\\]</div>\n<p class=\"why\">\\(e\\) is the one base whose slope at \\(x=0\\) is exactly 1. Any other base picks up the factor \\(\\ln a\\).</p>\n<p><strong>Fraction with one term on the bottom?</strong> Split it instead of using the quotient rule: \\(\\dfrac{3x^2+x^3}{x}=3x+x^2\\).</p>\n<p><strong>Watch out:</strong> \\((e^x)'\\ne x e^{x-1}\\) and \\((2^x)'\\ne x2^{x-1}\\). The power rule needs the variable in the base. Constants like \\(e^2\\) or \\(\\pi^3\\) have derivative 0.</p>",
+    "my": "<div>\\[(c)'=0\\]\\[(x^n)'=n\\,x^{n-1}\\]\\[(cf)'=c\\,f'\\]\\[(f\\pm g)'=f'\\pm g'\\]</div>\n<p><strong>power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် မည်သည့် ထပ်ကိန်းအတွက်မဆို အလုပ်ဖြစ်သည်</strong>၊ အနုတ်နှင့် အပိုင်းကိန်းများ အပါအဝင်။ အရင် ပြန်ရေးပါ—</p>\n<ul class=\"steps\"><li>\\(\\sqrt{x}=x^{1/2}\\to\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\)</li><li>\\(\\dfrac{1}{x^3}=x^{-3}\\to-3x^{-4}\\)</li><li>\\(\\dfrac{4}{\\sqrt[3]{x}}=4x^{-1/3}\\to-\\tfrac43x^{-4/3}\\)</li></ul>\n<p><strong>exponential များ—</strong></p>\n<div>\\[(e^x)'=e^x\\]\\[(a^x)'=a^x\\ln a\\]</div>\n<p class=\"why\">\\(e\\) သည် \\(x=0\\) ရှိ slope (လျှောစောက်) အတိအကျ 1 ဖြစ်သော တစ်ခုတည်းသော အခြေ ဖြစ်သည်။ အခြား အခြေတိုင်းသည် factor \\(\\ln a\\) ရသည်။</p>\n<p><strong>အောက်တွင် term တစ်ခုတည်း ပါသော အပိုင်းကိန်းလား။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) သုံးမည့်အစား ခွဲပါ— \\(\\dfrac{3x^2+x^3}{x}=3x+x^2\\)။</p>\n<p><strong>သတိ—</strong> \\((e^x)'\\ne x e^{x-1}\\) နှင့် \\((2^x)'\\ne x2^{x-1}\\)။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် variable ကို အခြေတွင် လိုသည်။ \\(e^2\\) သို့မဟုတ် \\(\\pi^3\\) ကဲ့သို့ ကိန်းသေများ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။</p>"
+  },
+  "eeaa655660c3": {
+    "en": "Product / Quotient (3.2)",
+    "my": "မြှောက်လဒ် / စားလဒ် (3.2)"
+  },
+  "dee5c3510f7b": {
+    "en": "<p><strong>Product rule:</strong> “first d-second plus second d-first”.</p>\n<div>\\[(fg)'=f\\,g'+g\\,f'\\]</div>\n<p><strong>Example.</strong> \\((x^2e^x)'=x^2e^x+e^x\\cdot2x=e^x(x^2+2x)\\).</p>\n<p><strong>Quotient rule:</strong> “low d-high minus high d-low, over the square of what's below”.</p>\n<div>\\[\\left(\\frac fg\\right)'=\\frac{g\\,f'-f\\,g'}{g^2}\\]</div>\n<p><strong>Example.</strong> \\(\\left(\\dfrac{x^2+3}{x-1}\\right)'=\\dfrac{(x-1)(2x)-(x^2+3)(1)}{(x-1)^2}=\\dfrac{x^2-2x-3}{(x-1)^2}\\).</p>\n<ul class=\"steps\"><li><strong>Order matters</strong> in the quotient rule because of the minus. Start with the bottom (“low”).</li><li><strong>Distribute the minus</strong> over the whole second product.</li><li><strong>Leave the bottom squared.</strong> Don't expand it.</li><li><strong>\\((fg)'\\ne f'g'\\).</strong> Check with \\(x\\cdot x\\).</li></ul>\n<p><strong>Table questions:</strong> plug the given values straight into the formula, e.g. \\((fg)'(5)=f(5)g'(5)+g(5)f'(5)\\).</p>",
+    "my": "<p><strong>product rule (မြှောက်လဒ် စည်းမျဉ်း)—</strong> “ပထမ d-ဒုတိယ ပေါင်း ဒုတိယ d-ပထမ”။</p>\n<div>\\[(fg)'=f\\,g'+g\\,f'\\]</div>\n<p><strong>ဥပမာ။</strong> \\((x^2e^x)'=x^2e^x+e^x\\cdot2x=e^x(x^2+2x)\\)။</p>\n<p><strong>quotient rule (စားလဒ် စည်းမျဉ်း)—</strong> “low d-high နုတ် high d-low၊ အောက်ရှိအရာ၏ နှစ်ထပ်ဖြင့် စား”။</p>\n<div>\\[\\left(\\frac fg\\right)'=\\frac{g\\,f'-f\\,g'}{g^2}\\]</div>\n<p><strong>ဥပမာ။</strong> \\(\\left(\\dfrac{x^2+3}{x-1}\\right)'=\\dfrac{(x-1)(2x)-(x^2+3)(1)}{(x-1)^2}=\\dfrac{x^2-2x-3}{(x-1)^2}\\)။</p>\n<ul class=\"steps\"><li>အနုတ် ပါသဖြင့် quotient rule (စားလဒ် စည်းမျဉ်း) တွင် <strong>အစီအစဉ် အရေးကြီးသည်</strong>။ အောက် (“low”) ဖြင့် စပါ။</li><li>ဒုတိယ မြှောက်လဒ် တစ်ခုလုံးပေါ်သို့ <strong>အနုတ်ကို ဖြန့်ပါ</strong>။</li><li><strong>အောက်ကို နှစ်ထပ်အတိုင်း ထားပါ။</strong> မဖြန့်ပါနှင့်။</li><li><strong>\\((fg)'\\ne f'g'\\)။</strong> \\(x\\cdot x\\) ဖြင့် စစ်ပါ။</li></ul>\n<p><strong>ဇယား မေးခွန်းများ—</strong> ပေးထားသော တန်ဖိုးများကို ပုံသေနည်းထဲ တိုက်ရိုက် အစားသွင်းပါ၊ ဥပမာ \\((fg)'(5)=f(5)g'(5)+g(5)f'(5)\\)။</p>"
+  },
+  "f9b8ccae6a8f": {
+    "en": "Trig (3.3)",
+    "my": "trig (3.3)"
+  },
+  "6cff065151cd": {
+    "en": "<div>\\[\\begin{aligned}(\\sin x)'&=\\cos x\\\\(\\cos x)'&=-\\sin x\\\\(\\tan x)'&=\\sec^2x\\\\(\\cot x)'&=-\\csc^2x\\\\(\\sec x)'&=\\sec x\\tan x\\\\(\\csc x)'&=-\\csc x\\cot x\\end{aligned}\\]</div>\n<p><strong>Learn 3, get 6.</strong> Learn sin, tan, sec. For the “co” versions, add “co” to every function and add a minus sign.</p>\n<p><strong>Special limits</strong> (θ in radians):</p>\n<div>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]\\[\\lim_{\\theta\\to0}\\frac{\\cos\\theta-1}{\\theta}=0\\]</div>\n<p>Make the denominator match the angle: \\(\\dfrac{\\sin7x}{4x}=\\dfrac74\\cdot\\dfrac{\\sin7x}{7x}\\to\\dfrac74\\).</p>\n<p><strong>The 4-cycle:</strong> \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\). For the \\(n\\)-th derivative, divide \\(n\\) by 4 and use the remainder. Example: \\(\\frac{d^{99}}{dx^{99}}\\sin x=-\\cos x\\) since \\(99=4\\cdot24+3\\).</p>\n<p><strong>Simplify with</strong> \\(\\sin^2x+\\cos^2x=1\\) after the quotient rule: \\(\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'=\\dfrac{1}{1+\\cos x}\\).</p>\n<p class=\"why\">Drill these with flashcards on the <a href=\"/memory-tricks/\">Memorize</a> page.</p>",
+    "my": "<div>\\[\\begin{aligned}(\\sin x)'&=\\cos x\\\\(\\cos x)'&=-\\sin x\\\\(\\tan x)'&=\\sec^2x\\\\(\\cot x)'&=-\\csc^2x\\\\(\\sec x)'&=\\sec x\\tan x\\\\(\\csc x)'&=-\\csc x\\cot x\\end{aligned}\\]</div>\n<p><strong>3 ခု သင်၍ 6 ခု ရ။</strong> sin၊ tan၊ sec ကို သင်ပါ။ “co” ပုံစံများအတွက် function (ဖန်ရှင်) တိုင်းတွင် “co” ထည့်၍ အနုတ် လက္ခဏာ ထည့်ပါ။</p>\n<p><strong>အထူး limit (ကန့်သတ်တန်ဖိုး) များ</strong> (θ ကို radian (ရေဒီယန်) ဖြင့်)—</p>\n<div>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]\\[\\lim_{\\theta\\to0}\\frac{\\cos\\theta-1}{\\theta}=0\\]</div>\n<p>ပိုင်းခြေကို ထောင့်နှင့် ကိုက်ညီအောင် လုပ်ပါ— \\(\\dfrac{\\sin7x}{4x}=\\dfrac74\\cdot\\dfrac{\\sin7x}{7x}\\to\\dfrac74\\)။</p>\n<p><strong>4-ပတ်လည်—</strong> \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\)။ \\(n\\)-ကြိမ်မြောက် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အတွက် \\(n\\) ကို 4 ဖြင့် စား၍ အကြွင်းကို သုံးပါ။ ဥပမာ— \\(99=4\\cdot24+3\\) ဖြစ်သဖြင့် \\(\\frac{d^{99}}{dx^{99}}\\sin x=-\\cos x\\)။</p>\n<p>quotient rule (စားလဒ် စည်းမျဉ်း) ပြီးနောက် \\(\\sin^2x+\\cos^2x=1\\) <strong>ဖြင့် ရိုးရှင်းအောင် လုပ်ပါ</strong>— \\(\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'=\\dfrac{1}{1+\\cos x}\\)။</p>\n<p class=\"why\"><a href=\"/memory-tricks/\">Memorize</a> စာမျက်နှာရှိ flashcard များဖြင့် ဤတို့ကို လေ့ကျင့်ပါ။</p>"
+  },
+  "53e656fce5cc": {
+    "en": "Chain (3.4)",
+    "my": "chain (3.4)"
+  },
+  "a96b3ea23e8f": {
+    "en": "<div>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]\\[\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}\\]</div>\n<p>“Derivative of the outside, leave the inside alone, times the derivative of the inside.”</p>\n<p><strong>Find inside vs. outside:</strong> imagine plugging in a number. What you compute <em>last</em> is the outside.</p>\n<p><strong>Patterns</strong> (□ is the inside):</p>\n<ul class=\"steps\"><li>\\((\\square^n)'=n\\,\\square^{n-1}\\cdot\\square'\\). Example: \\(((3x^2-1)^5)'=30x(3x^2-1)^4\\).</li><li>\\((e^{\\square})'=e^{\\square}\\cdot\\square'\\). Example: \\((e^{4x^2-3x})'=(8x-3)e^{4x^2-3x}\\).</li><li>\\((\\sin\\square)'=\\cos\\square\\cdot\\square'\\). Example: \\((\\sin(x^3+2x))'=(3x^2+2)\\cos(x^3+2x)\\).</li><li>\\((\\sqrt{\\square})'=\\dfrac{\\square'}{2\\sqrt{\\square}}\\). Example: \\((\\sqrt{1+x^3})'=\\dfrac{3x^2}{2\\sqrt{1+x^3}}\\).</li><li>\\((a^{\\square})'=a^{\\square}\\ln a\\cdot\\square'\\).</li></ul>\n<p><strong>Layers multiply:</strong> \\(\\sin^2(x^2+1)\\to2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\).</p>\n<p><strong>Watch out:</strong> keep the inside unchanged inside the outer function, \\(\\cos(x^2)\\to-\\sin(x^2)\\cdot2x\\), not \\(-\\sin(2x)\\). In table problems, evaluate \\(f'\\) at \\(g(a)\\).</p>",
+    "my": "<div>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]\\[\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}\\]</div>\n<p>“အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ အတွင်းကို မထိဘဲ ထား၊ × အတွင်း၏ derivative ။”</p>\n<p><strong>အတွင်းနှင့် အပြင်ကို ရှာပါ—</strong> ကိန်းတစ်ခု အစားသွင်းသည်ဟု စိတ်ကူးပါ။ <em>နောက်ဆုံး</em> တွက်သည့်အရာသည် အပြင် ဖြစ်သည်။</p>\n<p><strong>ပုံစံများ</strong> (□ သည် အတွင်း)—</p>\n<ul class=\"steps\"><li>\\((\\square^n)'=n\\,\\square^{n-1}\\cdot\\square'\\)။ ဥပမာ— \\(((3x^2-1)^5)'=30x(3x^2-1)^4\\)။</li><li>\\((e^{\\square})'=e^{\\square}\\cdot\\square'\\)။ ဥပမာ— \\((e^{4x^2-3x})'=(8x-3)e^{4x^2-3x}\\)။</li><li>\\((\\sin\\square)'=\\cos\\square\\cdot\\square'\\)။ ဥပမာ— \\((\\sin(x^3+2x))'=(3x^2+2)\\cos(x^3+2x)\\)။</li><li>\\((\\sqrt{\\square})'=\\dfrac{\\square'}{2\\sqrt{\\square}}\\)။ ဥပမာ— \\((\\sqrt{1+x^3})'=\\dfrac{3x^2}{2\\sqrt{1+x^3}}\\)။</li><li>\\((a^{\\square})'=a^{\\square}\\ln a\\cdot\\square'\\).</li></ul>\n<p><strong>အလွှာများ မြှောက်သည်—</strong> \\(\\sin^2(x^2+1)\\to2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\)။</p>\n<p><strong>သတိ—</strong> အပြင် function (ဖန်ရှင်) အတွင်း၌ အတွင်းကို မပြောင်းဘဲ ထားပါ၊ \\(\\cos(x^2)\\to-\\sin(x^2)\\cdot2x\\)၊ \\(-\\sin(2x)\\) မဟုတ်ပါ။ ဇယား ပုစ္ဆာများတွင် \\(f'\\) ကို \\(g(a)\\) တွင် တွက်ပါ။</p>"
+  },
+  "2d52524965aa": {
+    "en": "Implicit (3.5)",
+    "my": "implicit (3.5)"
+  },
+  "2c38e71d2bdd": {
+    "en": "<p>Differentiate both sides; every \\(y\\)-term gets a \\(y'\\); collect, factor, solve.</p><p class=\"note\">\\((y^n)'=ny^{n-1}y'\\), \\((xy)'=y+xy'\\)</p>",
+    "my": "<p>ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ၊ \\(y\\)-term တိုင်းသည် \\(y'\\) ရသည်၊ စု၊ factor ထုတ်၊ ဖြေရှင်း။</p><p class=\"note\">\\((y^n)'=ny^{n-1}y'\\), \\((xy)'=y+xy'\\)</p>"
+  },
+  "ac40bba54da5": {
+    "en": "<p><strong>When:</strong> the equation mixes \\(x\\) and \\(y\\) and is hard to solve for \\(y\\), like \\(x^2+y^2=25\\) or \\(x^3+y^3=6xy\\).</p>\n<p><strong>Recipe:</strong></p>\n<ol class=\"steps\"><li>Differentiate both sides with respect to \\(x\\). <strong>Every \\(y\\)-term gets a \\(y'\\)</strong> (chain rule).</li><li>Move all \\(y'\\) terms to one side, everything else to the other.</li><li>Factor out \\(y'\\) and divide.</li></ol>\n<p><strong>Building blocks:</strong></p>\n<ul class=\"steps\"><li>\\((y^n)'=n\\,y^{n-1}\\,y'\\)</li><li>\\((xy)'=y+x\\,y'\\) (product rule)</li><li>\\((x^2y)'=2xy+x^2y'\\)</li><li>\\((\\sin y)'=\\cos y\\cdot y'\\), \\((e^y)'=e^y\\,y'\\)</li><li>A constant on either side → 0.</li></ul>\n<p><strong>Example.</strong> \\(x^2+y^2=25\\): \\(2x+2yy'=0\\Rightarrow y'=-\\dfrac{x}{y}\\). At \\((3,4)\\) the slope is \\(-\\tfrac34\\).</p>\n<p><strong>Slope at a point, fast:</strong> plug in \\(x\\) and \\(y\\) right after differentiating, then solve for \\(y'\\). For \\(x^2+xy+y^2=7\\) at \\((1,2)\\): \\(2+2+y'+4y'=0\\Rightarrow y'=-\\tfrac45\\).</p>\n<p><strong>Horizontal tangent:</strong> numerator of \\(y'\\) is 0. <strong>Vertical tangent:</strong> denominator is 0.</p>",
+    "my": "<p><strong>ဘယ်အချိန်—</strong> ညီမျှခြင်းတွင် \\(x\\) နှင့် \\(y\\) ရောနေ၍ \\(x^2+y^2=25\\) သို့မဟုတ် \\(x^3+y^3=6xy\\) ကဲ့သို့ \\(y\\) အတွက် ဖြေရှင်းရ ခက်သည့်အခါ။</p>\n<p><strong>နည်းလမ်း—</strong></p>\n<ol class=\"steps\"><li>ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ <strong>\\(y\\)-term တိုင်းသည် \\(y'\\) ရသည်</strong> (chain rule (ကွင်းဆက် စည်းမျဉ်း))။</li><li>\\(y'\\) term အားလုံးကို တစ်ဖက်သို့၊ ကျန်အားလုံးကို အခြားတစ်ဖက်သို့ ရွှေ့ပါ။</li><li>\\(y'\\) ကို factor ထုတ်ပြီး စားပါ။</li></ol>\n<p><strong>အခြေခံ အုတ်များ—</strong></p>\n<ul class=\"steps\"><li>\\((y^n)'=n\\,y^{n-1}\\,y'\\)</li><li>\\((xy)'=y+x\\,y'\\) (product rule (မြှောက်လဒ် စည်းမျဉ်း))</li><li>\\((x^2y)'=2xy+x^2y'\\)</li><li>\\((\\sin y)'=\\cos y\\cdot y'\\), \\((e^y)'=e^y\\,y'\\)</li><li>ဘယ်ဘက်တွင်မဆို ကိန်းသေ → 0။</li></ul>\n<p><strong>ဥပမာ။</strong> \\(x^2+y^2=25\\)— \\(2x+2yy'=0\\Rightarrow y'=-\\dfrac{x}{y}\\)။ \\((3,4)\\) တွင် slope (လျှောစောက်) သည် \\(-\\tfrac34\\) ဖြစ်သည်။</p>\n<p><strong>အမှတ်တစ်ခုရှိ slope (လျှောစောက်) ၊ အမြန်—</strong> differentiate လုပ်ပြီးချင်း \\(x\\) နှင့် \\(y\\) ကို အစားသွင်း၍ \\(y'\\) ကို ဖြေရှင်းပါ။ \\((1,2)\\) ရှိ \\(x^2+xy+y^2=7\\) အတွက်— \\(2+2+y'+4y'=0\\Rightarrow y'=-\\tfrac45\\)။</p>\n<p><strong>အလျားလိုက် tangent (ထိမျဉ်း)—</strong> \\(y'\\) ၏ ပိုင်းဝေ 0။ <strong>ဒေါင်လိုက် tangent—</strong> ပိုင်းခြေ 0။</p>"
+  },
+  "30927c76b8b3": {
+    "en": "Logs & inverse trig (3.6)",
+    "my": "log နှင့် inverse trig (3.6)"
+  },
+  "e5f1a59196a8": {
+    "en": "<p><strong>Logs.</strong> \\((\\ln x)'=\\frac1x\\), and with an inside \\((\\ln u)'=\\frac{u'}{u}\\). Also \\((\\ln|x|)'=\\frac1x\\).</p><p><strong>Simplify first</strong> with log laws: \\(\\ln(ab)=\\ln a+\\ln b\\), \\(\\ln\\frac ab=\\ln a-\\ln b\\), \\(\\ln a^n=n\\ln a\\).</p><p><strong>Logarithmic differentiation</strong> for \\(x^x\\), \\(x^{\\sin x}\\), or messy products: take \\(\\ln\\) of both sides, differentiate (left side becomes \\(\\frac{y'}{y}\\)), multiply by \\(y\\).</p><div>\\[\\frac{d}{dx}x^x=x^x(\\ln x+1)\\]</div><p><strong>Inverse trig:</strong></p><div>\\[(\\sin^{-1}x)'=\\frac{1}{\\sqrt{1-x^2}},\\ (\\cos^{-1}x)'=-\\frac{1}{\\sqrt{1-x^2}},\\ (\\tan^{-1}x)'=\\frac{1}{1+x^2},\\ (\\sec^{-1}x)'=\\frac{1}{x\\sqrt{x^2-1}}\\]</div>",
+    "my": "<p><strong>log များ။</strong> \\((\\ln x)'=\\frac1x\\)၊ အတွင်း \\((\\ln u)'=\\frac{u'}{u}\\) ပါလျှင်။ \\((\\ln|x|)'=\\frac1x\\) လည်း။</p><p>log ဥပဒေများဖြင့် <strong>အရင် ရိုးရှင်းအောင် လုပ်ပါ</strong>— \\(\\ln(ab)=\\ln a+\\ln b\\)၊ \\(\\ln\\frac ab=\\ln a-\\ln b\\)၊ \\(\\ln a^n=n\\ln a\\)။</p><p>\\(x^x\\)၊ \\(x^{\\sin x}\\) သို့မဟုတ် ရှုပ်သော မြှောက်လဒ်များအတွက် <strong>logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation)</strong>— ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူ၍ differentiate လုပ်ပါ (ဘယ်ဘက်သည် \\(\\frac{y'}{y}\\) ဖြစ်လာသည်)၊ \\(y\\) ဖြင့် မြှောက်ပါ။</p><div>\\[\\frac{d}{dx}x^x=x^x(\\ln x+1)\\]</div><p><strong>inverse trig—</strong></p><div>\\[(\\sin^{-1}x)'=\\frac{1}{\\sqrt{1-x^2}},\\ (\\cos^{-1}x)'=-\\frac{1}{\\sqrt{1-x^2}},\\ (\\tan^{-1}x)'=\\frac{1}{1+x^2},\\ (\\sec^{-1}x)'=\\frac{1}{x\\sqrt{x^2-1}}\\]</div>"
+  },
+  "94f85ac8fa59": {
+    "en": "Related rates (3.9)",
+    "my": "related rates (ဆက်စပ်နှုန်းများ) (3.9)"
+  },
+  "056f69d382b6": {
+    "en": "<p>Draw → equation → differentiate in \\(t\\) → <strong>then</strong> plug in.</p><p class='note'>\\(x^2+y^2=z^2\\), \\(V=\\frac13\\pi r^2h\\), \\(V=\\frac43\\pi r^3\\)</p>",
+    "my": "<p>ဆွဲ → ညီမျှခြင်း → \\(t\\) ဖြင့် differentiate → <strong>ထို့နောက်မှ</strong> အစားသွင်း။</p><p class='note'>\\(x^2+y^2=z^2\\), \\(V=\\frac13\\pi r^2h\\), \\(V=\\frac43\\pi r^3\\)</p>"
+  },
+  "c495f03626dd": {
+    "en": "<ol class='steps'><li>Draw a picture at a general time; label changing quantities with letters.</li><li>Write the given rates and the unknown rate.</li><li>Find an equation linking the quantities (Pythagoras, similar triangles, volume/area, trig).</li><li>Differentiate both sides with respect to \\(t\\).</li><li>Plug in the values at that instant and solve.</li><li>Give units; negative means decreasing.</li></ol><p><strong>Cones:</strong> use similar triangles to replace \\(r\\) with a multiple of \\(h\\) <em>before</em> differentiating.</p><p><strong>Ladder:</strong> \\(x^2+y^2=L^2\\Rightarrow\\dot y=-\\frac xy\\dot x\\).</p>",
+    "my": "<ol class='steps'><li>အထွေထွေ အချိန်တစ်ခုတွင် ပုံဆွဲပါ၊ ပြောင်းနေသော ပမာဏများကို အက္ခရာများဖြင့် နာမည်တပ်ပါ။</li><li>ပေးထားသော နှုန်းများနှင့် မသိသော နှုန်းကို ရေးပါ။</li><li>ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရှာပါ (Pythagoras၊ ဆင်တူ တြိဂံများ၊ ထုထည်/ဧရိယာ၊ trig)။</li><li>ဘက်နှစ်ဖက်စလုံးကို \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။</li><li>ထိုခဏရှိ တန်ဖိုးများကို အစားသွင်း၍ ဖြေရှင်းပါ။</li><li>ယူနစ် ပေးပါ၊ အနုတ် ဆိုသည်မှာ လျော့နေခြင်း ဖြစ်သည်။</li></ol><p><strong>cone များ—</strong> differentiate <em>မလုပ်မီ</em> \\(r\\) ကို \\(h\\) ၏ ဆတိုးကိန်းဖြင့် အစားထိုးရန် ဆင်တူ တြိဂံများကို သုံးပါ။</p><p><strong>လှေကား—</strong> \\(x^2+y^2=L^2\\Rightarrow\\dot y=-\\frac xy\\dot x\\)။</p>"
+  },
+  "32ccec0246e5": {
+    "en": "Linear approximation (3.10)",
+    "my": "linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) (3.10)"
+  },
+  "8d97046b5920": {
+    "en": "<p>The linearization is the tangent line at \\(a\\). Near \\(a\\), \\(f(x)\\approx L(x)\\).</p><p><strong>Estimating a number:</strong> pick \\(a\\) near it where \\(f(a)\\) is easy. \\(\\sqrt{4.05}\\): use \\(f=\\sqrt x\\), \\(a=4\\): \\(2+\\frac14(0.05)=2.0125\\).</p><p><strong>Differentials:</strong> \\(dy=f'(x)\\,dx\\) (tangent change), \\(\\Delta y=f(x+dx)-f(x)\\) (true change).</p><p><strong>Errors:</strong> max error \\(\\approx dV\\); relative \\(\\frac{dV}{V}\\); percentage = relative × 100%.</p><p><strong>Near 0:</strong> \\(\\sin x\\approx x\\), \\(e^x\\approx1+x\\), \\(\\ln(1+x)\\approx x\\), \\(\\sqrt{1+x}\\approx1+\\frac x2\\).</p>",
+    "my": "<p>linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) သည် \\(a\\) ရှိ tangent line (ထိမျဉ်း) ဖြစ်သည်။ \\(a\\) အနီးတွင် \\(f(x)\\approx L(x)\\)။</p><p><strong>ကိန်းတစ်ခုကို ခန့်မှန်းခြင်း—</strong> \\(f(a)\\) လွယ်ပြီး ၎င်းနှင့် နီးသော \\(a\\) ကို ရွေးပါ။ \\(\\sqrt{4.05}\\)— \\(f=\\sqrt x\\) ကို သုံးပါ၊ \\(a=4\\)— \\(2+\\frac14(0.05)=2.0125\\)။</p><p><strong>differential များ—</strong> \\(dy=f'(x)\\,dx\\) (tangent (ထိမျဉ်း) ပြောင်းလဲမှု)၊ \\(\\Delta y=f(x+dx)-f(x)\\) (အမှန် ပြောင်းလဲမှု)။</p><p><strong>အမှားများ—</strong> အများဆုံး အမှား \\(\\approx dV\\)၊ relative \\(\\frac{dV}{V}\\)၊ ရာခိုင်နှုန်း = relative × 100%။</p><p><strong>0 အနီး—</strong> \\(\\sin x\\approx x\\)၊ \\(e^x\\approx1+x\\)၊ \\(\\ln(1+x)\\approx x\\)၊ \\(\\sqrt{1+x}\\approx1+\\frac x2\\)။</p>"
+  },
+  "33d28bcc8ed5": {
+    "en": "Hyperbolic (3.11)",
+    "my": "hyperbolic (3.11)"
+  },
+  "9d8489d40075": {
+    "en": "\\[\\sinh x=\\tfrac{e^x-e^{-x}}{2},\\ \\cosh x=\\tfrac{e^x+e^{-x}}{2}\\]<p class='note'>\\(\\cosh^2-\\sinh^2=1\\); \\((\\cosh)'=\\sinh\\), no minus</p>",
+    "my": "\\[\\sinh x=\\tfrac{e^x-e^{-x}}{2},\\ \\cosh x=\\tfrac{e^x+e^{-x}}{2}\\]<p class='note'>\\(\\cosh^2-\\sinh^2=1\\)၊ \\((\\cosh)'=\\sinh\\)၊ အနုတ် မပါ</p>"
+  },
+  "37a0d8c59467": {
+    "en": "<p><strong>Definitions:</strong> \\(\\sinh x=\\frac{e^x-e^{-x}}{2}\\), \\(\\cosh x=\\frac{e^x+e^{-x}}{2}\\), \\(\\tanh x=\\frac{\\sinh x}{\\cosh x}\\).</p><p><strong>Identities:</strong> \\(\\cosh^2x-\\sinh^2x=1\\), \\(1-\\tanh^2x=\\operatorname{sech}^2x\\), \\(\\cosh x+\\sinh x=e^x\\), \\(\\sinh2x=2\\sinh x\\cosh x\\).</p><div>\\[(\\sinh x)'=\\cosh x,\\ (\\cosh x)'=\\sinh x,\\ (\\tanh x)'=\\operatorname{sech}^2x\\]</div><div>\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x,\\ (\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x,\\ (\\coth x)'=-\\operatorname{csch}^2x\\]</div><p><strong>Inverses:</strong> \\((\\sinh^{-1}x)'=\\frac{1}{\\sqrt{1+x^2}}\\), \\((\\cosh^{-1}x)'=\\frac{1}{\\sqrt{x^2-1}}\\), \\((\\tanh^{-1}x)'=\\frac{1}{1-x^2}\\).</p>",
+    "my": "<p><strong>အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ—</strong> \\(\\sinh x=\\frac{e^x-e^{-x}}{2}\\)၊ \\(\\cosh x=\\frac{e^x+e^{-x}}{2}\\)၊ \\(\\tanh x=\\frac{\\sinh x}{\\cosh x}\\)။</p><p><strong>identity များ—</strong> \\(\\cosh^2x-\\sinh^2x=1\\)၊ \\(1-\\tanh^2x=\\operatorname{sech}^2x\\)၊ \\(\\cosh x+\\sinh x=e^x\\)၊ \\(\\sinh2x=2\\sinh x\\cosh x\\)။</p><div>\\[(\\sinh x)'=\\cosh x,\\ (\\cosh x)'=\\sinh x,\\ (\\tanh x)'=\\operatorname{sech}^2x\\]</div><div>\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x,\\ (\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x,\\ (\\coth x)'=-\\operatorname{csch}^2x\\]</div><p><strong>inverse များ—</strong> \\((\\sinh^{-1}x)'=\\frac{1}{\\sqrt{1+x^2}}\\)၊ \\((\\cosh^{-1}x)'=\\frac{1}{\\sqrt{x^2-1}}\\)၊ \\((\\tanh^{-1}x)'=\\frac{1}{1-x^2}\\)။</p>"
+  },
+  "8ae5b86f15aa": {
+    "en": "Max & min (4.1)",
+    "my": "max နှင့် min (4.1)"
+  },
+  "48b25127a4d7": {
+    "en": "<p>Critical number: \\(f'(c)=0\\) or undefined, \\(c\\) in the domain.</p><p class='note'>Closed interval: check critical numbers inside + endpoints.</p>",
+    "my": "<p>critical number (အရေးပါသော ကိန်း)— \\(f'(c)=0\\) သို့မဟုတ် မသတ်မှတ်ထား၊ \\(c\\) သည် domain (သတ်မှတ်နယ်) အတွင်း။</p><p class='note'>closed interval— အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ + အစွန်းများကို စစ်ပါ။</p>"
+  },
+  "5edf3447f4f9": {
+    "en": "<p><strong>Extreme Value Theorem:</strong> continuous on a closed \\([a,b]\\) ⇒ an absolute max and min exist.</p><p><strong>Fermat:</strong> a local extreme at \\(c\\) with \\(f'(c)\\) existing ⇒ \\(f'(c)=0\\). But \\(f'(c)=0\\) alone doesn't guarantee an extreme (\\(x^3\\) at 0).</p><p><strong>Closed Interval Method:</strong></p><ol class='steps'><li>Find critical numbers in \\((a,b)\\).</li><li>Evaluate \\(f\\) there and at \\(a\\) and \\(b\\).</li><li>Largest = absolute max, smallest = absolute min.</li></ol><p><strong>Watch:</strong> points where \\(f'\\) is undefined only count if \\(f\\) is defined there; skip critical numbers outside the interval.</p>",
+    "my": "<p><strong>Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ)—</strong> closed \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ⇒ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ရှိသည်။</p><p><strong>Fermat—</strong> \\(c\\) တွင် local extreme ရှိ၍ \\(f'(c)\\) ရှိလျှင် ⇒ \\(f'(c)=0\\)။ သို့သော် \\(f'(c)=0\\) တစ်ခုတည်းက extreme ကို အာမမခံပါ (0 တွင် \\(x^3\\))။</p><p><strong>Closed Interval Method—</strong></p><ol class='steps'><li>\\((a,b)\\) အတွင်း critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။</li><li>ထိုနေရာများနှင့် \\(a\\)၊ \\(b\\) တွင် \\(f\\) ကို တွက်ပါ။</li><li>အကြီးဆုံး = absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) ၊ အငယ်ဆုံး = absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) ။</li></ol><p><strong>သတိ—</strong> \\(f'\\) မသတ်မှတ်ထားသော အမှတ်များကို \\(f\\) ထိုနေရာတွင် သတ်မှတ်ထားမှသာ ထည့်တွက်ပါ၊ interval အပြင်ရှိ critical number (အရေးပါသော ကိန်း) များကို ကျော်ပါ။</p>"
+  },
+  "5ebedf4bd067": {
+    "en": "Midterm 3 & final · §4.8–5.5",
+    "my": "Midterm 3 နှင့် final · §4.8–5.5"
+  },
+  "fd620a6445f9": {
+    "en": "Newton's method (4.8)",
+    "my": "Newton's method (4.8)"
+  },
+  "50da6917db7d": {
+    "en": "\\[x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p class='note'>Set the equation to 0 first. Radians!</p>",
+    "my": "\\[x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p class='note'>ညီမျှခြင်းကို 0 အရင် ထားပါ။ radian (ရေဒီယန်)!</p>"
+  },
+  "72e82c1704b5": {
+    "en": "<p><strong>Setup:</strong> \\(\\cos x=x\\Rightarrow f=\\cos x-x\\). \\(\\sqrt[3]{30}\\Rightarrow f=x^3-30\\).</p><p><strong>Example:</strong> \\(f=x^2-2\\), \\(x_1=1\\): \\(x_2=1.5\\), \\(x_3\\approx1.416667\\), \\(x_4\\approx1.414216\\).</p><p><strong>Fails when</strong> \\(f'(x_n)=0\\) (horizontal tangent), or when a bad guess jumps to a different root.</p><p>Keep 6+ decimals between steps and round only at the end.</p>",
+    "my": "<p><strong>တည်ဆောက်ပုံ—</strong> \\(\\cos x=x\\Rightarrow f=\\cos x-x\\)။ \\(\\sqrt[3]{30}\\Rightarrow f=x^3-30\\)။</p><p><strong>ဥပမာ—</strong> \\(f=x^2-2\\)၊ \\(x_1=1\\)— \\(x_2=1.5\\)၊ \\(x_3\\approx1.416667\\)၊ \\(x_4\\approx1.414216\\)။</p><p>\\(f'(x_n)=0\\) (အလျားလိုက် tangent (ထိမျဉ်း)) ဖြစ်သည့်အခါ သို့မဟုတ် ခန့်မှန်းချက် ညံ့၍ အခြား root သို့ ခုန်သွားသည့်အခါ <strong>မအောင်မြင်ပါ</strong>။</p><p>အဆင့်များကြား ဒသမ 6+ နေရာ ထား၍ အဆုံးတွင်သာ ပတ်ပါ။</p>"
+  },
+  "226997d58405": {
+    "en": "Antiderivatives (4.9)",
+    "my": "antiderivative (ပြောင်းပြန် derivative) များ (4.9)"
+  },
+  "9a0b22411fd3": {
+    "en": "\\[x^n\\to\\frac{x^{n+1}}{n+1}+C\\]<p class='note'>\\(\\frac1x\\to\\ln|x|\\) · \\(\\sin\\to-\\cos\\) · \\(\\cos\\to\\sin\\) · always \\(+C\\)</p>",
+    "my": "\\[x^n\\to\\frac{x^{n+1}}{n+1}+C\\]<p class='note'>\\(\\frac1x\\to\\ln|x|\\) · \\(\\sin\\to-\\cos\\) · \\(\\cos\\to\\sin\\) · အမြဲ \\(+C\\)</p>"
+  },
+  "e7492d9335f7": {
+    "en": "<p><strong>Table:</strong></p><ul><li>\\(e^x\\to e^x\\)</li><li>\\(\\sec^2x\\to\\tan x\\), \\(\\sec x\\tan x\\to\\sec x\\)</li><li>\\(\\frac1{1+x^2}\\to\\tan^{-1}x\\), \\(\\frac1{\\sqrt{1-x^2}}\\to\\sin^{-1}x\\)</li><li>\\(\\cosh x\\to\\sinh x\\), \\(\\sinh x\\to\\cosh x\\)</li></ul><p><strong>Split fractions first:</strong> \\(\\frac{x^2+3x-1}{x}=x+3-\\frac1x\\).</p><p><strong>Initial value:</strong> antidifferentiate with \\(+C\\), then plug in the point. Given \\(f''\\)? Two constants, \\(C\\) and \\(D\\).</p><p><strong>Motion:</strong> \\(a\\to v\\to s\\), using \\(v(0)\\) then \\(s(0)\\).</p>",
+    "my": "<p><strong>ဇယား—</strong></p><ul><li>\\(e^x\\to e^x\\)</li><li>\\(\\sec^2x\\to\\tan x\\), \\(\\sec x\\tan x\\to\\sec x\\)</li><li>\\(\\frac1{1+x^2}\\to\\tan^{-1}x\\), \\(\\frac1{\\sqrt{1-x^2}}\\to\\sin^{-1}x\\)</li><li>\\(\\cosh x\\to\\sinh x\\), \\(\\sinh x\\to\\cosh x\\)</li></ul><p><strong>အပိုင်းကိန်းများကို အရင် ခွဲပါ—</strong> \\(\\frac{x^2+3x-1}{x}=x+3-\\frac1x\\)။</p><p><strong>initial value—</strong> \\(+C\\) ဖြင့် antidifferentiate လုပ်၍ အမှတ်ကို အစားသွင်းပါ။ \\(f''\\) ပေးထားသလား။ ကိန်းသေ နှစ်ခု၊ \\(C\\) နှင့် \\(D\\)။</p><p><strong>ရွေ့လျားမှု—</strong> \\(v(0)\\) ထို့နောက် \\(s(0)\\) ကို သုံး၍ \\(a\\to v\\to s\\)။</p>"
+  },
+  "3ab7a8465325": {
+    "en": "Riemann sums (5.1)",
+    "my": "Riemann sum (Riemann ပေါင်းလဒ်) များ (5.1)"
+  },
+  "44f211bec109": {
+    "en": "\\[\\Delta x=\\frac{b-a}{n},\\ x_i=a+i\\Delta x\\]<p class='note'>Right: \\(x_1..x_n\\) · left: \\(x_0..x_{n-1}\\) · midpoint: centres</p>",
+    "my": "\\[\\Delta x=\\frac{b-a}{n},\\ x_i=a+i\\Delta x\\]<p class='note'>ညာ— \\(x_1..x_n\\) · ဘယ်— \\(x_0..x_{n-1}\\) · အလယ်မှတ်— အလယ်ဗဟိုများ</p>"
+  },
+  "02d8e88112e7": {
+    "en": "<p>Area ≈ Δx × (sum of the heights). For an increasing \\(f\\), \\(L_n\\) is too small and \\(R_n\\) is too big. Distance ≈ Σ v·Δt.</p><p><strong>Example:</strong> \\(x^2\\) on \\([0,2]\\), \\(R_4=0.5(0.25+1+2.25+4)=3.75\\).</p>",
+    "my": "<p>ဧရိယာ ≈ Δx × (အမြင့်များ ပေါင်းလဒ်)။ တက်နေသော \\(f\\) အတွက် \\(L_n\\) သည် သေးလွန်း၍ \\(R_n\\) သည် ကြီးလွန်းသည်။ အကွာအဝေး ≈ Σ v·Δt။</p><p><strong>ဥပမာ—</strong> \\([0,2]\\) ပေါ်ရှိ \\(x^2\\)၊ \\(R_4=0.5(0.25+1+2.25+4)=3.75\\)။</p>"
+  },
+  "eef5af1d71cd": {
+    "en": "Definite integral (5.2)",
+    "my": "definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) (5.2)"
+  },
+  "f8e19804c2bf": {
+    "en": "<p>Net signed area. \\(\\int_b^a=-\\int_a^b\\), \\(\\int_a^c+\\int_c^b=\\int_a^b\\).</p>",
+    "my": "<p>လက္ခဏာပါ ဧရိယာ (net)။ \\(\\int_b^a=-\\int_a^b\\)၊ \\(\\int_a^c+\\int_c^b=\\int_a^b\\)။</p>"
+  },
+  "37dcf5ed512f": {
+    "en": "<p>\\(\\int_a^bf=\\lim\\sum f(x_i)\\Delta x\\). Sums: \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p><p>Geometry: triangles, trapezoids, semicircles \\(\\int_{-r}^r\\sqrt{r^2-x^2}=\\frac{\\pi r^2}2\\).</p>",
+    "my": "<p>\\(\\int_a^bf=\\lim\\sum f(x_i)\\Delta x\\)။ sum များ— \\(\\sum i=\\frac{n(n+1)}2\\)၊ \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\)။</p><p>ဂျီသြမေတြီ— တြိဂံများ၊ trapezoid များ၊ စက်ဝိုင်းခြမ်းများ \\(\\int_{-r}^r\\sqrt{r^2-x^2}=\\frac{\\pi r^2}2\\)။</p>"
+  },
+  "441efaefd54a": {
+    "en": "FTC (5.3)",
+    "my": "FTC (5.3)"
+  },
+  "4ca7a49b0cf7": {
+    "en": "<p>Part 1: \\(\\frac{d}{dx}\\int_a^{g(x)}f=f(g(x))g'(x)\\)</p><p class='note'>Part 2: \\(\\int_a^bf=F(b)-F(a)\\)</p>",
+    "my": "<p>အပိုင်း 1— \\(\\frac{d}{dx}\\int_a^{g(x)}f=f(g(x))g'(x)\\)</p><p class='note'>အပိုင်း 2— \\(\\int_a^bf=F(b)-F(a)\\)</p>"
+  },
+  "5d5fb7d83550": {
+    "en": "<p>Variable in the lower limit: flip the limits and add a minus. Both limits vary: split at a constant.</p><p>Part 2 needs \\(f\\) continuous on \\([a,b]\\).</p>",
+    "my": "<p>variable သည် အောက် limit (ကန့်သတ်တန်ဖိုး) တွင်— limit များကို လှန်၍ အနုတ် ထည့်ပါ။ limit နှစ်ခုစလုံး ပြောင်းလျှင်— ကိန်းသေ တစ်ခုတွင် ခွဲပါ။</p><p>အပိုင်း 2 သည် \\([a,b]\\) ပေါ်တွင် \\(f\\) continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ရန် လိုသည်။</p>"
+  },
+  "1c64097cf060": {
+    "en": "Net change (5.4)",
+    "my": "net change (5.4)"
+  },
+  "314b01b9207e": {
+    "en": "<p>\\(\\int_a^bF'=F(b)-F(a)\\). Displacement \\(\\int v\\); distance \\(\\int|v|\\).</p>",
+    "my": "<p>\\(\\int_a^bF'=F(b)-F(a)\\)။ displacement \\(\\int v\\)၊ အကွာအဝေး \\(\\int|v|\\)။</p>"
+  },
+  "daeb205e931f": {
+    "en": "<p>For distance, find where \\(v=0\\), split there, and add the absolute values of each piece.</p>",
+    "my": "<p>အကွာအဝေးအတွက် \\(v=0\\) ဖြစ်သည့်နေရာကို ရှာ၍ ထိုနေရာတွင် ခွဲပြီး အပိုင်းတစ်ခုစီ၏ absolute value များကို ပေါင်းပါ။</p>"
+  },
+  "bd7a7569e99b": {
+    "en": "Substitution (5.5)",
+    "my": "substitution (5.5)"
+  },
+  "db0eac125f4c": {
+    "en": "<p>\\(u\\) = inside, \\(du=u'\\,dx\\). Definite? Change the limits.</p><p class='note'>Odd on \\([-a,a]\\) → 0</p>",
+    "my": "<p>\\(u\\) = အတွင်း၊ \\(du=u'\\,dx\\)။ definite လား။ limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</p><p class='note'>\\([-a,a]\\) ပေါ်တွင် odd → 0</p>"
+  },
+  "ccddd3600b29": {
+    "en": "<ol class='steps'><li>Choose \\(u\\) (under a power, root, exp, or denominator).</li><li>\\(du=u'dx\\); fix any constant.</li><li>Integrate in \\(u\\).</li><li>Back to \\(x\\), or use the new limits.</li></ol><p>\\(\\int\\tan x=\\ln|\\sec x|\\), \\(\\int e^{kx}=\\frac1ke^{kx}\\).</p>",
+    "my": "<ol class='steps'><li>\\(u\\) ကို ရွေးပါ (ထပ်ကိန်း၊ root၊ exp သို့မဟုတ် ပိုင်းခြေ အောက်ရှိ)။</li><li>\\(du=u'dx\\)၊ ကိန်းသေ ရှိလျှင် ပြင်ပါ။</li><li>\\(u\\) ဖြင့် integrate လုပ်ပါ။</li><li>\\(x\\) သို့ ပြန်၊ သို့မဟုတ် limit (ကန့်သတ်တန်ဖိုး) အသစ်များကို သုံးပါ။</li></ol><p>\\(\\int\\tan x=\\ln|\\sec x|\\), \\(\\int e^{kx}=\\frac1ke^{kx}\\).</p>"
+  },
+  "3de23f018264": {
+    "en": "Final · Ch. 1–2 (Midterm 1)",
+    "my": "Final · Ch. 1–2 (Midterm 1)"
+  },
+  "3ec42fce1b57": {
+    "en": "Algebra moves (Ch. 1)",
+    "my": "algebra လှုပ်ရှားမှုများ (Ch. 1)"
+  },
+  "fc3beacc3727": {
+    "en": "<p>\\(a^3-b^3=(a-b)(a^2+ab+b^2)\\) · conjugates · \\(x^{m/n}=\\sqrt[n]{x^m}\\)</p>",
+    "my": "<p>\\(a^3-b^3=(a-b)(a^2+ab+b^2)\\) · conjugate (တွဲဖက်ပုံစံ) များ · \\(x^{m/n}=\\sqrt[n]{x^m}\\)</p>"
+  },
+  "5d51b4f7bd65": {
+    "en": "<p><strong>Factor:</strong> \\(a^2-b^2=(a-b)(a+b)\\), \\(a^3\\pm b^3=(a\\pm b)(a^2\\mp ab+b^2)\\).</p><p><strong>Exponents:</strong> \\(x^{-n}=\\frac1{x^n}\\), \\(x^ax^b=x^{a+b}\\), \\((x^a)^b=x^{ab}\\).</p><p><strong>Logs:</strong> \\(\\ln ab=\\ln a+\\ln b\\), \\(\\ln\\frac ab=\\ln a-\\ln b\\), \\(\\ln a^r=r\\ln a\\).</p><p><strong>Never:</strong> \\((a+b)^2=a^2+b^2\\), \\(\\sqrt{a+b}=\\sqrt a+\\sqrt b\\), \\(\\ln(a+b)=\\ln a+\\ln b\\).</p>",
+    "my": "<p><strong>factor—</strong> \\(a^2-b^2=(a-b)(a+b)\\)၊ \\(a^3\\pm b^3=(a\\pm b)(a^2\\mp ab+b^2)\\)။</p><p><strong>ထပ်ကိန်းများ—</strong> \\(x^{-n}=\\frac1{x^n}\\)၊ \\(x^ax^b=x^{a+b}\\)၊ \\((x^a)^b=x^{ab}\\)။</p><p><strong>log များ—</strong> \\(\\ln ab=\\ln a+\\ln b\\)၊ \\(\\ln\\frac ab=\\ln a-\\ln b\\)၊ \\(\\ln a^r=r\\ln a\\)။</p><p><strong>ဘယ်တော့မှ—</strong> \\((a+b)^2=a^2+b^2\\)၊ \\(\\sqrt{a+b}=\\sqrt a+\\sqrt b\\)၊ \\(\\ln(a+b)=\\ln a+\\ln b\\)။</p>"
+  },
+  "0b946880afa7": {
+    "en": "Trig values (Ch. 1)",
+    "my": "trig တန်ဖိုးများ (Ch. 1)"
+  },
+  "e1c8f52775c1": {
+    "en": "<p>Cosine is the same list backwards. Signs: All · Sin · Tan · Cos (QI → QIV).</p><p>\\(\\sin^2+\\cos^2=1\\), \\(1+\\tan^2=\\sec^2\\), \\(\\sin2x=2\\sin x\\cos x\\), \\(\\cos2x=1-2\\sin^2x\\).</p>",
+    "my": "<p>cosine သည် စာရင်း တူတူကို နောက်ပြန် ဖြစ်သည်။ လက္ခဏာများ— All · Sin · Tan · Cos (QI → QIV)။</p><p>\\(\\sin^2+\\cos^2=1\\), \\(1+\\tan^2=\\sec^2\\), \\(\\sin2x=2\\sin x\\cos x\\), \\(\\cos2x=1-2\\sin^2x\\).</p>"
+  },
+  "193c57ba8d8e": {
+    "en": "Limits (2.2–2.3)",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) များ (2.2–2.3)"
+  },
+  "7264e11e853c": {
+    "en": "<p>Plug in → \\(\\frac00\\)? factor · conjugate · combine fractions</p>",
+    "my": "<p>အစားသွင်း → \\(\\frac00\\) လား။ factor · conjugate (တွဲဖက်ပုံစံ) · အပိုင်းကိန်းများ ပေါင်း</p>"
+  },
+  "5de89f24fb7e": {
+    "en": "<p>A limit exists only if both sides agree. \\(\\frac{\\text{nonzero}}{0}\\) means \\(\\pm\\infty\\): check each side's sign.</p><p><strong>Squeeze:</strong> \\(-x^2\\le x^2\\cos\\frac1x\\le x^2\\Rightarrow0\\).</p><p><strong>Absolute value:</strong> split into the two sides.</p>",
+    "my": "<p>ဘက်နှစ်ဖက် ကိုက်ညီမှသာ limit (ကန့်သတ်တန်ဖိုး) ရှိသည်။ \\(\\frac{\\text{nonzero}}{0}\\) ဆိုသည်မှာ \\(\\pm\\infty\\) ဖြစ်သည်— ဘက်တစ်ဖက်စီ၏ လက္ခဏာကို စစ်ပါ။</p><p><strong>squeeze—</strong> \\(-x^2\\le x^2\\cos\\frac1x\\le x^2\\Rightarrow0\\)။</p><p><strong>absolute value—</strong> ဘက် နှစ်ဖက်အဖြစ် ခွဲပါ။</p>"
+  },
+  "de7eb41005a3": {
+    "en": "<p>Linear \\(f=mx+b\\): \\(\\delta=\\varepsilon/|m|\\)</p>",
+    "my": "<p>linear \\(f=mx+b\\)— \\(\\delta=\\varepsilon/|m|\\)</p>"
+  },
+  "89cc6bd8f4a5": {
+    "en": "<p>Proof: Let \\(\\varepsilon>0\\); choose \\(\\delta=\\frac\\varepsilon{|m|}\\). If \\(0<|x-a|<\\delta\\) then \\(|f(x)-L|=|m||x-a|<\\varepsilon\\).</p>",
+    "my": "<p>သက်သေ— \\(\\varepsilon>0\\) ဟု ထားပါ၊ \\(\\delta=\\frac\\varepsilon{|m|}\\) ကို ရွေးပါ။ \\(0<|x-a|<\\delta\\) ဖြစ်လျှင် \\(|f(x)-L|=|m||x-a|<\\varepsilon\\)။</p>"
+  },
+  "ad313806ac92": {
+    "en": "Continuity & IVT (2.5)",
+    "my": "continuity (ပြတ်တောက်မှုမရှိခြင်း) နှင့် IVT (2.5)"
+  },
+  "1733f0ee35fe": {
+    "en": "<p>Defined · limit exists · equal</p>",
+    "my": "<p>သတ်မှတ်ထား · limit (ကန့်သတ်တန်ဖိုး) ရှိ · ညီ</p>"
+  },
+  "4df74d8f28ec": {
+    "en": "<p><strong>Piecewise:</strong> set both pieces equal at the break point.</p><p><strong>IVT:</strong> \\(f\\) continuous on \\([a,b]\\) and \\(f(a),f(b)\\) have opposite signs ⇒ a root in \\((a,b)\\). Say “continuous”!</p><p>Types: removable (hole), jump, infinite (VA).</p>",
+    "my": "<p><strong>piecewise—</strong> ဖြတ်မှတ်တွင် အပိုင်း နှစ်ခုစလုံးကို ညီအောင် ထားပါ။</p><p><strong>IVT—</strong> \\([a,b]\\) ပေါ်တွင် \\(f\\) continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်၍ \\(f(a),f(b)\\) တွင် ဆန့်ကျင်ဘက် လက္ခဏာ ရှိလျှင် ⇒ \\((a,b)\\) အတွင်း root။ “continuous” ဟု ပြောပါ!</p><p>အမျိုးအစားများ— ဖယ်ရှားနိုင် (အပေါက်)၊ ခုန်၊ အနန္တ (VA)။</p>"
+  },
+  "943db63b22a0": {
+    "en": "Limits at infinity (2.6)",
+    "my": "အနန္တတွင် limit (ကန့်သတ်တန်ဖိုး) များ (2.6)"
+  },
+  "d04c0f578a9a": {
+    "en": "<p>Divide by the highest power in the bottom</p>",
+    "my": "<p>အောက်ရှိ အမြင့်ဆုံး ထပ်ကိန်းဖြင့် စားပါ</p>"
+  },
+  "e61c7e290952": {
+    "en": "<p>Degrees: top &lt; bottom → 0; equal → leading coefficients; top &gt; bottom → \\(\\pm\\infty\\).</p><p>\\(\\sqrt{x^2}=|x|=-x\\) as \\(x\\to-\\infty\\). \\(\\infty-\\infty\\): conjugate.</p><p>\\(e^{x}\\to0\\) at \\(-\\infty\\); \\(\\tan^{-1}x\\to\\pm\\frac\\pi2\\).</p>",
+    "my": "<p>degree များ— အပေါ် &lt; အောက် → 0၊ ညီ → ဦးဆောင် coefficient များ၊ အပေါ် &gt; အောက် → \\(\\pm\\infty\\)။</p><p>\\(x\\to-\\infty\\) ဖြစ်လာစဉ် \\(\\sqrt{x^2}=|x|=-x\\)။ \\(\\infty-\\infty\\)— conjugate (တွဲဖက်ပုံစံ) ။</p><p>\\(-\\infty\\) တွင် \\(e^{x}\\to0\\)၊ \\(\\tan^{-1}x\\to\\pm\\frac\\pi2\\)။</p>"
+  },
+  "5b1fdcb07b48": {
+    "en": "Derivative definition (2.7–2.8)",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အဓိပ္ပာယ်ဖွင့်ဆိုချက် (2.7–2.8)"
+  },
+  "06409f4f950b": {
+    "en": "<p>Also \\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\). Tangent: \\(y-f(a)=f'(a)(x-a)\\). Velocity \\(=s'(t)\\).</p><p>Expand, subtract the whole \\(f(a)\\), cancel \\(h\\), then let \\(h\\to0\\).</p>",
+    "my": "<p>\\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\) လည်း။ tangent (ထိမျဉ်း)— \\(y-f(a)=f'(a)(x-a)\\)။ အလျင် \\(=s'(t)\\)။</p><p>ဖြန့်၍ \\(f(a)\\) တစ်ခုလုံးကို နုတ်ပြီး \\(h\\) ကို ချေကာ \\(h\\to0\\) ထားပါ။</p>"
   }
 }

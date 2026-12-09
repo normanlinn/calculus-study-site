@@ -6,5 +6,613 @@
   "f4e294bde2a4": {
     "en": "\\(0\\) and \\(1\\)",
     "my": "\\(0\\) နှင့် \\(1\\)"
+  },
+  "26a29026ac63": {
+    "en": "Memory tricks",
+    "my": "မှတ်ဉာဏ် နည်းလမ်းများ"
+  },
+  "0e0a0f204bca": {
+    "en": "Quiz 4 first: tricks and phrases for §3.6–4.1 and a flashcard drill. The Quiz 3 trig tricks follow below.",
+    "my": "Quiz 4 အရင်— §3.6–4.1 အတွက် နည်းလမ်းများ၊ စကားစုများနှင့် flashcard လေ့ကျင့်ခန်း။ Quiz 3 trig နည်းလမ်းများသည် အောက်တွင် ဆက်ရှိသည်။"
+  },
+  "b75597fa8860": {
+    "en": "Quiz 4 · §3.6–4.1: what to memorize",
+    "my": "Quiz 4 · §3.6–4.1— ဘာကို ကျက်မှတ်ရမလဲ"
+  },
+  "cf4e43d0000f": {
+    "en": "<p>Everything for Quiz 4 in one place, one section at a time. Each card gives the formula and a phrase to say out loud. The flashcard drill right after this opens on the Quiz 4 cards. The Quiz 3 trig tricks are further down the page.</p>",
+    "my": "<p>Quiz 4 အတွက် အရာအားလုံးကို တစ်နေရာတည်း၊ အပိုင်း တစ်ခုချင်း။ ကတ်တစ်ခုစီက ပုံသေနည်းနှင့် အသံထွက် ရွတ်ရမည့် စကားစု ပေးသည်။ ဤနောက်တွင် ရှိသော flashcard လေ့ကျင့်ခန်းသည် Quiz 4 ကတ်များဖြင့် ဖွင့်သည်။ Quiz 3 trig နည်းလမ်းများသည် စာမျက်နှာ အောက်ပိုင်းတွင် ရှိသည်။</p>"
+  },
+  "04ac6f70017b": {
+    "en": "§3.6 Logs and exponentials: one idea, two directions",
+    "my": "§3.6 log နှင့် exponential— အယူအဆ တစ်ခု၊ ဦးတည်ချက် နှစ်ခု"
+  },
+  "81d9e77122ec": {
+    "en": "<span class=\"tag\">The ln rule</span>\\[(\\ln u)'=\\frac{u'}{u}\\]<p><strong>“Derivative of the inside over the inside.”</strong> Works for \\(\\ln|u|\\) too.</p>",
+    "my": "<span class=\"tag\">ln စည်းမျဉ်း</span>\\[(\\ln u)'=\\frac{u'}{u}\\]<p><strong>“အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။”</strong> \\(\\ln|u|\\) အတွက်လည်း အလုပ်ဖြစ်သည်။</p>"
+  },
+  "4f9aa8c1749b": {
+    "en": "<span class=\"tag\">Other bases</span>\\[(\\log_b x)'=\\frac{1}{x\\ln b}\\]\\[(b^x)'=b^x\\ln b\\]<p><strong>“Logs divide by ln b, powers multiply by ln b.”</strong> When \\(b=e\\), \\(\\ln e=1\\) and it disappears.</p>",
+    "my": "<span class=\"tag\">အခြား အခြေများ</span>\\[(\\log_b x)'=\\frac{1}{x\\ln b}\\]\\[(b^x)'=b^x\\ln b\\]<p><strong>“log များသည် ln b ဖြင့် စား၊ power များသည် ln b ဖြင့် မြှောက်။”</strong> \\(b=e\\) ဖြစ်လျှင် \\(\\ln e=1\\) ဖြစ်၍ ပျောက်သွားသည်။</p>"
+  },
+  "ec246e73775e": {
+    "en": "<span class=\"tag\">Log laws first</span><p>Before differentiating \\(\\ln(\\text{product, quotient or power})\\), <strong>split it</strong>: \\(\\ln(ab)=\\ln a+\\ln b\\), \\(\\ln\\frac ab=\\ln a-\\ln b\\), \\(\\ln a^n=n\\ln a\\). Then each piece is easy.</p>",
+    "my": "<span class=\"tag\">log ဥပဒေများ အရင်</span><p>\\(\\ln(\\text{product, quotient or power})\\) ကို differentiate မလုပ်မီ <strong>ခွဲပါ</strong>— \\(\\ln(ab)=\\ln a+\\ln b\\)၊ \\(\\ln\\frac ab=\\ln a-\\ln b\\)၊ \\(\\ln a^n=n\\ln a\\)။ ထို့နောက် အပိုင်းတစ်ခုစီ လွယ်သည်။</p>"
+  },
+  "8ca176a9d540": {
+    "en": "<span class=\"tag\">Variable in base AND exponent</span><p>\\(x^x\\), \\(x^{\\sin x}\\), \\(x^{\\ln x}\\): <strong>take ln of both sides first</strong> (log differentiation), then \\(\\frac{y'}{y}=\\dots\\), then multiply by \\(y\\).</p>",
+    "my": "<span class=\"tag\">variable သည် အခြေ နှင့် ထပ်ကိန်း နှစ်ခုစလုံးတွင်</span><p>\\(x^x\\)၊ \\(x^{\\sin x}\\)၊ \\(x^{\\ln x}\\)— <strong>ဘက်နှစ်ဖက်စလုံး၏ ln ကို အရင် ယူပါ</strong> (log differentiation)၊ ထို့နောက် \\(\\frac{y'}{y}=\\dots\\)၊ ထို့နောက် \\(y\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "710b9d5ee62f": {
+    "en": "§3.6 Inverse trig: learn 3, get 6",
+    "my": "§3.6 inverse trig— 3 ခု သင်၍ 6 ခု ရ"
+  },
+  "37ab037136ec": {
+    "en": "<span class=\"tag\">Learn these 3</span>\\[(\\sin^{-1}x)'=\\frac{1}{\\sqrt{1-x^2}}\\]\\[(\\tan^{-1}x)'=\\frac{1}{1+x^2}\\]\\[(\\sec^{-1}x)'=\\frac{1}{x\\sqrt{x^2-1}}\\]",
+    "my": "<span class=\"tag\">ဤ 3 ခုကို သင်ပါ</span>\\[(\\sin^{-1}x)'=\\frac{1}{\\sqrt{1-x^2}}\\]\\[(\\tan^{-1}x)'=\\frac{1}{1+x^2}\\]\\[(\\sec^{-1}x)'=\\frac{1}{x\\sqrt{x^2-1}}\\]"
+  },
+  "ced6e49e2ed5": {
+    "en": "<span class=\"tag\">Get the other 3 free</span><p>Same <strong>“co gets a minus”</strong> rule as regular trig: \\(\\cos^{-1}\\), \\(\\cot^{-1}\\), \\(\\csc^{-1}\\) are the same formulas with a minus in front.</p>",
+    "my": "<span class=\"tag\">ကျန် 3 ခုကို အခမဲ့ ရ</span><p>ရိုးရိုး trig ကဲ့သို့ <strong>“co က အနုတ် ရသည်”</strong> စည်းမျဉ်း တူ— \\(\\cos^{-1}\\)၊ \\(\\cot^{-1}\\)၊ \\(\\csc^{-1}\\) သည် ရှေ့တွင် အနုတ် ပါသော ပုံသေနည်း တူတူ ဖြစ်သည်။</p>"
+  },
+  "8f3a5e4431c5": {
+    "en": "<span class=\"tag\">Say it</span><p>tan⁻¹: <strong>“one over one plus x squared.”</strong><br>sin⁻¹: <strong>“one over root of one minus x squared.”</strong><br>Plus sign for tan (no root), minus sign under the root for sin.</p>",
+    "my": "<span class=\"tag\">ရွတ်ပါ</span><p>tan⁻¹— <strong>“တစ် ÷ (တစ် ပေါင်း x နှစ်ထပ်)။”</strong><br>sin⁻¹— <strong>“တစ် ÷ √(တစ် နုတ် x နှစ်ထပ်)။”</strong><br>tan အတွက် အပေါင်း (root မပါ)၊ sin အတွက် root အောက်တွင် အနုတ်။</p>"
+  },
+  "47b9a297ee0c": {
+    "en": "<span class=\"tag\">With an inside u</span>\\[(\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\]<p><strong>Three things to write down: \\(u\\), \\(u'\\), \\(u^2\\).</strong> Then fill in the formula. \\(u'\\) goes on top; \\(u^2\\) replaces \\(x^2\\).</p>",
+    "my": "<span class=\"tag\">အတွင်း u ပါလျှင်</span>\\[(\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\]<p><strong>ချရေးရမည့် အရာ သုံးခု— \\(u\\)၊ \\(u'\\)၊ \\(u^2\\)။</strong> ထို့နောက် ပုံသေနည်းကို ဖြည့်ပါ။ \\(u'\\) သည် အပေါ်တွင်၊ \\(u^2\\) သည် \\(x^2\\) နေရာတွင် အစားထိုးသည်။</p>"
+  },
+  "e25a6a2c6bd9": {
+    "en": "§3.9 Related rates: the 4-step routine",
+    "my": "§3.9 related rates (ဆက်စပ်နှုန်းများ)— အဆင့် 4 ဆင့် လုပ်ထုံး"
+  },
+  "a89e9e771fca": {
+    "en": "<span class=\"tag\">The routine</span><p><strong>Draw → Equation → Differentiate → Plug in.</strong> Say it as “D-E-D-P”. Numbers for “this moment” go in <em>last</em>, after differentiating with respect to \\(t\\).</p>",
+    "my": "<span class=\"tag\">လုပ်ထုံး</span><p><strong>ဆွဲ → ညီမျှခြင်း → differentiate → အစားသွင်း။</strong> “D-E-D-P” ဟု ရွတ်ပါ။ “ဤအချိန်” အတွက် ကိန်းများသည် \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပြီးနောက် <em>နောက်ဆုံး</em>မှ ဝင်သည်။</p>"
+  },
+  "d44edc1d7d17": {
+    "en": "<span class=\"tag\">Shapes to know</span><p>Sphere \\(V=\\frac43\\pi r^3\\), \\(S=4\\pi r^2\\). Cone \\(V=\\frac13\\pi r^2h\\). Cylinder \\(V=\\pi r^2h\\). Circle \\(A=\\pi r^2\\). Right triangle \\(x^2+y^2=z^2\\).</p>",
+    "my": "<span class=\"tag\">သိထားရမည့် ပုံသဏ္ဌာန်များ</span><p>sphere \\(V=\\frac43\\pi r^3\\)၊ \\(S=4\\pi r^2\\)။ cone \\(V=\\frac13\\pi r^2h\\)။ ဆလင်ဒါ \\(V=\\pi r^2h\\)။ စက်ဝိုင်း \\(A=\\pi r^2\\)။ ထောင့်မှန်တြိဂံ \\(x^2+y^2=z^2\\)။</p>"
+  },
+  "a579e72d2c45": {
+    "en": "<span class=\"tag\">Cone trick</span><p>Water in a cone: use <strong>similar triangles</strong> (\\(\\frac rh=\\frac{R}{H}\\)) to replace \\(r\\) with a multiple of \\(h\\) <em>before</em> differentiating.</p>",
+    "my": "<span class=\"tag\">cone နည်းလမ်း</span><p>cone ထဲရှိ ရေ— differentiate <em>မလုပ်မီ</em> \\(r\\) ကို \\(h\\) ၏ ဆတိုးကိန်းဖြင့် အစားထိုးရန် <strong>ဆင်တူ တြိဂံများ</strong> (\\(\\frac rh=\\frac{R}{H}\\)) ကို သုံးပါ။</p>"
+  },
+  "37d2f5b30306": {
+    "en": "<span class=\"tag\">Signs</span><p>Something <strong>shrinking</strong> or <strong>leaking</strong> has a <strong>negative</strong> rate. Constants (a fixed pole, a fixed altitude) can be plugged in early; changing things cannot.</p>",
+    "my": "<span class=\"tag\">လက္ခဏာများ</span><p><strong>ကျုံ့</strong>နေသော သို့မဟုတ် <strong>ယို</strong>နေသော အရာတွင် <strong>အနုတ်</strong> နှုန်း ရှိသည်။ ကိန်းသေများ (ပုံသေ တိုင်၊ ပုံသေ အမြင့်) ကို စောစော အစားသွင်းနိုင်သည်၊ ပြောင်းနေသော အရာများကို မရပါ။</p>"
+  },
+  "9727777fdf1d": {
+    "en": "§3.10 Linear approximation: it's just the tangent line",
+    "my": "§3.10 linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်)— tangent line (ထိမျဉ်း) သာ ဖြစ်သည်"
+  },
+  "f45037c630f0": {
+    "en": "<span class=\"tag\">Linearization</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p><strong>“Start at the height, move with the slope.”</strong> Pick \\(a\\) close to your number where \\(f(a)\\) is easy: \\(\\sqrt{4.02}\\to a=4\\), \\(e^{0.1}\\to a=0\\).</p>",
+    "my": "<span class=\"tag\">linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်)</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p><strong>“အမြင့်မှ စ၍ slope (လျှောစောက်) ဖြင့် ရွေ့ပါ။”</strong> \\(f(a)\\) လွယ်ပြီး သင့်ကိန်းနှင့် နီးသော \\(a\\) ကို ရွေးပါ— \\(\\sqrt{4.02}\\to a=4\\)၊ \\(e^{0.1}\\to a=0\\)။</p>"
+  },
+  "71f32f1ea0bd": {
+    "en": "<span class=\"tag\">Differential</span>\\[dy=f'(x)\\,dx\\]<p><strong>“Derivative, then attach dx.”</strong></p>",
+    "my": "<span class=\"tag\">differential</span>\\[dy=f'(x)\\,dx\\]<p><strong>“derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ ထို့နောက် dx ကို တွဲပါ။”</strong></p>"
+  },
+  "909be472dc28": {
+    "en": "<span class=\"tag\">Δy vs dy</span><p>\\(\\Delta y=f(x+\\Delta x)-f(x)\\) is the <strong>real</strong> change (on the curve). \\(dy\\) is the <strong>predicted</strong> change (on the tangent line).</p>",
+    "my": "<span class=\"tag\">Δy နှင့် dy</span><p>\\(\\Delta y=f(x+\\Delta x)-f(x)\\) သည် <strong>အမှန်</strong> ပြောင်းလဲမှု (မျဉ်းကွေးပေါ်) ဖြစ်သည်။ \\(dy\\) သည် <strong>ခန့်မှန်း</strong> ပြောင်းလဲမှု (tangent line (ထိမျဉ်း) ပေါ်) ဖြစ်သည်။</p>"
+  },
+  "b2287763e2c7": {
+    "en": "<span class=\"tag\">Ones worth knowing</span><p>Near 0: \\(e^x\\approx1+x\\), \\(\\sin x\\approx x\\), \\(\\tan^{-1}x\\approx x\\). Near 1: \\(\\ln x\\approx x-1\\).</p>",
+    "my": "<span class=\"tag\">သိထားသင့်သည်များ</span><p>0 အနီး— \\(e^x\\approx1+x\\)၊ \\(\\sin x\\approx x\\)၊ \\(\\tan^{-1}x\\approx x\\)။ 1 အနီး— \\(\\ln x\\approx x-1\\)။</p>"
+  },
+  "cdf19a17f7dd": {
+    "en": "§3.11 Hyperbolic: the trig table with the minus moved",
+    "my": "§3.11 hyperbolic— အနုတ်ကို ရွှေ့ထားသော trig ဇယား"
+  },
+  "7d7085aeef1c": {
+    "en": "<span class=\"tag\">Definitions</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p><strong>“sinh is minus, cosh is plus.”</strong> (s and m sit together; c and p are both round.) At 0: \\(\\sinh0=0\\), \\(\\cosh0=1\\), like sin and cos.</p>",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p><strong>“sinh သည် အနုတ်၊ cosh သည် အပေါင်း။”</strong> (s နှင့် m ကပ်လျက်၊ c နှင့် p နှစ်ခုစလုံး ဝိုင်းသည်။) 0 တွင်— sin နှင့် cos ကဲ့သို့ \\(\\sinh0=0\\)၊ \\(\\cosh0=1\\)။</p>"
+  },
+  "9c345ae109a6": {
+    "en": "<span class=\"tag\">Derivatives</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]\\[(\\tanh x)'=\\operatorname{sech}^2x\\]<p>Just like trig, <strong>except cosh has no minus</strong>.</p>",
+    "my": "<span class=\"tag\">derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]\\[(\\tanh x)'=\\operatorname{sech}^2x\\]<p>trig ကဲ့သို့ပင်၊ <strong>cosh တွင် အနုတ် မပါခြင်းမှလွဲ၍</strong>။</p>"
+  },
+  "7f3cd3161416": {
+    "en": "<span class=\"tag\">Where the minus went</span>\\[(\\coth x)'=-\\operatorname{csch}^2x\\]\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\]\\[(\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x\\]<p><strong>“The minus moves from cosh to sech.”</strong> Every other sign matches trig.</p>",
+    "my": "<span class=\"tag\">အနုတ် ဘယ်ရောက်သွားသလဲ</span>\\[(\\coth x)'=-\\operatorname{csch}^2x\\]\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\]\\[(\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x\\]<p><strong>“အနုတ်သည် cosh မှ sech သို့ ရွှေ့သည်။”</strong> အခြား လက္ခဏာတိုင်း trig နှင့် ကိုက်ညီသည်။</p>"
+  },
+  "e0d6397854cc": {
+    "en": "<span class=\"tag\">Identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p>Trig has a plus; hyperbolic has a <strong>minus</strong>. Use it like \\(\\sin^2+\\cos^2=1\\) to find sinh from cosh.</p>",
+    "my": "<span class=\"tag\">identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p>trig တွင် အပေါင်း၊ hyperbolic တွင် <strong>အနုတ်</strong>။ cosh မှ sinh ကို ရှာရန် \\(\\sin^2+\\cos^2=1\\) ကဲ့သို့ သုံးပါ။</p>"
+  },
+  "01a0fcbd6558": {
+    "en": "§4.1 Max and min: the checklist",
+    "my": "§4.1 max နှင့် min— စစ်ဆေးစာရင်း"
+  },
+  "6ef00e13b20d": {
+    "en": "<span class=\"tag\">Critical number</span><p>A number \\(c\\) <strong>in the domain</strong> where \\(f'(c)=0\\) <strong>or</strong> \\(f'(c)\\) doesn't exist. Find \\(f'\\), factor it, set the <strong>top = 0</strong> and check where the <strong>bottom = 0</strong>.</p>",
+    "my": "<span class=\"tag\">critical number (အရေးပါသော ကိန်း)</span><p>\\(f'(c)=0\\) <strong>သို့မဟုတ်</strong> \\(f'(c)\\) မရှိသည့် <strong>domain (သတ်မှတ်နယ်) အတွင်း</strong>ရှိ ကိန်း \\(c\\)။ \\(f'\\) ကို ရှာ၍ factor ခွဲပြီး <strong>အပေါ် = 0</strong> ထားကာ <strong>အောက် = 0</strong> ဖြစ်သည့်နေရာကို စစ်ပါ။</p>"
+  },
+  "776250a167ae": {
+    "en": "<span class=\"tag\">Closed Interval Method</span><p><strong>“Critical numbers inside + both endpoints → table → biggest and smallest.”</strong> Evaluate the original \\(f\\), not \\(f'\\).</p>",
+    "my": "<span class=\"tag\">Closed Interval Method</span><p><strong>“အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ + အစွန်း နှစ်ခု → ဇယား → အကြီးဆုံးနှင့် အငယ်ဆုံး။”</strong> \\(f'\\) မဟုတ်ဘဲ မူလ \\(f\\) ကို တွက်ပါ။</p>"
+  },
+  "c36c0ac2e41b": {
+    "en": "<span class=\"tag\">Extreme Value Theorem</span><p>Continuous on a <strong>closed</strong> interval \\([a,b]\\) ⇒ an absolute max and min <strong>both exist</strong>. Open or half-open intervals might have none.</p>",
+    "my": "<span class=\"tag\">Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ)</span><p><strong>closed</strong> interval \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ⇒ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min <strong>နှစ်ခုစလုံး ရှိသည်</strong>။ open သို့မဟုတ် half-open interval များတွင် မရှိနိုင်ပါ။</p>"
+  },
+  "4d7a38935b10": {
+    "en": "<span class=\"tag\">Fermat's Theorem</span><p>Local max or min at \\(c\\) and \\(f'(c)\\) exists ⇒ \\(f'(c)=0\\). The reverse is false: \\(f(x)=x^3\\) has \\(f'(0)=0\\) but no max or min there.</p>",
+    "my": "<span class=\"tag\">Fermat ၏ သီအိုရီ</span><p>\\(c\\) တွင် local max (ဒေသတွင်း အမြင့်ဆုံး) သို့မဟုတ် min ရှိ၍ \\(f'(c)\\) ရှိလျှင် ⇒ \\(f'(c)=0\\)။ ပြောင်းပြန်မှာ မှားသည်— \\(f(x)=x^3\\) တွင် \\(f'(0)=0\\) ရှိသော်လည်း ထိုနေရာတွင် max သို့မဟုတ် min မရှိပါ။</p>"
+  },
+  "53c3516f62b2": {
+    "en": "Squaring the inside wrong",
+    "my": "အတွင်းကို မှားယွင်းစွာ နှစ်ထပ်တင်ခြင်း"
+  },
+  "b376c22211f3": {
+    "en": "<p>\\((e^x)^2=e^{2x}\\), not \\(e^{x^2}\\). \\((3x)^2=9x^2\\), not \\(3x^2\\). Square the <strong>whole</strong> inside.</p>",
+    "my": "<p>\\((e^x)^2=e^{2x}\\)၊ \\(e^{x^2}\\) မဟုတ်ပါ။ \\((3x)^2=9x^2\\)၊ \\(3x^2\\) မဟုတ်ပါ။ အတွင်း <strong>တစ်ခုလုံး</strong>ကို နှစ်ထပ်တင်ပါ။</p>"
+  },
+  "d4dabdf8fa88": {
+    "en": "Forgetting u′ in inverse trig",
+    "my": "inverse trig တွင် u′ ကို မေ့ခြင်း"
+  },
+  "908a13dbb932": {
+    "en": "<p>\\((\\tan^{-1}x^2)'=\\frac{2x}{1+x^4}\\). The \\(2x\\) on top is the chain rule; it's easy to forget.</p>",
+    "my": "<p>\\((\\tan^{-1}x^2)'=\\frac{2x}{1+x^4}\\)။ အပေါ်ရှိ \\(2x\\) သည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်ပြီး မေ့လွယ်သည်။</p>"
+  },
+  "7966612326d5": {
+    "en": "Plugging in before differentiating",
+    "my": "differentiate မလုပ်မီ အစားသွင်းခြင်း"
+  },
+  "ed7395314c34": {
+    "en": "<p>In related rates, a changing quantity replaced by a number has derivative 0, so its rate disappears and the answer is wrong.</p>",
+    "my": "<p>related rates (ဆက်စပ်နှုန်းများ) တွင် ပြောင်းနေသော ပမာဏကို ကိန်းဖြင့် အစားထိုးလျှင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0 ဖြစ်သွားသဖြင့် ၎င်း၏ နှုန်း ပျောက်၍ အဖြေ မှားသည်။</p>"
+  },
+  "9f58acaf7be6": {
+    "en": "Counting a point outside the domain",
+    "my": "domain (သတ်မှတ်နယ်) အပြင်ရှိ အမှတ်ကို ထည့်တွက်ခြင်း"
+  },
+  "9fc6eec84960": {
+    "en": "<p>If \\(f\\) itself is undefined at \\(c\\), then \\(c\\) is not a critical number, even though \\(f'\\) is undefined there too.</p>",
+    "my": "<p>\\(f\\) ကိုယ်တိုင် \\(c\\) တွင် မသတ်မှတ်ထားလျှင် \\(f'\\) လည်း ထိုနေရာတွင် မသတ်မှတ်ထားသော်လည်း \\(c\\) သည် critical number (အရေးပါသော ကိန်း) မဟုတ်ပါ။</p>"
+  },
+  "bb53a0734b22": {
+    "en": "Skipping the endpoints",
+    "my": "အစွန်းများကို ကျော်ခြင်း"
+  },
+  "e0cea31448d9": {
+    "en": "<p>On \\([a,b]\\) the absolute max is often at an endpoint. Always put \\(f(a)\\) and \\(f(b)\\) in your table.</p>",
+    "my": "<p>\\([a,b]\\) ပေါ်တွင် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) သည် မကြာခဏ အစွန်းတွင် ရှိသည်။ \\(f(a)\\) နှင့် \\(f(b)\\) ကို ဇယားတွင် အမြဲ ထည့်ပါ။</p>"
+  },
+  "09e6e670b125": {
+    "en": "Quiz 4 in one line each",
+    "my": "Quiz 4 ကို တစ်ခုလျှင် တစ်ကြောင်းစီ"
+  },
+  "c4a0bff618bc": {
+    "en": "<span class=\"tag\">ln</span><p><strong>“Derivative of the inside over the inside.”</strong> \\((\\ln u)'=\\frac{u'}{u}\\). Other bases: divide by \\(\\ln b\\). Exponentials \\(b^x\\): multiply by \\(\\ln b\\).</p>",
+    "my": "<span class=\"tag\">ln</span><p><strong>“အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။”</strong> \\((\\ln u)'=\\frac{u'}{u}\\)။ အခြား အခြေများ— \\(\\ln b\\) ဖြင့် စား။ exponential \\(b^x\\)— \\(\\ln b\\) ဖြင့် မြှောက်။</p>"
+  },
+  "d3dc6a94d708": {
+    "en": "<span class=\"tag\">Inverse trig</span><p>\\(\\tan^{-1}\\): “one over one plus x squared.” \\(\\sin^{-1}\\): “one over root of one minus x squared.” The “co” versions (\\(\\cos^{-1}\\), \\(\\cot^{-1}\\), \\(\\csc^{-1}\\)) get a minus.</p>",
+    "my": "<span class=\"tag\">inverse trig</span><p>\\(\\tan^{-1}\\)— “တစ် ÷ (တစ် ပေါင်း x နှစ်ထပ်)။” \\(\\sin^{-1}\\)— “တစ် ÷ √(တစ် နုတ် x နှစ်ထပ်)။” “co” ပုံစံများ (\\(\\cos^{-1}\\)၊ \\(\\cot^{-1}\\)၊ \\(\\csc^{-1}\\)) သည် အနုတ် ရသည်။</p>"
+  },
+  "0aaf0782e6a0": {
+    "en": "<span class=\"tag\">Hyperbolic</span><p>Same table as trig, with <strong>one change</strong>: \\((\\cosh x)'=\\sinh x\\), no minus. The identity flips too: \\(\\cosh^2-\\sinh^2=1\\).</p>",
+    "my": "<span class=\"tag\">hyperbolic</span><p>trig နှင့် ဇယား တူ၊ <strong>ပြောင်းလဲမှု တစ်ခု</strong>ဖြင့်— \\((\\cosh x)'=\\sinh x\\)၊ အနုတ် မပါ။ identity လည်း လှန်သည်— \\(\\cosh^2-\\sinh^2=1\\)။</p>"
+  },
+  "5b4b5f304a75": {
+    "en": "<span class=\"tag\">Related rates</span><p><strong>Draw → Equation → Differentiate → Plug in.</strong> Plug in numbers <em>last</em>.</p>",
+    "my": "<span class=\"tag\">related rates (ဆက်စပ်နှုန်းများ)</span><p><strong>ဆွဲ → ညီမျှခြင်း → differentiate → အစားသွင်း။</strong> ကိန်းများကို <em>နောက်ဆုံး</em>မှ အစားသွင်းပါ။</p>"
+  },
+  "baefe9ae7cf6": {
+    "en": "<span class=\"tag\">Linear approx</span><p>“It's just the tangent line”: \\(L(x)=f(a)+f'(a)(x-a)\\). Choose \\(a\\) where \\(f(a)\\) is easy.</p>",
+    "my": "<span class=\"tag\">linear approx</span><p>“tangent line (ထိမျဉ်း) သာ ဖြစ်သည်”— \\(L(x)=f(a)+f'(a)(x-a)\\)။ \\(f(a)\\) လွယ်သည့် \\(a\\) ကို ရွေးပါ။</p>"
+  },
+  "8aede8d2ad74": {
+    "en": "<span class=\"tag\">Max/min</span><p><strong>Critical numbers inside + both endpoints → table → biggest and smallest.</strong></p>",
+    "my": "<span class=\"tag\">max/min</span><p><strong>အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ + အစွန်း နှစ်ခု → ဇယား → အကြီးဆုံးနှင့် အငယ်ဆုံး။</strong></p>"
+  },
+  "d76714fa91af": {
+    "en": "Flashcard drill",
+    "my": "flashcard လေ့ကျင့်ခန်း"
+  },
+  "390e28d0476f": {
+    "en": "<p>Tap a card to flip it. Mark <strong>Got it</strong> or <strong>Again</strong>. Cards you miss come back at the end of the round. Switch the direction to practice going from the answer back to the question. It opens on the <strong>Quiz 4</strong> cards when Quiz 4 is selected in the top bar; use the buttons to switch.</p>",
+    "my": "<p>ကတ်ကို လှန်ရန် နှိပ်ပါ။ <strong>Got it</strong> သို့မဟုတ် <strong>Again</strong> ကို မှတ်ပါ။ လွဲသော ကတ်များသည် အကျော့ အဆုံးတွင် ပြန်လာသည်။ အဖြေမှ မေးခွန်းသို့ ပြန်လေ့ကျင့်ရန် ဦးတည်ချက်ကို ပြောင်းပါ။ အပေါ်ဘားတွင် Quiz 4 ကို ရွေးထားလျှင် <strong>Quiz 4</strong> ကတ်များဖြင့် ဖွင့်သည်၊ ပြောင်းရန် ခလုတ်များကို သုံးပါ။</p>"
+  },
+  "7c5ed2b2b5e5": {
+    "en": "Increasing / decreasing",
+    "my": "တက် / ကျ"
+  },
+  "28709c263d7e": {
+    "en": "First Derivative Test",
+    "my": "First Derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) Test"
+  },
+  "e9ee4a01b34b": {
+    "en": "\\(+\\to-\\) local max · \\(-\\to+\\) local min · no change: neither",
+    "my": "\\(+\\to-\\) local max (ဒေသတွင်း အမြင့်ဆုံး) · \\(-\\to+\\) local min (ဒေသတွင်း အနိမ့်ဆုံး) · မပြောင်း— ဘယ်ဟာမှ မဟုတ်"
+  },
+  "3d9e751c1b91": {
+    "en": "Concave up ∪ / concave down ∩",
+    "my": "concave up (အပေါ်သို့ ခွက်) ∪ / concave down (အောက်သို့ ခွက်) ∩"
+  },
+  "3f5549e8bb84": {
+    "en": "Inflection point",
+    "my": "inflection point (ကွေးပြောင်း အမှတ်)"
+  },
+  "6116fe942632": {
+    "en": "Where the concavity changes. Check that \\(f''\\) actually flips sign.",
+    "my": "concavity (ခွက်ပုံ) ပြောင်းသည့်နေရာ။ \\(f''\\) ၏ လက္ခဏာ တကယ် ပြောင်းကြောင်း စစ်ပါ။"
+  },
+  "32557a7af8ee": {
+    "en": "Second Derivative Test",
+    "my": "Second Derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) Test"
+  },
+  "64afc920f4ba": {
+    "en": "\\(f'(c)=0\\): \\(f''(c)>0\\) min, \\(f''(c)<0\\) max, \\(=0\\) inconclusive",
+    "my": "\\(f'(c)=0\\)— \\(f''(c)>0\\) min၊ \\(f''(c)<0\\) max၊ \\(=0\\) မသေချာ"
+  },
+  "ed925632341b": {
+    "en": "l'Hospital's Rule",
+    "my": "l'Hospital's Rule"
+  },
+  "0794fc12558f": {
+    "en": "\\(\\frac00\\) or \\(\\frac\\infty\\infty\\): \\(\\lim\\frac fg=\\lim\\frac{f'}{g'}\\)",
+    "my": "\\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\)— \\(\\lim\\frac fg=\\lim\\frac{f'}{g'}\\)"
+  },
+  "6a5145338b1f": {
+    "en": "Rewrite as \\(\\frac{f}{1/g}\\) to get \\(\\frac00\\) or \\(\\frac\\infty\\infty\\)",
+    "my": "\\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\) ရရန် \\(\\frac{f}{1/g}\\) အဖြစ် ပြန်ရေးပါ"
+  },
+  "39da1e503b87": {
+    "en": "\\(\\ln y=g\\ln f\\to L\\), answer \\(e^L\\)",
+    "my": "\\(\\ln y=g\\ln f\\to L\\)၊ အဖြေ \\(e^L\\)"
+  },
+  "097dd6902655": {
+    "en": "Curve sketching checklist",
+    "my": "မျဉ်းကွေး ပုံကြမ်း စစ်ဆေးစာရင်း"
+  },
+  "ec2f3f0d7f5c": {
+    "en": "Domain, intercepts, symmetry, asymptotes, inc/dec, max/min, concavity, sketch",
+    "my": "domain (သတ်မှတ်နယ်) ၊ intercept များ၊ symmetry၊ asymptote (ချဉ်းကပ်မျဉ်း) များ၊ တက်/ကျ၊ max/min၊ concavity (ခွက်ပုံ) ၊ ပုံကြမ်း"
+  },
+  "677225ffad1e": {
+    "en": "Slant asymptote",
+    "my": "စောင်း asymptote (ချဉ်းကပ်မျဉ်း)"
+  },
+  "c1c4ffa47710": {
+    "en": "Top degree = bottom + 1. Long divide: \\(y=mx+b\\).",
+    "my": "အပေါ် degree = အောက် + 1။ long division— \\(y=mx+b\\)။"
+  },
+  "67b21d0a77bf": {
+    "en": "Optimization recipe",
+    "my": "optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) ချက်ပြုတ်နည်း"
+  },
+  "c6d4997a254e": {
+    "en": "Objective + constraint → one variable → \\(f'=0\\) → justify max/min",
+    "my": "objective + constraint → variable တစ်ခု → \\(f'=0\\) → max/min ကို အကြောင်းပြ"
+  },
+  "50f0805dcb5d": {
+    "en": "Newton's method",
+    "my": "Newton's method"
+  },
+  "ef788b63b435": {
+    "en": "\\(\\dfrac{d}{dx}\\,c\\) (a constant)",
+    "my": "\\(\\dfrac{d}{dx}\\,c\\) (ကိန်းသေ)"
+  },
+  "b4053404d326": {
+    "en": "Product rule: \\((fg)'\\)",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\((fg)'\\)"
+  },
+  "0619e3b39c66": {
+    "en": "Quotient rule: \\(\\left(\\dfrac fg\\right)'\\)",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း)— \\(\\left(\\dfrac fg\\right)'\\)"
+  },
+  "69026a807240": {
+    "en": "Chain rule: \\(\\big(f(g(x))\\big)'\\)",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(\\big(f(g(x))\\big)'\\)"
+  },
+  "d9bbdf526f59": {
+    "en": "Implicit: \\(\\dfrac{d}{dx}\\,y^n\\)",
+    "my": "implicit— \\(\\dfrac{d}{dx}\\,y^n\\)"
+  },
+  "3dc0285f48d1": {
+    "en": "Implicit: \\(\\dfrac{d}{dx}(xy)\\)",
+    "my": "implicit— \\(\\dfrac{d}{dx}(xy)\\)"
+  },
+  "f1abe014a845": {
+    "en": "Definition: \\(f'(x)=\\)",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်— \\(f'(x)=\\)"
+  },
+  "bdf61874e6d7": {
+    "en": "Derivative of \\(x^x\\)",
+    "my": "\\(x^x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)"
+  },
+  "d751c4f90fab": {
+    "en": "\\(x^x(\\ln x+1)\\) (take ln first)",
+    "my": "\\(x^x(\\ln x+1)\\) (ln ကို အရင် ယူ)"
+  },
+  "18a59a8b1bac": {
+    "en": "\\(\\sinh x\\) (no minus!)",
+    "my": "\\(\\sinh x\\) (အနုတ် မပါ!)"
+  },
+  "34f18a99c2a5": {
+    "en": "Linearization \\(L(x)=\\)",
+    "my": "linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) \\(L(x)=\\)"
+  },
+  "c1483c5d3c0a": {
+    "en": "Differential \\(dy=\\)",
+    "my": "differential \\(dy=\\)"
+  },
+  "917cf5cd5779": {
+    "en": "Related rates: when do you plug in numbers?",
+    "my": "related rates (ဆက်စပ်နှုန်းများ)— ကိန်းများကို ဘယ်အချိန် အစားသွင်းသလဲ။"
+  },
+  "88a0107efd1c": {
+    "en": "After differentiating with respect to \\(t\\)",
+    "my": "\\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပြီးနောက်"
+  },
+  "cc1e34a001e4": {
+    "en": "Cone volume",
+    "my": "cone ထုထည်"
+  },
+  "821898498c54": {
+    "en": "Critical number",
+    "my": "critical number (အရေးပါသော ကိန်း)"
+  },
+  "d01b045bfb34": {
+    "en": "\\(c\\) in the domain with \\(f'(c)=0\\) or \\(f'(c)\\) undefined",
+    "my": "\\(f'(c)=0\\) သို့မဟုတ် \\(f'(c)\\) မသတ်မှတ်ထားသည့် domain (သတ်မှတ်နယ်) အတွင်းရှိ \\(c\\)"
+  },
+  "030949876c80": {
+    "en": "Closed Interval Method",
+    "my": "Closed Interval Method"
+  },
+  "ed6e52caa529": {
+    "en": "Compare \\(f\\) at critical numbers inside \\([a,b]\\) and at both endpoints",
+    "my": "\\([a,b]\\) အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များနှင့် အစွန်း နှစ်ခုစလုံးတွင် \\(f\\) ကို နှိုင်းယှဉ်ပါ"
+  },
+  "689019ff8ce0": {
+    "en": "\\(e^{2x}\\) (not \\(e^{x^2}\\))",
+    "my": "\\(e^{2x}\\) (\\(e^{x^2}\\) မဟုတ်)"
+  },
+  "b3dcfb60b52c": {
+    "en": "How do you prove \\((\\cot x)'=-\\csc^2x\\)?",
+    "my": "\\((\\cot x)'=-\\csc^2x\\) ကို ဘယ်လို သက်သေပြသလဲ။"
+  },
+  "3468ff6db792": {
+    "en": "Write \\(\\frac{\\cos x}{\\sin x}\\), quotient rule, \\(\\sin^2+\\cos^2=1\\), rewrite as \\(-\\csc^2x\\)",
+    "my": "\\(\\frac{\\cos x}{\\sin x}\\) ဟု ရေး၍ quotient rule (စားလဒ် စည်းမျဉ်း) ၊ \\(\\sin^2+\\cos^2=1\\)၊ \\(-\\csc^2x\\) အဖြစ် ပြန်ရေးပါ"
+  },
+  "b621df8ef777": {
+    "en": "When do you use log differentiation?",
+    "my": "log differentiation ကို ဘယ်အချိန် သုံးသလဲ။"
+  },
+  "bb14507543be": {
+    "en": "Variable in the base <b>and</b> the exponent (like \\(x^x\\)), or a big product/quotient of powers",
+    "my": "variable သည် အခြေ <b>နှင့်</b> ထပ်ကိန်း နှစ်ခုစလုံးတွင် (\\(x^x\\) ကဲ့သို့)၊ သို့မဟုတ် power များ၏ ကြီးမားသော မြှောက်လဒ်/စားလဒ်"
+  },
+  "5c6643a26162": {
+    "en": "\\(\\Delta y\\) vs \\(dy\\)",
+    "my": "\\(\\Delta y\\) နှင့် \\(dy\\)"
+  },
+  "555cd13e64d4": {
+    "en": "\\(\\Delta y\\): real change on the curve. \\(dy=f'(x)dx\\): change along the tangent line",
+    "my": "\\(\\Delta y\\)— မျဉ်းကွေးပေါ်ရှိ အမှန် ပြောင်းလဲမှု။ \\(dy=f'(x)dx\\)— tangent line (ထိမျဉ်း) တစ်လျှောက် ပြောင်းလဲမှု"
+  },
+  "fbcb550951fe": {
+    "en": "\\(e^x\\approx\\) near 0",
+    "my": "0 အနီးရှိ \\(e^x\\approx\\)"
+  },
+  "f9dfb641db63": {
+    "en": "\\(\\ln x\\approx\\) near 1",
+    "my": "1 အနီးရှိ \\(\\ln x\\approx\\)"
+  },
+  "8c0779d075d9": {
+    "en": "Sphere: \\(V\\) and \\(S\\)",
+    "my": "sphere— \\(V\\) နှင့် \\(S\\)"
+  },
+  "7fc68537396e": {
+    "en": "Related rates: the 4 steps",
+    "my": "related rates (ဆက်စပ်နှုန်းများ)— အဆင့် 4 ဆင့်"
+  },
+  "598a98e3890a": {
+    "en": "Draw → Equation → Differentiate (in \\(t\\)) → Plug in",
+    "my": "ဆွဲ → ညီမျှခြင်း → differentiate (\\(t\\) ဖြင့်) → အစားသွင်း"
+  },
+  "a8bf70e7382e": {
+    "en": "Water in a cone: how do you get rid of \\(r\\)?",
+    "my": "cone ထဲရှိ ရေ— \\(r\\) ကို ဘယ်လို ဖယ်ရှားသလဲ။"
+  },
+  "957c3c595777": {
+    "en": "Similar triangles: \\(\\frac rh=\\frac RH\\), so \\(r\\) is a multiple of \\(h\\)",
+    "my": "ဆင်တူ တြိဂံများ— \\(\\frac rh=\\frac RH\\)၊ ထို့ကြောင့် \\(r\\) သည် \\(h\\) ၏ ဆတိုးကိန်း ဖြစ်သည်"
+  },
+  "f89d672acfa3": {
+    "en": "Extreme Value Theorem",
+    "my": "Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ)"
+  },
+  "18902e948160": {
+    "en": "\\(f\\) continuous on a closed \\([a,b]\\) ⇒ absolute max and min exist",
+    "my": "closed \\([a,b]\\) ပေါ်တွင် \\(f\\) continuous (ပြတ်တောက်မှုမရှိသော) ⇒ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ရှိသည်"
+  },
+  "119126b2dc5c": {
+    "en": "Fermat's Theorem",
+    "my": "Fermat's Theorem"
+  },
+  "ebd75209d8e5": {
+    "en": "Local extreme at \\(c\\) and \\(f'(c)\\) exists ⇒ \\(f'(c)=0\\)",
+    "my": "\\(c\\) တွင် local extreme ရှိ၍ \\(f'(c)\\) ရှိလျှင် ⇒ \\(f'(c)=0\\)"
+  },
+  "42138866aad6": {
+    "en": "Does \\(f'(c)=0\\) guarantee a max or min?",
+    "my": "\\(f'(c)=0\\) က max သို့မဟုတ် min ကို အာမခံသလား။"
+  },
+  "b65b3fbef7bd": {
+    "en": "No. \\(f(x)=x^3\\) at \\(c=0\\)",
+    "my": "မခံပါ။ \\(c=0\\) တွင် \\(f(x)=x^3\\)"
+  },
+  "87db4f774667": {
+    "en": "Left vs right sum (increasing \\(f\\))",
+    "my": "ဘယ် နှင့် ညာ sum (တက်နေသော \\(f\\))"
+  },
+  "87733b7c5872": {
+    "en": "Left underestimates, right overestimates",
+    "my": "ဘယ်က လျော့ခန့်မှန်း၊ ညာက ပိုခန့်မှန်း"
+  },
+  "4f365fae1cd1": {
+    "en": "\\(\\int_a^bf\\,dx\\) definition",
+    "my": "\\(\\int_a^bf\\,dx\\) အဓိပ္ပာယ်ဖွင့်ဆိုချက်"
+  },
+  "975d9d16fc30": {
+    "en": "FTC Part 1",
+    "my": "FTC အပိုင်း 1"
+  },
+  "965d9b830fa6": {
+    "en": "FTC Part 2",
+    "my": "FTC အပိုင်း 2"
+  },
+  "067d31d24078": {
+    "en": "Displacement / distance",
+    "my": "displacement / အကွာအဝေး"
+  },
+  "37704766b76a": {
+    "en": "u-substitution",
+    "my": "u-substitution"
+  },
+  "e51a7e0e3210": {
+    "en": "\\(u\\) = inside, \\(du=u'dx\\), change the limits for definite integrals",
+    "my": "\\(u\\) = အတွင်း၊ \\(du=u'dx\\)၊ definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) များအတွက် limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ"
+  },
+  "548d1cdfe8ac": {
+    "en": "\\(\\int_{-a}^a\\) odd / even",
+    "my": "\\(\\int_{-a}^a\\) odd / even"
+  },
+  "1654f9262285": {
+    "en": "Limit exists when…",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) ရှိသည်မှာ…"
+  },
+  "4d23fb5271e7": {
+    "en": "left limit \\(=\\) right limit",
+    "my": "ဘယ် limit (ကန့်သတ်တန်ဖိုး) \\(=\\) ညာ limit"
+  },
+  "8a6e26d4a072": {
+    "en": "\\(\\frac00\\) after plugging in",
+    "my": "အစားသွင်းပြီးနောက် \\(\\frac00\\)"
+  },
+  "63f92626abd0": {
+    "en": "factor · conjugate · combine fractions, then plug in again",
+    "my": "factor · conjugate (တွဲဖက်ပုံစံ) · အပိုင်းကိန်းများ ပေါင်း၊ ထို့နောက် ထပ် အစားသွင်း"
+  },
+  "50b76db3b14e": {
+    "en": "Squeeze Theorem",
+    "my": "Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ)"
+  },
+  "253b698b6a24": {
+    "en": "Continuous at \\(a\\)",
+    "my": "\\(a\\) တွင် continuous (ပြတ်တောက်မှုမရှိသော)"
+  },
+  "c8f96ac26481": {
+    "en": "\\(f(a)\\) defined, \\(\\lim f\\) exists, they're equal",
+    "my": "\\(f(a)\\) သတ်မှတ်ထား၊ \\(\\lim f\\) ရှိ၊ ၎င်းတို့ ညီသည်"
+  },
+  "08d768c606ce": {
+    "en": "IVT",
+    "my": "IVT"
+  },
+  "00c8733d5b51": {
+    "en": "continuous on \\([a,b]\\) + sign change ⇒ root in \\((a,b)\\)",
+    "my": "\\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) + လက္ခဏာ ပြောင်း ⇒ \\((a,b)\\) အတွင်း root"
+  },
+  "1712dd37ff23": {
+    "en": "\\(\\lim_{x\\to\\pm\\infty}\\) of a rational function",
+    "my": "rational function (ဖန်ရှင်) ၏ \\(\\lim_{x\\to\\pm\\infty}\\)"
+  },
+  "a24a69b80cbd": {
+    "en": "divide by the top power of the bottom; compare degrees",
+    "my": "အောက်၏ အမြင့်ဆုံး ထပ်ကိန်းဖြင့် စား၊ degree များကို နှိုင်းယှဉ်"
+  },
+  "bf0f2f4d8e04": {
+    "en": "\\(\\sqrt{x^2}\\) as \\(x\\to-\\infty\\)",
+    "my": "\\(x\\to-\\infty\\) ဖြစ်လာစဉ် \\(\\sqrt{x^2}\\)"
+  },
+  "1b69cf057653": {
+    "en": "\\(f'(a)\\) by definition",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်အရ \\(f'(a)\\)"
+  },
+  "b0c548dd2d5f": {
+    "en": "Quiz 3 · Trig derivatives: learn 3, get 6",
+    "my": "Quiz 3 · trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— 3 ခု သင်၍ 6 ခု ရ"
+  },
+  "77974823ce6a": {
+    "en": "<p>Don't memorize six separate facts. Learn the three “plain” ones, then use one rule to get the other three for free.</p><p><strong>Step 1. Learn these three:</strong></p><div class=\"compare\"><table><thead><tr><th>Function</th><th>Derivative</th></tr></thead><tbody><tr><th>\\(\\sin x\\)</th><td>\\(\\cos x\\)</td></tr><tr><th>\\(\\tan x\\)</th><td>\\(\\sec^2 x\\)</td></tr><tr><th>\\(\\sec x\\)</th><td>\\(\\sec x\\tan x\\)</td></tr></tbody></table></div>",
+    "my": "<p>သီးခြား အချက် ခြောက်ခုကို မကျက်ပါနှင့်။ “ရိုးရိုး” သုံးခုကို သင်ပြီး ကျန် သုံးခုကို စည်းမျဉ်း တစ်ခုဖြင့် အခမဲ့ ရယူပါ။</p><p><strong>အဆင့် 1. ဤ သုံးခုကို သင်ပါ—</strong></p><div class=\"compare\"><table><thead><tr><th>function (ဖန်ရှင်)</th><th>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</th></tr></thead><tbody><tr><th>\\(\\sin x\\)</th><td>\\(\\cos x\\)</td></tr><tr><th>\\(\\tan x\\)</th><td>\\(\\sec^2 x\\)</td></tr><tr><th>\\(\\sec x\\)</th><td>\\(\\sec x\\tan x\\)</td></tr></tbody></table></div>"
+  },
+  "c210e9cd9342": {
+    "en": "<p><strong>Step 2. The “co-” rule:</strong> put <strong>co</strong> in front of every function, then add a <strong>minus sign</strong>.</p><div class=\"compare\"><table><thead><tr><th>Plain</th><th>Add “co” + minus</th></tr></thead><tbody><tr><th>\\((\\sin x)'=\\cos x\\)</th><td>\\((\\cos x)'=-\\sin x\\)</td></tr><tr><th>\\((\\tan x)'=\\sec^2x\\)</th><td>\\((\\cot x)'=-\\csc^2x\\)</td></tr><tr><th>\\((\\sec x)'=\\sec x\\tan x\\)</th><td>\\((\\csc x)'=-\\csc x\\cot x\\)</td></tr></tbody></table></div><p class=\"note\">Adding “co” to cos gives “co-cos”, which is just sin. So in the first row, “cos x” becomes “sin x” and picks up the minus: \\((\\cos x)'=-\\sin x\\).</p>",
+    "my": "<p><strong>အဆင့် 2. “co-” စည်းမျဉ်း—</strong> function (ဖန်ရှင်) တိုင်း၏ ရှေ့တွင် <strong>co</strong> ထည့်၍ <strong>အနုတ် လက္ခဏာ</strong> ထည့်ပါ။</p><div class=\"compare\"><table><thead><tr><th>ရိုးရိုး</th><th>“co” + အနုတ် ထည့်</th></tr></thead><tbody><tr><th>\\((\\sin x)'=\\cos x\\)</th><td>\\((\\cos x)'=-\\sin x\\)</td></tr><tr><th>\\((\\tan x)'=\\sec^2x\\)</th><td>\\((\\cot x)'=-\\csc^2x\\)</td></tr><tr><th>\\((\\sec x)'=\\sec x\\tan x\\)</th><td>\\((\\csc x)'=-\\csc x\\cot x\\)</td></tr></tbody></table></div><p class=\"note\">cos တွင် “co” ထည့်လျှင် “co-cos” ဖြစ်ပြီး ၎င်းသည် sin သာ ဖြစ်သည်။ ထို့ကြောင့် ပထမ အတန်းတွင် “cos x” သည် “sin x” ဖြစ်လာပြီး အနုတ် ရသည်— \\((\\cos x)'=-\\sin x\\)။</p>"
+  },
+  "ede2f3a38f59": {
+    "en": "<span class=\"tag\">The one sentence</span><p><strong>“Co” functions get a minus.</strong> cos, cot and csc have negative derivatives. sin, tan and sec don't.</p>",
+    "my": "<span class=\"tag\">စာကြောင်း တစ်ကြောင်း</span><p><strong>“co” function (ဖန်ရှင်) များ အနုတ် ရသည်။</strong> cos၊ cot နှင့် csc တွင် အနုတ် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ ရှိသည်။ sin၊ tan နှင့် sec တွင် မရှိပါ။</p>"
+  },
+  "0c948f854fb4": {
+    "en": "<span class=\"tag\">Partners</span><p><strong>tan goes with sec, cot goes with csc.</strong> \\(\\tan\\to\\sec^2\\), \\(\\sec\\to\\sec\\tan\\). \\(\\cot\\to-\\csc^2\\), \\(\\csc\\to-\\csc\\cot\\).</p>",
+    "my": "<span class=\"tag\">အတွဲများ</span><p><strong>tan သည် sec နှင့် တွဲ၍ cot သည် csc နှင့် တွဲသည်။</strong> \\(\\tan\\to\\sec^2\\)၊ \\(\\sec\\to\\sec\\tan\\)။ \\(\\cot\\to-\\csc^2\\)၊ \\(\\csc\\to-\\csc\\cot\\)။</p>"
+  },
+  "b11217b44d48": {
+    "en": "<span class=\"tag\">Keep yourself</span><p>sec and csc keep themselves: \\(\\sec\\to\\boldsymbol{\\sec}\\cdot\\tan\\), \\(\\csc\\to-\\boldsymbol{\\csc}\\cdot\\cot\\).</p>",
+    "my": "<span class=\"tag\">ကိုယ့်ကိုယ်ကို ထိန်းထား</span><p>sec နှင့် csc သည် ၎င်းတို့ကိုယ်တိုင် ထိန်းထားသည်— \\(\\sec\\to\\boldsymbol{\\sec}\\cdot\\tan\\)၊ \\(\\csc\\to-\\boldsymbol{\\csc}\\cdot\\cot\\)။</p>"
+  },
+  "d9907966e2ae": {
+    "en": "<span class=\"tag\">The circle</span><p>sin and cos cycle every 4 derivatives: \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\). One quarter turn per derivative.</p>",
+    "my": "<span class=\"tag\">စက်ဝိုင်း</span><p>sin နှင့် cos သည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 4 ခုတိုင်း လည်ပတ်သည်— \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\)။ derivative တစ်ခုလျှင် လေးပုံတစ်ပုံ လှည့်သည်။</p>"
+  },
+  "55d901f0acc7": {
+    "en": "Blanked on the exam? Rebuild tan in 20 seconds",
+    "my": "စာမေးပွဲတွင် မေ့သွားသလား။ tan ကို 20 စက္ကန့်အတွင်း ပြန်တည်ဆောက်ပါ"
+  },
+  "6d47a4db69d6": {
+    "en": "<p>You only need sin, cos and the quotient rule. Write \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\):</p><ol class=\"steps\"><li>Low d-high minus high d-low: \\(\\dfrac{\\cos x\\cdot\\cos x-\\sin x\\cdot(-\\sin x)}{\\cos^2x}\\)</li><li>Top: \\(\\cos^2x+\\sin^2x=1\\).</li><li>So \\((\\tan x)'=\\dfrac{1}{\\cos^2x}=\\sec^2x\\).</li><li class=\"why\">Same idea for sec: \\(\\sec x=\\dfrac1{\\cos x}\\) gives \\(\\dfrac{\\sin x}{\\cos^2x}=\\sec x\\tan x\\).</li></ol>",
+    "my": "<p>sin၊ cos နှင့် quotient rule (စားလဒ် စည်းမျဉ်း) သာ လိုသည်။ \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) ဟု ရေးပါ—</p><ol class=\"steps\"><li>low d-high နုတ် high d-low— \\(\\dfrac{\\cos x\\cdot\\cos x-\\sin x\\cdot(-\\sin x)}{\\cos^2x}\\)</li><li>အပေါ်— \\(\\cos^2x+\\sin^2x=1\\)။</li><li>ထို့ကြောင့် \\((\\tan x)'=\\dfrac{1}{\\cos^2x}=\\sec^2x\\)။</li><li class=\"why\">sec အတွက် အယူအဆ တူ— \\(\\sec x=\\dfrac1{\\cos x}\\) က \\(\\dfrac{\\sin x}{\\cos^2x}=\\sec x\\tan x\\) ပေးသည်။</li></ol>"
+  },
+  "4595955904e7": {
+    "en": "Quiz 3 · Every rule as a phrase you can say",
+    "my": "Quiz 3 · စည်းမျဉ်းတိုင်းကို ရွတ်နိုင်သော စကားစုအဖြစ်"
+  },
+  "46d1d4e4090d": {
+    "en": "<div class=\"compare\"><table><thead><tr><th>Rule</th><th>Formula</th><th>Say it as</th></tr></thead><tbody><tr><th>Power</th><td>\\((x^n)'=nx^{n-1}\\)</td><td>“Bring the power down, subtract one.”</td></tr><tr><th>Constant</th><td>\\((c)'=0\\)</td><td>“Flat line, zero slope.”</td></tr><tr><th>\\(e^x\\)</th><td>\\((e^x)'=e^x\\)</td><td>“e to the x is lazy: it stays the same.”</td></tr><tr><th>\\(a^x\\)</th><td>\\((a^x)'=a^x\\ln a\\)</td><td>“Same as e to the x, times ln a.”</td></tr><tr><th>Product</th><td>\\((fg)'=fg'+gf'\\)</td><td>“First d-second, plus second d-first.”</td></tr><tr><th>Quotient</th><td>\\(\\left(\\frac fg\\right)'=\\frac{gf'-fg'}{g^2}\\)</td><td>“Low d-high minus high d-low, over the square of what's below.”</td></tr><tr><th>Chain</th><td>\\(f'(g(x))\\,g'(x)\\)</td><td>“Outside derivative, inside left alone, times inside derivative.” Peel the onion.</td></tr><tr><th>Implicit</th><td>\\((y^n)'=ny^{n-1}y'\\)</td><td>“Every y gets a y′.”</td></tr></tbody></table></div><p class=\"note\">Why “low” goes first in the quotient rule: the minus sign makes order matter. Start with the bottom and you'll get the sign right.</p>",
+    "my": "<div class=\"compare\"><table><thead><tr><th>စည်းမျဉ်း</th><th>ပုံသေနည်း</th><th>ရွတ်ရန်</th></tr></thead><tbody><tr><th>power</th><td>\\((x^n)'=nx^{n-1}\\)</td><td>“ထပ်ကိန်းကို ရှေ့ချ၍ တစ် နုတ်ပါ။”</td></tr><tr><th>ကိန်းသေ</th><td>\\((c)'=0\\)</td><td>“ပြားသော မျဉ်း၊ slope (လျှောစောက်) သုည။”</td></tr><tr><th>\\(e^x\\)</th><td>\\((e^x)'=e^x\\)</td><td>“e ထပ် x က ပျင်းသည်— အတူတူပင် ရှိနေသည်။”</td></tr><tr><th>\\(a^x\\)</th><td>\\((a^x)'=a^x\\ln a\\)</td><td>“e ထပ် x နှင့် တူ၍ × ln a။”</td></tr><tr><th>မြှောက်လဒ်</th><td>\\((fg)'=fg'+gf'\\)</td><td>“ပထမ d-ဒုတိယ ပေါင်း ဒုတိယ d-ပထမ။”</td></tr><tr><th>စားလဒ်</th><td>\\(\\left(\\frac fg\\right)'=\\frac{gf'-fg'}{g^2}\\)</td><td>“low d-high နုတ် high d-low၊ အောက်ရှိအရာ၏ နှစ်ထပ်ဖြင့် စား။”</td></tr><tr><th>chain</th><td>\\(f'(g(x))\\,g'(x)\\)</td><td>“အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ အတွင်းကို မထိဘဲ ထား၊ × အတွင်း၏ derivative ။” ကြက်သွန်ကို အလွှာလိုက် ခွာပါ။</td></tr><tr><th>implicit</th><td>\\((y^n)'=ny^{n-1}y'\\)</td><td>“y တိုင်းသည် y′ ရသည်။”</td></tr></tbody></table></div><p class=\"note\">quotient rule (စားလဒ် စည်းမျဉ်း) တွင် “low” က အရင် လာရခြင်း— အနုတ် ပါသဖြင့် အစီအစဉ် အရေးကြီးသည်။ အောက်ဖြင့် စလျှင် လက္ခဏာ မှန်မည်။</p>"
+  },
+  "66d9d2955997": {
+    "en": "How to make it stick",
+    "my": "မှတ်မိနေအောင် လုပ်နည်း"
+  },
+  "d4aebf12e1a1": {
+    "en": "<ol class=\"steps\"><li><strong>Blank-page recall.</strong> Once a day, write every formula from memory on an empty sheet. Then check it against the <a href=\"/cheat-sheet/\">cheat sheet</a>. Recalling works much better than rereading.</li><li><strong>Say the phrases out loud.</strong> They're written to be spoken. Rhythm helps memory.</li><li><strong>Drill both directions.</strong> Use the flashcards above both ways: “\\(\\tan x\\to\\) ?” and “\\(\\sec^2x\\) is the derivative of ?”.</li><li><strong>Short and spread out.</strong> Ten minutes a day for several days beats one long night. Mix in a few problems from <a href=\"/3-3/\">§3.3</a> and the <a href=\"/quick-quiz/\">Quick quiz</a>.</li><li><strong>When stuck, derive it.</strong> Rebuilding tan from sin/cos also practices the quotient rule.</li></ol>",
+    "my": "<ol class=\"steps\"><li><strong>စာရွက်လွတ် ပြန်ရေးခြင်း။</strong> တစ်နေ့ တစ်ကြိမ် ပုံသေနည်းတိုင်းကို မှတ်ဉာဏ်ဖြင့် စာရွက်လွတ်ပေါ်တွင် ရေးပါ။ ထို့နောက် <a href=\"/cheat-sheet/\">cheat sheet</a> နှင့် တိုက်စစ်ပါ။ ပြန်သတိရခြင်းသည် ပြန်ဖတ်ခြင်းထက် အများကြီး ပိုထိရောက်သည်။</li><li><strong>စကားစုများကို အသံထွက် ရွတ်ပါ။</strong> ၎င်းတို့ကို ပြောရန် ရေးထားသည်။ စည်းချက်က မှတ်ဉာဏ်ကို ကူညီသည်။</li><li><strong>ဦးတည်ချက် နှစ်ဖက်စလုံး လေ့ကျင့်ပါ။</strong> အထက်ပါ flashcard များကို နှစ်မျိုးလုံး သုံးပါ— “\\(\\tan x\\to\\) ?” နှင့် “\\(\\sec^2x\\) သည် ဘာ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) လဲ?”။</li><li><strong>တိုတို ခွဲခွဲ။</strong> ရက်အတော်ကြာ တစ်နေ့ ဆယ်မိနစ်သည် ညရှည် တစ်ည ထက် သာသည်။ <a href=\"/3-3/\">§3.3</a> နှင့် <a href=\"/quick-quiz/\">Quick quiz</a> မှ ပုစ္ဆာ အနည်းငယ် ရောပါ။</li><li><strong>ပိတ်မိလျှင် ဆင်းသက်ပါ။</strong> sin/cos မှ tan ကို ပြန်တည်ဆောက်ခြင်းက quotient rule (စားလဒ် စည်းမျဉ်း) ကိုလည်း လေ့ကျင့်ပေးသည်။</li></ol>"
+  },
+  "734a3b1a71bc": {
+    "en": "Mixing up sec² and sec tan",
+    "my": "sec² နှင့် sec tan ကို ရောထွေးခြင်း"
+  },
+  "4a8862286bcb": {
+    "en": "<p>tan's derivative is \\(\\sec^2x\\). sec's derivative is \\(\\sec x\\tan x\\). Remember: sec keeps itself.</p>",
+    "my": "<p>tan ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\sec^2x\\)။ sec ၏ derivative သည် \\(\\sec x\\tan x\\)။ မှတ်ရန်— sec သည် ကိုယ့်ကိုယ်ကို ထိန်းထားသည်။</p>"
+  },
+  "b96f42c3ab09": {
+    "en": "Dropping the minus on cos",
+    "my": "cos တွင် အနုတ်ကို ချန်ခြင်း"
+  },
+  "68578c0f4d34": {
+    "en": "<p>\\((\\cos x)'=-\\sin x\\). “Co” gets a minus, every time.</p>",
+    "my": "<p>\\((\\cos x)'=-\\sin x\\)။ “co” သည် အကြိမ်တိုင်း အနုတ် ရသည်။</p>"
+  },
+  "88e1e6ccd3ac": {
+    "en": "Power rule on aˣ or eˣ",
+    "my": "aˣ သို့မဟုတ် eˣ တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း)"
+  },
+  "283cc50c4eec": {
+    "en": "<p>\\((2^x)'\\ne x\\,2^{x-1}\\). The power rule needs the variable in the base, not the exponent.</p>",
+    "my": "<p>\\((2^x)'\\ne x\\,2^{x-1}\\)။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် variable ကို ထပ်ကိန်းတွင် မဟုတ်ဘဲ အခြေတွင် လိုသည်။</p>"
   }
 }

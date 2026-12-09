@@ -22,5 +22,533 @@
   "6de77be0c4ef": {
     "en": "<strong>Check.</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\).",
     "my": "<strong>စစ်ပါ။</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\)။"
+  },
+  "e4f5e19ec9bd": {
+    "en": "Sample Midterm 3, solved step by step",
+    "my": "နမူနာ Midterm 3၊ တစ်ဆင့်ချင်း ဖြေရှင်းထားသည်"
+  },
+  "70ccecdaf249": {
+    "en": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is fair game there too.",
+    "my": "Ch. 4–5 စာမေးပွဲ အပြည့်— အပိုင်း 14 ခု၊ တစ်ခုစီ 4 မှတ်၊ 56 မှတ်။ ပုစ္ဆာတိုင်းကို အသေးစိတ် လုပ်ပြထားသည်။ final မတိုင်မီ ပြန်ဖြေပါ— ဤအရာအားလုံး ထိုတွင်လည်း ထွက်နိုင်သည်။"
+  },
+  "30fda7317216": {
+    "en": "<ol class=\"steps\"><li>Redo the whole exam on paper first, without looking: about 1 hour 45 minutes.</li><li>Check each part with <strong>Full solution</strong> and tick <strong>I can do this</strong> when you got it fully right. The score bar adds up your points out of 56.</li><li>For every miss, open the <strong>Step-by-step walkthrough</strong> or <strong>Step through it like a debugger</strong> to find the exact step, then redo that part the next day.</li></ol><p class=\"callout\"><strong>Why this matters for the final:</strong> the final is comprehensive, so every skill here comes back. A strong final can make up for a weak midterm.</p>",
+    "my": "<ol class=\"steps\"><li>မကြည့်ဘဲ စာမေးပွဲ တစ်ခုလုံးကို စက္ကူပေါ်တွင် အရင် ပြန်ဖြေပါ— 1 နာရီ 45 မိနစ်ခန့်။</li><li>အပိုင်းတစ်ခုစီကို <strong>Full solution</strong> ဖြင့် စစ်၍ အပြည့် မှန်လျှင် <strong>I can do this</strong> ကို အမှန်ခြစ်ပါ။ ရမှတ်ဘားက 56 အနက် သင့်အမှတ်များကို ပေါင်းပေးသည်။</li><li>လွဲသည်တိုင်းအတွက် အဆင့် အတိအကျကို ရှာရန် <strong>Step-by-step walkthrough</strong> သို့မဟုတ် <strong>Step through it like a debugger</strong> ကို ဖွင့်၍ နောက်နေ့တွင် ထိုအပိုင်းကို ပြန်လုပ်ပါ။</li></ol><p class=\"callout\"><strong>final အတွက် ဘာကြောင့် အရေးကြီးသလဲ—</strong> final သည် အကုန်ခြုံသဖြင့် ဤနေရာရှိ ကျွမ်းကျင်မှုတိုင်း ပြန်ထွက်သည်။ final ကောင်းလျှင် အားနည်းသော midterm ကို ပြန်ဖြည့်နိုင်သည်။</p>"
+  },
+  "47039af22945": {
+    "en": "Problem 1 · Curve sketching f(x) = xe⁻ˣ (§4.3, 4.5)",
+    "my": "ပုစ္ဆာ 1 · မျဉ်းကွေး ပုံကြမ်း f(x) = xe⁻ˣ (§4.3၊ 4.5)"
+  },
+  "4a7fbb5bda87": {
+    "en": "<b>1a.</b> (4) For \\(f(x)=xe^{-x}\\): find the intervals on which \\(f\\) is increasing or decreasing.",
+    "my": "<b>1a.</b> (4) \\(f(x)=xe^{-x}\\) အတွက်— \\(f\\) တက်နေသော သို့မဟုတ် ကျနေသော interval များကို ရှာပါ။"
+  },
+  "19982162cd12": {
+    "en": "<p>Product rule: \\(f'(x)=e^{-x}(1-x)\\). Since \\(e^{-x}>0\\) always, only \\(1-x\\) decides the sign.</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(f'(x)=e^{-x}(1-x)\\)။ \\(e^{-x}>0\\) အမြဲ ဖြစ်သဖြင့် \\(1-x\\) သာ လက္ခဏာကို ဆုံးဖြတ်သည်။</p>"
+  },
+  "b5dbc2f20ea0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Domain.</strong> \\(x\\) and \\(e^{-x}\\) are defined everywhere.</p>\\[\\displaystyle (-\\infty,\\infty)\\]<p><strong>Step 2. Derivative with the product rule.</strong> \\(f=x\\cdot e^{-x}\\). Product rule: (first)′(second) + (first)(second)′. The chain rule gives \\((e^{-x})'=-e^{-x}\\).</p>\\[\\displaystyle f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=e^{-x}-xe^{-x}\\]<p><strong>Step 3. Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read.</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 4. Critical numbers.</strong> \\(e^{-x}\\) is never 0 (an exponential is always positive), so only \\(1-x=0\\).</p>\\[\\displaystyle 1-x=0\\ \\Rightarrow\\ x=1\\]<p><strong>Step 5. Sign map of \\(f'\\).</strong> Test \\(x=0\\): \\(e^0(1-0)=1>0\\). Test \\(x=2\\): \\(e^{-2}(1-2)<0\\).</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,1) & (1,\\infty)\\\\\\hline \\text{test} & x=0 & x=2\\\\ f' & + & -\\\\ f & \\nearrow & \\searrow\\end{array}\\]<p><strong>Step 6. Answer.</strong> </p>\\[\\displaystyle \\text{increasing on }(-\\infty,1),\\qquad\\text{decreasing on }(1,\\infty)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{inc }(-\\infty,1),\\ \\text{dec }(1,\\infty)\\)</li></ul><p><strong>Common mistakes:</strong> \\((e^{-x})'=-e^{-x}\\), not \\(e^{-x}\\) (chain rule). Setting \\(e^{-x}=0\\): it never is.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. domain (သတ်မှတ်နယ်) ။</strong> \\(x\\) နှင့် \\(e^{-x}\\) သည် နေရာတိုင်းတွင် သတ်မှတ်ထားသည်။</p>\\[\\displaystyle (-\\infty,\\infty)\\]<p><strong>အဆင့် 2. product rule (မြှောက်လဒ် စည်းမျဉ်း) ဖြင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> \\(f=x\\cdot e^{-x}\\)။ product rule— (ပထမ)′(ဒုတိယ) + (ပထမ)(ဒုတိယ)′။ chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\((e^{-x})'=-e^{-x}\\) ကို ပေးသည်။</p>\\[\\displaystyle f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=e^{-x}-xe^{-x}\\]<p><strong>အဆင့် 3. \\(e^{-x}\\) ကို factor ထုတ်ပါ။</strong> factor ထုတ်ခြင်းက လက္ခဏာကို ဖတ်ရ လွယ်စေသည်။</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>အဆင့် 4. critical number (အရေးပါသော ကိန်း) များ။</strong> \\(e^{-x}\\) သည် ဘယ်တော့မှ 0 မဖြစ်ပါ (exponential သည် အမြဲ အပေါင်း)၊ ထို့ကြောင့် \\(1-x=0\\) သာ။</p>\\[\\displaystyle 1-x=0\\ \\Rightarrow\\ x=1\\]<p><strong>အဆင့် 5. \\(f'\\) ၏ sign map။</strong> \\(x=0\\) ကို စမ်းပါ— \\(e^0(1-0)=1>0\\)။ \\(x=2\\) ကို စမ်းပါ— \\(e^{-2}(1-2)<0\\)။</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,1) & (1,\\infty)\\\\\\hline \\text{test} & x=0 & x=2\\\\ f' & + & -\\\\ f & \\nearrow & \\searrow\\end{array}\\]<p><strong>အဆင့် 6. အဖြေ။</strong> </p>\\[\\displaystyle \\text{increasing on }(-\\infty,1),\\qquad\\text{decreasing on }(1,\\infty)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{inc }(-\\infty,1),\\ \\text{dec }(1,\\infty)\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\((e^{-x})'=-e^{-x}\\)၊ \\(e^{-x}\\) မဟုတ်ပါ (chain rule (ကွင်းဆက် စည်းမျဉ်း))။ \\(e^{-x}=0\\) ဟု ထားခြင်း— ၎င်း ဘယ်တော့မှ မဖြစ်ပါ။</p></div>"
+  },
+  "c917ff773a73": {
+    "en": "<p>\\(f'(x)=e^{-x}(1-x)\\). \\(e^{-x}>0\\), so the sign is the sign of \\(1-x\\).</p><p class=\"ans\">Increasing \\((-\\infty,1)\\), decreasing \\((1,\\infty)\\)</p>",
+    "my": "<p>\\(f'(x)=e^{-x}(1-x)\\)။ \\(e^{-x}>0\\) ဖြစ်သဖြင့် လက္ခဏာသည် \\(1-x\\) ၏ လက္ခဏာ ဖြစ်သည်။</p><p class=\"ans\">တက် \\((-\\infty,1)\\)၊ ကျ \\((1,\\infty)\\)</p>"
+  },
+  "ddd2e9825d37": {
+    "en": "<strong>Domain.</strong> \\(x\\) and \\(e^{-x}\\) are defined everywhere.",
+    "my": "<strong>domain (သတ်မှတ်နယ်) ။</strong> \\(x\\) နှင့် \\(e^{-x}\\) သည် နေရာတိုင်းတွင် သတ်မှတ်ထားသည်။"
+  },
+  "5aeeef7a8bae": {
+    "en": "<strong>Derivative with the product rule.</strong> \\(f=x\\cdot e^{-x}\\). Product rule: (first)′(second) + (first)(second)′. The chain rule gives \\((e^{-x})'=-e^{-x}\\).",
+    "my": "<strong>product rule (မြှောက်လဒ် စည်းမျဉ်း) ဖြင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> \\(f=x\\cdot e^{-x}\\)။ product rule— (ပထမ)′(ဒုတိယ) + (ပထမ)(ဒုတိယ)′။ chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\((e^{-x})'=-e^{-x}\\) ကို ပေးသည်။"
+  },
+  "84bc9c95e0db": {
+    "en": "<strong>Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read.",
+    "my": "<strong>\\(e^{-x}\\) ကို factor ထုတ်ပါ။</strong> factor ထုတ်ခြင်းက လက္ခဏာကို ဖတ်ရ လွယ်စေသည်။"
+  },
+  "60d196016656": {
+    "en": "<strong>Critical numbers.</strong> \\(e^{-x}\\) is never 0 (an exponential is always positive), so only \\(1-x=0\\).",
+    "my": "<strong>critical number (အရေးပါသော ကိန်း) များ။</strong> \\(e^{-x}\\) သည် ဘယ်တော့မှ 0 မဖြစ်ပါ (exponential သည် အမြဲ အပေါင်း)၊ ထို့ကြောင့် \\(1-x=0\\) သာ။"
+  },
+  "29eba255e78a": {
+    "en": "<strong>Sign map of \\(f'\\).</strong> Test \\(x=0\\): \\(e^0(1-0)=1>0\\). Test \\(x=2\\): \\(e^{-2}(1-2)<0\\).",
+    "my": "<strong>\\(f'\\) ၏ sign map။</strong> \\(x=0\\) ကို စမ်းပါ— \\(e^0(1-0)=1>0\\)။ \\(x=2\\) ကို စမ်းပါ— \\(e^{-2}(1-2)<0\\)။"
+  },
+  "9c2310bc6f87": {
+    "en": "<b>1b.</b> (4) Find the local maximum and minimum values of \\(f(x)=xe^{-x}\\).",
+    "my": "<b>1b.</b> (4) \\(f(x)=xe^{-x}\\) ၏ local maximum (ဒေသတွင်း အမြင့်ဆုံး) နှင့် minimum တန်ဖိုးများကို ရှာပါ။"
+  },
+  "754f2a50f1c8": {
+    "en": "<p>Use the sign map from (a): \\(+\\to-\\) at \\(x=1\\). Plug into the original \\(f\\).</p>",
+    "my": "<p>(a) မှ sign map ကို သုံးပါ— \\(x=1\\) တွင် \\(+\\to-\\)။ မူလ \\(f\\) ထဲ အစားသွင်းပါ။</p>"
+  },
+  "61562a49f356": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Factor out \\(e^{-x}\\).</strong> Factoring makes the sign easy to read.</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 2. First derivative test.</strong> At \\(x=1\\), \\(f'\\) changes from \\(+\\) (rising) to \\(-\\) (falling): a peak.</p>\\[\\displaystyle x=1:\\ +\\to-\\ \\Rightarrow\\ \\text{local max}\\]<p><strong>Step 3. Max value: plug into \\(f\\), not \\(f'\\).</strong> \\(e^{-1}=\\frac1e\\approx0.37\\).</p>\\[\\displaystyle f(1)=1\\cdot e^{-1}=\\frac1e\\]<p><strong>Step 4. Any min?</strong> \\(x=1\\) is the only critical number, so there's no local minimum.</p>\\[\\displaystyle \\text{no local min}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{local max }f(1)=\\tfrac1e\\)</li><li>\\(\\text{no local min}\\)</li></ul><p><strong>Common mistake:</strong> giving only \\(x=1\\). The question asks for the max <em>value</em>: \\(\\frac1e\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(e^{-x}\\) ကို factor ထုတ်ပါ။</strong> factor ထုတ်ခြင်းက လက္ခဏာကို ဖတ်ရ လွယ်စေသည်။</p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>အဆင့် 2. first derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) test။</strong> \\(x=1\\) တွင် \\(f'\\) သည် \\(+\\) (တက်) မှ \\(-\\) (ကျ) သို့ ပြောင်းသည်— အထွတ်။</p>\\[\\displaystyle x=1:\\ +\\to-\\ \\Rightarrow\\ \\text{local max}\\]<p><strong>အဆင့် 3. max တန်ဖိုး— \\(f'\\) မဟုတ်ဘဲ \\(f\\) ထဲ အစားသွင်းပါ။</strong> \\(e^{-1}=\\frac1e\\approx0.37\\)။</p>\\[\\displaystyle f(1)=1\\cdot e^{-1}=\\frac1e\\]<p><strong>အဆင့် 4. min ရှိသလား။</strong> \\(x=1\\) သည် တစ်ခုတည်းသော critical number (အရေးပါသော ကိန်း) ဖြစ်သဖြင့် local minimum (ဒေသတွင်း အနိမ့်ဆုံး) မရှိပါ။</p>\\[\\displaystyle \\text{no local min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{local max }f(1)=\\tfrac1e\\)</li><li>\\(\\text{no local min}\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(x=1\\) ကိုသာ ပေးခြင်း။ မေးခွန်းက max <em>တန်ဖိုး</em>ကို မေးသည်— \\(\\frac1e\\)။</p></div>"
+  },
+  "5a3509c2145e": {
+    "en": "<p>\\(f'\\) goes \\(+\\to-\\) at \\(x=1\\): local max \\(f(1)=\\frac1e\\). No other critical numbers, so no local min.</p><p class=\"ans\">Local max \\(\\frac1e\\) at \\(x=1\\); no local min</p>",
+    "my": "<p>\\(f'\\) သည် \\(x=1\\) တွင် \\(+\\to-\\) ဖြစ်သည်— local max (ဒေသတွင်း အမြင့်ဆုံး) \\(f(1)=\\frac1e\\)။ အခြား critical number (အရေးပါသော ကိန်း) မရှိသဖြင့် local min (ဒေသတွင်း အနိမ့်ဆုံး) မရှိ။</p><p class=\"ans\">\\(x=1\\) တွင် local max (ဒေသတွင်း အမြင့်ဆုံး) \\(\\frac1e\\)၊ local min (ဒေသတွင်း အနိမ့်ဆုံး) မရှိ</p>"
+  },
+  "af1fe76eb661": {
+    "en": "<strong>First derivative test.</strong> At \\(x=1\\), \\(f'\\) changes from \\(+\\) (rising) to \\(-\\) (falling): a peak.",
+    "my": "<strong>first derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) test။</strong> \\(x=1\\) တွင် \\(f'\\) သည် \\(+\\) (တက်) မှ \\(-\\) (ကျ) သို့ ပြောင်းသည်— အထွတ်။"
+  },
+  "059fca542c98": {
+    "en": "<strong>Max value: plug into \\(f\\), not \\(f'\\).</strong> \\(e^{-1}=\\frac1e\\approx0.37\\).",
+    "my": "<strong>max တန်ဖိုး— \\(f'\\) မဟုတ်ဘဲ \\(f\\) ထဲ အစားသွင်းပါ။</strong> \\(e^{-1}=\\frac1e\\approx0.37\\)။"
+  },
+  "d2d15187e87e": {
+    "en": "<strong>Any min?</strong> \\(x=1\\) is the only critical number, so there's no local minimum.",
+    "my": "<strong>min ရှိသလား။</strong> \\(x=1\\) သည် တစ်ခုတည်းသော critical number (အရေးပါသော ကိန်း) ဖြစ်သဖြင့် local minimum (ဒေသတွင်း အနိမ့်ဆုံး) မရှိပါ။"
+  },
+  "91385806a5d8": {
+    "en": "<b>1c.</b> (4) Find the intervals of concavity and the inflection points of \\(f(x)=xe^{-x}\\).",
+    "my": "<b>1c.</b> (4) \\(f(x)=xe^{-x}\\) ၏ concavity (ခွက်ပုံ) interval များနှင့် inflection point (ကွေးပြောင်း အမှတ်) များကို ရှာပါ။"
+  },
+  "e5938b80c239": {
+    "en": "<p>Differentiate \\(f'=e^{-x}(1-x)\\) again with the product rule: \\(f''=e^{-x}(x-2)\\).</p>",
+    "my": "<p>\\(f'=e^{-x}(1-x)\\) ကို product rule (မြှောက်လဒ် စည်းမျဉ်း) ဖြင့် ထပ်မံ differentiate လုပ်ပါ— \\(f''=e^{-x}(x-2)\\)။</p>"
+  },
+  "d406b86fca53": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Start from \\(f'\\).</strong> </p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>Step 2. Product rule again.</strong> \\((e^{-x})'=-e^{-x}\\) and \\((1-x)'=-1\\).</p>\\[\\displaystyle f''(x)=-e^{-x}(1-x)+e^{-x}(-1)\\]<p><strong>Step 3. Factor out \\(e^{-x}\\) and simplify.</strong> \\(-(1-x)-1=-1+x-1=x-2\\).</p>\\[\\displaystyle f''(x)=e^{-x}\\big(-(1-x)-1\\big)=e^{-x}(x-2)\\]<p><strong>Step 4. Where \\(f''=0\\).</strong> Only \\(x-2=0\\).</p>\\[\\displaystyle x=2\\]<p><strong>Step 5. Sign map of \\(f''\\).</strong> Test \\(x=0\\): \\(-2<0\\). Test \\(x=3\\): \\(e^{-3}(1)>0\\).</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,2) & (2,\\infty)\\\\\\hline f'' & - & +\\\\ & \\cap\\ \\text{CD} & \\cup\\ \\text{CU}\\end{array}\\]<p><strong>Step 6. Inflection point.</strong> Concavity flips at \\(x=2\\), and 2 is in the domain. Plug into \\(f\\).</p>\\[\\displaystyle f(2)=2e^{-2}=\\frac2{e^2}\\approx0.27\\ \\Rightarrow\\ \\text{IP }\\Big(2,\\frac2{e^2}\\Big)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{CD }(-\\infty,2),\\ \\text{CU }(2,\\infty)\\)</li><li>\\(\\text{IP }\\big(2,\\tfrac2{e^2}\\big)\\)</li></ul><p><strong>Common mistakes:</strong> sign errors in the second product rule. Write every piece out, then factor. Give the IP as a point (both coordinates).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(f'\\) မှ စပါ။</strong> </p>\\[\\displaystyle f'(x)=e^{-x}(1-x)\\]<p><strong>အဆင့် 2. product rule (မြှောက်လဒ် စည်းမျဉ်း) ထပ်။</strong> \\((e^{-x})'=-e^{-x}\\) နှင့် \\((1-x)'=-1\\)။</p>\\[\\displaystyle f''(x)=-e^{-x}(1-x)+e^{-x}(-1)\\]<p><strong>အဆင့် 3. \\(e^{-x}\\) ကို factor ထုတ်၍ ရိုးရှင်းအောင် လုပ်ပါ။</strong> \\(-(1-x)-1=-1+x-1=x-2\\)။</p>\\[\\displaystyle f''(x)=e^{-x}\\big(-(1-x)-1\\big)=e^{-x}(x-2)\\]<p><strong>အဆင့် 4. \\(f''=0\\) ဖြစ်သည့်နေရာ။</strong> \\(x-2=0\\) သာ။</p>\\[\\displaystyle x=2\\]<p><strong>အဆင့် 5. \\(f''\\) ၏ sign map။</strong> \\(x=0\\) ကို စမ်းပါ— \\(-2<0\\)။ \\(x=3\\) ကို စမ်းပါ— \\(e^{-3}(1)>0\\)။</p>\\[\\displaystyle \\begin{array}{c|cc} & (-\\infty,2) & (2,\\infty)\\\\\\hline f'' & - & +\\\\ & \\cap\\ \\text{CD} & \\cup\\ \\text{CU}\\end{array}\\]<p><strong>အဆင့် 6. inflection point (ကွေးပြောင်း အမှတ်) ။</strong> concavity (ခွက်ပုံ) သည် \\(x=2\\) တွင် ပြောင်းပြီး 2 သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိသည်။ \\(f\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle f(2)=2e^{-2}=\\frac2{e^2}\\approx0.27\\ \\Rightarrow\\ \\text{IP }\\Big(2,\\frac2{e^2}\\Big)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{CD }(-\\infty,2),\\ \\text{CU }(2,\\infty)\\)</li><li>\\(\\text{IP }\\big(2,\\tfrac2{e^2}\\big)\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> ဒုတိယ product rule (မြှောက်လဒ် စည်းမျဉ်း) တွင် လက္ခဏာ အမှားများ။ အပိုင်းတိုင်းကို ချရေး၍ factor ခွဲပါ။ IP ကို အမှတ် (ကိုဩဒိနိတ် နှစ်ခုစလုံး) အဖြစ် ပေးပါ။</p></div>"
+  },
+  "e8ee3c3240f9": {
+    "en": "<p>\\(f''(x)=e^{-x}(x-2)\\): negative for \\(x<2\\), positive for \\(x>2\\). IP at \\((2,\\frac2{e^2})\\).</p><p class=\"ans\">CD \\((-\\infty,2)\\), CU \\((2,\\infty)\\), IP \\(\\big(2,\\frac2{e^2}\\big)\\)</p>",
+    "my": "<p>\\(f''(x)=e^{-x}(x-2)\\)— \\(x<2\\) အတွက် အနုတ်၊ \\(x>2\\) အတွက် အပေါင်း။ \\((2,\\frac2{e^2})\\) တွင် IP။</p><p class=\"ans\">CD \\((-\\infty,2)\\)၊ CU \\((2,\\infty)\\)၊ IP \\(\\big(2,\\frac2{e^2}\\big)\\)</p>"
+  },
+  "ded95e18cccb": {
+    "en": "<strong>Start from \\(f'\\).</strong> ",
+    "my": "<strong>\\(f'\\) မှ စပါ။</strong> "
+  },
+  "3b9c42c3f188": {
+    "en": "<strong>Product rule again.</strong> \\((e^{-x})'=-e^{-x}\\) and \\((1-x)'=-1\\).",
+    "my": "<strong>product rule (မြှောက်လဒ် စည်းမျဉ်း) ထပ်။</strong> \\((e^{-x})'=-e^{-x}\\) နှင့် \\((1-x)'=-1\\)။"
+  },
+  "8271acc521d6": {
+    "en": "<strong>Factor out \\(e^{-x}\\) and simplify.</strong> \\(-(1-x)-1=-1+x-1=x-2\\).",
+    "my": "<strong>\\(e^{-x}\\) ကို factor ထုတ်၍ ရိုးရှင်းအောင် လုပ်ပါ။</strong> \\(-(1-x)-1=-1+x-1=x-2\\)။"
+  },
+  "e32dc3d6b953": {
+    "en": "<strong>Where \\(f''=0\\).</strong> Only \\(x-2=0\\).",
+    "my": "<strong>\\(f''=0\\) ဖြစ်သည့်နေရာ။</strong> \\(x-2=0\\) သာ။"
+  },
+  "2c19519a187d": {
+    "en": "<strong>Sign map of \\(f''\\).</strong> Test \\(x=0\\): \\(-2<0\\). Test \\(x=3\\): \\(e^{-3}(1)>0\\).",
+    "my": "<strong>\\(f''\\) ၏ sign map။</strong> \\(x=0\\) ကို စမ်းပါ— \\(-2<0\\)။ \\(x=3\\) ကို စမ်းပါ— \\(e^{-3}(1)>0\\)။"
+  },
+  "59e26e5c395a": {
+    "en": "<strong>Inflection point.</strong> Concavity flips at \\(x=2\\), and 2 is in the domain. Plug into \\(f\\).",
+    "my": "<strong>inflection point (ကွေးပြောင်း အမှတ်) ။</strong> concavity (ခွက်ပုံ) သည် \\(x=2\\) တွင် ပြောင်းပြီး 2 သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိသည်။ \\(f\\) ထဲ အစားသွင်းပါ။"
+  },
+  "db90eec0f7a7": {
+    "en": "<b>1d.</b> (4) Using parts a–c, sketch the graph of \\(f(x)=xe^{-x}\\). Label the important points.",
+    "my": "<b>1d.</b> (4) အပိုင်း a–c ကို သုံး၍ \\(f(x)=xe^{-x}\\) ၏ ဂရပ်ကို ပုံကြမ်းဆွဲပါ။ အရေးကြီးသော အမှတ်များကို နာမည်တပ်ပါ။"
+  },
+  "38e5d3a42648": {
+    "en": "<p>Plot the intercept, max, IP; check the ends: \\(x\\to\\infty\\Rightarrow f\\to0\\); \\(x\\to-\\infty\\Rightarrow f\\to-\\infty\\).</p>",
+    "my": "<p>intercept၊ max၊ IP ကို မှတ်ပါ၊ အစွန်းများကို စစ်ပါ— \\(x\\to\\infty\\Rightarrow f\\to0\\)၊ \\(x\\to-\\infty\\Rightarrow f\\to-\\infty\\)။</p>"
+  },
+  "dfa9b97898e4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Intercept.</strong> \\(f(0)=0\\), and \\(f=0\\) only when \\(x=0\\).</p>\\[\\displaystyle (0,0)\\]<p><strong>Step 2. Right end (\\(x\\to\\infty\\)).</strong> \\(\\frac{x}{e^x}\\) is \\(\\frac\\infty\\infty\\); l'Hospital gives \\(\\frac1{e^x}\\to0\\). So \\(y=0\\) is a horizontal asymptote on the right.</p>\\[\\displaystyle \\lim_{x\\to\\infty}\\frac{x}{e^x}=\\lim\\frac1{e^x}=0\\]<p><strong>Step 3. Left end (\\(x\\to-\\infty\\)).</strong> \\(x\\to-\\infty\\) and \\(e^{-x}\\to\\infty\\): their product goes to \\(-\\infty\\).</p>\\[\\displaystyle \\lim_{x\\to-\\infty}xe^{-x}=-\\infty\\]<p><strong>Step 4. Key points.</strong> From (b) and (c).</p>\\[\\displaystyle \\max(1,\\tfrac1e)\\approx(1,0.37),\\qquad\\text{IP }(2,\\tfrac2{e^2})\\approx(2,0.27)\\]<p><strong>Step 5. Put it together.</strong> Come up from \\(-\\infty\\), concave down, through \\((0,0)\\), peak at \\((1,0.37)\\), go down, switch to concave up at \\((2,0.27)\\), and flatten toward \\(y=0\\) without touching it. See <em>Graph sketch</em>.</p>\\[\\displaystyle \\nearrow\\ \\cap\\ \\text{to max, then}\\ \\searrow\\ \\cap\\ \\text{to IP, then}\\ \\searrow\\ \\cup\\ \\to0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{see the graph sketch}\\)</li></ul><p><strong>Tip:</strong> the graph is tiny (max height 0.37). On the exam grid, exaggerate the bump slightly but label the exact points.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. intercept။</strong> \\(f(0)=0\\)၊ \\(x=0\\) ဖြစ်မှသာ \\(f=0\\)။</p>\\[\\displaystyle (0,0)\\]<p><strong>အဆင့် 2. ညာအစွန်း (\\(x\\to\\infty\\))။</strong> \\(\\frac{x}{e^x}\\) သည် \\(\\frac\\infty\\infty\\) ဖြစ်သည်၊ l'Hospital က \\(\\frac1{e^x}\\to0\\) ပေးသည်။ ထို့ကြောင့် \\(y=0\\) သည် ညာဘက်ရှိ အလျားလိုက် asymptote (ချဉ်းကပ်မျဉ်း) ဖြစ်သည်။</p>\\[\\displaystyle \\lim_{x\\to\\infty}\\frac{x}{e^x}=\\lim\\frac1{e^x}=0\\]<p><strong>အဆင့် 3. ဘယ်အစွန်း (\\(x\\to-\\infty\\))။</strong> \\(x\\to-\\infty\\) နှင့် \\(e^{-x}\\to\\infty\\)— ၎င်းတို့၏ မြှောက်လဒ်သည် \\(-\\infty\\) သို့ သွားသည်။</p>\\[\\displaystyle \\lim_{x\\to-\\infty}xe^{-x}=-\\infty\\]<p><strong>အဆင့် 4. အဓိက အမှတ်များ။</strong> (b) နှင့် (c) မှ။</p>\\[\\displaystyle \\max(1,\\tfrac1e)\\approx(1,0.37),\\qquad\\text{IP }(2,\\tfrac2{e^2})\\approx(2,0.27)\\]<p><strong>အဆင့် 5. ပေါင်းစပ်ပါ။</strong> \\(-\\infty\\) မှ concave down (အောက်သို့ ခွက်) ဖြင့် တက်လာ၍ \\((0,0)\\) ကို ဖြတ်ကာ \\((1,0.37)\\) တွင် အထွတ်ရောက်ပြီး ဆင်းကာ \\((2,0.27)\\) တွင် concave up (အပေါ်သို့ ခွက်) သို့ ပြောင်း၍ \\(y=0\\) ကို မထိဘဲ ၎င်းဆီသို့ ပြားသွားသည်။ <em>Graph sketch</em> ကို ကြည့်ပါ။</p>\\[\\displaystyle \\nearrow\\ \\cap\\ \\text{to max, then}\\ \\searrow\\ \\cap\\ \\text{to IP, then}\\ \\searrow\\ \\cup\\ \\to0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{see the graph sketch}\\)</li></ul><p><strong>အကြံ—</strong> ဂရပ်သည် အလွန် သေးသည် (အမြင့်ဆုံး 0.37)။ စာမေးပွဲ ဂရစ်တွင် အဖုကို အနည်းငယ် ချဲ့ဆွဲပြီး အမှတ် အတိအကျများကို နာမည်တပ်ပါ။</p></div>"
+  },
+  "efc8a36132c5": {
+    "en": "<p>Through \\((0,0)\\); rises to the max \\((1,\\frac1e)\\approx(1,0.37)\\); falls, bending at \\((2,\\frac2{e^2})\\approx(2,0.27)\\); flattens toward \\(y=0\\) as \\(x\\to\\infty\\); dives to \\(-\\infty\\) as \\(x\\to-\\infty\\).</p><p class=\"ans\">See the graph sketch</p>",
+    "my": "<p>\\((0,0)\\) ကို ဖြတ်သည်၊ max \\((1,\\frac1e)\\approx(1,0.37)\\) အထိ တက်သည်၊ ကျ၍ \\((2,\\frac2{e^2})\\approx(2,0.27)\\) တွင် ကွေးသည်၊ \\(x\\to\\infty\\) ဖြစ်လာစဉ် \\(y=0\\) ဆီသို့ ပြားသွားသည်၊ \\(x\\to-\\infty\\) ဖြစ်လာစဉ် \\(-\\infty\\) သို့ ထိုးဆင်းသည်။</p><p class=\"ans\">ဂရပ် ပုံကြမ်းကို ကြည့်ပါ</p>"
+  },
+  "2b9a4df47efc": {
+    "en": "<strong>Intercept.</strong> \\(f(0)=0\\), and \\(f=0\\) only when \\(x=0\\).",
+    "my": "<strong>intercept။</strong> \\(f(0)=0\\)၊ \\(x=0\\) ဖြစ်မှသာ \\(f=0\\)။"
+  },
+  "02cd23ff7f1c": {
+    "en": "<strong>Right end (\\(x\\to\\infty\\)).</strong> \\(\\frac{x}{e^x}\\) is \\(\\frac\\infty\\infty\\); l'Hospital gives \\(\\frac1{e^x}\\to0\\). So \\(y=0\\) is a horizontal asymptote on the right.",
+    "my": "<strong>ညာအစွန်း (\\(x\\to\\infty\\))။</strong> \\(\\frac{x}{e^x}\\) သည် \\(\\frac\\infty\\infty\\) ဖြစ်သည်၊ l'Hospital က \\(\\frac1{e^x}\\to0\\) ပေးသည်။ ထို့ကြောင့် \\(y=0\\) သည် ညာဘက်ရှိ အလျားလိုက် asymptote (ချဉ်းကပ်မျဉ်း) ဖြစ်သည်။"
+  },
+  "d9e9119e942e": {
+    "en": "<strong>Left end (\\(x\\to-\\infty\\)).</strong> \\(x\\to-\\infty\\) and \\(e^{-x}\\to\\infty\\): their product goes to \\(-\\infty\\).",
+    "my": "<strong>ဘယ်အစွန်း (\\(x\\to-\\infty\\))။</strong> \\(x\\to-\\infty\\) နှင့် \\(e^{-x}\\to\\infty\\)— ၎င်းတို့၏ မြှောက်လဒ်သည် \\(-\\infty\\) သို့ သွားသည်။"
+  },
+  "71157a4c3302": {
+    "en": "<strong>Key points.</strong> From (b) and (c).",
+    "my": "<strong>အဓိက အမှတ်များ။</strong> (b) နှင့် (c) မှ။"
+  },
+  "b9b16ff62d43": {
+    "en": "<strong>Put it together.</strong> Come up from \\(-\\infty\\), concave down, through \\((0,0)\\), peak at \\((1,0.37)\\), go down, switch to concave up at \\((2,0.27)\\), and flatten toward \\(y=0\\) without touching it. See <em>Graph sketch</em>.",
+    "my": "<strong>ပေါင်းစပ်ပါ။</strong> \\(-\\infty\\) မှ concave down (အောက်သို့ ခွက်) ဖြင့် တက်လာ၍ \\((0,0)\\) ကို ဖြတ်ကာ \\((1,0.37)\\) တွင် အထွတ်ရောက်ပြီး ဆင်းကာ \\((2,0.27)\\) တွင် concave up (အပေါ်သို့ ခွက်) သို့ ပြောင်း၍ \\(y=0\\) ကို မထိဘဲ ၎င်းဆီသို့ ပြားသွားသည်။ <em>Graph sketch</em> ကို ကြည့်ပါ။"
+  },
+  "57aadf6a93a1": {
+    "en": "Problem 2 · Limits with l'Hospital (§4.4)",
+    "my": "ပုစ္ဆာ 2 · l'Hospital ဖြင့် limit (ကန့်သတ်တန်ဖိုး) များ (§4.4)"
+  },
+  "95b7c094de70": {
+    "en": "<b>2a.</b> (4) Find \\(\\displaystyle\\lim_{\\theta\\to\\pi/2}\\frac{1-\\sin\\theta}{1+\\cos2\\theta}\\).",
+    "my": "<b>2a.</b> (4) \\(\\displaystyle\\lim_{\\theta\\to\\pi/2}\\frac{1-\\sin\\theta}{1+\\cos2\\theta}\\) ကို ရှာပါ။"
+  },
+  "0d6446492c21": {
+    "en": "<p>Plug in: \\(\\frac{1-1}{1+\\cos\\pi}=\\frac00\\). l'Hospital, check again, l'Hospital again. (Or use \\(1+\\cos2\\theta=2\\cos^2\\theta\\).)</p>",
+    "my": "<p>အစားသွင်းပါ— \\(\\frac{1-1}{1+\\cos\\pi}=\\frac00\\)။ l'Hospital၊ ထပ်စစ်၊ l'Hospital ထပ်။ (သို့မဟုတ် \\(1+\\cos2\\theta=2\\cos^2\\theta\\) ကို သုံးပါ။)</p>"
+  },
+  "f60c4e2cae38": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Plug in first.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).</p>\\[\\displaystyle \\frac{1-1}{1+(-1)}=\\frac00\\]<p><strong>Step 2. l'Hospital once.</strong> Derivative of the top and of the bottom separately. \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule).</p>\\[\\displaystyle \\frac{-\\cos\\theta}{-2\\sin2\\theta}\\]<p><strong>Step 3. Plug in again.</strong> \\(\\cos\\frac\\pi2=0\\), \\(\\sin\\pi=0\\): still \\(\\frac00\\).</p>\\[\\displaystyle \\frac{0}{0}\\]<p><strong>Step 4. l'Hospital again.</strong> \\((-\\cos\\theta)'=\\sin\\theta\\); \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\).</p>\\[\\displaystyle \\frac{\\sin\\theta}{-4\\cos2\\theta}\\]<p><strong>Step 5. Plug in.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).</p>\\[\\displaystyle \\frac{1}{-4(-1)}=\\frac14\\]<p><strong>Step 6. Check with algebra.</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\), so the fraction is \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\).</p>\\[\\displaystyle \\frac{1-\\sin\\theta}{2(1-\\sin\\theta)(1+\\sin\\theta)}=\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac14\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the chain-rule 2 in \\((\\cos2\\theta)'\\). Stopping after one l'Hospital when it's still \\(\\frac00\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အရင် အစားသွင်းပါ။</strong> \\(\\sin\\frac\\pi2=1\\)၊ \\(\\cos\\pi=-1\\)။</p>\\[\\displaystyle \\frac{1-1}{1+(-1)}=\\frac00\\]<p><strong>အဆင့် 2. l'Hospital တစ်ကြိမ်။</strong> အပေါ်နှင့် အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို သီးခြားစီ။ \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule (ကွင်းဆက် စည်းမျဉ်း))။</p>\\[\\displaystyle \\frac{-\\cos\\theta}{-2\\sin2\\theta}\\]<p><strong>အဆင့် 3. ထပ် အစားသွင်းပါ။</strong> \\(\\cos\\frac\\pi2=0\\)၊ \\(\\sin\\pi=0\\)— \\(\\frac00\\) ဖြစ်နေဆဲ။</p>\\[\\displaystyle \\frac{0}{0}\\]<p><strong>အဆင့် 4. l'Hospital ထပ်။</strong> \\((-\\cos\\theta)'=\\sin\\theta\\)၊ \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\)။</p>\\[\\displaystyle \\frac{\\sin\\theta}{-4\\cos2\\theta}\\]<p><strong>အဆင့် 5. အစားသွင်းပါ။</strong> \\(\\sin\\frac\\pi2=1\\)၊ \\(\\cos\\pi=-1\\)။</p>\\[\\displaystyle \\frac{1}{-4(-1)}=\\frac14\\]<p><strong>အဆင့် 6. algebra ဖြင့် စစ်ပါ။</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\)၊ ထို့ကြောင့် အပိုင်းကိန်းသည် \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\) ဖြစ်သည်။</p>\\[\\displaystyle \\frac{1-\\sin\\theta}{2(1-\\sin\\theta)(1+\\sin\\theta)}=\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac14\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\((\\cos2\\theta)'\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ၏ 2 ကို မေ့ခြင်း။ \\(\\frac00\\) ဖြစ်နေဆဲ l'Hospital တစ်ကြိမ်ပြီးနောက် ရပ်ခြင်း။</p></div>"
+  },
+  "55439f401d00": {
+    "en": "<p>\\(\\frac00\\). l'Hospital twice: \\(\\frac{-\\cos\\theta}{-2\\sin2\\theta}\\) is still \\(\\frac00\\); then \\(\\frac{\\sin\\theta}{-4\\cos2\\theta}\\to\\frac{1}{-4(-1)}=\\frac14\\).</p><p class=\"ans\">\\(\\tfrac14\\)</p>",
+    "my": "<p>\\(\\frac00\\)။ l'Hospital နှစ်ကြိမ်— \\(\\frac{-\\cos\\theta}{-2\\sin2\\theta}\\) သည် \\(\\frac00\\) ဖြစ်နေဆဲ၊ ထို့နောက် \\(\\frac{\\sin\\theta}{-4\\cos2\\theta}\\to\\frac{1}{-4(-1)}=\\frac14\\)။</p><p class=\"ans\">\\(\\tfrac14\\)</p>"
+  },
+  "8b0af6cd655b": {
+    "en": "<strong>Plug in first.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).",
+    "my": "<strong>အရင် အစားသွင်းပါ။</strong> \\(\\sin\\frac\\pi2=1\\)၊ \\(\\cos\\pi=-1\\)။"
+  },
+  "2c7f12c08a01": {
+    "en": "<strong>l'Hospital once.</strong> Derivative of the top and of the bottom separately. \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule).",
+    "my": "<strong>l'Hospital တစ်ကြိမ်။</strong> အပေါ်နှင့် အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို သီးခြားစီ။ \\((\\cos2\\theta)'=-2\\sin2\\theta\\) (chain rule (ကွင်းဆက် စည်းမျဉ်း))။"
+  },
+  "5d00e3cd619d": {
+    "en": "<strong>Plug in again.</strong> \\(\\cos\\frac\\pi2=0\\), \\(\\sin\\pi=0\\): still \\(\\frac00\\).",
+    "my": "<strong>ထပ် အစားသွင်းပါ။</strong> \\(\\cos\\frac\\pi2=0\\)၊ \\(\\sin\\pi=0\\)— \\(\\frac00\\) ဖြစ်နေဆဲ။"
+  },
+  "f48fb509108f": {
+    "en": "<strong>l'Hospital again.</strong> \\((-\\cos\\theta)'=\\sin\\theta\\); \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\).",
+    "my": "<strong>l'Hospital ထပ်။</strong> \\((-\\cos\\theta)'=\\sin\\theta\\)၊ \\((-2\\sin2\\theta)'=-4\\cos2\\theta\\)။"
+  },
+  "7f4338b32b0f": {
+    "en": "<strong>Plug in.</strong> \\(\\sin\\frac\\pi2=1\\), \\(\\cos\\pi=-1\\).",
+    "my": "<strong>အစားသွင်းပါ။</strong> \\(\\sin\\frac\\pi2=1\\)၊ \\(\\cos\\pi=-1\\)။"
+  },
+  "706ad3658b24": {
+    "en": "<strong>Check with algebra.</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\), so the fraction is \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\).",
+    "my": "<strong>algebra ဖြင့် စစ်ပါ။</strong> \\(1+\\cos2\\theta=2\\cos^2\\theta=2(1-\\sin\\theta)(1+\\sin\\theta)\\)၊ ထို့ကြောင့် အပိုင်းကိန်းသည် \\(\\frac1{2(1+\\sin\\theta)}\\to\\frac14\\) ဖြစ်သည်။"
+  },
+  "0ce47b6ce40b": {
+    "en": "<b>2b.</b> (4) Find \\(\\displaystyle\\lim_{x\\to1^+}\\ln x\\,\\tan\\!\\Big(\\frac{\\pi x}2\\Big)\\).",
+    "my": "<b>2b.</b> (4) \\(\\displaystyle\\lim_{x\\to1^+}\\ln x\\,\\tan\\!\\Big(\\frac{\\pi x}2\\Big)\\) ကို ရှာပါ။"
+  },
+  "e73adc936690": {
+    "en": "<p>\\(0\\cdot(-\\infty)\\). Write \\(\\tan=\\frac1{\\cot}\\): \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) is \\(\\frac00\\).</p>",
+    "my": "<p>\\(0\\cdot(-\\infty)\\)။ \\(\\tan=\\frac1{\\cot}\\) ဟု ရေးပါ— \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) သည် \\(\\frac00\\) ဖြစ်သည်။</p>"
+  },
+  "29adf9b9a2b6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Check the form.</strong> \\(\\ln1=0\\). As \\(x\\to1^+\\), \\(\\frac{\\pi x}2\\to\\frac\\pi2\\) from above, where \\(\\tan\\) goes to \\(-\\infty\\).</p>\\[\\displaystyle 0\\cdot(-\\infty)\\]<p><strong>Step 2. Make it a fraction.</strong> Flip one into the basement: \\(\\tan=\\frac1{\\cot}\\). Keep \\(\\ln x\\) on top.</p>\\[\\displaystyle \\ln x\\tan\\tfrac{\\pi x}2=\\frac{\\ln x}{\\cot(\\pi x/2)}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>Step 3. Derivative of the top.</strong> </p>\\[\\displaystyle (\\ln x)'=\\frac1x\\]<p><strong>Step 4. Derivative of the bottom.</strong> \\((\\cot u)'=-\\csc^2u\\cdot u'\\) with \\(u=\\frac{\\pi x}2\\), \\(u'=\\frac\\pi2\\).</p>\\[\\displaystyle \\big(\\cot\\tfrac{\\pi x}2\\big)'=-\\tfrac\\pi2\\csc^2\\tfrac{\\pi x}2\\]<p><strong>Step 5. Plug in \\(x=1\\).</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\).</p>\\[\\displaystyle \\frac{1/1}{-\\frac\\pi2\\cdot1}=-\\frac2\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\tfrac2\\pi\\)</li></ul><p><strong>Common mistakes:</strong> forgetting the \\(\\frac\\pi2\\) from the chain rule. Using l'Hospital on a product (rewrite as a fraction first).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. form ကို စစ်ပါ။</strong> \\(\\ln1=0\\)။ \\(x\\to1^+\\) ဖြစ်လာစဉ် အပေါ်ဘက်မှ \\(\\frac{\\pi x}2\\to\\frac\\pi2\\)၊ ထိုနေရာတွင် \\(\\tan\\) သည် \\(-\\infty\\) သို့ သွားသည်။</p>\\[\\displaystyle 0\\cdot(-\\infty)\\]<p><strong>အဆင့် 2. အပိုင်းကိန်း ဖြစ်အောင် လုပ်ပါ။</strong> တစ်ခုကို မြေအောက်ခန်းသို့ လှန်ချပါ— \\(\\tan=\\frac1{\\cot}\\)။ \\(\\ln x\\) ကို အပေါ်တွင် ထားပါ။</p>\\[\\displaystyle \\ln x\\tan\\tfrac{\\pi x}2=\\frac{\\ln x}{\\cot(\\pi x/2)}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>အဆင့် 3. အပေါ်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> </p>\\[\\displaystyle (\\ln x)'=\\frac1x\\]<p><strong>အဆင့် 4. အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> \\(u=\\frac{\\pi x}2\\)၊ \\(u'=\\frac\\pi2\\) ဖြင့် \\((\\cot u)'=-\\csc^2u\\cdot u'\\)။</p>\\[\\displaystyle \\big(\\cot\\tfrac{\\pi x}2\\big)'=-\\tfrac\\pi2\\csc^2\\tfrac{\\pi x}2\\]<p><strong>အဆင့် 5. \\(x=1\\) ကို အစားသွင်းပါ။</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\)။</p>\\[\\displaystyle \\frac{1/1}{-\\frac\\pi2\\cdot1}=-\\frac2\\pi\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-\\tfrac2\\pi\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) မှ \\(\\frac\\pi2\\) ကို မေ့ခြင်း။ မြှောက်လဒ်တွင် l'Hospital သုံးခြင်း (အပိုင်းကိန်းအဖြစ် အရင် ပြန်ရေးပါ)။</p></div>"
+  },
+  "c24d5cdab4d1": {
+    "en": "<p>\\(0\\cdot\\infty\\). Rewrite \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) (\\(\\frac00\\)). l'Hospital: \\(\\frac{1/x}{-\\frac\\pi2\\csc^2(\\pi x/2)}\\to\\frac{1}{-\\pi/2}=-\\frac2\\pi\\).</p><p class=\"ans\">\\(-\\tfrac{2}{\\pi}\\)</p>",
+    "my": "<p>\\(0\\cdot\\infty\\)။ \\(\\frac{\\ln x}{\\cot(\\pi x/2)}\\) (\\(\\frac00\\)) ဟု ပြန်ရေးပါ။ l'Hospital— \\(\\frac{1/x}{-\\frac\\pi2\\csc^2(\\pi x/2)}\\to\\frac{1}{-\\pi/2}=-\\frac2\\pi\\)။</p><p class=\"ans\">\\(-\\tfrac{2}{\\pi}\\)</p>"
+  },
+  "1cb0baf70199": {
+    "en": "<strong>Check the form.</strong> \\(\\ln1=0\\). As \\(x\\to1^+\\), \\(\\frac{\\pi x}2\\to\\frac\\pi2\\) from above, where \\(\\tan\\) goes to \\(-\\infty\\).",
+    "my": "<strong>form ကို စစ်ပါ။</strong> \\(\\ln1=0\\)။ \\(x\\to1^+\\) ဖြစ်လာစဉ် အပေါ်ဘက်မှ \\(\\frac{\\pi x}2\\to\\frac\\pi2\\)၊ ထိုနေရာတွင် \\(\\tan\\) သည် \\(-\\infty\\) သို့ သွားသည်။"
+  },
+  "f1108069d7a9": {
+    "en": "<strong>Make it a fraction.</strong> Flip one into the basement: \\(\\tan=\\frac1{\\cot}\\). Keep \\(\\ln x\\) on top.",
+    "my": "<strong>အပိုင်းကိန်း ဖြစ်အောင် လုပ်ပါ။</strong> တစ်ခုကို မြေအောက်ခန်းသို့ လှန်ချပါ— \\(\\tan=\\frac1{\\cot}\\)။ \\(\\ln x\\) ကို အပေါ်တွင် ထားပါ။"
+  },
+  "08ad71e28657": {
+    "en": "<strong>Derivative of the top.</strong> ",
+    "my": "<strong>အပေါ်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> "
+  },
+  "2121df0b23ba": {
+    "en": "<strong>Derivative of the bottom.</strong> \\((\\cot u)'=-\\csc^2u\\cdot u'\\) with \\(u=\\frac{\\pi x}2\\), \\(u'=\\frac\\pi2\\).",
+    "my": "<strong>အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</strong> \\(u=\\frac{\\pi x}2\\)၊ \\(u'=\\frac\\pi2\\) ဖြင့် \\((\\cot u)'=-\\csc^2u\\cdot u'\\)။"
+  },
+  "8746cd60913b": {
+    "en": "<strong>Plug in \\(x=1\\).</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\).",
+    "my": "<strong>\\(x=1\\) ကို အစားသွင်းပါ။</strong> \\(\\csc\\frac\\pi2=\\frac1{\\sin(\\pi/2)}=1\\)။"
+  },
+  "30bca8f6e59a": {
+    "en": "<b>2c.</b> (4) Find \\(\\displaystyle\\lim_{x\\to0^+}(1+\\sin3x)^{1/x}\\).",
+    "my": "<b>2c.</b> (4) \\(\\displaystyle\\lim_{x\\to0^+}(1+\\sin3x)^{1/x}\\) ကို ရှာပါ။"
+  },
+  "8bcec794b131": {
+    "en": "<p>\\(1^\\infty\\): take \\(\\ln\\), get \\(\\frac{\\ln(1+\\sin3x)}{x}\\), l'Hospital, then \\(e^{(\\ )}\\).</p>",
+    "my": "<p>\\(1^\\infty\\)— \\(\\ln\\) ကို ယူ၍ \\(\\frac{\\ln(1+\\sin3x)}{x}\\) ရပြီး l'Hospital၊ ထို့နောက် \\(e^{(\\ )}\\)။</p>"
+  },
+  "9ae94edab046": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Check the form.</strong> Base \\(\\to1+0=1\\), exponent \\(\\frac1x\\to\\infty\\).</p>\\[\\displaystyle 1^\\infty\\]<p><strong>Step 2. Take \\(\\ln\\).</strong> \\(\\ln(a^b)=b\\ln a\\). It's already a fraction.</p>\\[\\displaystyle \\ln y=\\frac1x\\ln(1+\\sin3x)=\\frac{\\ln(1+\\sin3x)}{x}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>Step 3. l'Hospital.</strong> Top: \\(\\frac{u'}u\\) with \\(u=1+\\sin3x\\), \\(u'=3\\cos3x\\). Bottom: 1.</p>\\[\\displaystyle \\frac{\\frac{3\\cos3x}{1+\\sin3x}}{1}\\]<p><strong>Step 4. Plug in \\(x=0\\).</strong> </p>\\[\\displaystyle \\frac{3\\cdot1}{1+0}=3\\ \\Rightarrow\\ \\ln y\\to3\\]<p><strong>Step 5. Undo the \\(\\ln\\).</strong> Don't stop at 3.</p>\\[\\displaystyle y\\to e^3\\]<p><strong>What you found:</strong></p><ul><li>\\(e^3\\)</li></ul><p><strong>Shortcut check:</strong> near 0, \\(\\sin3x\\approx3x\\), so it's like \\((1+3x)^{1/x}\\to e^3\\ \\checkmark\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. form ကို စစ်ပါ။</strong> အခြေ \\(\\to1+0=1\\)၊ ထပ်ကိန်း \\(\\frac1x\\to\\infty\\)။</p>\\[\\displaystyle 1^\\infty\\]<p><strong>အဆင့် 2. \\(\\ln\\) ကို ယူပါ။</strong> \\(\\ln(a^b)=b\\ln a\\)။ အပိုင်းကိန်း ဖြစ်ပြီးသား။</p>\\[\\displaystyle \\ln y=\\frac1x\\ln(1+\\sin3x)=\\frac{\\ln(1+\\sin3x)}{x}\\qquad\\Big(\\frac00\\Big)\\]<p><strong>အဆင့် 3. l'Hospital။</strong> အပေါ်— \\(u=1+\\sin3x\\)၊ \\(u'=3\\cos3x\\) ဖြင့် \\(\\frac{u'}u\\)။ အောက်— 1။</p>\\[\\displaystyle \\frac{\\frac{3\\cos3x}{1+\\sin3x}}{1}\\]<p><strong>အဆင့် 4. \\(x=0\\) ကို အစားသွင်းပါ။</strong> </p>\\[\\displaystyle \\frac{3\\cdot1}{1+0}=3\\ \\Rightarrow\\ \\ln y\\to3\\]<p><strong>အဆင့် 5. \\(\\ln\\) ကို ပြန်ဖြေပါ။</strong> 3 တွင် မရပ်ပါနှင့်။</p>\\[\\displaystyle y\\to e^3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(e^3\\)</li></ul><p><strong>အတိုကောက် စစ်ဆေးချက်—</strong> 0 အနီးတွင် \\(\\sin3x\\approx3x\\) ဖြစ်သဖြင့် \\((1+3x)^{1/x}\\to e^3\\ \\checkmark\\) နှင့် တူသည်။</p></div>"
+  },
+  "c0f63b29ab17": {
+    "en": "<p>\\(1^\\infty\\). \\(\\ln y=\\frac{\\ln(1+\\sin3x)}{x}\\) (\\(\\frac00\\)). l'Hospital: \\(\\frac{3\\cos3x}{1+\\sin3x}\\to3\\). So \\(y\\to e^3\\).</p><p class=\"ans\">\\(e^3\\)</p>",
+    "my": "<p>\\(1^\\infty\\)။ \\(\\ln y=\\frac{\\ln(1+\\sin3x)}{x}\\) (\\(\\frac00\\))။ l'Hospital— \\(\\frac{3\\cos3x}{1+\\sin3x}\\to3\\)။ ထို့ကြောင့် \\(y\\to e^3\\)။</p><p class=\"ans\">\\(e^3\\)</p>"
+  },
+  "dc68ad9070ff": {
+    "en": "<strong>Check the form.</strong> Base \\(\\to1+0=1\\), exponent \\(\\frac1x\\to\\infty\\).",
+    "my": "<strong>form ကို စစ်ပါ။</strong> အခြေ \\(\\to1+0=1\\)၊ ထပ်ကိန်း \\(\\frac1x\\to\\infty\\)။"
+  },
+  "98b753839f67": {
+    "en": "<strong>Take \\(\\ln\\).</strong> \\(\\ln(a^b)=b\\ln a\\). It's already a fraction.",
+    "my": "<strong>\\(\\ln\\) ကို ယူပါ။</strong> \\(\\ln(a^b)=b\\ln a\\)။ အပိုင်းကိန်း ဖြစ်ပြီးသား။"
+  },
+  "66bc329dbfb8": {
+    "en": "<strong>l'Hospital.</strong> Top: \\(\\frac{u'}u\\) with \\(u=1+\\sin3x\\), \\(u'=3\\cos3x\\). Bottom: 1.",
+    "my": "<strong>l'Hospital။</strong> အပေါ်— \\(u=1+\\sin3x\\)၊ \\(u'=3\\cos3x\\) ဖြင့် \\(\\frac{u'}u\\)။ အောက်— 1။"
+  },
+  "fd84a27bbb27": {
+    "en": "<strong>Plug in \\(x=0\\).</strong> ",
+    "my": "<strong>\\(x=0\\) ကို အစားသွင်းပါ။</strong> "
+  },
+  "f7915b78a021": {
+    "en": "<strong>Undo the \\(\\ln\\).</strong> Don't stop at 3.",
+    "my": "<strong>\\(\\ln\\) ကို ပြန်ဖြေပါ။</strong> 3 တွင် မရပ်ပါနှင့်။"
+  },
+  "2586eb359f25": {
+    "en": "Problems 3–5 · Optimization, Newton, antiderivative (§4.7–4.9)",
+    "my": "ပုစ္ဆာ 3–5 · optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) ၊ Newton၊ antiderivative (ပြောင်းပြန် derivative) (§4.7–4.9)"
+  },
+  "8c7fafa79ff0": {
+    "en": "<b>3.</b> (4) Find the point on the line \\(y=2x+3\\) that is closest to the origin.",
+    "my": "<b>3.</b> (4) မျဉ်း \\(y=2x+3\\) ပေါ်ရှိ origin နှင့် အနီးဆုံး အမှတ်ကို ရှာပါ။"
+  },
+  "4f690960a0b4": {
+    "en": "<p>Minimize the <em>squared</em> distance \\(D=x^2+y^2\\) with \\(y=2x+3\\). (Same minimum point, no square root.)</p>",
+    "my": "<p>\\(y=2x+3\\) ဖြင့် <em>နှစ်ထပ်</em> အကွာအဝေး \\(D=x^2+y^2\\) ကို အနည်းဆုံး ဖြစ်အောင် လုပ်ပါ။ (အနည်းဆုံး အမှတ် တူ၍ square root မလို။)</p>"
+  },
+  "0ebfd66daa60": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Objective.</strong> Distance from \\((x,y)\\) to \\((0,0)\\) is \\(\\sqrt{x^2+y^2}\\). Minimizing its square gives the same point and avoids the root.</p>\\[\\displaystyle D=x^2+y^2\\]<p><strong>Step 2. Use the constraint.</strong> The point is on the line, so \\(y=2x+3\\). Now one variable.</p>\\[\\displaystyle D=x^2+(2x+3)^2\\]<p><strong>Step 3. Expand.</strong> \\((2x+3)^2=4x^2+12x+9\\).</p>\\[\\displaystyle D=5x^2+12x+9\\]<p><strong>Step 4. Derivative \\(=0\\).</strong> </p>\\[\\displaystyle D'=10x+12=0\\ \\Rightarrow\\ x=-\\frac{12}{10}=-\\frac65\\]<p><strong>Step 5. Justify it's a minimum.</strong> \\(D''=10>0\\): concave up, so it's a minimum.</p>\\[\\displaystyle D''=10>0\\]<p><strong>Step 6. Find \\(y\\).</strong> Plug into the line.</p>\\[\\displaystyle y=2\\Big(-\\frac65\\Big)+3=-\\frac{12}5+\\frac{15}5=\\frac35\\]<p><strong>Step 7. Answer.</strong> The question asks for the <em>point</em>.</p>\\[\\displaystyle \\Big(-\\frac65,\\ \\frac35\\Big)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\big(-\\tfrac65,\\tfrac35\\big)\\)</li></ul><p><strong>Check:</strong> the segment from the origin to the point has slope \\(\\frac{3/5}{-6/5}=-\\frac12\\), perpendicular to the line's slope 2 ✓.</p><p><strong>Common mistake:</strong> giving only \\(x\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. objective။</strong> \\((x,y)\\) မှ \\((0,0)\\) သို့ အကွာအဝေးသည် \\(\\sqrt{x^2+y^2}\\) ဖြစ်သည်။ ၎င်း၏ နှစ်ထပ်ကို အနည်းဆုံး လုပ်ခြင်းက အမှတ် တူတူ ပေး၍ root ကို ရှောင်နိုင်သည်။</p>\\[\\displaystyle D=x^2+y^2\\]<p><strong>အဆင့် 2. constraint ကို သုံးပါ။</strong> အမှတ်သည် မျဉ်းပေါ်တွင် ရှိသဖြင့် \\(y=2x+3\\)။ ယခု variable တစ်ခု။</p>\\[\\displaystyle D=x^2+(2x+3)^2\\]<p><strong>အဆင့် 3. ဖြန့်ပါ။</strong> \\((2x+3)^2=4x^2+12x+9\\)။</p>\\[\\displaystyle D=5x^2+12x+9\\]<p><strong>အဆင့် 4. derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(=0\\)။</strong> </p>\\[\\displaystyle D'=10x+12=0\\ \\Rightarrow\\ x=-\\frac{12}{10}=-\\frac65\\]<p><strong>အဆင့် 5. အနည်းဆုံး ဖြစ်ကြောင်း အကြောင်းပြပါ။</strong> \\(D''=10>0\\)— concave up (အပေါ်သို့ ခွက်) ဖြစ်သဖြင့် အနည်းဆုံး ဖြစ်သည်။</p>\\[\\displaystyle D''=10>0\\]<p><strong>အဆင့် 6. \\(y\\) ကို ရှာပါ။</strong> မျဉ်းထဲ အစားသွင်းပါ။</p>\\[\\displaystyle y=2\\Big(-\\frac65\\Big)+3=-\\frac{12}5+\\frac{15}5=\\frac35\\]<p><strong>အဆင့် 7. အဖြေ။</strong> မေးခွန်းက <em>အမှတ်</em>ကို မေးသည်။</p>\\[\\displaystyle \\Big(-\\frac65,\\ \\frac35\\Big)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\big(-\\tfrac65,\\tfrac35\\big)\\)</li></ul><p><strong>စစ်ဆေးချက်—</strong> origin မှ အမှတ်သို့ အပိုင်း၏ slope (လျှောစောက်) သည် \\(\\frac{3/5}{-6/5}=-\\frac12\\) ဖြစ်ပြီး မျဉ်း၏ slope 2 နှင့် ထောင့်မှန်ကျသည် ✓။</p><p><strong>အဖြစ်များသော အမှား—</strong> \\(x\\) ကိုသာ ပေးခြင်း။</p></div>"
+  },
+  "2a6124680066": {
+    "en": "<p>Minimize \\(D=x^2+(2x+3)^2=5x^2+12x+9\\). \\(D'=10x+12=0\\Rightarrow x=-\\frac65\\), \\(y=\\frac35\\).</p><p class=\"ans\">\\(\\big(-\\tfrac65,\\ \\tfrac35\\big)\\)</p>",
+    "my": "<p>\\(D=x^2+(2x+3)^2=5x^2+12x+9\\) ကို အနည်းဆုံး ဖြစ်အောင် လုပ်ပါ။ \\(D'=10x+12=0\\Rightarrow x=-\\frac65\\)၊ \\(y=\\frac35\\)။</p><p class=\"ans\">\\(\\big(-\\tfrac65,\\ \\tfrac35\\big)\\)</p>"
+  },
+  "a639e78e0277": {
+    "en": "<strong>Objective.</strong> Distance from \\((x,y)\\) to \\((0,0)\\) is \\(\\sqrt{x^2+y^2}\\). Minimizing its square gives the same point and avoids the root.",
+    "my": "<strong>objective။</strong> \\((x,y)\\) မှ \\((0,0)\\) သို့ အကွာအဝေးသည် \\(\\sqrt{x^2+y^2}\\) ဖြစ်သည်။ ၎င်း၏ နှစ်ထပ်ကို အနည်းဆုံး လုပ်ခြင်းက အမှတ် တူတူ ပေး၍ root ကို ရှောင်နိုင်သည်။"
+  },
+  "8b3e1577d838": {
+    "en": "<strong>Use the constraint.</strong> The point is on the line, so \\(y=2x+3\\). Now one variable.",
+    "my": "<strong>constraint ကို သုံးပါ။</strong> အမှတ်သည် မျဉ်းပေါ်တွင် ရှိသဖြင့် \\(y=2x+3\\)။ ယခု variable တစ်ခု။"
+  },
+  "769ccfff6e01": {
+    "en": "<strong>Expand.</strong> \\((2x+3)^2=4x^2+12x+9\\).",
+    "my": "<strong>ဖြန့်ပါ။</strong> \\((2x+3)^2=4x^2+12x+9\\)။"
+  },
+  "a2030d8fdbe8": {
+    "en": "<strong>Derivative \\(=0\\).</strong> ",
+    "my": "<strong>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(=0\\)။</strong> "
+  },
+  "d2153e01ecde": {
+    "en": "<strong>Justify it's a minimum.</strong> \\(D''=10>0\\): concave up, so it's a minimum.",
+    "my": "<strong>အနည်းဆုံး ဖြစ်ကြောင်း အကြောင်းပြပါ။</strong> \\(D''=10>0\\)— concave up (အပေါ်သို့ ခွက်) ဖြစ်သဖြင့် အနည်းဆုံး ဖြစ်သည်။"
+  },
+  "197529f28416": {
+    "en": "<strong>Find \\(y\\).</strong> Plug into the line.",
+    "my": "<strong>\\(y\\) ကို ရှာပါ။</strong> မျဉ်းထဲ အစားသွင်းပါ။"
+  },
+  "3163b1224f05": {
+    "en": "<strong>Answer.</strong> The question asks for the <em>point</em>.",
+    "my": "<strong>အဖြေ။</strong> မေးခွန်းက <em>အမှတ်</em>ကို မေးသည်။"
+  },
+  "c7791aa9a9df": {
+    "en": "<b>4.</b> (4) Use Newton's method with \\(x_1=1\\) to find \\(x_3\\) (as a fraction) for \\(x^3-x^2-1=0\\).",
+    "my": "<b>4.</b> (4) \\(x^3-x^2-1=0\\) အတွက် \\(x_3\\) (အပိုင်းကိန်းအဖြစ်) ကို ရှာရန် \\(x_1=1\\) ဖြင့် Newton's method ကို သုံးပါ။"
+  },
+  "5106770087ee": {
+    "en": "<p>\\(f=x^3-x^2-1\\), \\(f'=3x^2-2x\\). New = old \\(-\\frac{f}{f'}\\), twice.</p>",
+    "my": "<p>\\(f=x^3-x^2-1\\)၊ \\(f'=3x^2-2x\\)။ အသစ် = အဟောင်း \\(-\\frac{f}{f'}\\)၊ နှစ်ကြိမ်။</p>"
+  },
+  "b9aa0507a635": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Set up.</strong> </p>\\[\\displaystyle f(x)=x^3-x^2-1,\\qquad f'(x)=3x^2-2x\\]<p><strong>Step 2. At \\(x_1=1\\).</strong> </p>\\[\\displaystyle f(1)=1-1-1=-1,\\qquad f'(1)=3-2=1\\]<p><strong>Step 3. \\(x_2\\).</strong> Minus a negative is plus.</p>\\[\\displaystyle x_2=1-\\frac{-1}{1}=1+1=2\\]<p><strong>Step 4. At \\(x_2=2\\).</strong> </p>\\[\\displaystyle f(2)=8-4-1=3,\\qquad f'(2)=12-4=8\\]<p><strong>Step 5. \\(x_3\\).</strong> Common denominator: \\(2=\\frac{16}8\\).</p>\\[\\displaystyle x_3=2-\\frac38=\\frac{16}8-\\frac38=\\frac{13}8\\]<p><strong>What you found:</strong></p><ul><li>\\(x_3=\\tfrac{13}8\\)</li></ul><p><strong>Common mistakes:</strong> stopping at \\(x_2\\) (it asks for \\(x_3\\)). Sign error in \\(1-\\frac{-1}1\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. တည်ဆောက်ပါ။</strong> </p>\\[\\displaystyle f(x)=x^3-x^2-1,\\qquad f'(x)=3x^2-2x\\]<p><strong>အဆင့် 2. \\(x_1=1\\) တွင်။</strong> </p>\\[\\displaystyle f(1)=1-1-1=-1,\\qquad f'(1)=3-2=1\\]<p><strong>အဆင့် 3. \\(x_2\\)။</strong> အနုတ်ကို နုတ်လျှင် အပေါင်း ဖြစ်သည်။</p>\\[\\displaystyle x_2=1-\\frac{-1}{1}=1+1=2\\]<p><strong>အဆင့် 4. \\(x_2=2\\) တွင်။</strong> </p>\\[\\displaystyle f(2)=8-4-1=3,\\qquad f'(2)=12-4=8\\]<p><strong>အဆင့် 5. \\(x_3\\)။</strong> ဘုံ ပိုင်းခြေ— \\(2=\\frac{16}8\\)။</p>\\[\\displaystyle x_3=2-\\frac38=\\frac{16}8-\\frac38=\\frac{13}8\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_3=\\tfrac{13}8\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(x_2\\) တွင် ရပ်ခြင်း (\\(x_3\\) ကို မေးသည်)။ \\(1-\\frac{-1}1\\) တွင် လက္ခဏာ အမှား။</p></div>"
+  },
+  "58e0007fbc2b": {
+    "en": "<strong>Set up.</strong> ",
+    "my": "<strong>တည်ဆောက်ပါ။</strong> "
+  },
+  "4dd1040c005e": {
+    "en": "<strong>At \\(x_1=1\\).</strong> ",
+    "my": "<strong>\\(x_1=1\\) တွင်။</strong> "
+  },
+  "7b029de618ae": {
+    "en": "<strong>\\(x_2\\).</strong> Minus a negative is plus.",
+    "my": "<strong>\\(x_2\\)။</strong> အနုတ်ကို နုတ်လျှင် အပေါင်း ဖြစ်သည်။"
+  },
+  "9fd5b6e4b9c7": {
+    "en": "<strong>At \\(x_2=2\\).</strong> ",
+    "my": "<strong>\\(x_2=2\\) တွင်။</strong> "
+  },
+  "6ae112f5c6f8": {
+    "en": "<strong>\\(x_3\\).</strong> Common denominator: \\(2=\\frac{16}8\\).",
+    "my": "<strong>\\(x_3\\)။</strong> ဘုံ ပိုင်းခြေ— \\(2=\\frac{16}8\\)။"
+  },
+  "d4d9c456afaa": {
+    "en": "<b>5.</b> (4) Find the most general antiderivative of \\(f(x)=3+\\dfrac2x+\\dfrac1{x^2}\\).",
+    "my": "<b>5.</b> (4) \\(f(x)=3+\\dfrac2x+\\dfrac1{x^2}\\) ၏ အထွေထွေဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "4f1ade07a3c5": {
+    "en": "<p>Three rules: constant \\(k\\to kx\\); \\(\\frac1x\\to\\ln|x|\\); \\(x^{-2}\\to\\frac{x^{-1}}{-1}\\).</p>",
+    "my": "<p>စည်းမျဉ်း သုံးခု— ကိန်းသေ \\(k\\to kx\\)၊ \\(\\frac1x\\to\\ln|x|\\)၊ \\(x^{-2}\\to\\frac{x^{-1}}{-1}\\)။</p>"
+  },
+  "3a0175fec267": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Rewrite.</strong> </p>\\[\\displaystyle f(x)=3+2\\cdot\\frac1x+x^{-2}\\]<p><strong>Step 2. Constant.</strong> </p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>Step 3. The \\(\\frac1x\\) term.</strong> The power-rule exception.</p>\\[\\displaystyle \\int\\frac2x\\,dx=2\\ln|x|\\]<p><strong>Step 4. The \\(x^{-2}\\) term.</strong> \\(-2+1=-1\\); divide by \\(-1\\).</p>\\[\\displaystyle \\int x^{-2}\\,dx=\\frac{x^{-1}}{-1}=-\\frac1x\\]<p><strong>Step 5. Most general: add \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=3x+2\\ln|x|-\\frac1x+C\\]<p><strong>Step 6. Check.</strong> </p>\\[\\displaystyle F'(x)=3+\\frac2x+\\frac1{x^2}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(3x+2\\ln|x|-\\tfrac1x+C\\)</li></ul><p><strong>Common mistakes:</strong> power rule on \\(\\frac1x\\). \\(+\\frac1x\\) instead of \\(-\\frac1x\\). Forgetting \\(C\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle f(x)=3+2\\cdot\\frac1x+x^{-2}\\]<p><strong>အဆင့် 2. ကိန်းသေ။</strong> </p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>အဆင့် 3. \\(\\frac1x\\) term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ၏ ခြွင်းချက်။</p>\\[\\displaystyle \\int\\frac2x\\,dx=2\\ln|x|\\]<p><strong>အဆင့် 4. \\(x^{-2}\\) term။</strong> \\(-2+1=-1\\)၊ \\(-1\\) ဖြင့် စားပါ။</p>\\[\\displaystyle \\int x^{-2}\\,dx=\\frac{x^{-1}}{-1}=-\\frac1x\\]<p><strong>အဆင့် 5. အထွေထွေဆုံး— \\(+C\\) ပေါင်းပါ။</strong> </p>\\[\\displaystyle F(x)=3x+2\\ln|x|-\\frac1x+C\\]<p><strong>အဆင့် 6. စစ်ပါ။</strong> </p>\\[\\displaystyle F'(x)=3+\\frac2x+\\frac1{x^2}\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(3x+2\\ln|x|-\\tfrac1x+C\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\frac1x\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) သုံးခြင်း။ \\(-\\frac1x\\) အစား \\(+\\frac1x\\)။ \\(C\\) ကို မေ့ခြင်း။</p></div>"
+  },
+  "679ce4e053b9": {
+    "en": "<strong>Rewrite.</strong> ",
+    "my": "<strong>ပြန်ရေးပါ။</strong> "
+  },
+  "b6293e802ca9": {
+    "en": "<strong>Constant.</strong> ",
+    "my": "<strong>ကိန်းသေ။</strong> "
+  },
+  "f72fc04d7aa1": {
+    "en": "<strong>The \\(\\frac1x\\) term.</strong> The power-rule exception.",
+    "my": "<strong>\\(\\frac1x\\) term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ၏ ခြွင်းချက်။"
+  },
+  "789832ecb3a8": {
+    "en": "<strong>The \\(x^{-2}\\) term.</strong> \\(-2+1=-1\\); divide by \\(-1\\).",
+    "my": "<strong>\\(x^{-2}\\) term။</strong> \\(-2+1=-1\\)၊ \\(-1\\) ဖြင့် စားပါ။"
+  },
+  "08d9ce0f34e2": {
+    "en": "<strong>Most general: add \\(+C\\).</strong> ",
+    "my": "<strong>အထွေထွေဆုံး— \\(+C\\) ပေါင်းပါ။</strong> "
+  },
+  "e6431fb82114": {
+    "en": "<strong>Check.</strong> ",
+    "my": "<strong>စစ်ပါ။</strong> "
+  },
+  "2f335eeff33b": {
+    "en": "Problems 6–7 · Integrals (§5.2–5.5)",
+    "my": "ပုစ္ဆာ 6–7 · integral (ဧရိယာ ပေါင်းလဒ်) များ (§5.2–5.5)"
+  },
+  "7bd61cea44ba": {
+    "en": "<b>6a.</b> (4) Evaluate \\(\\displaystyle\\int_0^1(u+2)(u-3)\\,du\\).",
+    "my": "<b>6a.</b> (4) \\(\\displaystyle\\int_0^1(u+2)(u-3)\\,du\\) ကို တွက်ပါ။"
+  },
+  "d46132118f17": {
+    "en": "<p>Multiply out first: \\((u+2)(u-3)=u^2-u-6\\).</p>",
+    "my": "<p>အရင် မြှောက်ဖြန့်ပါ— \\((u+2)(u-3)=u^2-u-6\\)။</p>"
+  },
+  "3d53e8ade9e1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Expand (FOIL).</strong> No product rule for integrals.</p>\\[\\displaystyle (u+2)(u-3)=u^2-3u+2u-6=u^2-u-6\\]<p><strong>Step 2. Antiderivative.</strong> </p>\\[\\displaystyle F(u)=\\frac{u^3}3-\\frac{u^2}2-6u\\]<p><strong>Step 3. Top minus bottom.</strong> \\(F(0)=0\\).</p>\\[\\displaystyle F(1)-F(0)=\\frac13-\\frac12-6\\]<p><strong>Step 4. Common denominator 6.</strong> </p>\\[\\displaystyle \\frac26-\\frac36-\\frac{36}6=-\\frac{37}6\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\tfrac{37}6\\)</li></ul><p>A negative answer is fine: the parabola is below the axis on \\([0,1]\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ဖြန့်ပါ (FOIL)။</strong> integral (ဧရိယာ ပေါင်းလဒ်) များအတွက် product rule (မြှောက်လဒ် စည်းမျဉ်း) မရှိပါ။</p>\\[\\displaystyle (u+2)(u-3)=u^2-3u+2u-6=u^2-u-6\\]<p><strong>အဆင့် 2. antiderivative (ပြောင်းပြန် derivative) ။</strong> </p>\\[\\displaystyle F(u)=\\frac{u^3}3-\\frac{u^2}2-6u\\]<p><strong>အဆင့် 3. အပေါ် နုတ် အောက်။</strong> \\(F(0)=0\\)။</p>\\[\\displaystyle F(1)-F(0)=\\frac13-\\frac12-6\\]<p><strong>အဆင့် 4. ဘုံ ပိုင်းခြေ 6။</strong> </p>\\[\\displaystyle \\frac26-\\frac36-\\frac{36}6=-\\frac{37}6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-\\tfrac{37}6\\)</li></ul><p>အနုတ် အဖြေ ရပါသည်— parabola သည် \\([0,1]\\) ပေါ်တွင် ဝင်ရိုးအောက်၌ ရှိသည်။</p></div>"
+  },
+  "4432ffa344ea": {
+    "en": "<p>Expand: \\(u^2-u-6\\). \\(\\big[\\frac{u^3}3-\\frac{u^2}2-6u\\big]_0^1=\\frac13-\\frac12-6=-\\frac{37}6\\).</p><p class=\"ans\">\\(-\\tfrac{37}{6}\\)</p>",
+    "my": "<p>ဖြန့်ပါ— \\(u^2-u-6\\)။ \\(\\big[\\frac{u^3}3-\\frac{u^2}2-6u\\big]_0^1=\\frac13-\\frac12-6=-\\frac{37}6\\)။</p><p class=\"ans\">\\(-\\tfrac{37}{6}\\)</p>"
+  },
+  "100db1796226": {
+    "en": "<strong>Expand (FOIL).</strong> No product rule for integrals.",
+    "my": "<strong>ဖြန့်ပါ (FOIL)။</strong> integral (ဧရိယာ ပေါင်းလဒ်) များအတွက် product rule (မြှောက်လဒ် စည်းမျဉ်း) မရှိပါ။"
+  },
+  "0e3d08d97b0f": {
+    "en": "<strong>Top minus bottom.</strong> \\(F(0)=0\\).",
+    "my": "<strong>အပေါ် နုတ် အောက်။</strong> \\(F(0)=0\\)။"
+  },
+  "86057179e509": {
+    "en": "<strong>Common denominator 6.</strong> ",
+    "my": "<strong>ဘုံ ပိုင်းခြေ 6။</strong> "
+  },
+  "27a083657059": {
+    "en": "<b>6b.</b> (4) Evaluate \\(\\displaystyle\\int_1^2\\Big(\\frac x2-\\frac2x\\Big)dx\\).",
+    "my": "<b>6b.</b> (4) \\(\\displaystyle\\int_1^2\\Big(\\frac x2-\\frac2x\\Big)dx\\) ကို တွက်ပါ။"
+  },
+  "cdd73a8b07b0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Antiderivative.</strong> \\(\\frac12x\\to\\frac12\\cdot\\frac{x^2}2=\\frac{x^2}4\\).</p>\\[\\displaystyle F(x)=\\frac{x^2}4-2\\ln x\\]<p><strong>Step 2. Top.</strong> </p>\\[\\displaystyle F(2)=\\frac44-2\\ln2=1-2\\ln2\\]<p><strong>Step 3. Bottom.</strong> \\(\\ln1=0\\).</p>\\[\\displaystyle F(1)=\\frac14-0=\\frac14\\]<p><strong>Step 4. Subtract.</strong> </p>\\[\\displaystyle 1-2\\ln2-\\frac14=\\frac34-2\\ln2\\approx-0.64\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac34-2\\ln2\\)</li></ul><p>You can also write \\(\\frac34-\\ln4\\) (since \\(2\\ln2=\\ln4\\)).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(\\frac12x\\to\\frac12\\cdot\\frac{x^2}2=\\frac{x^2}4\\)။</p>\\[\\displaystyle F(x)=\\frac{x^2}4-2\\ln x\\]<p><strong>အဆင့် 2. အပေါ်။</strong> </p>\\[\\displaystyle F(2)=\\frac44-2\\ln2=1-2\\ln2\\]<p><strong>အဆင့် 3. အောက်။</strong> \\(\\ln1=0\\)။</p>\\[\\displaystyle F(1)=\\frac14-0=\\frac14\\]<p><strong>အဆင့် 4. နုတ်ပါ။</strong> </p>\\[\\displaystyle 1-2\\ln2-\\frac14=\\frac34-2\\ln2\\approx-0.64\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac34-2\\ln2\\)</li></ul><p>\\(\\frac34-\\ln4\\) ဟုလည်း ရေးနိုင်သည် (\\(2\\ln2=\\ln4\\) ဖြစ်သဖြင့်)။</p></div>"
+  },
+  "6df6e825fb85": {
+    "en": "<strong>Top.</strong> ",
+    "my": "<strong>အပေါ်။</strong> "
+  },
+  "af5afce8c649": {
+    "en": "<strong>Bottom.</strong> \\(\\ln1=0\\).",
+    "my": "<strong>အောက်။</strong> \\(\\ln1=0\\)။"
+  },
+  "676185dcf4b6": {
+    "en": "<strong>Subtract.</strong> ",
+    "my": "<strong>နုတ်ပါ။</strong> "
+  },
+  "291edb1e355b": {
+    "en": "<b>6c.</b> (4) Evaluate \\(\\displaystyle\\int e^x\\sqrt{1+e^x}\\,dx\\).",
+    "my": "<b>6c.</b> (4) \\(\\displaystyle\\int e^x\\sqrt{1+e^x}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "45de16732b61": {
+    "en": "<p>\\(u=1+e^x\\), \\(du=e^x\\,dx\\): exactly the \\(e^x\\,dx\\) in front.</p>",
+    "my": "<p>\\(u=1+e^x\\)၊ \\(du=e^x\\,dx\\)— ရှေ့ရှိ \\(e^x\\,dx\\) နှင့် အတိအကျ တူသည်။</p>"
+  },
+  "21ce69e19de4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Pick \\(u\\).</strong> Inside the root. Its derivative \\(e^x\\) is in front.</p>\\[\\displaystyle u=1+e^x,\\qquad du=e^x\\,dx\\]<p><strong>Step 2. Rewrite.</strong> </p>\\[\\displaystyle \\int e^x\\sqrt{1+e^x}\\,dx=\\int\\sqrt u\\,du=\\int u^{1/2}\\,du\\]<p><strong>Step 3. Integrate.</strong> \\(\\frac12+1=\\frac32\\); divide by \\(\\frac32\\) = times \\(\\frac23\\).</p>\\[\\displaystyle \\frac23u^{3/2}+C\\]<p><strong>Step 4. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac23(1+e^x)^{3/2}+C\\]<p><strong>Step 5. Check.</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\).</p>\\[\\displaystyle e^x\\sqrt{1+e^x}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac23(1+e^x)^{3/2}+C\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ရွေးပါ။</strong> root အတွင်းရှိသည်။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(e^x\\) သည် ရှေ့တွင် ရှိသည်။</p>\\[\\displaystyle u=1+e^x,\\qquad du=e^x\\,dx\\]<p><strong>အဆင့် 2. ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle \\int e^x\\sqrt{1+e^x}\\,dx=\\int\\sqrt u\\,du=\\int u^{1/2}\\,du\\]<p><strong>အဆင့် 3. integrate လုပ်ပါ။</strong> \\(\\frac12+1=\\frac32\\)၊ \\(\\frac32\\) ဖြင့် စား = \\(\\frac23\\) ဖြင့် မြှောက်။</p>\\[\\displaystyle \\frac23u^{3/2}+C\\]<p><strong>အဆင့် 4. \\(x\\) သို့ ပြန်။</strong> </p>\\[\\displaystyle \\frac23(1+e^x)^{3/2}+C\\]<p><strong>အဆင့် 5. စစ်ပါ။</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\)။</p>\\[\\displaystyle e^x\\sqrt{1+e^x}\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac23(1+e^x)^{3/2}+C\\)</li></ul></div>"
+  },
+  "1f3b27270edc": {
+    "en": "<strong>Pick \\(u\\).</strong> Inside the root. Its derivative \\(e^x\\) is in front.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> root အတွင်းရှိသည်။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(e^x\\) သည် ရှေ့တွင် ရှိသည်။"
+  },
+  "39f1f8817428": {
+    "en": "<strong>Integrate.</strong> \\(\\frac12+1=\\frac32\\); divide by \\(\\frac32\\) = times \\(\\frac23\\).",
+    "my": "<strong>integrate လုပ်ပါ။</strong> \\(\\frac12+1=\\frac32\\)၊ \\(\\frac32\\) ဖြင့် စား = \\(\\frac23\\) ဖြင့် မြှောက်။"
+  },
+  "29a86b458649": {
+    "en": "<b>7.</b> (4) Use the limit definition with right endpoints to evaluate \\(\\displaystyle\\int_0^1(1+3x)\\,dx\\).",
+    "my": "<b>7.</b> (4) \\(\\displaystyle\\int_0^1(1+3x)\\,dx\\) ကို တွက်ရန် ညာအစွန်းများဖြင့် limit (ကန့်သတ်တန်ဖိုး) အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ။"
+  },
+  "59b362b62a14": {
+    "en": "<p>\\(\\Delta x=\\frac1n\\), \\(x_i=\\frac in\\). Use \\(\\sum1=n\\), \\(\\sum i=\\frac{n(n+1)}2\\).</p>",
+    "my": "<p>\\(\\Delta x=\\frac1n\\)၊ \\(x_i=\\frac in\\)။ \\(\\sum1=n\\)၊ \\(\\sum i=\\frac{n(n+1)}2\\) ကို သုံးပါ။</p>"
+  },
+  "adc9c3547dc4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Width and endpoints.</strong> </p>\\[\\displaystyle \\Delta x=\\frac{1-0}n=\\frac1n,\\qquad x_i=\\frac in\\]<p><strong>Step 2. Heights.</strong> </p>\\[\\displaystyle f(x_i)=1+\\frac{3i}n\\]<p><strong>Step 3. Height \\(\\times\\) width, split the sum.</strong> </p>\\[\\displaystyle \\sum_{i=1}^n\\Big(1+\\frac{3i}n\\Big)\\frac1n=\\frac1n\\sum1+\\frac3{n^2}\\sum i\\]<p><strong>Step 4. Sum formulas.</strong> </p>\\[\\displaystyle \\frac1n\\cdot n+\\frac3{n^2}\\cdot\\frac{n(n+1)}2=1+\\frac32\\cdot\\frac{n+1}n\\]<p><strong>Step 5. Simplify.</strong> </p>\\[\\displaystyle 1+\\frac32\\Big(1+\\frac1n\\Big)\\]<p><strong>Step 6. Limit.</strong> \\(\\frac1n\\to0\\).</p>\\[\\displaystyle 1+\\frac32=\\frac52\\]<p><strong>Step 7. Check (FTC or trapezoid).</strong> </p>\\[\\displaystyle \\Big[x+\\tfrac32x^2\\Big]_0^1=\\tfrac52\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>Common mistake:</strong> forgetting the limit (an answer with \\(n\\) isn't finished).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အနံနှင့် အစွန်းများ။</strong> </p>\\[\\displaystyle \\Delta x=\\frac{1-0}n=\\frac1n,\\qquad x_i=\\frac in\\]<p><strong>အဆင့် 2. အမြင့်များ။</strong> </p>\\[\\displaystyle f(x_i)=1+\\frac{3i}n\\]<p><strong>အဆင့် 3. အမြင့် \\(\\times\\) အနံ၊ sum ကို ခွဲပါ။</strong> </p>\\[\\displaystyle \\sum_{i=1}^n\\Big(1+\\frac{3i}n\\Big)\\frac1n=\\frac1n\\sum1+\\frac3{n^2}\\sum i\\]<p><strong>အဆင့် 4. sum ပုံသေနည်းများ။</strong> </p>\\[\\displaystyle \\frac1n\\cdot n+\\frac3{n^2}\\cdot\\frac{n(n+1)}2=1+\\frac32\\cdot\\frac{n+1}n\\]<p><strong>အဆင့် 5. ရိုးရှင်းအောင် လုပ်ပါ။</strong> </p>\\[\\displaystyle 1+\\frac32\\Big(1+\\frac1n\\Big)\\]<p><strong>အဆင့် 6. limit (ကန့်သတ်တန်ဖိုး) ။</strong> \\(\\frac1n\\to0\\)။</p>\\[\\displaystyle 1+\\frac32=\\frac52\\]<p><strong>အဆင့် 7. စစ်ပါ (FTC သို့မဟုတ် trapezoid)။</strong> </p>\\[\\displaystyle \\Big[x+\\tfrac32x^2\\Big]_0^1=\\tfrac52\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> limit (ကန့်သတ်တန်ဖိုး) ကို မေ့ခြင်း (\\(n\\) ပါသော အဖြေသည် မပြီးသေးပါ)။</p></div>"
+  },
+  "02e6254165d4": {
+    "en": "<strong>Width and endpoints.</strong> ",
+    "my": "<strong>အနံနှင့် အစွန်းများ။</strong> "
+  },
+  "17380e748888": {
+    "en": "<strong>Heights.</strong> ",
+    "my": "<strong>အမြင့်များ။</strong> "
+  },
+  "284a096c3c61": {
+    "en": "<strong>Height \\(\\times\\) width, split the sum.</strong> ",
+    "my": "<strong>အမြင့် \\(\\times\\) အနံ၊ sum ကို ခွဲပါ။</strong> "
+  },
+  "3389f9ce4a93": {
+    "en": "<strong>Sum formulas.</strong> ",
+    "my": "<strong>sum ပုံသေနည်းများ။</strong> "
+  },
+  "88a322fd84e5": {
+    "en": "<strong>Simplify.</strong> ",
+    "my": "<strong>ရိုးရှင်းအောင် လုပ်ပါ။</strong> "
+  },
+  "1b40db7a1995": {
+    "en": "<strong>Limit.</strong> \\(\\frac1n\\to0\\).",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) ။</strong> \\(\\frac1n\\to0\\)။"
+  },
+  "f5d15f95853b": {
+    "en": "<strong>Check (FTC or trapezoid).</strong> ",
+    "my": "<strong>စစ်ပါ (FTC သို့မဟုတ် trapezoid)။</strong> "
+  },
+  "1ee139621bbe": {
+    "en": "Extra credit",
+    "my": "အပို အမှတ်"
+  },
+  "df23b888fdb1": {
+    "en": "<b>Extra credit.</b> \\(\\displaystyle\\sum_{i=1}^n i\\,p=\\ ?\\) (\\(p\\) is a constant)",
+    "my": "<b>အပို အမှတ်။</b> \\(\\displaystyle\\sum_{i=1}^n i\\,p=\\ ?\\) (\\(p\\) သည် ကိန်းသေ)"
+  },
+  "8c1503b8b19a": {
+    "en": "<p>A constant can come out of a sum.</p>",
+    "my": "<p>ကိန်းသေကို sum အပြင်သို့ ထုတ်နိုင်သည်။</p>"
+  },
+  "1f92322a2cb2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Pull out the constant.</strong> \\(p\\) doesn't depend on \\(i\\).</p>\\[\\displaystyle \\sum_{i=1}^n ip=p\\sum_{i=1}^n i\\]<p><strong>Step 2. Sum formula.</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss).</p>\\[\\displaystyle p\\cdot\\frac{n(n+1)}2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{p\\,n(n+1)}2\\)</li></ul><p><strong>Know all three:</strong> \\(\\sum1=n\\), \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ကိန်းသေကို အပြင်ထုတ်ပါ။</strong> \\(p\\) သည် \\(i\\) ပေါ် မမူတည်ပါ။</p>\\[\\displaystyle \\sum_{i=1}^n ip=p\\sum_{i=1}^n i\\]<p><strong>အဆင့် 2. sum ပုံသေနည်း။</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss)။</p>\\[\\displaystyle p\\cdot\\frac{n(n+1)}2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac{p\\,n(n+1)}2\\)</li></ul><p><strong>သုံးခုစလုံး သိထားပါ—</strong> \\(\\sum1=n\\)၊ \\(\\sum i=\\frac{n(n+1)}2\\)၊ \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\)။</p></div>"
+  },
+  "3593caf3d9b0": {
+    "en": "<p>Pull the constant out: \\(p\\sum i=p\\cdot\\frac{n(n+1)}2\\).</p><p class=\"ans\">\\(\\dfrac{p\\,n(n+1)}{2}\\)</p>",
+    "my": "<p>ကိန်းသေကို အပြင်ထုတ်ပါ— \\(p\\sum i=p\\cdot\\frac{n(n+1)}2\\)။</p><p class=\"ans\">\\(\\dfrac{p\\,n(n+1)}{2}\\)</p>"
+  },
+  "1231f1641134": {
+    "en": "<strong>Pull out the constant.</strong> \\(p\\) doesn't depend on \\(i\\).",
+    "my": "<strong>ကိန်းသေကို အပြင်ထုတ်ပါ။</strong> \\(p\\) သည် \\(i\\) ပေါ် မမူတည်ပါ။"
+  },
+  "765981250fdf": {
+    "en": "<strong>Sum formula.</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss).",
+    "my": "<strong>sum ပုံသေနည်း။</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss)။"
   }
 }

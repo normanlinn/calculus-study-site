@@ -46,5 +46,329 @@
   "24017d2f969f": {
     "en": "Wrong sign",
     "my": "လက္ခဏာ မှားခြင်း"
+  },
+  "5da694762873": {
+    "en": "The unit circle",
+    "my": "unit circle (ယူနစ် စက်ဝိုင်း)"
+  },
+  "71583a740a99": {
+    "en": "Drag a point around the circle and watch sin, cos and tan change. Learn the 16 exact values, then drill them until you recognise them instantly.",
+    "my": "စက်ဝိုင်းပတ်လည် အမှတ်တစ်ခုကို ဆွဲ၍ sin၊ cos နှင့် tan ပြောင်းသည်ကို ကြည့်ပါ။ တန်ဖိုး အတိအကျ 16 ခုကို သင်ယူပြီး ချက်ချင်း မှတ်မိသည်အထိ လေ့ကျင့်ပါ။"
+  },
+  "b3ee8909c68f": {
+    "en": "<p>Every point on the unit circle (radius 1) is \\((\\cos\\theta,\\ \\sin\\theta)\\). <strong>cos is the x-coordinate, sin is the y-coordinate.</strong> Grab the black point and drag it, tap any angle, or press ▶ Spin. The coloured lines are the actual lengths: <span style=\"color:var(--accent)\">blue = cos</span>, <span style=\"color:var(--deriv)\">pink = sin</span>, <span style=\"color:var(--tangent)\">orange = tan</span> (tick “Show tan”).</p>",
+    "my": "<p>unit circle (ယူနစ် စက်ဝိုင်း) (အချင်းဝက် 1) ပေါ်ရှိ အမှတ်တိုင်းသည် \\((\\cos\\theta,\\ \\sin\\theta)\\) ဖြစ်သည်။ <strong>cos သည် x-ကိုဩဒိနိတ်၊ sin သည် y-ကိုဩဒိနိတ် ဖြစ်သည်။</strong> အနက်ရောင် အမှတ်ကို ကိုင်၍ ဆွဲပါ၊ မည်သည့်ထောင့်ကိုမဆို နှိပ်ပါ၊ သို့မဟုတ် ▶ Spin ကို နှိပ်ပါ။ အရောင်ခြယ်ထားသော မျဉ်းများသည် အမှန် အလျားများ ဖြစ်သည်— <span style=\"color:var(--accent)\">အပြာ = cos</span>၊ <span style=\"color:var(--deriv)\">ပန်းရောင် = sin</span>၊ <span style=\"color:var(--tangent)\">လိမ္မော် = tan</span> (“Show tan” ကို အမှန်ခြစ်ပါ)။</p>"
+  },
+  "da6943ce9d24": {
+    "en": "How to memorize it in 5 minutes",
+    "my": "5 မိနစ်အတွင်း ကျက်မှတ်နည်း"
+  },
+  "5f344910d932": {
+    "en": "<span class=\"tag\">1 · Quadrant I is the whole circle</span><p>Learn only \\(0,\\ \\frac\\pi6,\\ \\frac\\pi4,\\ \\frac\\pi3,\\ \\frac\\pi2\\). The other 12 angles reuse these values with a sign.</p>",
+    "my": "<span class=\"tag\">1 · Quadrant I သည် စက်ဝိုင်း တစ်ခုလုံး ဖြစ်သည်</span><p>\\(0,\\ \\frac\\pi6,\\ \\frac\\pi4,\\ \\frac\\pi3,\\ \\frac\\pi2\\) ကိုသာ သင်ယူပါ။ အခြား ထောင့် 12 ခုသည် ဤတန်ဖိုးများကို လက္ခဏာဖြင့် ပြန်သုံးသည်။</p>"
+  },
+  "29d6f6ce5c01": {
+    "en": "<span class=\"tag\">2 · The √ pattern for sin</span><p>\\(\\sin\\) at \\(0,\\frac\\pi6,\\frac\\pi4,\\frac\\pi3,\\frac\\pi2\\) is</p>\\[\\tfrac{\\sqrt0}{2},\\ \\tfrac{\\sqrt1}{2},\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt3}{2},\\ \\tfrac{\\sqrt4}{2}\\]<p class=\"note\">= \\(0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac{\\sqrt3}2,\\ 1\\). Count 0-1-2-3-4 under the root.</p>",
+    "my": "<span class=\"tag\">2 · sin အတွက် √ ပုံစံ</span><p>\\(0,\\frac\\pi6,\\frac\\pi4,\\frac\\pi3,\\frac\\pi2\\) ရှိ \\(\\sin\\) သည်</p>\\[\\tfrac{\\sqrt0}{2},\\ \\tfrac{\\sqrt1}{2},\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt3}{2},\\ \\tfrac{\\sqrt4}{2}\\]<p class=\"note\">= \\(0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac{\\sqrt3}2,\\ 1\\)။ root အောက်တွင် 0-1-2-3-4 ရေတွက်ပါ။</p>"
+  },
+  "f4b145ea282d": {
+    "en": "<span class=\"tag\">3 · cos is the same list backwards</span><p>\\(\\cos\\): \\(1,\\ \\tfrac{\\sqrt3}2,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac12,\\ 0\\).</p><p class=\"note\">At \\(\\frac\\pi6\\) the point is wide and low, so cos is big and sin is small. At \\(\\frac\\pi3\\) it's the other way round.</p>",
+    "my": "<span class=\"tag\">3 · cos သည် စာရင်း တူတူကို နောက်ပြန် ဖြစ်သည်</span><p>\\(\\cos\\): \\(1,\\ \\tfrac{\\sqrt3}2,\\ \\tfrac{\\sqrt2}2,\\ \\tfrac12,\\ 0\\).</p><p class=\"note\">\\(\\frac\\pi6\\) တွင် အမှတ်သည် ကျယ်၍ နိမ့်သဖြင့် cos ကြီး၍ sin သေးသည်။ \\(\\frac\\pi3\\) တွင် ပြောင်းပြန် ဖြစ်သည်။</p>"
+  },
+  "b2ed100e4f40": {
+    "en": "<span class=\"tag\">4 · tan = sin ÷ cos</span><p>\\(\\tan\\frac\\pi6=\\tfrac{\\sqrt3}3\\), \\(\\tan\\frac\\pi4=1\\), \\(\\tan\\frac\\pi3=\\sqrt3\\). \\(\\tan\\frac\\pi2\\) is undefined (cos = 0).</p>",
+    "my": "<span class=\"tag\">4 · tan = sin ÷ cos</span><p>\\(\\tan\\frac\\pi6=\\tfrac{\\sqrt3}3\\)၊ \\(\\tan\\frac\\pi4=1\\)၊ \\(\\tan\\frac\\pi3=\\sqrt3\\)။ \\(\\tan\\frac\\pi2\\) သည် မသတ်မှတ်ထားပါ (cos = 0)။</p>"
+  },
+  "6dcc653f60a0": {
+    "en": "<span class=\"tag\">5 · Other quadrants: reference angle + sign</span><p>The <strong>reference angle</strong> is the angle to the nearest x-axis. Same reference angle means the same numbers; only the signs change.</p><p class=\"note\">\\(\\frac{5\\pi}6,\\ \\frac{7\\pi}6,\\ \\frac{11\\pi}6\\) all have reference angle \\(\\frac\\pi6\\).</p>",
+    "my": "<span class=\"tag\">5 · အခြား quadrant များ— reference angle + လက္ခဏာ</span><p><strong>reference angle</strong> သည် အနီးဆုံး x-ဝင်ရိုးသို့ ထောင့် ဖြစ်သည်။ reference angle တူလျှင် ကိန်းများ တူသည်၊ လက္ခဏာများသာ ပြောင်းသည်။</p><p class=\"note\">\\(\\frac{5\\pi}6,\\ \\frac{7\\pi}6,\\ \\frac{11\\pi}6\\) အားလုံးတွင် reference angle \\(\\frac\\pi6\\) ရှိသည်။</p>"
+  },
+  "b1a92b3ac41f": {
+    "en": "<span class=\"tag\">6 · Signs: All Students Take Calculus</span><p>Quadrant I: <b>All</b> positive · II: <b>Sin</b> positive · III: <b>Tan</b> positive · IV: <b>Cos</b> positive.</p><p class=\"note\">Or just think: x is negative on the left, y is negative at the bottom.</p>",
+    "my": "<span class=\"tag\">6 · လက္ခဏာများ— All Students Take Calculus</span><p>Quadrant I— <b>All</b> (အားလုံး) အပေါင်း · II— <b>Sin</b> အပေါင်း · III— <b>Tan</b> အပေါင်း · IV— <b>Cos</b> အပေါင်း။</p><p class=\"note\">သို့မဟုတ် ရိုးရိုး တွေးပါ— ဘယ်ဘက်တွင် x အနုတ်၊ အောက်ဘက်တွင် y အနုတ်။</p>"
+  },
+  "5491bf1185d5": {
+    "en": "<span class=\"tag\">Recognise the denominators</span><p>Denominator 6 → reference \\(\\frac\\pi6\\) · 4 → \\(\\frac\\pi4\\) · 3 → \\(\\frac\\pi3\\). Then the numerator tells you the quadrant: \\(\\frac{5\\pi}{6}\\) is just short of \\(\\pi\\) (QII), \\(\\frac{7\\pi}{6}\\) just past \\(\\pi\\) (QIII), \\(\\frac{11\\pi}{6}\\) just short of \\(2\\pi\\) (QIV).</p>",
+    "my": "<span class=\"tag\">ပိုင်းခြေများကို မှတ်မိပါ</span><p>ပိုင်းခြေ 6 → reference \\(\\frac\\pi6\\) · 4 → \\(\\frac\\pi4\\) · 3 → \\(\\frac\\pi3\\)။ ထို့နောက် ပိုင်းဝေက quadrant ကို ပြောသည်— \\(\\frac{5\\pi}{6}\\) သည် \\(\\pi\\) မရောက်ခင် နည်းနည်း (QII)၊ \\(\\frac{7\\pi}{6}\\) သည် \\(\\pi\\) ကျော်ရုံ (QIII)၊ \\(\\frac{11\\pi}{6}\\) သည် \\(2\\pi\\) မရောက်ခင် နည်းနည်း (QIV)။</p>"
+  },
+  "77e0816f2357": {
+    "en": "<span class=\"tag\">Degrees ↔ radians</span><p>\\(\\pi=180^\\circ\\). Multiply by \\(\\frac{\\pi}{180}\\) to get radians, or by \\(\\frac{180}{\\pi}\\) to get degrees. \\(\\frac\\pi6=30^\\circ,\\ \\frac\\pi4=45^\\circ,\\ \\frac\\pi3=60^\\circ\\).</p>",
+    "my": "<span class=\"tag\">degree ↔ radian (ရေဒီယန်)</span><p>\\(\\pi=180^\\circ\\)။ radian (ရေဒီယန်) ရရန် \\(\\frac{\\pi}{180}\\) ဖြင့်၊ degree ရရန် \\(\\frac{180}{\\pi}\\) ဖြင့် မြှောက်ပါ။ \\(\\frac\\pi6=30^\\circ,\\ \\frac\\pi4=45^\\circ,\\ \\frac\\pi3=60^\\circ\\)။</p>"
+  },
+  "3864ef5d5062": {
+    "en": "<span class=\"tag\">Negative and big angles</span><p>\\(-\\theta\\) goes clockwise: \\(\\cos(-\\theta)=\\cos\\theta\\), \\(\\sin(-\\theta)=-\\sin\\theta\\). For angles past \\(2\\pi\\), subtract \\(2\\pi\\) until you're back in \\([0,2\\pi)\\).</p>",
+    "my": "<span class=\"tag\">အနုတ် နှင့် ကြီးသော ထောင့်များ</span><p>\\(-\\theta\\) သည် နာရီလက်တံ အတိုင်း သွားသည်— \\(\\cos(-\\theta)=\\cos\\theta\\)၊ \\(\\sin(-\\theta)=-\\sin\\theta\\)။ \\(2\\pi\\) ကျော်သော ထောင့်များအတွက် \\([0,2\\pi)\\) ထဲ ပြန်ရောက်သည်အထိ \\(2\\pi\\) ကို နုတ်ပါ။</p>"
+  },
+  "ebb802b9a462": {
+    "en": "<span class=\"tag\">Reciprocals</span><p>\\(\\sec=\\frac1{\\cos}\\), \\(\\csc=\\frac1{\\sin}\\), \\(\\cot=\\frac{\\cos}{\\sin}\\). Find cos or sin first, then flip it.</p>",
+    "my": "<span class=\"tag\">reciprocal များ</span><p>\\(\\sec=\\frac1{\\cos}\\)၊ \\(\\csc=\\frac1{\\sin}\\)၊ \\(\\cot=\\frac{\\cos}{\\sin}\\)။ cos သို့မဟုတ် sin ကို အရင် ရှာ၍ လှန်ပါ။</p>"
+  },
+  "69dbe2bd0d55": {
+    "en": "Where it shows up in calculus",
+    "my": "calculus တွင် ဘယ်နေရာ ပေါ်သလဲ"
+  },
+  "99119580c80a": {
+    "en": "<ul><li><strong>Critical numbers with trig</strong> (§4.1, §4.3): solving \\(\\cos x=\\tfrac12\\) means reading the circle backwards: \\(x=\\frac\\pi3,\\frac{5\\pi}3\\).</li><li><strong>Inverse trig</strong> (§3.6): \\(\\sin^{-1}\\) and \\(\\tan^{-1}\\) give angles in \\([-\\frac\\pi2,\\frac\\pi2]\\) (the right half), and \\(\\cos^{-1}\\) gives angles in \\([0,\\pi]\\) (the top half).</li><li><strong>Evaluating derivatives</strong>: \\(f'(\\frac\\pi4)\\) for \\(f=\\tan x\\) is \\(\\sec^2\\frac\\pi4=(\\sqrt2)^2=2\\).</li><li><strong>l'Hospital and limits</strong> (§4.4): you need \\(\\cos0=1\\), \\(\\sin0=0\\) and \\(\\cos\\pi=-1\\) instantly.</li></ul>",
+    "my": "<ul><li><strong>trig ပါသော critical number (အရေးပါသော ကိန်း) များ</strong> (§4.1၊ §4.3)— \\(\\cos x=\\tfrac12\\) ကို ဖြေရှင်းခြင်းသည် စက်ဝိုင်းကို နောက်ပြန် ဖတ်ခြင်း ဖြစ်သည်— \\(x=\\frac\\pi3,\\frac{5\\pi}3\\)။</li><li><strong>inverse trig</strong> (§3.6)— \\(\\sin^{-1}\\) နှင့် \\(\\tan^{-1}\\) သည် \\([-\\frac\\pi2,\\frac\\pi2]\\) (ညာတစ်ဝက်) ရှိ ထောင့်များကို ပေး၍ \\(\\cos^{-1}\\) သည် \\([0,\\pi]\\) (အပေါ်တစ်ဝက်) ရှိ ထောင့်များကို ပေးသည်။</li><li><strong>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များကို တွက်ခြင်း</strong>— \\(f=\\tan x\\) အတွက် \\(f'(\\frac\\pi4)\\) သည် \\(\\sec^2\\frac\\pi4=(\\sqrt2)^2=2\\) ဖြစ်သည်။</li><li><strong>l'Hospital နှင့် limit (ကန့်သတ်တန်ဖိုး) များ</strong> (§4.4)— \\(\\cos0=1\\)၊ \\(\\sin0=0\\) နှင့် \\(\\cos\\pi=-1\\) ကို ချက်ချင်း သိရမည်။</li></ul>"
+  },
+  "44badd67b5e3": {
+    "en": "<p>Denominator 6, so the reference angle is \\(\\frac\\pi6\\). Which quadrant?</p>",
+    "my": "<p>ပိုင်းခြေ 6 ဖြစ်သဖြင့် reference angle သည် \\(\\frac\\pi6\\) ဖြစ်သည်။ မည်သည့် quadrant လဲ။</p>"
+  },
+  "f3527316ac6a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Reference angle \\(\\frac\\pi6\\).</p>\\[\\displaystyle \\tfrac{5\\pi}{6}=\\pi-\\tfrac{\\pi}{6}\\]<p><strong>Step 2.</strong> Between \\(\\frac\\pi2\\) and \\(\\pi\\). <b>S</b>tudents: sin is positive.</p>\\[\\displaystyle \\text{Quadrant II}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\sin\\tfrac{5\\pi}{6}=+\\sin\\tfrac\\pi6=\\tfrac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/6\\)</li><li>\\(\\text{sign}:\\ +\\)</li><li>\\(\\text{answer}:\\ 1/2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> reference angle \\(\\frac\\pi6\\)။</p>\\[\\displaystyle \\tfrac{5\\pi}{6}=\\pi-\\tfrac{\\pi}{6}\\]<p><strong>အဆင့် ၂။</strong> \\(\\frac\\pi2\\) နှင့် \\(\\pi\\) ကြား။ <b>S</b>tudents— sin အပေါင်း။</p>\\[\\displaystyle \\text{Quadrant II}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\sin\\tfrac{5\\pi}{6}=+\\sin\\tfrac\\pi6=\\tfrac12\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/6\\)</li><li>\\(\\text{sign}:\\ +\\)</li><li>\\(\\text{answer}:\\ 1/2\\)</li></ul></div>"
+  },
+  "e0c6a7bc27b4": {
+    "en": "<p>\\(\\frac{5\\pi}6\\) is just short of \\(\\pi\\): Quadrant II, where sin is positive. \\(\\sin\\frac\\pi6=\\frac12\\).</p><p class=\"ans\">\\(\\tfrac12\\)</p>",
+    "my": "<p>\\(\\frac{5\\pi}6\\) သည် \\(\\pi\\) မရောက်ခင် နည်းနည်း— sin အပေါင်း ဖြစ်သော Quadrant II။ \\(\\sin\\frac\\pi6=\\frac12\\)။</p><p class=\"ans\">\\(\\tfrac12\\)</p>"
+  },
+  "ef31e9516dca": {
+    "en": "Reference angle \\(\\frac\\pi6\\).",
+    "my": "reference angle \\(\\frac\\pi6\\)။"
+  },
+  "ca29ab7899a5": {
+    "en": "Between \\(\\frac\\pi2\\) and \\(\\pi\\). <b>S</b>tudents: sin is positive.",
+    "my": "\\(\\frac\\pi2\\) နှင့် \\(\\pi\\) ကြား။ <b>S</b>tudents— sin အပေါင်း။"
+  },
+  "84e55e2d8abf": {
+    "en": "<p>Reference angle \\(\\frac\\pi3\\). Is x positive or negative there?</p>",
+    "my": "<p>reference angle \\(\\frac\\pi3\\)။ ထိုနေရာတွင် x သည် အပေါင်းလား အနုတ်လား။</p>"
+  },
+  "0b38a7931b19": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Just past \\(\\pi\\).</p>\\[\\displaystyle \\tfrac{4\\pi}{3}=\\pi+\\tfrac\\pi3\\]<p><strong>Step 2.</strong> cos is the x-coordinate, so negative.</p>\\[\\displaystyle \\text{Quadrant III: }x<0\\]<p><strong>Step 3.</strong> From the backwards list: \\(1,\\frac{\\sqrt3}2,\\frac{\\sqrt2}2,\\frac12,0\\).</p>\\[\\displaystyle \\cos\\tfrac\\pi3=\\tfrac12\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\cos\\tfrac{4\\pi}{3}=-\\tfrac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\text{sign}:\\ -\\)</li><li>\\(\\text{answer}:\\ -1/2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\pi\\) ကျော်ရုံ။</p>\\[\\displaystyle \\tfrac{4\\pi}{3}=\\pi+\\tfrac\\pi3\\]<p><strong>အဆင့် ၂။</strong> cos သည် x-ကိုဩဒိနိတ် ဖြစ်သဖြင့် အနုတ်။</p>\\[\\displaystyle \\text{Quadrant III: }x<0\\]<p><strong>အဆင့် ၃။</strong> နောက်ပြန် စာရင်းမှ— \\(1,\\frac{\\sqrt3}2,\\frac{\\sqrt2}2,\\frac12,0\\)။</p>\\[\\displaystyle \\cos\\tfrac\\pi3=\\tfrac12\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle \\cos\\tfrac{4\\pi}{3}=-\\tfrac12\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\text{sign}:\\ -\\)</li><li>\\(\\text{answer}:\\ -1/2\\)</li></ul></div>"
+  },
+  "6216b156b971": {
+    "en": "<p>\\(\\frac{4\\pi}3=\\pi+\\frac\\pi3\\): Quadrant III, where x is negative. \\(\\cos\\frac\\pi3=\\frac12\\).</p><p class=\"ans\">\\(-\\tfrac12\\)</p>",
+    "my": "<p>\\(\\frac{4\\pi}3=\\pi+\\frac\\pi3\\)— x အနုတ် ဖြစ်သော Quadrant III။ \\(\\cos\\frac\\pi3=\\frac12\\)။</p><p class=\"ans\">\\(-\\tfrac12\\)</p>"
+  },
+  "88a47b2d8c3a": {
+    "en": "Just past \\(\\pi\\).",
+    "my": "\\(\\pi\\) ကျော်ရုံ။"
+  },
+  "8c099941cacc": {
+    "en": "cos is the x-coordinate, so negative.",
+    "my": "cos သည် x-ကိုဩဒိနိတ် ဖြစ်သဖြင့် အနုတ်။"
+  },
+  "8d7d6e3edece": {
+    "en": "From the backwards list: \\(1,\\frac{\\sqrt3}2,\\frac{\\sqrt2}2,\\frac12,0\\).",
+    "my": "နောက်ပြန် စာရင်းမှ— \\(1,\\frac{\\sqrt3}2,\\frac{\\sqrt2}2,\\frac12,0\\)။"
+  },
+  "423d0be6aaeb": {
+    "en": "<p>\\(\\tan=\\frac{y}{x}\\). Find the point first.</p>",
+    "my": "<p>\\(\\tan=\\frac{y}{x}\\)။ အမှတ်ကို အရင် ရှာပါ။</p>"
+  },
+  "4f12f95b6d5a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Reference \\(\\frac\\pi4\\), Quadrant II.</p>\\[\\displaystyle \\tfrac{3\\pi}{4}=\\pi-\\tfrac\\pi4\\]<p><strong>Step 2.</strong> Left half, so x is negative.</p>\\[\\begin{gathered}\\displaystyle (x,y)=\\Big(-\\tfrac{\\sqrt2}{2}\\\\\\displaystyle \\tfrac{\\sqrt2}{2}\\Big)\\end{gathered}\\]<p><strong>Step 3.</strong> Same size, opposite signs.</p>\\[\\displaystyle \\tan=\\frac{y}{x}=-1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{point}:\\ (-\\tfrac{\\sqrt2}2,\\tfrac{\\sqrt2}2)\\)</li><li>\\(\\text{answer}:\\ -1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> reference \\(\\frac\\pi4\\)၊ Quadrant II။</p>\\[\\displaystyle \\tfrac{3\\pi}{4}=\\pi-\\tfrac\\pi4\\]<p><strong>အဆင့် ၂။</strong> ဘယ်တစ်ဝက် ဖြစ်သဖြင့် x အနုတ်။</p>\\[\\begin{gathered}\\displaystyle (x,y)=\\Big(-\\tfrac{\\sqrt2}{2}\\\\\\displaystyle \\tfrac{\\sqrt2}{2}\\Big)\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အရွယ် တူ၍ လက္ခဏာ ဆန့်ကျင်။</p>\\[\\displaystyle \\tan=\\frac{y}{x}=-1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{point}:\\ (-\\tfrac{\\sqrt2}2,\\tfrac{\\sqrt2}2)\\)</li><li>\\(\\text{answer}:\\ -1\\)</li></ul></div>"
+  },
+  "572a096247fd": {
+    "en": "<p>The point is \\(\\big(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\big)\\), so \\(\\tan=\\frac{\\sqrt2/2}{-\\sqrt2/2}=-1\\).</p><p class=\"ans\">\\(-1\\)</p>",
+    "my": "<p>အမှတ်သည် \\(\\big(-\\frac{\\sqrt2}2,\\frac{\\sqrt2}2\\big)\\) ဖြစ်သဖြင့် \\(\\tan=\\frac{\\sqrt2/2}{-\\sqrt2/2}=-1\\)။</p><p class=\"ans\">\\(-1\\)</p>"
+  },
+  "de2bd2dc3944": {
+    "en": "Reference \\(\\frac\\pi4\\), Quadrant II.",
+    "my": "reference \\(\\frac\\pi4\\)၊ Quadrant II။"
+  },
+  "cfa117eaf805": {
+    "en": "Left half, so x is negative.",
+    "my": "ဘယ်တစ်ဝက် ဖြစ်သဖြင့် x အနုတ်။"
+  },
+  "0f0bc4435ef1": {
+    "en": "Same size, opposite signs.",
+    "my": "အရွယ် တူ၍ လက္ခဏာ ဆန့်ကျင်။"
+  },
+  "e9dd2df12b24": {
+    "en": "<p>\\(\\sec=\\frac1{\\cos}\\). Find \\(\\cos\\frac{5\\pi}3\\) first.</p>",
+    "my": "<p>\\(\\sec=\\frac1{\\cos}\\)။ \\(\\cos\\frac{5\\pi}3\\) ကို အရင် ရှာပါ။</p>"
+  },
+  "a8ed01444e23": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Just short of a full turn.</p>\\[\\displaystyle \\tfrac{5\\pi}{3}=2\\pi-\\tfrac\\pi3\\]<p><strong>Step 2.</strong> Quadrant IV: <b>C</b>alculus, cos is positive.</p>\\[\\displaystyle \\cos\\tfrac{5\\pi}{3}=+\\tfrac12\\]<p><strong>Step 3.</strong> Flip it.</p>\\[\\displaystyle \\sec=\\frac{1}{1/2}=2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\text{answer}:\\ 2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြည့် တစ်ပတ် မရောက်ခင် နည်းနည်း။</p>\\[\\displaystyle \\tfrac{5\\pi}{3}=2\\pi-\\tfrac\\pi3\\]<p><strong>အဆင့် ၂။</strong> Quadrant IV— <b>C</b>alculus၊ cos အပေါင်း။</p>\\[\\displaystyle \\cos\\tfrac{5\\pi}{3}=+\\tfrac12\\]<p><strong>အဆင့် ၃။</strong> လှန်ပါ။</p>\\[\\displaystyle \\sec=\\frac{1}{1/2}=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\text{answer}:\\ 2\\)</li></ul></div>"
+  },
+  "79e58a2fd7cb": {
+    "en": "<p>\\(\\frac{5\\pi}3=2\\pi-\\frac\\pi3\\): Quadrant IV, where cos is positive. \\(\\cos=\\frac12\\), so \\(\\sec=2\\).</p><p class=\"ans\">\\(2\\)</p>",
+    "my": "<p>\\(\\frac{5\\pi}3=2\\pi-\\frac\\pi3\\)— cos အပေါင်း ဖြစ်သော Quadrant IV။ \\(\\cos=\\frac12\\)၊ ထို့ကြောင့် \\(\\sec=2\\)။</p><p class=\"ans\">\\(2\\)</p>"
+  },
+  "1728aa29a94a": {
+    "en": "Just short of a full turn.",
+    "my": "အပြည့် တစ်ပတ် မရောက်ခင် နည်းနည်း။"
+  },
+  "535642ab4e15": {
+    "en": "Quadrant IV: <b>C</b>alculus, cos is positive.",
+    "my": "Quadrant IV— <b>C</b>alculus၊ cos အပေါင်း။"
+  },
+  "c10c76732abc": {
+    "en": "Flip it.",
+    "my": "လှန်ပါ။"
+  },
+  "fc4a0cb69802": {
+    "en": "<p>A negative angle goes clockwise, into Quadrant IV.</p>",
+    "my": "<p>အနုတ် ထောင့်သည် နာရီလက်တံ အတိုင်း Quadrant IV ထဲ သွားသည်။</p>"
+  },
+  "0bd0d3fda8f5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Add \\(2\\pi\\) to get a positive angle.</p>\\[\\displaystyle -\\tfrac\\pi4\\ \\equiv\\ 2\\pi-\\tfrac\\pi4=\\tfrac{7\\pi}{4}\\]<p><strong>Step 2.</strong> Right and below the axis.</p>\\[\\begin{gathered}\\displaystyle (x,y)=\\Big(\\tfrac{\\sqrt2}2\\\\\\displaystyle -\\tfrac{\\sqrt2}2\\Big)\\end{gathered}\\]<p><strong>Step 3.</strong> The general rule: cos is even, sin is odd.</p>\\[\\begin{gathered}\\displaystyle \\cos(-\\theta)=\\cos\\theta\\\\\\displaystyle \\sin(-\\theta)=-\\sin\\theta\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cos=\\sqrt2/2\\)</li><li>\\(\\sin=-\\sqrt2/2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပေါင်း ထောင့် ရရန် \\(2\\pi\\) ပေါင်းပါ။</p>\\[\\displaystyle -\\tfrac\\pi4\\ \\equiv\\ 2\\pi-\\tfrac\\pi4=\\tfrac{7\\pi}{4}\\]<p><strong>အဆင့် ၂။</strong> ညာဘက်၊ ဝင်ရိုး အောက်။</p>\\[\\begin{gathered}\\displaystyle (x,y)=\\Big(\\tfrac{\\sqrt2}2\\\\\\displaystyle -\\tfrac{\\sqrt2}2\\Big)\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အထွေထွေ စည်းမျဉ်း— cos သည် even၊ sin သည် odd။</p>\\[\\begin{gathered}\\displaystyle \\cos(-\\theta)=\\cos\\theta\\\\\\displaystyle \\sin(-\\theta)=-\\sin\\theta\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cos=\\sqrt2/2\\)</li><li>\\(\\sin=-\\sqrt2/2\\)</li></ul></div>"
+  },
+  "6a1a9823c2e3": {
+    "en": "<p>\\(-\\frac\\pi4\\) lands at the same spot as \\(\\frac{7\\pi}4\\): the point \\(\\big(\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2\\big)\\).</p><p class=\"ans\">\\(\\cos=\\tfrac{\\sqrt2}2,\\ \\sin=-\\tfrac{\\sqrt2}2\\)</p>",
+    "my": "<p>\\(-\\frac\\pi4\\) သည် \\(\\frac{7\\pi}4\\) နှင့် နေရာ တူတူတွင် ကျသည်— အမှတ် \\(\\big(\\frac{\\sqrt2}2,-\\frac{\\sqrt2}2\\big)\\)။</p><p class=\"ans\">\\(\\cos=\\tfrac{\\sqrt2}2,\\ \\sin=-\\tfrac{\\sqrt2}2\\)</p>"
+  },
+  "0009a71ed5a1": {
+    "en": "Add \\(2\\pi\\) to get a positive angle.",
+    "my": "အပေါင်း ထောင့် ရရန် \\(2\\pi\\) ပေါင်းပါ။"
+  },
+  "07347aaf0ccf": {
+    "en": "Right and below the axis.",
+    "my": "ညာဘက်၊ ဝင်ရိုး အောက်။"
+  },
+  "11a5540a40b6": {
+    "en": "The general rule: cos is even, sin is odd.",
+    "my": "အထွေထွေ စည်းမျဉ်း— cos သည် even၊ sin သည် odd။"
+  },
+  "866634da6ee3": {
+    "en": "<p>Bigger than \\(2\\pi\\)? Subtract \\(2\\pi=\\frac{8\\pi}4\\).</p>",
+    "my": "<p>\\(2\\pi\\) ထက် ကြီးသလား။ \\(2\\pi=\\frac{8\\pi}4\\) ကို နုတ်ပါ။</p>"
+  },
+  "c14ee9679439": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A full lap brings you back to the same point.</p>\\[\\displaystyle \\tfrac{11\\pi}{4}-2\\pi=\\tfrac{3\\pi}{4}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle \\tfrac{3\\pi}{4}:\\ \\text{ref }\\tfrac\\pi4\\\\\\displaystyle \\text{QII}\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\sin=+\\tfrac{\\sqrt2}{2}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{answer}:\\ \\sqrt2/2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြည့် တစ်ပတ်က အမှတ် တူတူသို့ ပြန်ရောက်စေသည်။</p>\\[\\displaystyle \\tfrac{11\\pi}{4}-2\\pi=\\tfrac{3\\pi}{4}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\begin{gathered}\\displaystyle \\tfrac{3\\pi}{4}:\\ \\text{ref }\\tfrac\\pi4\\\\\\displaystyle \\text{QII}\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\sin=+\\tfrac{\\sqrt2}{2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{answer}:\\ \\sqrt2/2\\)</li></ul></div>"
+  },
+  "38c3ba8649ac": {
+    "en": "<p>\\(\\frac{11\\pi}4-\\frac{8\\pi}4=\\frac{3\\pi}4\\): Quadrant II, sin positive, \\(\\frac{\\sqrt2}2\\).</p><p class=\"ans\">\\(\\tfrac{\\sqrt2}{2}\\)</p>",
+    "my": "<p>\\(\\frac{11\\pi}4-\\frac{8\\pi}4=\\frac{3\\pi}4\\)— Quadrant II၊ sin အပေါင်း၊ \\(\\frac{\\sqrt2}2\\)။</p><p class=\"ans\">\\(\\tfrac{\\sqrt2}{2}\\)</p>"
+  },
+  "c2262d5f84e1": {
+    "en": "A full lap brings you back to the same point.",
+    "my": "အပြည့် တစ်ပတ်က အမှတ် တူတူသို့ ပြန်ရောက်စေသည်။"
+  },
+  "74d4e7dd7acd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Reference \\(\\frac\\pi6\\). Quadrant III: y is negative.</p>\\[\\displaystyle \\sin\\tfrac{7\\pi}{6}=-\\tfrac12\\]<p><strong>Step 2.</strong> Flip it.</p>\\[\\displaystyle \\csc\\tfrac{7\\pi}{6}=-2\\]<p><strong>Step 3.</strong> The halves cancel.</p>\\[\\displaystyle \\cot\\tfrac\\pi3=\\frac{\\cos}{\\sin}=\\frac{1/2}{\\sqrt3/2}\\]<p><strong>Step 4.</strong> Rationalize the denominator.</p>\\[\\displaystyle =\\tfrac{1}{\\sqrt3}=\\tfrac{\\sqrt3}{3}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\csc=-2\\)</li><li>\\(\\cot=\\sqrt3/3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> reference \\(\\frac\\pi6\\)။ Quadrant III— y အနုတ်။</p>\\[\\displaystyle \\sin\\tfrac{7\\pi}{6}=-\\tfrac12\\]<p><strong>အဆင့် ၂။</strong> လှန်ပါ။</p>\\[\\displaystyle \\csc\\tfrac{7\\pi}{6}=-2\\]<p><strong>အဆင့် ၃။</strong> တစ်ဝက်များ ချေပျက်သည်။</p>\\[\\displaystyle \\cot\\tfrac\\pi3=\\frac{\\cos}{\\sin}=\\frac{1/2}{\\sqrt3/2}\\]<p><strong>အဆင့် ၄။</strong> ပိုင်းခြေကို rationalize လုပ်ပါ။</p>\\[\\displaystyle =\\tfrac{1}{\\sqrt3}=\\tfrac{\\sqrt3}{3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\csc=-2\\)</li><li>\\(\\cot=\\sqrt3/3\\)</li></ul></div>"
+  },
+  "6c2487acd5cc": {
+    "en": "<p>\\(\\sin\\frac{7\\pi}6=-\\frac12\\) (QIII), so \\(\\csc=-2\\). \\(\\cot\\frac\\pi3=\\frac{1/2}{\\sqrt3/2}=\\frac1{\\sqrt3}=\\frac{\\sqrt3}3\\).</p><p class=\"ans\">\\(\\csc\\tfrac{7\\pi}6=-2,\\ \\cot\\tfrac\\pi3=\\tfrac{\\sqrt3}3\\)</p>",
+    "my": "<p>\\(\\sin\\frac{7\\pi}6=-\\frac12\\) (QIII)၊ ထို့ကြောင့် \\(\\csc=-2\\)။ \\(\\cot\\frac\\pi3=\\frac{1/2}{\\sqrt3/2}=\\frac1{\\sqrt3}=\\frac{\\sqrt3}3\\)။</p><p class=\"ans\">\\(\\csc\\tfrac{7\\pi}6=-2,\\ \\cot\\tfrac\\pi3=\\tfrac{\\sqrt3}3\\)</p>"
+  },
+  "f1091f2548b5": {
+    "en": "Reference \\(\\frac\\pi6\\). Quadrant III: y is negative.",
+    "my": "reference \\(\\frac\\pi6\\)။ Quadrant III— y အနုတ်။"
+  },
+  "3163bea12feb": {
+    "en": "The halves cancel.",
+    "my": "တစ်ဝက်များ ချေပျက်သည်။"
+  },
+  "f8477c3aa81e": {
+    "en": "Rationalize the denominator.",
+    "my": "ပိုင်းခြေကို rationalize လုပ်ပါ။"
+  },
+  "5bdaa75e7439": {
+    "en": "Solve \\(\\cos x=\\tfrac12\\) for \\(0\\le x<2\\pi\\). (This is the critical-number step in a §4.3 problem.)",
+    "my": "\\(0\\le x<2\\pi\\) အတွက် \\(\\cos x=\\tfrac12\\) ကို ဖြေရှင်းပါ။ (ဤသည်မှာ §4.3 ပုစ္ဆာရှိ critical number (အရေးပါသော ကိန်း) အဆင့် ဖြစ်သည်။)"
+  },
+  "31495e401fab": {
+    "en": "<p>Where on the circle is the x-coordinate \\(\\frac12\\)? There are two places.</p>",
+    "my": "<p>စက်ဝိုင်းပေါ် ဘယ်နေရာတွင် x-ကိုဩဒိနိတ်သည် \\(\\frac12\\) ဖြစ်သလဲ။ နေရာ နှစ်ခု ရှိသည်။</p>"
+  },
+  "84a8cca6e01a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Reference angle from the list.</p>\\[\\displaystyle \\cos\\tfrac\\pi3=\\tfrac12\\]<p><strong>Step 2.</strong> x is positive on the right half.</p>\\[\\displaystyle \\cos>0\\text{ in QI and QIV}\\]<p><strong>Step 3.</strong></p>\\[\\begin{gathered}\\displaystyle x=\\tfrac\\pi3\\\\\\displaystyle 2\\pi-\\tfrac\\pi3=\\tfrac{5\\pi}{3}\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(x=\\pi/3,\\ 5\\pi/3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> စာရင်းမှ reference angle။</p>\\[\\displaystyle \\cos\\tfrac\\pi3=\\tfrac12\\]<p><strong>အဆင့် ၂။</strong> ညာတစ်ဝက်တွင် x အပေါင်း။</p>\\[\\displaystyle \\cos>0\\text{ in QI and QIV}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\begin{gathered}\\displaystyle x=\\tfrac\\pi3\\\\\\displaystyle 2\\pi-\\tfrac\\pi3=\\tfrac{5\\pi}{3}\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(x=\\pi/3,\\ 5\\pi/3\\)</li></ul></div>"
+  },
+  "d8c1dd4a9f32": {
+    "en": "<p>\\(x=\\frac12\\) is a vertical line that crosses the circle twice: at \\(\\frac\\pi3\\) (QI) and \\(\\frac{5\\pi}3\\) (QIV).</p><p class=\"ans\">\\(x=\\tfrac\\pi3,\\ \\tfrac{5\\pi}3\\)</p>",
+    "my": "<p>\\(x=\\frac12\\) သည် စက်ဝိုင်းကို နှစ်ကြိမ် ဖြတ်သော ဒေါင်လိုက် မျဉ်း ဖြစ်သည်— \\(\\frac\\pi3\\) (QI) နှင့် \\(\\frac{5\\pi}3\\) (QIV) တွင်။</p><p class=\"ans\">\\(x=\\tfrac\\pi3,\\ \\tfrac{5\\pi}3\\)</p>"
+  },
+  "3bb00c7ac482": {
+    "en": "Reference angle from the list.",
+    "my": "စာရင်းမှ reference angle။"
+  },
+  "66bfd8fdd00e": {
+    "en": "x is positive on the right half.",
+    "my": "ညာတစ်ဝက်တွင် x အပေါင်း။"
+  },
+  "a1ff200ed15d": {
+    "en": "Solve \\(\\sin\\theta=-\\tfrac{\\sqrt3}{2}\\) for \\(0\\le\\theta<2\\pi\\).",
+    "my": "\\(0\\le\\theta<2\\pi\\) အတွက် \\(\\sin\\theta=-\\tfrac{\\sqrt3}{2}\\) ကို ဖြေရှင်းပါ။"
+  },
+  "bca452762c13": {
+    "en": "<p>Reference angle \\(\\frac\\pi3\\). sin is negative in which quadrants?</p>",
+    "my": "<p>reference angle \\(\\frac\\pi3\\)။ sin သည် မည်သည့် quadrant များတွင် အနုတ် ဖြစ်သလဲ။</p>"
+  },
+  "c5712da836cd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}{2}\\]<p><strong>Step 2.</strong> Below the x-axis.</p>\\[\\displaystyle \\sin<0\\text{ in QIII, QIV}\\]<p><strong>Step 3.</strong> QIII.</p>\\[\\displaystyle \\pi+\\tfrac\\pi3=\\tfrac{4\\pi}{3}\\]<p><strong>Step 4.</strong> QIV.</p>\\[\\displaystyle 2\\pi-\\tfrac\\pi3=\\tfrac{5\\pi}{3}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\theta=4\\pi/3,\\ 5\\pi/3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}{2}\\]<p><strong>အဆင့် ၂။</strong> x-ဝင်ရိုး အောက်။</p>\\[\\displaystyle \\sin<0\\text{ in QIII, QIV}\\]<p><strong>အဆင့် ၃။</strong> QIII။</p>\\[\\displaystyle \\pi+\\tfrac\\pi3=\\tfrac{4\\pi}{3}\\]<p><strong>အဆင့် ၄။</strong> QIV။</p>\\[\\displaystyle 2\\pi-\\tfrac\\pi3=\\tfrac{5\\pi}{3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{ref}:\\ \\pi/3\\)</li><li>\\(\\theta=4\\pi/3,\\ 5\\pi/3\\)</li></ul></div>"
+  },
+  "04354d2258c6": {
+    "en": "<p>sin is negative in QIII and QIV: \\(\\pi+\\frac\\pi3=\\frac{4\\pi}3\\) and \\(2\\pi-\\frac\\pi3=\\frac{5\\pi}3\\).</p><p class=\"ans\">\\(\\theta=\\tfrac{4\\pi}3,\\ \\tfrac{5\\pi}3\\)</p>",
+    "my": "<p>sin သည် QIII နှင့် QIV တွင် အနုတ်— \\(\\pi+\\frac\\pi3=\\frac{4\\pi}3\\) နှင့် \\(2\\pi-\\frac\\pi3=\\frac{5\\pi}3\\)။</p><p class=\"ans\">\\(\\theta=\\tfrac{4\\pi}3,\\ \\tfrac{5\\pi}3\\)</p>"
+  },
+  "bd932addee24": {
+    "en": "Below the x-axis.",
+    "my": "x-ဝင်ရိုး အောက်။"
+  },
+  "6375717dc3e3": {
+    "en": "QIII.",
+    "my": "QIII။"
+  },
+  "569c1b0fd891": {
+    "en": "QIV.",
+    "my": "QIV။"
+  },
+  "82b5b770b536": {
+    "en": "<p>Inverse trig gives ONE angle: \\(\\cos^{-1}\\) in \\([0,\\pi]\\), \\(\\sin^{-1}\\) in \\([-\\frac\\pi2,\\frac\\pi2]\\).</p>",
+    "my": "<p>inverse trig က ထောင့် တစ်ခုတည်းကို ပေးသည်— \\([0,\\pi]\\) တွင် \\(\\cos^{-1}\\)၊ \\([-\\frac\\pi2,\\frac\\pi2]\\) တွင် \\(\\sin^{-1}\\)။</p>"
+  },
+  "51dc0bf48dbc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Top half of the circle only.</p>\\[\\displaystyle \\cos^{-1}:\\ \\theta\\in[0,\\pi]\\]<p><strong>Step 2.</strong> Reference \\(\\frac\\pi3\\), Quadrant II.</p>\\[\\displaystyle x=-\\tfrac12\\ \\text{on top}\\Rightarrow\\theta=\\tfrac{2\\pi}{3}\\]<p><strong>Step 3.</strong> Right half only, measured from the positive x-axis.</p>\\[\\displaystyle \\sin^{-1}:\\ \\theta\\in[-\\tfrac\\pi2,\\tfrac\\pi2]\\]<p><strong>Step 4.</strong> Clockwise by \\(\\frac\\pi6\\).</p>\\[\\displaystyle y=-\\tfrac12\\ \\text{on right}\\Rightarrow\\theta=-\\tfrac\\pi6\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cos^{-1}=2\\pi/3\\)</li><li>\\(\\sin^{-1}=-\\pi/6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> စက်ဝိုင်း၏ အပေါ်တစ်ဝက်သာ။</p>\\[\\displaystyle \\cos^{-1}:\\ \\theta\\in[0,\\pi]\\]<p><strong>အဆင့် ၂။</strong> reference \\(\\frac\\pi3\\)၊ Quadrant II။</p>\\[\\displaystyle x=-\\tfrac12\\ \\text{on top}\\Rightarrow\\theta=\\tfrac{2\\pi}{3}\\]<p><strong>အဆင့် ၃။</strong> ညာတစ်ဝက်သာ၊ အပေါင်း x-ဝင်ရိုးမှ တိုင်းသည်။</p>\\[\\displaystyle \\sin^{-1}:\\ \\theta\\in[-\\tfrac\\pi2,\\tfrac\\pi2]\\]<p><strong>အဆင့် ၄။</strong> နာရီလက်တံ အတိုင်း \\(\\frac\\pi6\\)။</p>\\[\\displaystyle y=-\\tfrac12\\ \\text{on right}\\Rightarrow\\theta=-\\tfrac\\pi6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cos^{-1}=2\\pi/3\\)</li><li>\\(\\sin^{-1}=-\\pi/6\\)</li></ul></div>"
+  },
+  "6cd01b655a93": {
+    "en": "<p>\\(\\cos^{-1}\\): top half, x = \\(-\\frac12\\) gives \\(\\frac{2\\pi}3\\). \\(\\sin^{-1}\\): right half, y = \\(-\\frac12\\) gives \\(-\\frac\\pi6\\) (not \\(\\frac{11\\pi}6\\)).</p><p class=\"ans\">\\(\\cos^{-1}(-\\tfrac12)=\\tfrac{2\\pi}3,\\ \\sin^{-1}(-\\tfrac12)=-\\tfrac\\pi6\\)</p>",
+    "my": "<p>\\(\\cos^{-1}\\)— အပေါ်တစ်ဝက်၊ x = \\(-\\frac12\\) က \\(\\frac{2\\pi}3\\) ပေးသည်။ \\(\\sin^{-1}\\)— ညာတစ်ဝက်၊ y = \\(-\\frac12\\) က \\(-\\frac\\pi6\\) ပေးသည် (\\(\\frac{11\\pi}6\\) မဟုတ်)။</p><p class=\"ans\">\\(\\cos^{-1}(-\\tfrac12)=\\tfrac{2\\pi}3,\\ \\sin^{-1}(-\\tfrac12)=-\\tfrac\\pi6\\)</p>"
+  },
+  "a9ab7c9bd67d": {
+    "en": "Top half of the circle only.",
+    "my": "စက်ဝိုင်း၏ အပေါ်တစ်ဝက်သာ။"
+  },
+  "266468a9f859": {
+    "en": "Reference \\(\\frac\\pi3\\), Quadrant II.",
+    "my": "reference \\(\\frac\\pi3\\)၊ Quadrant II။"
+  },
+  "15beef024408": {
+    "en": "Right half only, measured from the positive x-axis.",
+    "my": "ညာတစ်ဝက်သာ၊ အပေါင်း x-ဝင်ရိုးမှ တိုင်းသည်။"
+  },
+  "5a09aa50f3e6": {
+    "en": "Clockwise by \\(\\frac\\pi6\\).",
+    "my": "နာရီလက်တံ အတိုင်း \\(\\frac\\pi6\\)။"
+  },
+  "aadc2662a062": {
+    "en": "Swapping sin and cos",
+    "my": "sin နှင့် cos ကို လဲခြင်း"
+  },
+  "0d167cf65f16": {
+    "en": "<p>The point is \\((\\cos,\\sin)\\), x first, like the alphabet: c before s.</p>",
+    "my": "<p>အမှတ်သည် \\((\\cos,\\sin)\\) ဖြစ်သည်၊ x အရင်၊ အက္ခရာစဉ်အတိုင်း— c သည် s ရှေ့တွင်။</p>"
+  },
+  "32b130b3ae52": {
+    "en": "<p>Always ask which quadrant before writing the number. Left half: cos is negative. Bottom half: sin is negative.</p>",
+    "my": "<p>ကိန်းကို မရေးမီ quadrant ကို အမြဲ မေးပါ။ ဘယ်တစ်ဝက်— cos အနုတ်။ အောက်တစ်ဝက်— sin အနုတ်။</p>"
+  },
+  "868e7ded51d1": {
+    "en": "Calculator in degrees",
+    "my": "degree ဖြင့် calculator"
+  },
+  "de51c2e9dcf8": {
+    "en": "<p>\\(\\sin(\\pi/6)\\) in degrees mode gives 0.0091, not 0.5. Calculus uses radians.</p>",
+    "my": "<p>degree mode တွင် \\(\\sin(\\pi/6)\\) သည် 0.5 မဟုတ်ဘဲ 0.0091 ပေးသည်။ calculus သည် radian (ရေဒီယန်) ကို သုံးသည်။</p>"
+  },
+  "3a94b8725d8c": {
+    "en": "Inverse trig giving the wrong angle",
+    "my": "inverse trig က ထောင့် မှားပေးခြင်း"
+  },
+  "a6f139405be5": {
+    "en": "<p>\\(\\sin^{-1}(-\\frac12)\\) is \\(-\\frac\\pi6\\), not \\(\\frac{7\\pi}6\\) or \\(\\frac{11\\pi}6\\): it must be in \\([-\\frac\\pi2,\\frac\\pi2]\\).</p>",
+    "my": "<p>\\(\\sin^{-1}(-\\frac12)\\) သည် \\(-\\frac\\pi6\\) ဖြစ်သည်၊ \\(\\frac{7\\pi}6\\) သို့မဟုတ် \\(\\frac{11\\pi}6\\) မဟုတ်ပါ— \\([-\\frac\\pi2,\\frac\\pi2]\\) အတွင်း ရှိရမည်။</p>"
   }
 }

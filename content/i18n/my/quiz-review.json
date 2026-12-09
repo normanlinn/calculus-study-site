@@ -74,5 +74,489 @@
   "802ad950f97c": {
     "en": "<p class=\"ans\">Absolute max \\(f(1)=\\tfrac12\\); absolute min \\(f(0)=0\\)</p>",
     "my": "<p class=\"ans\">absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) \\(f(1)=\\tfrac12\\)၊ absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) \\(f(0)=0\\)</p>"
+  },
+  "8ef587c1773e": {
+    "en": "Quiz 3 & 4 review",
+    "my": "Quiz 3 & 4 ပြန်လှန်ခြင်း"
+  },
+  "dab1accabea5": {
+    "en": "Every Quiz 3 and Quiz 4 problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
+    "my": "Quiz 3 နှင့် Quiz 4 ပုစ္ဆာတိုင်း— အဖြေမှန်၊ တစ်ကြောင်းချင်း walkthrough နှင့် ရှောင်ရမည့် အမှား။"
+  },
+  "4e4c32cf2222": {
+    "en": "<p>Every problem from <strong>Quiz 3</strong> (§3.1–3.6) and <strong>Quiz 4</strong> (§3.6–4.1), solved correctly. Midterms are often built from earlier quizzes, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>",
+    "my": "<p><strong>Quiz 3</strong> (§3.1–3.6) နှင့် <strong>Quiz 4</strong> (§3.6–4.1) မှ ပုစ္ဆာတိုင်းကို မှန်ကန်စွာ ဖြေရှင်းထားသည်။ midterm များကို ယခင် quiz များမှ မကြာခဏ တည်ဆောက်သဖြင့် ဤစာမျက်နှာသည် စရန် ကောင်းသော နေရာ ဖြစ်သည်။</p>\n<ol class=\"steps\">\n<li>အဖြေကို ဖုံး၍ ပုစ္ဆာကို စက္ကူပေါ်တွင် အရင် လုပ်ပါ။</li>\n<li><strong>Step through it like a debugger</strong> ကို ဖွင့်၍ တစ်ကြောင်းချင်း နှိုင်းယှဉ်ပါ။ ကွာခြားသည့် ပထမ စာကြောင်းသည် ပြင်ရမည့် အရာ ဖြစ်သည်။</li>\n<li>ထိုပုစ္ဆာတွင် လူအများ ပြုလေ့ရှိသော အမှားကို ကြည့်ရန် <strong>Common mistake</strong> ကို ဖွင့်ပါ။</li>\n</ol>\n<p class=\"callout\">ဤစာမျက်နှာ ပြီးနောက် <a href=\"/midterm-practice/\">Midterm 2 လေ့ကျင့်ရေး စာမေးပွဲ</a>ကို ဖြေပါ— 2 နာရီအတွင်း 52 မှတ်၊ ဤ quiz များနှင့် ပုံစံ တူသည်။</p>"
+  },
+  "4e77163d4a4f": {
+    "en": "Quiz 3",
+    "my": "Quiz 3"
+  },
+  "caddd7cb52f4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rewrite the root as a power first: \\(\\sqrt[3]x=x^{1/3}\\), and 1 over it is \\(x^{-1/3}\\).</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>Step 2.</strong> \\(e^x\\) is its own derivative; the 3 just comes along.</p>\\[\\displaystyle (3e^x)'=3e^x\\]<p><strong>Step 3.</strong> Power rule: bring down \\(-\\frac13\\), then \\(-\\frac13-1=-\\frac43\\).</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot\\big(-\\tfrac13\\big)x^{-1/3-1}=-\\tfrac43x^{-4/3}\\]<p><strong>Step 4.</strong> Rewrite with a root. It's a <b>cube</b> root of \\(x^4\\) (denominator 3 in the exponent), not a square root.</p>\\[\\displaystyle y'=3e^x-\\frac{4}{3x^{4/3}}=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> root ကို ထပ်ကိန်းအဖြစ် အရင် ပြန်ရေးပါ— \\(\\sqrt[3]x=x^{1/3}\\)၊ ၎င်း၏ ပြောင်းပြန်သည် \\(x^{-1/3}\\) ဖြစ်သည်။</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>အဆင့် ၂။</strong> \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်၊ 3 သည် လိုက်ပါလာရုံသာ။</p>\\[\\displaystyle (3e^x)'=3e^x\\]<p><strong>အဆင့် ၃။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-\\frac13\\) ကို ရှေ့ချ၍ \\(-\\frac13-1=-\\frac43\\)။</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot\\big(-\\tfrac13\\big)x^{-1/3-1}=-\\tfrac43x^{-4/3}\\]<p><strong>အဆင့် ၄။</strong> root ဖြင့် ပြန်ရေးပါ။ ၎င်းသည် \\(x^4\\) ၏ square root မဟုတ်ဘဲ <b>cube</b> root (ထပ်ကိန်းတွင် ပိုင်းခြေ 3) ဖြစ်သည်။</p>\\[\\displaystyle y'=3e^x-\\frac{4}{3x^{4/3}}=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\)</li></ul></div>"
+  },
+  "535212d07275": {
+    "en": "<p>Writing \\(\\sqrt{x^4}\\) instead of \\(\\sqrt[3]{x^4}\\). In \\(x^{4/3}\\), the <b>bottom</b> number 3 is the root.</p>",
+    "my": "<p>\\(\\sqrt[3]{x^4}\\) အစား \\(\\sqrt{x^4}\\) ဟု ရေးခြင်း။ \\(x^{4/3}\\) တွင် <b>အောက်</b>ရှိ ကိန်း 3 သည် root ဖြစ်သည်။</p>"
+  },
+  "f04ca4d46b8b": {
+    "en": "Rewrite the root as a power first: \\(\\sqrt[3]x=x^{1/3}\\), and 1 over it is \\(x^{-1/3}\\).",
+    "my": "root ကို ထပ်ကိန်းအဖြစ် အရင် ပြန်ရေးပါ— \\(\\sqrt[3]x=x^{1/3}\\)၊ ၎င်း၏ ပြောင်းပြန်သည် \\(x^{-1/3}\\) ဖြစ်သည်။"
+  },
+  "535294b587ca": {
+    "en": "\\(e^x\\) is its own derivative; the 3 just comes along.",
+    "my": "\\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်၊ 3 သည် လိုက်ပါလာရုံသာ။"
+  },
+  "40988e30ee6e": {
+    "en": "Power rule: bring down \\(-\\frac13\\), then \\(-\\frac13-1=-\\frac43\\).",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-\\frac13\\) ကို ရှေ့ချ၍ \\(-\\frac13-1=-\\frac43\\)။"
+  },
+  "b5b8d81e2a48": {
+    "en": "Rewrite with a root. It's a <b>cube</b> root of \\(x^4\\) (denominator 3 in the exponent), not a square root.",
+    "my": "root ဖြင့် ပြန်ရေးပါ။ ၎င်းသည် \\(x^4\\) ၏ square root မဟုတ်ဘဲ <b>cube</b> root (ထပ်ကိန်းတွင် ပိုင်းခြေ 3) ဖြစ်သည်။"
+  },
+  "3bf57f3ea245": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A fraction: quotient rule.</p>\\[\\begin{gathered}\\displaystyle hi=x^2\\\\\\displaystyle lo=1+e^x\\end{gathered}\\]<p><strong>Step 2.</strong> “Low d-high minus high d-low, over low squared.”</p>\\[\\displaystyle f'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>Step 3.</strong> Plug in.</p>\\[\\displaystyle f'=\\frac{(1+e^x)(2x)-x^2e^x}{(1+e^x)^2}\\]<p><strong>Step 4.</strong> Expand the top and factor out \\(x\\). Either form is fine.</p>\\[\\displaystyle =\\frac{2x+2xe^x-x^2e^x}{(1+e^x)^2}=\\frac{x(2+2e^x-xe^x)}{(1+e^x)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(hi'=2x\\)</li><li>\\(lo'=e^x\\)</li><li>\\(f'=\\frac{2x+2xe^x-x^2e^x}{(1+e^x)^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပိုင်းကိန်း— quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\begin{gathered}\\displaystyle hi=x^2\\\\\\displaystyle lo=1+e^x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> “အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။”</p>\\[\\displaystyle f'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>အဆင့် ၃။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle f'=\\frac{(1+e^x)(2x)-x^2e^x}{(1+e^x)^2}\\]<p><strong>အဆင့် ၄။</strong> အပေါ်ပိုင်းကို ဖြန့်၍ \\(x\\) ကို factor ထုတ်ပါ။ ပုံစံ နှစ်မျိုးစလုံး ရသည်။</p>\\[\\displaystyle =\\frac{2x+2xe^x-x^2e^x}{(1+e^x)^2}=\\frac{x(2+2e^x-xe^x)}{(1+e^x)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(hi'=2x\\)</li><li>\\(lo'=e^x\\)</li><li>\\(f'=\\frac{2x+2xe^x-x^2e^x}{(1+e^x)^2}\\)</li></ul></div>"
+  },
+  "862f9ed10507": {
+    "en": "A fraction: quotient rule.",
+    "my": "အပိုင်းကိန်း— quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "a54b9ec116da": {
+    "en": "“Low d-high minus high d-low, over low squared.”",
+    "my": "“အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။”"
+  },
+  "e629eb326ec6": {
+    "en": "Plug in.",
+    "my": "အစားသွင်းပါ။"
+  },
+  "acb9666f4da8": {
+    "en": "Expand the top and factor out \\(x\\). Either form is fine.",
+    "my": "အပေါ်ပိုင်းကို ဖြန့်၍ \\(x\\) ကို factor ထုတ်ပါ။ ပုံစံ နှစ်မျိုးစလုံး ရသည်။"
+  },
+  "76ed62fcd765": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule.</p>\\[\\begin{gathered}\\displaystyle hi=\\sin\\theta\\\\\\displaystyle lo=1+\\cos\\theta\\end{gathered}\\]<p><strong>Step 2.</strong> Low d-high minus high d-low. Note the \\(-\\sin\\theta\\) from \\((\\cos\\theta)'\\).</p>\\[\\displaystyle f'=\\frac{(1+\\cos\\theta)\\cos\\theta-\\sin\\theta(-\\sin\\theta)}{(1+\\cos\\theta)^2}\\]<p><strong>Step 3.</strong> Expand. Minus times minus is plus.</p>\\[\\displaystyle =\\frac{\\cos\\theta+\\cos^2\\theta+\\sin^2\\theta}{(1+\\cos\\theta)^2}\\]<p><strong>Step 4.</strong> \\(\\sin^2\\theta+\\cos^2\\theta=1\\). Look for this identity every time both squares appear.</p>\\[\\displaystyle =\\frac{\\cos\\theta+1}{(1+\\cos\\theta)^2}\\]<p><strong>Step 5.</strong> Cancel one factor of \\((1+\\cos\\theta)\\).</p>\\[\\displaystyle f'(\\theta)=\\frac{1}{1+\\cos\\theta}\\]<p><strong>What you found:</strong></p><ul><li>\\(hi'=\\cos\\theta\\)</li><li>\\(lo'=-\\sin\\theta\\)</li><li>\\(f'=\\frac{1}{1+\\cos\\theta}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\begin{gathered}\\displaystyle hi=\\sin\\theta\\\\\\displaystyle lo=1+\\cos\\theta\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)။ \\((\\cos\\theta)'\\) မှ \\(-\\sin\\theta\\) ကို သတိပြုပါ။</p>\\[\\displaystyle f'=\\frac{(1+\\cos\\theta)\\cos\\theta-\\sin\\theta(-\\sin\\theta)}{(1+\\cos\\theta)^2}\\]<p><strong>အဆင့် ၃။</strong> ဖြန့်ပါ။ အနုတ် × အနုတ် = အပေါင်း။</p>\\[\\displaystyle =\\frac{\\cos\\theta+\\cos^2\\theta+\\sin^2\\theta}{(1+\\cos\\theta)^2}\\]<p><strong>အဆင့် ၄။</strong> \\(\\sin^2\\theta+\\cos^2\\theta=1\\)။ နှစ်ထပ်ကိန်း နှစ်ခုစလုံး ပေါ်လာတိုင်း ဤ identity ကို ရှာပါ။</p>\\[\\displaystyle =\\frac{\\cos\\theta+1}{(1+\\cos\\theta)^2}\\]<p><strong>အဆင့် ၅။</strong> \\((1+\\cos\\theta)\\) ၏ factor တစ်ခုကို ချေပါ။</p>\\[\\displaystyle f'(\\theta)=\\frac{1}{1+\\cos\\theta}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(hi'=\\cos\\theta\\)</li><li>\\(lo'=-\\sin\\theta\\)</li><li>\\(f'=\\frac{1}{1+\\cos\\theta}\\)</li></ul></div>"
+  },
+  "c813c62a5339": {
+    "en": "<p>Stopping before the cancellation. The top \\(\\cos\\theta+1\\) is the same as one factor of the bottom.</p>",
+    "my": "<p>ချေခြင်း မလုပ်မီ ရပ်ခြင်း။ အပေါ်ရှိ \\(\\cos\\theta+1\\) သည် အောက်ပိုင်း၏ factor တစ်ခုနှင့် တူသည်။</p>"
+  },
+  "b5633b16abde": {
+    "en": "Low d-high minus high d-low. Note the \\(-\\sin\\theta\\) from \\((\\cos\\theta)'\\).",
+    "my": "အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)။ \\((\\cos\\theta)'\\) မှ \\(-\\sin\\theta\\) ကို သတိပြုပါ။"
+  },
+  "f71c0b575c40": {
+    "en": "Expand. Minus times minus is plus.",
+    "my": "ဖြန့်ပါ။ အနုတ် × အနုတ် = အပေါင်း။"
+  },
+  "c7404f2ca7ac": {
+    "en": "\\(\\sin^2\\theta+\\cos^2\\theta=1\\). Look for this identity every time both squares appear.",
+    "my": "\\(\\sin^2\\theta+\\cos^2\\theta=1\\)။ နှစ်ထပ်ကိန်း နှစ်ခုစလုံး ပေါ်လာတိုင်း ဤ identity ကို ရှာပါ။"
+  },
+  "8fa8ac36ecf0": {
+    "en": "Cancel one factor of \\((1+\\cos\\theta)\\).",
+    "my": "\\((1+\\cos\\theta)\\) ၏ factor တစ်ခုကို ချေပါ။"
+  },
+  "d84d08b21ef9": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write cot in terms of sin and cos. Now it's a quotient.</p>\\[\\displaystyle \\cot x=\\frac{\\cos x}{\\sin x}\\]<p><strong>Step 2.</strong> The two basic derivatives.</p>\\[\\begin{gathered}\\displaystyle hi'=-\\sin x\\\\\\displaystyle lo'=\\cos x\\end{gathered}\\]<p><strong>Step 3.</strong> Low d-high <b>minus</b> high d-low. The low is \\(\\sin x\\), so it goes first.</p>\\[\\displaystyle \\frac{d}{dx}\\cot x=\\frac{\\sin x\\,(-\\sin x)-\\cos x\\,(\\cos x)}{\\sin^2x}\\]<p><strong>Step 4.</strong> Both terms on top are negative; factor out the minus.</p>\\[\\displaystyle =\\frac{-\\sin^2x-\\cos^2x}{\\sin^2x}=\\frac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}\\]<p><strong>Step 5.</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{-1}{\\sin^2x}\\]<p><strong>Step 6.</strong> \\(\\frac{1}{\\sin x}=\\csc x\\). Proof done.</p>\\[\\displaystyle =-\\csc^2x\\ \\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(hi=\\cos x\\)</li><li>\\(lo=\\sin x\\)</li><li>\\(hi'=-\\sin x\\)</li><li>\\(lo'=\\cos x\\)</li><li>\\((\\cot x)'=-\\csc^2x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> cot ကို sin နှင့် cos ဖြင့် ရေးပါ။ ယခု စားလဒ် ဖြစ်ပြီ။</p>\\[\\displaystyle \\cot x=\\frac{\\cos x}{\\sin x}\\]<p><strong>အဆင့် ၂။</strong> အခြခံ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှစ်ခု။</p>\\[\\begin{gathered}\\displaystyle hi'=-\\sin x\\\\\\displaystyle lo'=\\cos x\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အောက် × d(အပေါ်) <b>နုတ်</b> အပေါ် × d(အောက်)။ အောက်သည် \\(\\sin x\\) ဖြစ်သဖြင့် အရင် ရောက်သည်။</p>\\[\\displaystyle \\frac{d}{dx}\\cot x=\\frac{\\sin x\\,(-\\sin x)-\\cos x\\,(\\cos x)}{\\sin^2x}\\]<p><strong>အဆင့် ၄။</strong> အပေါ်ရှိ term နှစ်ခုစလုံး အနုတ် ဖြစ်သည်၊ အနုတ်ကို factor ထုတ်ပါ။</p>\\[\\displaystyle =\\frac{-\\sin^2x-\\cos^2x}{\\sin^2x}=\\frac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}\\]<p><strong>အဆင့် ၅။</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{-1}{\\sin^2x}\\]<p><strong>အဆင့် ၆။</strong> \\(\\frac{1}{\\sin x}=\\csc x\\)။ သက်သေပြပြီး။</p>\\[\\displaystyle =-\\csc^2x\\ \\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(hi=\\cos x\\)</li><li>\\(lo=\\sin x\\)</li><li>\\(hi'=-\\sin x\\)</li><li>\\(lo'=\\cos x\\)</li><li>\\((\\cot x)'=-\\csc^2x\\)</li></ul></div>"
+  },
+  "9f85308e6d55": {
+    "en": "<p>Putting \\(\\cos x\\cdot\\cos x\\) first. With “low d-high minus high d-low”, the first term is \\(\\sin x\\cdot(-\\sin x)\\). Swapping them flips the sign and gives \\(+\\csc^2x\\).</p>",
+    "my": "<p>\\(\\cos x\\cdot\\cos x\\) ကို အရင် ထားခြင်း။ “အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)” ဖြင့် ပထမ term သည် \\(\\sin x\\cdot(-\\sin x)\\) ဖြစ်သည်။ ၎င်းတို့ကို လဲလိုက်လျှင် လက္ခဏာ ပြောင်းပြီး \\(+\\csc^2x\\) ရသည်။</p>"
+  },
+  "6d765a74c841": {
+    "en": "Write cot in terms of sin and cos. Now it's a quotient.",
+    "my": "cot ကို sin နှင့် cos ဖြင့် ရေးပါ။ ယခု စားလဒ် ဖြစ်ပြီ။"
+  },
+  "d7c2bd408530": {
+    "en": "The two basic derivatives.",
+    "my": "အခြခံ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှစ်ခု။"
+  },
+  "f6accdabf03c": {
+    "en": "Low d-high <b>minus</b> high d-low. The low is \\(\\sin x\\), so it goes first.",
+    "my": "အောက် × d(အပေါ်) <b>နုတ်</b> အပေါ် × d(အောက်)။ အောက်သည် \\(\\sin x\\) ဖြစ်သဖြင့် အရင် ရောက်သည်။"
+  },
+  "692cfe1d985e": {
+    "en": "Both terms on top are negative; factor out the minus.",
+    "my": "အပေါ်ရှိ term နှစ်ခုစလုံး အနုတ် ဖြစ်သည်၊ အနုတ်ကို factor ထုတ်ပါ။"
+  },
+  "9e8dab8f9d5a": {
+    "en": "\\(\\frac{1}{\\sin x}=\\csc x\\). Proof done.",
+    "my": "\\(\\frac{1}{\\sin x}=\\csc x\\)။ သက်သေပြပြီး။"
+  },
+  "5c477d298135": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Plugging in 0 gives \\(\\frac00\\), so we need the trig limit.</p>\\[\\displaystyle \\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\]<p><strong>Step 2.</strong> Factor \\(x\\) out of the bottom.</p>\\[\\displaystyle =\\lim_{x\\to0}\\frac{\\sin3x}{x(5x^2-4)}\\]<p><strong>Step 3.</strong> Split into a trig-limit piece and an ordinary piece.</p>\\[\\displaystyle =\\lim_{x\\to0}\\frac{\\sin3x}{x}\\cdot\\frac{1}{5x^2-4}\\]<p><strong>Step 4.</strong> Make the bottom match the angle: multiply and divide by 3.</p>\\[\\displaystyle \\frac{\\sin3x}{x}=3\\cdot\\frac{\\sin3x}{3x}\\to3\\]<p><strong>Step 5.</strong> This piece has no problem at 0: just plug in.</p>\\[\\displaystyle \\frac{1}{5x^2-4}\\to\\frac{1}{-4}\\]<p><strong>Step 6.</strong> Multiply the two limits.</p>\\[\\displaystyle 3\\cdot\\Big(-\\frac14\\Big)=-\\frac34\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim\\frac{\\sin3x}x=3\\)</li><li>\\(\\lim\\frac1{5x^2-4}=-\\tfrac14\\)</li><li>\\(\\text{limit}:\\ -\\tfrac34\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 0 ကို အစားသွင်းလျှင် \\(\\frac00\\) ရသဖြင့် trig limit (ကန့်သတ်တန်ဖိုး) လိုသည်။</p>\\[\\displaystyle \\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\]<p><strong>အဆင့် ၂။</strong> အောက်ပိုင်းမှ \\(x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle =\\lim_{x\\to0}\\frac{\\sin3x}{x(5x^2-4)}\\]<p><strong>အဆင့် ၃။</strong> trig-limit အပိုင်းနှင့် သာမန် အပိုင်းအဖြစ် ခွဲပါ။</p>\\[\\displaystyle =\\lim_{x\\to0}\\frac{\\sin3x}{x}\\cdot\\frac{1}{5x^2-4}\\]<p><strong>အဆင့် ၄။</strong> အောက်ပိုင်းကို ထောင့်နှင့် ကိုက်အောင် လုပ်ပါ— 3 ဖြင့် မြှောက်၍ စားပါ။</p>\\[\\displaystyle \\frac{\\sin3x}{x}=3\\cdot\\frac{\\sin3x}{3x}\\to3\\]<p><strong>အဆင့် ၅။</strong> ဤအပိုင်းတွင် 0 ၌ ပြဿနာ မရှိပါ— အစားသွင်းရုံသာ။</p>\\[\\displaystyle \\frac{1}{5x^2-4}\\to\\frac{1}{-4}\\]<p><strong>အဆင့် ၆။</strong> limit (ကန့်သတ်တန်ဖိုး) နှစ်ခုကို မြှောက်ပါ။</p>\\[\\displaystyle 3\\cdot\\Big(-\\frac14\\Big)=-\\frac34\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim\\frac{\\sin3x}x=3\\)</li><li>\\(\\lim\\frac1{5x^2-4}=-\\tfrac14\\)</li><li>\\(\\text{limit}:\\ -\\tfrac34\\)</li></ul></div>"
+  },
+  "664ee78c811c": {
+    "en": "Plugging in 0 gives \\(\\frac00\\), so we need the trig limit.",
+    "my": "0 ကို အစားသွင်းလျှင် \\(\\frac00\\) ရသဖြင့် trig limit (ကန့်သတ်တန်ဖိုး) လိုသည်။"
+  },
+  "e7ff5a346e08": {
+    "en": "Split into a trig-limit piece and an ordinary piece.",
+    "my": "trig-limit အပိုင်းနှင့် သာမန် အပိုင်းအဖြစ် ခွဲပါ။"
+  },
+  "3c07dea4d459": {
+    "en": "Make the bottom match the angle: multiply and divide by 3.",
+    "my": "အောက်ပိုင်းကို ထောင့်နှင့် ကိုက်အောင် လုပ်ပါ— 3 ဖြင့် မြှောက်၍ စားပါ။"
+  },
+  "1932722dda1c": {
+    "en": "This piece has no problem at 0: just plug in.",
+    "my": "ဤအပိုင်းတွင် 0 ၌ ပြဿနာ မရှိပါ— အစားသွင်းရုံသာ။"
+  },
+  "e6a336b6d883": {
+    "en": "Multiply the two limits.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) နှစ်ခုကို မြှောက်ပါ။"
+  },
+  "950e5220286b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The square is <b>inside</b> the cosine. This is not \\((\\cos\\theta)^2\\).</p>\\[\\begin{gathered}\\displaystyle f=\\cos(u)\\\\\\displaystyle u=\\theta^2\\end{gathered}\\]<p><strong>Step 2.</strong> Chain rule: derivative of cos is \\(-\\sin\\), keep the inside, times the inside's derivative.</p>\\[\\displaystyle f'=-\\sin(u)\\cdot u'\\]<p><strong>Step 3.</strong> Substitute.</p>\\[\\displaystyle f'=-\\sin(\\theta^2)\\cdot2\\theta=-2\\theta\\sin(\\theta^2)\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\theta^2\\)</li><li>\\(u'=2\\theta\\)</li><li>\\(f'=-2\\theta\\sin(\\theta^2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ထပ်သည် cosine ၏ <b>အတွင်း</b>တွင် ရှိသည်။ ၎င်းသည် \\((\\cos\\theta)^2\\) မဟုတ်ပါ။</p>\\[\\begin{gathered}\\displaystyle f=\\cos(u)\\\\\\displaystyle u=\\theta^2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— cos ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-\\sin\\)၊ အတွင်းကို ထား၍ အတွင်း၏ derivative ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle f'=-\\sin(u)\\cdot u'\\]<p><strong>အဆင့် ၃။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle f'=-\\sin(\\theta^2)\\cdot2\\theta=-2\\theta\\sin(\\theta^2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\theta^2\\)</li><li>\\(u'=2\\theta\\)</li><li>\\(f'=-2\\theta\\sin(\\theta^2)\\)</li></ul></div>"
+  },
+  "a94d569ad273": {
+    "en": "<p>Treating \\(\\cos(\\theta^2)\\) as \\((\\cos\\theta)^2\\) and getting \\(-2\\sin\\theta\\cos\\theta\\). Look at where the square is: inside the parentheses.</p>",
+    "my": "<p>\\(\\cos(\\theta^2)\\) ကို \\((\\cos\\theta)^2\\) အဖြစ် သဘောထား၍ \\(-2\\sin\\theta\\cos\\theta\\) ရခြင်း။ နှစ်ထပ် ရှိသည့်နေရာကို ကြည့်ပါ— ကွင်းအတွင်း။</p>"
+  },
+  "1b8a8714da87": {
+    "en": "The square is <b>inside</b> the cosine. This is not \\((\\cos\\theta)^2\\).",
+    "my": "နှစ်ထပ်သည် cosine ၏ <b>အတွင်း</b>တွင် ရှိသည်။ ၎င်းသည် \\((\\cos\\theta)^2\\) မဟုတ်ပါ။"
+  },
+  "362c0cb32082": {
+    "en": "Chain rule: derivative of cos is \\(-\\sin\\), keep the inside, times the inside's derivative.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— cos ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-\\sin\\)၊ အတွင်းကို ထား၍ အတွင်း၏ derivative ဖြင့် မြှောက်ပါ။"
+  },
+  "a9d71e54e678": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(e\\) to a function: the exponent is the inside.</p>\\[\\begin{gathered}\\displaystyle y=e^{u}\\\\\\displaystyle u=\\tan\\theta\\end{gathered}\\]<p><strong>Step 2.</strong> \\((e^u)'=e^u\\cdot u'\\): copy the exponential, multiply by the exponent's derivative.</p>\\[\\displaystyle y'=e^{u}\\cdot u'\\]<p><strong>Step 3.</strong> Substitute.</p>\\[\\displaystyle y'=e^{\\tan\\theta}\\sec^2\\theta\\]<p><strong>What you found:</strong></p><ul><li>\\(u'=\\sec^2\\theta\\)</li><li>\\(y'=e^{\\tan\\theta}\\sec^2\\theta\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) ထပ်ကိန်းတင်ထားသော \\(e\\)— ထပ်ကိန်းသည် အတွင်း ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle y=e^{u}\\\\\\displaystyle u=\\tan\\theta\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\((e^u)'=e^u\\cdot u'\\)— exponential ကို ကူးယူ၍ ထပ်ကိန်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=e^{u}\\cdot u'\\]<p><strong>အဆင့် ၃။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle y'=e^{\\tan\\theta}\\sec^2\\theta\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u'=\\sec^2\\theta\\)</li><li>\\(y'=e^{\\tan\\theta}\\sec^2\\theta\\)</li></ul></div>"
+  },
+  "ba9d317e916f": {
+    "en": "<p>Writing just \\(e^{\\tan\\theta}\\) and forgetting the \\(\\sec^2\\theta\\) from the chain rule.</p>",
+    "my": "<p>\\(e^{\\tan\\theta}\\) တစ်ခုတည်း ရေး၍ chain rule (ကွင်းဆက် စည်းမျဉ်း) မှ \\(\\sec^2\\theta\\) ကို မေ့ခြင်း။</p>"
+  },
+  "51e31792974a": {
+    "en": "\\(e\\) to a function: the exponent is the inside.",
+    "my": "function (ဖန်ရှင်) ထပ်ကိန်းတင်ထားသော \\(e\\)— ထပ်ကိန်းသည် အတွင်း ဖြစ်သည်။"
+  },
+  "b0473e666ffb": {
+    "en": "\\((e^u)'=e^u\\cdot u'\\): copy the exponential, multiply by the exponent's derivative.",
+    "my": "\\((e^u)'=e^u\\cdot u'\\)— exponential ကို ကူးယူ၍ ထပ်ကိန်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်ပါ။"
+  },
+  "348d485349e3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The base is the constant 10 and the variable is in the exponent. It is <b>not</b> a product, so no product rule.</p>\\[\\begin{gathered}\\displaystyle r=10^{u}\\\\\\displaystyle u=2\\sqrt t\\end{gathered}\\]<p><strong>Step 2.</strong> Derivative of \\(\\sqrt t\\) is \\(\\frac{1}{2\\sqrt t}\\).</p>\\[\\displaystyle u'=2\\cdot\\frac{1}{2\\sqrt t}=\\frac{1}{\\sqrt t}\\]<p><strong>Step 3.</strong> Exponential with base \\(b\\): copy it, multiply by \\(\\ln b\\), multiply by \\(u'\\).</p>\\[\\displaystyle (b^u)'=b^u\\ln b\\cdot u'\\]<p><strong>Step 4.</strong> Substitute.</p>\\[\\displaystyle r'(t)=10^{2\\sqrt t}\\ln10\\cdot\\frac1{\\sqrt t}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=2\\sqrt t\\)</li><li>\\(u'=\\frac1{\\sqrt t}\\)</li><li>\\(r'=\\frac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အခြေသည် ကိန်းသေ 10 ဖြစ်ပြီး variable သည် ထပ်ကိန်းတွင် ရှိသည်။ ၎င်းသည် မြှောက်လဒ် <b>မဟုတ်</b>သဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) မလိုပါ။</p>\\[\\begin{gathered}\\displaystyle r=10^{u}\\\\\\displaystyle u=2\\sqrt t\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(\\sqrt t\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\frac{1}{2\\sqrt t}\\) ဖြစ်သည်။</p>\\[\\displaystyle u'=2\\cdot\\frac{1}{2\\sqrt t}=\\frac{1}{\\sqrt t}\\]<p><strong>အဆင့် ၃။</strong> အခြေ \\(b\\) ပါသော exponential— ကူးယူ၍ \\(\\ln b\\) ဖြင့် မြှောက်ပြီး \\(u'\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle (b^u)'=b^u\\ln b\\cdot u'\\]<p><strong>အဆင့် ၄။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle r'(t)=10^{2\\sqrt t}\\ln10\\cdot\\frac1{\\sqrt t}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=2\\sqrt t\\)</li><li>\\(u'=\\frac1{\\sqrt t}\\)</li><li>\\(r'=\\frac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</li></ul></div>"
+  },
+  "de712c3d4f39": {
+    "en": "<p>Using the power rule or product rule on \\(10^{2\\sqrt t}\\). When the variable is in the <b>exponent</b>, use \\((b^u)'=b^u\\ln b\\cdot u'\\).</p>",
+    "my": "<p>\\(10^{2\\sqrt t}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) သို့မဟုတ် product rule (မြှောက်လဒ် စည်းမျဉ်း) ကို သုံးခြင်း။ variable သည် <b>ထပ်ကိန်း</b>တွင် ရှိလျှင် \\((b^u)'=b^u\\ln b\\cdot u'\\) ကို သုံးပါ။</p>"
+  },
+  "385e7cfbdf5e": {
+    "en": "The base is the constant 10 and the variable is in the exponent. It is <b>not</b> a product, so no product rule.",
+    "my": "အခြေသည် ကိန်းသေ 10 ဖြစ်ပြီး variable သည် ထပ်ကိန်းတွင် ရှိသည်။ ၎င်းသည် မြှောက်လဒ် <b>မဟုတ်</b>သဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) မလိုပါ။"
+  },
+  "ab3869b4573e": {
+    "en": "Exponential with base \\(b\\): copy it, multiply by \\(\\ln b\\), multiply by \\(u'\\).",
+    "my": "အခြေ \\(b\\) ပါသော exponential— ကူးယူ၍ \\(\\ln b\\) ဖြင့် မြှောက်ပြီး \\(u'\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "814dfbe2e345": {
+    "en": "Find \\(y''\\) by implicit differentiation if \\(x^2+y^2=1\\). Simplify completely.",
+    "my": "\\(x^2+y^2=1\\) ဖြစ်လျှင် implicit differentiation (သွယ်ဝိုက် differentiation) ဖြင့် \\(y''\\) ကို ရှာပါ။ လုံးဝ ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "99722f0d9401": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differentiate both sides; \\(y^2\\) gives \\(2y\\,y'\\); the constant 1 gives 0.</p>\\[\\displaystyle 2x+2y\\,y'=0\\]<p><strong>Step 2.</strong> Solve for \\(y'\\) first. You need it later.</p>\\[\\displaystyle y'=-\\frac{x}{y}\\]<p><strong>Step 3.</strong> Differentiate \\(y'=-\\frac xy\\) with the quotient rule. Top is \\(x\\), bottom is \\(y\\), and the bottom's derivative is \\(y'\\).</p>\\[\\displaystyle y''=-\\frac{(1)\\,y-x\\,y'}{y^2}\\]<p><strong>Step 4.</strong> Replace \\(y'\\) with \\(-\\frac xy\\).</p>\\[\\displaystyle =-\\frac{y-x\\big(-\\frac xy\\big)}{y^2}=-\\frac{y+\\frac{x^2}{y}}{y^2}\\]<p><strong>Step 5.</strong> Combine the top over \\(y\\), then move that \\(y\\) to the bottom.</p>\\[\\displaystyle =-\\frac{\\frac{y^2+x^2}{y}}{y^2}=-\\frac{x^2+y^2}{y^3}\\]<p><strong>Step 6.</strong> “Simplify completely” means use the original equation: \\(x^2+y^2=1\\).</p>\\[\\displaystyle y''=-\\frac{1}{y^3}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-\\frac xy\\)</li><li>\\(y''=-\\frac1{y^3}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ၊ \\(y^2\\) က \\(2y\\,y'\\) ကို ပေးသည်၊ ကိန်းသေ 1 က 0 ပေးသည်။</p>\\[\\displaystyle 2x+2y\\,y'=0\\]<p><strong>အဆင့် ၂။</strong> \\(y'\\) ကို အရင် ဖြေရှင်းပါ။ နောက်မှ လိုမည်။</p>\\[\\displaystyle y'=-\\frac{x}{y}\\]<p><strong>အဆင့် ၃။</strong> \\(y'=-\\frac xy\\) ကို quotient rule (စားလဒ် စည်းမျဉ်း) ဖြင့် differentiate လုပ်ပါ။ အပေါ်သည် \\(x\\)၊ အောက်သည် \\(y\\) ဖြစ်ပြီး အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(y'\\) ဖြစ်သည်။</p>\\[\\displaystyle y''=-\\frac{(1)\\,y-x\\,y'}{y^2}\\]<p><strong>အဆင့် ၄။</strong> \\(y'\\) ကို \\(-\\frac xy\\) ဖြင့် အစားထိုးပါ။</p>\\[\\displaystyle =-\\frac{y-x\\big(-\\frac xy\\big)}{y^2}=-\\frac{y+\\frac{x^2}{y}}{y^2}\\]<p><strong>အဆင့် ၅။</strong> အပေါ်ပိုင်းကို \\(y\\) ပေါ်တွင် ပေါင်းပြီး \\(y\\) ကို အောက်သို့ ရွှေ့ပါ။</p>\\[\\displaystyle =-\\frac{\\frac{y^2+x^2}{y}}{y^2}=-\\frac{x^2+y^2}{y^3}\\]<p><strong>အဆင့် ၆။</strong> “လုံးဝ ရိုးရှင်းအောင် လုပ်ပါ” ဆိုသည်မှာ မူလ ညီမျှခြင်းကို သုံးရန် ဖြစ်သည်— \\(x^2+y^2=1\\)။</p>\\[\\displaystyle y''=-\\frac{1}{y^3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-\\frac xy\\)</li><li>\\(y''=-\\frac1{y^3}\\)</li></ul></div>"
+  },
+  "085c40499599": {
+    "en": "<p>Writing \\(\\frac{dy^2}{dx^2}\\) terms instead of differentiating \\(y'=-\\frac xy\\). Always find \\(y'\\) first, then differentiate <b>that</b>.</p>",
+    "my": "<p>\\(y'=-\\frac xy\\) ကို differentiate လုပ်မည့်အစား \\(\\frac{dy^2}{dx^2}\\) term များ ရေးခြင်း။ \\(y'\\) ကို အမြဲ အရင် ရှာပြီး <b>၎င်း</b>ကို differentiate လုပ်ပါ။</p>"
+  },
+  "a7e62718d809": {
+    "en": "Differentiate both sides; \\(y^2\\) gives \\(2y\\,y'\\); the constant 1 gives 0.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ၊ \\(y^2\\) က \\(2y\\,y'\\) ကို ပေးသည်၊ ကိန်းသေ 1 က 0 ပေးသည်။"
+  },
+  "532a07cc7ae0": {
+    "en": "Solve for \\(y'\\) first. You need it later.",
+    "my": "\\(y'\\) ကို အရင် ဖြေရှင်းပါ။ နောက်မှ လိုမည်။"
+  },
+  "95598c179308": {
+    "en": "Differentiate \\(y'=-\\frac xy\\) with the quotient rule. Top is \\(x\\), bottom is \\(y\\), and the bottom's derivative is \\(y'\\).",
+    "my": "\\(y'=-\\frac xy\\) ကို quotient rule (စားလဒ် စည်းမျဉ်း) ဖြင့် differentiate လုပ်ပါ။ အပေါ်သည် \\(x\\)၊ အောက်သည် \\(y\\) ဖြစ်ပြီး အောက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(y'\\) ဖြစ်သည်။"
+  },
+  "20f287f6c18d": {
+    "en": "Combine the top over \\(y\\), then move that \\(y\\) to the bottom.",
+    "my": "အပေါ်ပိုင်းကို \\(y\\) ပေါ်တွင် ပေါင်းပြီး \\(y\\) ကို အောက်သို့ ရွှေ့ပါ။"
+  },
+  "7ad3f7c5bbad": {
+    "en": "“Simplify completely” means use the original equation: \\(x^2+y^2=1\\).",
+    "my": "“လုံးဝ ရိုးရှင်းအောင် လုပ်ပါ” ဆိုသည်မှာ မူလ ညီမျှခြင်းကို သုံးရန် ဖြစ်သည်— \\(x^2+y^2=1\\)။"
+  },
+  "48db5a1f4f79": {
+    "en": "Find the derivative of \\(y=\\arctan\\sqrt x\\).",
+    "my": "\\(y=\\arctan\\sqrt x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ရှာပါ။"
+  },
+  "332f1965cc42": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Arctan of an inside.</p>\\[\\begin{gathered}\\displaystyle y=\\tan^{-1}(u)\\\\\\displaystyle u=\\sqrt x\\end{gathered}\\]<p><strong>Step 2.</strong> Rule: \\((\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\).</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 3.</strong> Substitute; \\((\\sqrt x)^2=x\\).</p>\\[\\displaystyle y'=\\frac{\\frac{1}{2\\sqrt x}}{1+x}\\]<p><strong>Step 4.</strong> Move \\(2\\sqrt x\\) into the denominator.</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac1{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(y'=\\frac1{2\\sqrt x(1+x)}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း ပါသော arctan။</p>\\[\\begin{gathered}\\displaystyle y=\\tan^{-1}(u)\\\\\\displaystyle u=\\sqrt x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> စည်းမျဉ်း— \\((\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\)။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၃။</strong> အစားထိုးပါ၊ \\((\\sqrt x)^2=x\\)။</p>\\[\\displaystyle y'=\\frac{\\frac{1}{2\\sqrt x}}{1+x}\\]<p><strong>အဆင့် ၄။</strong> \\(2\\sqrt x\\) ကို ပိုင်းခြေထဲ ရွှေ့ပါ။</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac1{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(y'=\\frac1{2\\sqrt x(1+x)}\\)</li></ul></div>"
+  },
+  "57e353f28961": {
+    "en": "<p>Not knowing \\((\\tan^{-1}x)'=\\frac{1}{1+x^2}\\). Memorize it: “one over one plus x squared,” then put \\(u'\\) on top.</p>",
+    "my": "<p>\\((\\tan^{-1}x)'=\\frac{1}{1+x^2}\\) ကို မသိခြင်း။ အလွတ်ကျက်ပါ— “1 ÷ (1 + x²)” ၊ ထို့နောက် \\(u'\\) ကို အပေါ်တွင် ထားပါ။</p>"
+  },
+  "c81f698cad28": {
+    "en": "Arctan of an inside.",
+    "my": "အတွင်း ပါသော arctan။"
+  },
+  "524bbe80df6f": {
+    "en": "Rule: \\((\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\).",
+    "my": "စည်းမျဉ်း— \\((\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\)။"
+  },
+  "a095af2d11b7": {
+    "en": "Substitute; \\((\\sqrt x)^2=x\\).",
+    "my": "အစားထိုးပါ၊ \\((\\sqrt x)^2=x\\)။"
+  },
+  "d2ef9e16abde": {
+    "en": "Move \\(2\\sqrt x\\) into the denominator.",
+    "my": "\\(2\\sqrt x\\) ကို ပိုင်းခြေထဲ ရွှေ့ပါ။"
+  },
+  "47770b38a620": {
+    "en": "Quiz 4",
+    "my": "Quiz 4"
+  },
+  "a341ed3f301f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Log with base 10 of an inside.</p>\\[\\begin{gathered}\\displaystyle f=\\log_{10}u\\\\\\displaystyle u=1+\\cos x\\end{gathered}\\]<p><strong>Step 2.</strong> Same as \\(\\ln\\), but divide by an extra \\(\\ln b\\).</p>\\[\\displaystyle (\\log_b u)'=\\frac{u'}{u\\ln b}\\]<p><strong>Step 3.</strong> Substitute.</p>\\[\\displaystyle f'(x)=\\frac{-\\sin x}{(1+\\cos x)\\ln10}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=1+\\cos x\\)</li><li>\\(u'=-\\sin x\\)</li><li>\\(f'=-\\frac{\\sin x}{(1+\\cos x)\\ln10}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း ပါသော base 10 log။</p>\\[\\begin{gathered}\\displaystyle f=\\log_{10}u\\\\\\displaystyle u=1+\\cos x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(\\ln\\) နှင့် တူသော်လည်း \\(\\ln b\\) ဖြင့် ထပ်စားပါ။</p>\\[\\displaystyle (\\log_b u)'=\\frac{u'}{u\\ln b}\\]<p><strong>အဆင့် ၃။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle f'(x)=\\frac{-\\sin x}{(1+\\cos x)\\ln10}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=1+\\cos x\\)</li><li>\\(u'=-\\sin x\\)</li><li>\\(f'=-\\frac{\\sin x}{(1+\\cos x)\\ln10}\\)</li></ul></div>"
+  },
+  "a3956d071eff": {
+    "en": "Log with base 10 of an inside.",
+    "my": "အတွင်း ပါသော base 10 log။"
+  },
+  "2b3f562d08cf": {
+    "en": "Same as \\(\\ln\\), but divide by an extra \\(\\ln b\\).",
+    "my": "\\(\\ln\\) နှင့် တူသော်လည်း \\(\\ln b\\) ဖြင့် ထပ်စားပါ။"
+  },
+  "1118d2358e57": {
+    "en": "Use logarithmic differentiation to find the derivative of \\(y=x^{e^x}\\).",
+    "my": "\\(y=x^{e^x}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ရှာရန် logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation) ကို သုံးပါ။"
+  },
+  "afe206624621": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Take \\(\\ln\\) of both sides; the exponent \\(e^x\\) comes down in front.</p>\\[\\displaystyle \\ln y=\\ln\\big(x^{e^x}\\big)=e^x\\ln x\\]<p><strong>Step 2.</strong> Left: \\((\\ln y)'=\\frac{y'}{y}\\). Right: <b>product rule</b> on \\(e^x\\cdot\\ln x\\).</p>\\[\\displaystyle \\frac{y'}{y}=(e^x)'\\ln x+e^x(\\ln x)'\\]<p><strong>Step 3.</strong> \\((e^x)'=e^x\\) and \\((\\ln x)'=\\frac1x\\).</p>\\[\\displaystyle \\frac{y'}{y}=e^x\\ln x+\\frac{e^x}{x}\\]<p><strong>Step 4.</strong> Multiply by \\(y=x^{e^x}\\).</p>\\[\\displaystyle y'=x^{e^x}\\Big(e^x\\ln x+\\frac{e^x}{x}\\Big)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=x^{e^x}\\left(e^x\\ln x+\\frac{e^x}x\\right)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ၊ ထပ်ကိန်း \\(e^x\\) သည် ရှေ့သို့ ကျလာသည်။</p>\\[\\displaystyle \\ln y=\\ln\\big(x^{e^x}\\big)=e^x\\ln x\\]<p><strong>အဆင့် ၂။</strong> ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\)။ ညာ— \\(e^x\\cdot\\ln x\\) တွင် <b>product rule (မြှောက်လဒ် စည်းမျဉ်း)</b>။</p>\\[\\displaystyle \\frac{y'}{y}=(e^x)'\\ln x+e^x(\\ln x)'\\]<p><strong>အဆင့် ၃။</strong> \\((e^x)'=e^x\\) နှင့် \\((\\ln x)'=\\frac1x\\)။</p>\\[\\displaystyle \\frac{y'}{y}=e^x\\ln x+\\frac{e^x}{x}\\]<p><strong>အဆင့် ၄။</strong> \\(y=x^{e^x}\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=x^{e^x}\\Big(e^x\\ln x+\\frac{e^x}{x}\\Big)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=x^{e^x}\\left(e^x\\ln x+\\frac{e^x}x\\right)\\)</li></ul></div>"
+  },
+  "25736f585fc7": {
+    "en": "<p>Writing \\(\\ln x\\cdot e^x\\) as “\\(\\ln x^{e^x}\\)” in the product rule. The second term is \\(e^x\\cdot\\frac1x\\), and the first is \\(e^x\\cdot\\ln x\\).</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း) တွင် \\(\\ln x\\cdot e^x\\) ကို “\\(\\ln x^{e^x}\\)” ဟု ရေးခြင်း။ ဒုတိယ term သည် \\(e^x\\cdot\\frac1x\\) ဖြစ်ပြီး ပထမသည် \\(e^x\\cdot\\ln x\\) ဖြစ်သည်။</p>"
+  },
+  "6c033429d2f7": {
+    "en": "Take \\(\\ln\\) of both sides; the exponent \\(e^x\\) comes down in front.",
+    "my": "ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ၊ ထပ်ကိန်း \\(e^x\\) သည် ရှေ့သို့ ကျလာသည်။"
+  },
+  "dd2cf10ff227": {
+    "en": "Left: \\((\\ln y)'=\\frac{y'}{y}\\). Right: <b>product rule</b> on \\(e^x\\cdot\\ln x\\).",
+    "my": "ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\)။ ညာ— \\(e^x\\cdot\\ln x\\) တွင် <b>product rule (မြှောက်လဒ် စည်းမျဉ်း)</b>။"
+  },
+  "683c82667cdd": {
+    "en": "The altitude of a triangle is increasing at 1 cm/min while the area is increasing at \\(2\\text{ cm}^2/\\text{min}\\). At what rate is the base changing when the altitude is 10 cm and the area is \\(100\\text{ cm}^2\\)?",
+    "my": "တြိဂံ တစ်ခု၏ အမြင့်သည် 1 cm/min ဖြင့် တိုးနေပြီး ဧရိယာသည် \\(2\\text{ cm}^2/\\text{min}\\) ဖြင့် တိုးနေသည်။ အမြင့် 10 cm နှင့် ဧရိယာ \\(100\\text{ cm}^2\\) ဖြစ်သည့်အခါ အခြေသည် မည်သည့်နှုန်းဖြင့် ပြောင်းနေသနည်း။"
+  },
+  "c750ca064372": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> <b>Pick the equation that connects the quantities in the question:</b> area, base and altitude. There's no hypotenuse here, so it is <b>not</b> Pythagoras.</p>\\[\\displaystyle A=\\tfrac12bh\\]<p><strong>Step 2.</strong> We need the base at this moment; get it from the area formula.</p>\\[\\displaystyle b=\\frac{2A}{h}=\\frac{2(100)}{10}=20\\]<p><strong>Step 3.</strong> Differentiate in \\(t\\). Both \\(b\\) and \\(h\\) change, so \\(bh\\) needs the <b>product rule</b>.</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac12\\Big(\\frac{db}{dt}h+b\\frac{dh}{dt}\\Big)\\]<p><strong>Step 4.</strong> Now plug in.</p>\\[\\displaystyle 2=\\frac12\\Big(10\\frac{db}{dt}+20\\cdot1\\Big)\\]<p><strong>Step 5.</strong> Multiply by 2, subtract 20, divide by 10. Negative means the base is getting shorter.</p>\\[\\displaystyle 4=10\\frac{db}{dt}+20\\ \\Rightarrow\\ \\frac{db}{dt}=-1.6\\]<p><strong>What you found:</strong></p><ul><li>\\(dh/dt=1\\)</li><li>\\(dA/dt=2\\)</li><li>\\(\\text{want}:\\ db/dt\\)</li><li>\\(h=10\\)</li><li>\\(b=20\\)</li><li>\\(db/dt=-1.6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> <b>မေးခွန်းရှိ ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရွေးပါ—</b> ဧရိယာ၊ အခြေနှင့် အမြင့်။ ဤနေရာတွင် hypotenuse မရှိသဖြင့် Pythagoras <b>မဟုတ်</b>ပါ။</p>\\[\\displaystyle A=\\tfrac12bh\\]<p><strong>အဆင့် ၂။</strong> ဤအချိန်တွင် အခြေကို လိုသည်၊ ဧရိယာ ပုံသေနည်းမှ ရယူပါ။</p>\\[\\displaystyle b=\\frac{2A}{h}=\\frac{2(100)}{10}=20\\]<p><strong>အဆင့် ၃။</strong> \\(t\\) ဖြင့် differentiate လုပ်ပါ။ \\(b\\) နှင့် \\(h\\) နှစ်ခုစလုံး ပြောင်းသဖြင့် \\(bh\\) သည် <b>product rule (မြှောက်လဒ် စည်းမျဉ်း)</b> လိုသည်။</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac12\\Big(\\frac{db}{dt}h+b\\frac{dh}{dt}\\Big)\\]<p><strong>အဆင့် ၄။</strong> ယခု အစားသွင်းပါ။</p>\\[\\displaystyle 2=\\frac12\\Big(10\\frac{db}{dt}+20\\cdot1\\Big)\\]<p><strong>အဆင့် ၅။</strong> 2 ဖြင့် မြှောက်၊ 20 နုတ်၊ 10 ဖြင့် စားပါ။ အနုတ် ဆိုသည်မှာ အခြေ တိုလာခြင်း ဖြစ်သည်။</p>\\[\\displaystyle 4=10\\frac{db}{dt}+20\\ \\Rightarrow\\ \\frac{db}{dt}=-1.6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dh/dt=1\\)</li><li>\\(dA/dt=2\\)</li><li>\\(\\text{want}:\\ db/dt\\)</li><li>\\(h=10\\)</li><li>\\(b=20\\)</li><li>\\(db/dt=-1.6\\)</li></ul></div>"
+  },
+  "aaecbce8261f": {
+    "en": "<p class=\"ans\">\\(\\dfrac{db}{dt}=-1.6\\) cm/min (the base is shrinking)</p>",
+    "my": "<p class=\"ans\">\\(\\dfrac{db}{dt}=-1.6\\) cm/min (အခြေ ကျုံ့နေသည်)</p>"
+  },
+  "ca022c968599": {
+    "en": "<p>Using Pythagoras or a circle formula. Read what the problem is about: area of a triangle → \\(A=\\frac12bh\\).</p>",
+    "my": "<p>Pythagoras သို့မဟုတ် စက်ဝိုင်း ပုံသေနည်းကို သုံးခြင်း။ ပုစ္ဆာ ဘာအကြောင်း ဖြစ်သည်ကို ဖတ်ပါ— တြိဂံ၏ ဧရိယာ → \\(A=\\frac12bh\\)။</p>"
+  },
+  "f80b30f75bef": {
+    "en": "<b>Pick the equation that connects the quantities in the question:</b> area, base and altitude. There's no hypotenuse here, so it is <b>not</b> Pythagoras.",
+    "my": "<b>မေးခွန်းရှိ ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရွေးပါ—</b> ဧရိယာ၊ အခြေနှင့် အမြင့်။ ဤနေရာတွင် hypotenuse မရှိသဖြင့် Pythagoras <b>မဟုတ်</b>ပါ။"
+  },
+  "be555868a307": {
+    "en": "We need the base at this moment; get it from the area formula.",
+    "my": "ဤအချိန်တွင် အခြေကို လိုသည်၊ ဧရိယာ ပုံသေနည်းမှ ရယူပါ။"
+  },
+  "5289072ef688": {
+    "en": "Differentiate in \\(t\\). Both \\(b\\) and \\(h\\) change, so \\(bh\\) needs the <b>product rule</b>.",
+    "my": "\\(t\\) ဖြင့် differentiate လုပ်ပါ။ \\(b\\) နှင့် \\(h\\) နှစ်ခုစလုံး ပြောင်းသဖြင့် \\(bh\\) သည် <b>product rule (မြှောက်လဒ် စည်းမျဉ်း)</b> လိုသည်။"
+  },
+  "eeaabb623fa6": {
+    "en": "Now plug in.",
+    "my": "ယခု အစားသွင်းပါ။"
+  },
+  "264504bf2d0a": {
+    "en": "Multiply by 2, subtract 20, divide by 10. Negative means the base is getting shorter.",
+    "my": "2 ဖြင့် မြှောက်၊ 20 နုတ်၊ 10 ဖြင့် စားပါ။ အနုတ် ဆိုသည်မှာ အခြေ တိုလာခြင်း ဖြစ်သည်။"
+  },
+  "57eb2318c6a9": {
+    "en": "Find the differential \\(dy\\) and evaluate it for \\(y=x^2+2x\\), \\(x=1\\), \\(dx=\\frac12\\).",
+    "my": "differential \\(dy\\) ကို ရှာ၍ \\(y=x^2+2x\\)၊ \\(x=1\\)၊ \\(dx=\\frac12\\) အတွက် တွက်ပါ။"
+  },
+  "019833501917": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differential: take the derivative and attach \\(dx\\).</p>\\[\\displaystyle dy=f'(x)\\,dx=(2x+2)\\,dx\\]<p><strong>Step 2.</strong> Plug in \\(x=1\\) and \\(dx=\\frac12\\).</p>\\[\\displaystyle dy=(2\\cdot1+2)\\cdot\\tfrac12=2\\]<p><strong>What you found:</strong></p><ul><li>\\(dy=2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> differential— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ယူ၍ \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=f'(x)\\,dx=(2x+2)\\,dx\\]<p><strong>အဆင့် ၂။</strong> \\(x=1\\) နှင့် \\(dx=\\frac12\\) ကို အစားသွင်းပါ။</p>\\[\\displaystyle dy=(2\\cdot1+2)\\cdot\\tfrac12=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dy=2\\)</li></ul></div>"
+  },
+  "375238789098": {
+    "en": "Differential: take the derivative and attach \\(dx\\).",
+    "my": "differential— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ယူ၍ \\(dx\\) ကို တွဲပါ။"
+  },
+  "b8b785b53f7f": {
+    "en": "Plug in \\(x=1\\) and \\(dx=\\frac12\\).",
+    "my": "\\(x=1\\) နှင့် \\(dx=\\frac12\\) ကို အစားသွင်းပါ။"
+  },
+  "c3463ea4ab2c": {
+    "en": "Use the definition of the hyperbolic function to find \\(\\displaystyle\\lim_{x\\to\\infty}\\tanh x\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to\\infty}\\tanh x\\) ကို ရှာရန် hyperbolic function (ဖန်ရှင်) ၏ အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ။"
+  },
+  "013e89ef4aaa": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> “Use the definition” means write it in exponentials. Just writing \\(\\frac{\\sinh x}{\\cosh x}\\) and the answer doesn't show why.</p>\\[\\displaystyle \\tanh x=\\frac{\\sinh x}{\\cosh x}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\]<p><strong>Step 2.</strong> Divide top and bottom by the biggest term, \\(e^x\\) (same as multiplying by \\(e^{-x}\\)).</p>\\[\\displaystyle =\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\cdot\\frac{e^{-x}}{e^{-x}}=\\frac{1-e^{-2x}}{1+e^{-2x}}\\]<p><strong>Step 3.</strong> \\(e^{-2x}=\\frac{1}{e^{2x}}\\), and the bottom grows without bound.</p>\\[\\displaystyle x\\to\\infty:\\ e^{-2x}\\to0\\]<p><strong>Step 4.</strong> Substitute the limit.</p>\\[\\displaystyle \\lim_{x\\to\\infty}\\tanh x=\\frac{1-0}{1+0}=1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> “အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ” ဆိုသည်မှာ exponential များဖြင့် ရေးရန် ဖြစ်သည်။ \\(\\frac{\\sinh x}{\\cosh x}\\) နှင့် အဖြေကိုသာ ရေးခြင်းက အကြောင်းရင်းကို မပြပါ။</p>\\[\\displaystyle \\tanh x=\\frac{\\sinh x}{\\cosh x}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်နှင့် အောက်ကို အကြီးဆုံး term \\(e^x\\) ဖြင့် စားပါ (\\(e^{-x}\\) ဖြင့် မြှောက်ခြင်းနှင့် အတူတူ)။</p>\\[\\displaystyle =\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\cdot\\frac{e^{-x}}{e^{-x}}=\\frac{1-e^{-2x}}{1+e^{-2x}}\\]<p><strong>အဆင့် ၃။</strong> \\(e^{-2x}=\\frac{1}{e^{2x}}\\)၊ အောက်ပိုင်းသည် အကန့်အသတ်မရှိ ကြီးလာသည်။</p>\\[\\displaystyle x\\to\\infty:\\ e^{-2x}\\to0\\]<p><strong>အဆင့် ၄။</strong> limit (ကန့်သတ်တန်ဖိုး) ကို အစားသွင်းပါ။</p>\\[\\displaystyle \\lim_{x\\to\\infty}\\tanh x=\\frac{1-0}{1+0}=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim=1\\)</li></ul></div>"
+  },
+  "3548648d75e9": {
+    "en": "<p>Writing only \\(\\frac{\\sinh x}{\\cosh x}=1\\). The question asks for the exponential definition and the dividing step.</p>",
+    "my": "<p>\\(\\frac{\\sinh x}{\\cosh x}=1\\) ကိုသာ ရေးခြင်း။ မေးခွန်းက exponential အဓိပ္ပာယ်ဖွင့်ဆိုချက်နှင့် စားသည့် အဆင့်ကို တောင်းသည်။</p>"
+  },
+  "0a5b0b5f83df": {
+    "en": "“Use the definition” means write it in exponentials. Just writing \\(\\frac{\\sinh x}{\\cosh x}\\) and the answer doesn't show why.",
+    "my": "“အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ” ဆိုသည်မှာ exponential များဖြင့် ရေးရန် ဖြစ်သည်။ \\(\\frac{\\sinh x}{\\cosh x}\\) နှင့် အဖြေကိုသာ ရေးခြင်းက အကြောင်းရင်းကို မပြပါ။"
+  },
+  "d26713c19681": {
+    "en": "Divide top and bottom by the biggest term, \\(e^x\\) (same as multiplying by \\(e^{-x}\\)).",
+    "my": "အပေါ်နှင့် အောက်ကို အကြီးဆုံး term \\(e^x\\) ဖြင့် စားပါ (\\(e^{-x}\\) ဖြင့် မြှောက်ခြင်းနှင့် အတူတူ)။"
+  },
+  "ee05956aba80": {
+    "en": "\\(e^{-2x}=\\frac{1}{e^{2x}}\\), and the bottom grows without bound.",
+    "my": "\\(e^{-2x}=\\frac{1}{e^{2x}}\\)၊ အောက်ပိုင်းသည် အကန့်အသတ်မရှိ ကြီးလာသည်။"
+  },
+  "dfbadced87c4": {
+    "en": "Substitute the limit.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) ကို အစားသွင်းပါ။"
+  },
+  "49042b14e013": {
+    "en": "Find the derivative of \\(f(x)=\\tanh\\sqrt{x^2+4}\\).",
+    "my": "\\(f(x)=\\tanh\\sqrt{x^2+4}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ရှာပါ။"
+  },
+  "e0bafd22ca26": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer tanh, inner square root.</p>\\[\\begin{gathered}\\displaystyle f=\\tanh u\\\\\\displaystyle u=\\sqrt{x^2+4}\\end{gathered}\\]<p><strong>Step 2.</strong> Hyperbolic table: \\((\\tanh x)'=\\operatorname{sech}^2x\\), same as \\((\\tan x)'=\\sec^2x\\).</p>\\[\\displaystyle (\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\]<p><strong>Step 3.</strong> \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\) with \\(w=x^2+4\\).</p>\\[\\displaystyle u'=\\frac{2x}{2\\sqrt{x^2+4}}=\\frac{x}{\\sqrt{x^2+4}}\\]<p><strong>Step 4.</strong> Multiply.</p>\\[\\displaystyle f'(x)=\\operatorname{sech}^2\\!\\big(\\sqrt{x^2+4}\\big)\\cdot\\frac{x}{\\sqrt{x^2+4}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\sqrt{x^2+4}\\)</li><li>\\(u'=\\frac x{\\sqrt{x^2+4}}\\)</li><li>\\(f'=\\frac{x\\operatorname{sech}^2\\sqrt{x^2+4}}{\\sqrt{x^2+4}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် tanh၊ အတွင်း square root။</p>\\[\\begin{gathered}\\displaystyle f=\\tanh u\\\\\\displaystyle u=\\sqrt{x^2+4}\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> hyperbolic ဇယား— \\((\\tanh x)'=\\operatorname{sech}^2x\\)၊ \\((\\tan x)'=\\sec^2x\\) နှင့် တူသည်။</p>\\[\\displaystyle (\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\]<p><strong>အဆင့် ၃။</strong> \\(w=x^2+4\\) ဖြင့် \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\)။</p>\\[\\displaystyle u'=\\frac{2x}{2\\sqrt{x^2+4}}=\\frac{x}{\\sqrt{x^2+4}}\\]<p><strong>အဆင့် ၄။</strong> မြှောက်ပါ။</p>\\[\\displaystyle f'(x)=\\operatorname{sech}^2\\!\\big(\\sqrt{x^2+4}\\big)\\cdot\\frac{x}{\\sqrt{x^2+4}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\sqrt{x^2+4}\\)</li><li>\\(u'=\\frac x{\\sqrt{x^2+4}}\\)</li><li>\\(f'=\\frac{x\\operatorname{sech}^2\\sqrt{x^2+4}}{\\sqrt{x^2+4}}\\)</li></ul></div>"
+  },
+  "173e87054023": {
+    "en": "<p>Copying \\(\\tanh\\) unchanged. The derivative of tanh is \\(\\operatorname{sech}^2\\), and the chain rule adds \\(u'\\).</p>",
+    "my": "<p>\\(\\tanh\\) ကို မပြောင်းဘဲ ကူးခြင်း။ tanh ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\operatorname{sech}^2\\) ဖြစ်ပြီး chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(u'\\) ကို ထည့်ပေးသည်။</p>"
+  },
+  "c3d60d8cb612": {
+    "en": "Outer tanh, inner square root.",
+    "my": "အပြင် tanh၊ အတွင်း square root။"
+  },
+  "4dc131831f71": {
+    "en": "Hyperbolic table: \\((\\tanh x)'=\\operatorname{sech}^2x\\), same as \\((\\tan x)'=\\sec^2x\\).",
+    "my": "hyperbolic ဇယား— \\((\\tanh x)'=\\operatorname{sech}^2x\\)၊ \\((\\tan x)'=\\sec^2x\\) နှင့် တူသည်။"
+  },
+  "a9f24edda569": {
+    "en": "Find the absolute maximum and minimum values of \\(f(x)=\\dfrac{x}{x^2+1}\\) on \\([0,2]\\).",
+    "my": "\\([0,2]\\) ပေါ်ရှိ \\(f(x)=\\dfrac{x}{x^2+1}\\) ၏ absolute maximum (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် minimum တန်ဖိုးများကို ရှာပါ။"
+  },
+  "556f77a75a88": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Step 1 of the Closed Interval Method: the derivative. Quotient rule.</p>\\[\\begin{gathered}\\displaystyle hi=x\\\\\\displaystyle lo=x^2+1\\end{gathered}\\]<p><strong>Step 2.</strong> Low d-high minus high d-low. The low \\((x^2+1)\\) goes first.</p>\\[\\displaystyle f'(x)=\\frac{(x^2+1)(1)-x(2x)}{(x^2+1)^2}\\]<p><strong>Step 3.</strong> \\(x^2+1-2x^2=1-x^2\\).</p>\\[\\displaystyle f'(x)=\\frac{1-x^2}{(x^2+1)^2}\\]<p><strong>Step 4.</strong> Critical numbers: top = 0. The bottom is never 0. \\(-1\\) is outside \\([0,2]\\), so drop it.</p>\\[\\displaystyle 1-x^2=0\\Rightarrow x=\\pm1;\\ \\text{keep }x=1\\]<p><strong>Step 5.</strong> Evaluate the <b>original</b> \\(f\\) at the critical number and both endpoints.</p>\\[\\begin{gathered}\\displaystyle f(0)=0\\\\\\displaystyle f(1)=\\tfrac12\\\\\\displaystyle f(2)=\\tfrac25\\end{gathered}\\]<p><strong>Step 6.</strong> Compare: \\(\\frac12=0.5>\\frac25=0.4>0\\).</p>\\[\\begin{gathered}\\displaystyle \\max=f(1)=\\tfrac12\\\\\\displaystyle \\min=f(0)=0\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(hi'=1\\)</li><li>\\(lo'=2x\\)</li><li>\\(f'=\\frac{1-x^2}{(x^2+1)^2}\\)</li><li>\\(f(0)=0\\)</li><li>\\(f(1)=\\tfrac12\\)</li><li>\\(f(2)=\\tfrac25\\)</li><li>\\(\\max=\\tfrac12\\)</li><li>\\(\\min=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method ၏ အဆင့် 1— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။ quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\begin{gathered}\\displaystyle hi=x\\\\\\displaystyle lo=x^2+1\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)။ အောက် \\((x^2+1)\\) ကို အရင် ထားပါ။</p>\\[\\displaystyle f'(x)=\\frac{(x^2+1)(1)-x(2x)}{(x^2+1)^2}\\]<p><strong>အဆင့် ၃။</strong> \\(x^2+1-2x^2=1-x^2\\).</p>\\[\\displaystyle f'(x)=\\frac{1-x^2}{(x^2+1)^2}\\]<p><strong>အဆင့် ၄။</strong> critical number (အရေးပါသော ကိန်း) များ— အပေါ် = 0။ အောက်သည် ဘယ်တော့မှ 0 မဖြစ်ပါ။ \\(-1\\) သည် \\([0,2]\\) ပြင်ပတွင် ရှိသဖြင့် ဖယ်ပါ။</p>\\[\\displaystyle 1-x^2=0\\Rightarrow x=\\pm1;\\ \\text{keep }x=1\\]<p><strong>အဆင့် ၅။</strong> <b>မူလ</b> \\(f\\) ကို critical number (အရေးပါသော ကိန်း) နှင့် အစွန်း နှစ်ခုစလုံးတွင် တွက်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(0)=0\\\\\\displaystyle f(1)=\\tfrac12\\\\\\displaystyle f(2)=\\tfrac25\\end{gathered}\\]<p><strong>အဆင့် ၆။</strong> နှိုင်းယှဉ်ပါ— \\(\\frac12=0.5>\\frac25=0.4>0\\)။</p>\\[\\begin{gathered}\\displaystyle \\max=f(1)=\\tfrac12\\\\\\displaystyle \\min=f(0)=0\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(hi'=1\\)</li><li>\\(lo'=2x\\)</li><li>\\(f'=\\frac{1-x^2}{(x^2+1)^2}\\)</li><li>\\(f(0)=0\\)</li><li>\\(f(1)=\\tfrac12\\)</li><li>\\(f(2)=\\tfrac25\\)</li><li>\\(\\max=\\tfrac12\\)</li><li>\\(\\min=0\\)</li></ul></div>"
+  },
+  "0046363b6e76": {
+    "en": "<p>Swapping the quotient-rule order to \\(\\frac{(2x)(x)-(x^2+1)}{(x^2+1)^2}\\). That flips the sign of \\(f'\\), but you also must evaluate \\(f\\) (not \\(f'\\)) at the candidates.</p>",
+    "my": "<p>quotient rule (စားလဒ် စည်းမျဉ်း) အစီအစဉ်ကို \\(\\frac{(2x)(x)-(x^2+1)}{(x^2+1)^2}\\) အဖြစ် လဲခြင်း။ ၎င်းက \\(f'\\) ၏ လက္ခဏာကို ပြောင်းစေသည်၊ ထို့အပြင် ကိုယ်စားလှယ်များတွင် \\(f'\\) မဟုတ်ဘဲ \\(f\\) ကို တွက်ရမည်။</p>"
+  },
+  "b44b77cd7c5e": {
+    "en": "Step 1 of the Closed Interval Method: the derivative. Quotient rule.",
+    "my": "Closed Interval Method ၏ အဆင့် 1— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။ quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "29bc5c703363": {
+    "en": "Low d-high minus high d-low. The low \\((x^2+1)\\) goes first.",
+    "my": "အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)။ အောက် \\((x^2+1)\\) ကို အရင် ထားပါ။"
+  },
+  "2e7529eb84f0": {
+    "en": "Critical numbers: top = 0. The bottom is never 0. \\(-1\\) is outside \\([0,2]\\), so drop it.",
+    "my": "critical number (အရေးပါသော ကိန်း) များ— အပေါ် = 0။ အောက်သည် ဘယ်တော့မှ 0 မဖြစ်ပါ။ \\(-1\\) သည် \\([0,2]\\) ပြင်ပတွင် ရှိသဖြင့် ဖယ်ပါ။"
+  },
+  "5347a5528a18": {
+    "en": "Evaluate the <b>original</b> \\(f\\) at the critical number and both endpoints.",
+    "my": "<b>မူလ</b> \\(f\\) ကို critical number (အရေးပါသော ကိန်း) နှင့် အစွန်း နှစ်ခုစလုံးတွင် တွက်ပါ။"
+  },
+  "22fdb53a6335": {
+    "en": "Compare: \\(\\frac12=0.5>\\frac25=0.4>0\\).",
+    "my": "နှိုင်းယှဉ်ပါ— \\(\\frac12=0.5>\\frac25=0.4>0\\)။"
+  },
+  "c74b57ad5de8": {
+    "en": "The sequence \\(x_1,x_2,\\dots\\) converges to \\(\\sqrt[m]{a}\\) (\\(a>0\\), \\(m\\) a counting number), where (a) \\(x_1=\\,\\)? and (b) \\(x_{n+1}=\\,\\)?",
+    "my": "sequence \\(x_1,x_2,\\dots\\) သည် \\(\\sqrt[m]{a}\\) သို့ ချဉ်းကပ်သည် (\\(a>0\\)၊ \\(m\\) ရေတွက်ကိန်း)၊ (a) \\(x_1=\\,\\) ဘာလဲ၊ (b) \\(x_{n+1}=\\,\\) ဘာလဲ။"
+  },
+  "31b5999def86": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\sqrt[m]a\\) is the positive root of \\(x^m-a=0\\). This is Newton's method, which finds roots by repeatedly following tangent lines.</p>\\[\\displaystyle f(x)=x^m-a\\]<p><strong>Step 2.</strong> Newton's formula. Start from an initial guess \\(x_1\\).</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p><strong>Step 3.</strong> \\(f'(x)=mx^{m-1}\\).</p>\\[\\displaystyle =x_n-\\frac{x_n^m-a}{m\\,x_n^{m-1}}\\]<p><strong>Step 4.</strong> Split the fraction: \\(\\frac{x_n^m}{mx_n^{m-1}}=\\frac{x_n}{m}\\).</p>\\[\\displaystyle =x_n-\\frac{x_n}{m}+\\frac{a}{m\\,x_n^{m-1}}\\]<p><strong>Step 5.</strong> Factor out \\(\\frac1m\\): \\(x_n-\\frac{x_n}m=\\frac{(m-1)x_n}{m}\\).</p>\\[\\displaystyle x_{n+1}=\\frac1m\\Big[(m-1)x_n+\\frac{a}{x_n^{m-1}}\\Big]\\]<p><strong>What you found:</strong></p><ul><li>\\(x_{n+1}=\\frac1m\\left[(m-1)x_n+\\frac{a}{x_n^{m-1}}\\right]\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\sqrt[m]a\\) သည် \\(x^m-a=0\\) ၏ အပေါင်း root ဖြစ်သည်။ ၎င်းသည် Newton's method ဖြစ်ပြီး tangent line (ထိမျဉ်း) များကို ထပ်ခါထပ်ခါ လိုက်၍ root များကို ရှာသည်။</p>\\[\\displaystyle f(x)=x^m-a\\]<p><strong>အဆင့် ၂။</strong> Newton ၏ ပုံသေနည်း။ ကနဦး ခန့်မှန်းချက် \\(x_1\\) မှ စပါ။</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p><strong>အဆင့် ၃။</strong> \\(f'(x)=mx^{m-1}\\).</p>\\[\\displaystyle =x_n-\\frac{x_n^m-a}{m\\,x_n^{m-1}}\\]<p><strong>အဆင့် ၄။</strong> အပိုင်းကိန်းကို ခွဲပါ— \\(\\frac{x_n^m}{mx_n^{m-1}}=\\frac{x_n}{m}\\)။</p>\\[\\displaystyle =x_n-\\frac{x_n}{m}+\\frac{a}{m\\,x_n^{m-1}}\\]<p><strong>အဆင့် ၅။</strong> \\(\\frac1m\\) ကို factor ထုတ်ပါ— \\(x_n-\\frac{x_n}m=\\frac{(m-1)x_n}{m}\\)။</p>\\[\\displaystyle x_{n+1}=\\frac1m\\Big[(m-1)x_n+\\frac{a}{x_n^{m-1}}\\Big]\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_{n+1}=\\frac1m\\left[(m-1)x_n+\\frac{a}{x_n^{m-1}}\\right]\\)</li></ul></div>"
+  },
+  "607e45686d89": {
+    "en": "<p class=\"ans\">(a) \\(x_1\\) = any initial guess (\\(>0\\)); (b) \\(x_{n+1}=\\dfrac1m\\Big[(m-1)x_n+\\dfrac{a}{x_n^{\\,m-1}}\\Big]\\)</p>",
+    "my": "<p class=\"ans\">(a) \\(x_1\\) = မည်သည့် ကနဦး ခန့်မှန်းချက်မဆို (\\(>0\\))၊ (b) \\(x_{n+1}=\\dfrac1m\\Big[(m-1)x_n+\\dfrac{a}{x_n^{\\,m-1}}\\Big]\\)</p>"
+  },
+  "27e7b9b11327": {
+    "en": "\\(\\sqrt[m]a\\) is the positive root of \\(x^m-a=0\\). This is Newton's method, which finds roots by repeatedly following tangent lines.",
+    "my": "\\(\\sqrt[m]a\\) သည် \\(x^m-a=0\\) ၏ အပေါင်း root ဖြစ်သည်။ ၎င်းသည် Newton's method ဖြစ်ပြီး tangent line (ထိမျဉ်း) များကို ထပ်ခါထပ်ခါ လိုက်၍ root များကို ရှာသည်။"
+  },
+  "f8d90f6103dc": {
+    "en": "Newton's formula. Start from an initial guess \\(x_1\\).",
+    "my": "Newton ၏ ပုံသေနည်း။ ကနဦး ခန့်မှန်းချက် \\(x_1\\) မှ စပါ။"
+  },
+  "47098a95b010": {
+    "en": "Split the fraction: \\(\\frac{x_n^m}{mx_n^{m-1}}=\\frac{x_n}{m}\\).",
+    "my": "အပိုင်းကိန်းကို ခွဲပါ— \\(\\frac{x_n^m}{mx_n^{m-1}}=\\frac{x_n}{m}\\)။"
+  },
+  "c878725777e3": {
+    "en": "Factor out \\(\\frac1m\\): \\(x_n-\\frac{x_n}m=\\frac{(m-1)x_n}{m}\\).",
+    "my": "\\(\\frac1m\\) ကို factor ထုတ်ပါ— \\(x_n-\\frac{x_n}m=\\frac{(m-1)x_n}{m}\\)။"
+  },
+  "f4a8f996d97c": {
+    "en": "The mistakes that cost the most points",
+    "my": "အမှတ် အများဆုံး ဆုံးရှုံးစေသော အမှားများ"
+  },
+  "aecd7ca22af9": {
+    "en": "Quotient rule order",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) အစီအစဉ်"
+  },
+  "cec3f6972bfe": {
+    "en": "<p>It's <b>low</b> d-high <b>minus</b> high d-low. Swapping the order flips the sign of the whole answer. Write \\(lo\\), \\(hi\\), \\(lo'\\), \\(hi'\\) before you start.</p>",
+    "my": "<p><b>အောက်</b> × d(အပေါ်) <b>နုတ်</b> အပေါ် × d(အောက်) ဖြစ်သည်။ အစီအစဉ် လဲလျှင် အဖြေ တစ်ခုလုံး၏ လက္ခဏာ ပြောင်းသည်။ မစမီ \\(lo\\)၊ \\(hi\\)၊ \\(lo'\\)၊ \\(hi'\\) ကို ရေးပါ။</p>"
+  },
+  "db20645df9f9": {
+    "en": "Missing the chain-rule factor",
+    "my": "chain-rule factor ကျန်ခဲ့ခြင်း"
+  },
+  "34e086ba485c": {
+    "en": "<p>\\(\\tanh\\sqrt{x^2+4}\\), \\(e^{\\tan\\theta}\\), \\(\\cos(\\theta^2)\\): every inside needs its derivative multiplied on.</p>",
+    "my": "<p>\\(\\tanh\\sqrt{x^2+4}\\)၊ \\(e^{\\tan\\theta}\\)၊ \\(\\cos(\\theta^2)\\)— အတွင်းတိုင်းတွင် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို မြှောက်ရမည်။</p>"
+  },
+  "80b0b1ec1445": {
+    "en": "Exponent vs. power",
+    "my": "exponent (ထပ်ကိန်း) နှင့် power"
+  },
+  "7595a7498a35": {
+    "en": "<p>\\(10^{2\\sqrt t}\\) (variable on top): \\(b^u\\ln b\\cdot u'\\). \\(x^{10}\\) (variable on the bottom): power rule. \\(x^{e^x}\\) (both): log differentiation.</p>",
+    "my": "<p>\\(10^{2\\sqrt t}\\) (variable အပေါ်တွင်)— \\(b^u\\ln b\\cdot u'\\)။ \\(x^{10}\\) (variable အောက်တွင်)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ \\(x^{e^x}\\) (နှစ်ခုစလုံး)— log differentiation။</p>"
+  },
+  "851ff00356e7": {
+    "en": "Wrong equation in related rates",
+    "my": "related rates (ဆက်စပ်နှုန်းများ) တွင် ညီမျှခြင်း မှားခြင်း"
+  },
+  "0914129c0942": {
+    "en": "<p>Use the formula for what the problem is about: area → \\(A=\\frac12bh\\), volume of a sphere → \\(V=\\frac43\\pi r^3\\), distance → Pythagoras.</p>",
+    "my": "<p>ပုစ္ဆာ၏ အကြောင်းအရာအတွက် ပုံသေနည်းကို သုံးပါ— ဧရိယာ → \\(A=\\frac12bh\\)၊ sphere ၏ ထုထည် → \\(V=\\frac43\\pi r^3\\)၊ အကွာအဝေး → Pythagoras။</p>"
+  },
+  "17494ae9dc4c": {
+    "en": "Not simplifying with the original equation",
+    "my": "မူလ ညီမျှခြင်းဖြင့် ရိုးရှင်းအောင် မလုပ်ခြင်း"
+  },
+  "f275a99cce88": {
+    "en": "<p>For \\(y''\\) problems, the last step is often replacing \\(x^2+y^2\\) (or similar) with the constant from the original equation.</p>",
+    "my": "<p>\\(y''\\) ပုစ္ဆာများအတွက် နောက်ဆုံး အဆင့်သည် များသောအားဖြင့် \\(x^2+y^2\\) (သို့မဟုတ် ဆင်တူ) ကို မူလ ညီမျှခြင်းမှ ကိန်းသေဖြင့် အစားထိုးခြင်း ဖြစ်သည်။</p>"
   }
 }

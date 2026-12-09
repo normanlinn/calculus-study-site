@@ -46,5 +46,449 @@
   "e770e07e58ec": {
     "en": "<p>\\(\\frac{x^2+1}{x}=x+\\frac1x\\), and \\(\\frac1x\\to0\\).</p>",
     "my": "<p>\\(\\frac{x^2+1}{x}=x+\\frac1x\\) နှင့် \\(\\frac1x\\to0\\)။</p>"
+  },
+  "aca7c03d6143": {
+    "en": "Quick quiz",
+    "my": "Quick quiz"
+  },
+  "9e2eb681fa23": {
+    "en": "Fast multiple-choice questions with instant feedback. Pick the Final set, one exam or quiz, or Everything for every question.",
+    "my": "ချက်ချင်း တုံ့ပြန်ချက်ပါသော မြန်ဆန်သည့် multiple-choice မေးခွန်းများ။ Final အစုံ၊ စာမေးပွဲ သို့မဟုတ် quiz တစ်ခု၊ သို့မဟုတ် မေးခွန်းအားလုံးအတွက် Everything ကို ရွေးပါ။"
+  },
+  "b50ebb7d0f4c": {
+    "en": "Arctan chain rule \\(\\dfrac{u'}{1+u^2}\\) with \\(u=e^x\\): \\(u'=e^x\\) and \\(u^2=(e^x)^2=e^{2x}\\), not \\(e^{x^2}\\).",
+    "my": "\\(u=e^x\\) ဖြင့် arctan chain rule (ကွင်းဆက် စည်းမျဉ်း) \\(\\dfrac{u'}{1+u^2}\\)— \\(u'=e^x\\) နှင့် \\(u^2=(e^x)^2=e^{2x}\\)၊ \\(e^{x^2}\\) မဟုတ်ပါ။"
+  },
+  "039d397e77a7": {
+    "en": "\\(\\dfrac{u'}{\\sqrt{1-u^2}}\\) with \\(u=3x\\): \\(u'=3\\), \\(u^2=9x^2\\). Only \\(\\cos^{-1}\\) gets the minus.",
+    "my": "\\(u=3x\\) ဖြင့် \\(\\dfrac{u'}{\\sqrt{1-u^2}}\\)— \\(u'=3\\)၊ \\(u^2=9x^2\\)။ \\(\\cos^{-1}\\) သာ အနုတ် ရသည်။"
+  },
+  "afc8e06bdc6f": {
+    "en": "\\((\\ln u)'=\\dfrac{u'}{u}\\): derivative of the inside over the inside.",
+    "my": "\\((\\ln u)'=\\dfrac{u'}{u}\\)— အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။"
+  },
+  "f5f31bf2f8f1": {
+    "en": "Logs <b>divide</b> by \\(\\ln b\\): \\((\\log_b x)'=\\dfrac{1}{x\\ln b}\\). Exponentials multiply: \\((b^x)'=b^x\\ln b\\).",
+    "my": "log များသည် \\(\\ln b\\) ဖြင့် <b>စား</b>သည်— \\((\\log_b x)'=\\dfrac{1}{x\\ln b}\\)။ exponential များသည် မြှောက်သည်— \\((b^x)'=b^x\\ln b\\)။"
+  },
+  "ae01a93b03f1": {
+    "en": "Variable base <i>and</i> exponent, so use log differentiation: \\(\\ln y=x\\ln x\\Rightarrow \\dfrac{y'}{y}=\\ln x+1\\).",
+    "my": "variable သည် အခြေ <i>နှင့်</i> ထပ်ကိန်း နှစ်ခုစလုံးတွင် ရှိသဖြင့် log differentiation ကို သုံးပါ— \\(\\ln y=x\\ln x\\Rightarrow \\dfrac{y'}{y}=\\ln x+1\\)။"
+  },
+  "31b0f8ef3ff9": {
+    "en": "<b>6.</b> §3.9 · A circle's radius grows at 2 cm/s. How fast is the area growing when \\(r=5\\) cm?",
+    "my": "<b>6.</b> §3.9 · စက်ဝိုင်း၏ အချင်းဝက်သည် 2 cm/s ဖြင့် ကြီးလာသည်။ \\(r=5\\) cm ဖြစ်သည့်အခါ ဧရိယာ ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "a0a864ec5d02": {
+    "en": "\\(10\\pi\\) cm²/s",
+    "my": "\\(10\\pi\\) cm²/s"
+  },
+  "5dece4a89647": {
+    "en": "\\(25\\pi\\) cm²/s",
+    "my": "\\(25\\pi\\) cm²/s"
+  },
+  "adf1e5d94b9d": {
+    "en": "\\(20\\pi\\) cm²/s",
+    "my": "\\(20\\pi\\) cm²/s"
+  },
+  "31029645cc0d": {
+    "en": "\\(4\\pi\\) cm²/s",
+    "my": "\\(4\\pi\\) cm²/s"
+  },
+  "73e1492e0b47": {
+    "en": "<b>7.</b> §3.9 · In a related-rates problem, when do you plug in the numbers for “this moment”?",
+    "my": "<b>7.</b> §3.9 · related-rates ပုစ္ဆာတွင် “ဤအချိန်” အတွက် ကိန်းများကို ဘယ်အချိန် အစားသွင်းသနည်း။"
+  },
+  "12f61f4e30b4": {
+    "en": "Differentiate first, then substitute. If you plug in a changing value too early it becomes a constant and its rate turns into 0.",
+    "my": "အရင် differentiate လုပ်ပြီးမှ အစားသွင်းပါ။ ပြောင်းနေသော တန်ဖိုးကို စောစော အစားသွင်းလျှင် ကိန်းသေ ဖြစ်သွား၍ ၎င်း၏ နှုန်း 0 ဖြစ်သွားသည်။"
+  },
+  "16f12619bbb1": {
+    "en": "Before writing the equation",
+    "my": "ညီမျှခြင်း မရေးမီ"
+  },
+  "ae5acea9a1a3": {
+    "en": "Before differentiating",
+    "my": "differentiate မလုပ်မီ"
+  },
+  "20d0671609fc": {
+    "en": "After differentiating",
+    "my": "differentiate လုပ်ပြီးနောက်"
+  },
+  "0af734afccca": {
+    "en": "It doesn't matter",
+    "my": "အရေးမကြီးပါ"
+  },
+  "9576076d1aff": {
+    "en": "<b>8.</b> §3.9 · A ladder slides with \\(x^2+y^2=25\\). Differentiating with respect to \\(t\\) gives",
+    "my": "<b>8.</b> §3.9 · လှေကားတစ်ခုသည် \\(x^2+y^2=25\\) ဖြင့် လျှောသည်။ \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်လျှင် ရသည်မှာ"
+  },
+  "767d6855c97b": {
+    "en": "Each variable gets its own rate by the chain rule, and the constant 25 differentiates to 0.",
+    "my": "variable တစ်ခုစီသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြင့် ၎င်း၏ ကိုယ်ပိုင် နှုန်းကို ရပြီး ကိန်းသေ 25 ကို differentiate လုပ်လျှင် 0 ဖြစ်သည်။"
+  },
+  "d2f4e71f8060": {
+    "en": "<b>9.</b> §3.10 · The linearization of \\(f(x)=\\sqrt x\\) at \\(a=4\\) is",
+    "my": "<b>9.</b> §3.10 · \\(a=4\\) ရှိ \\(f(x)=\\sqrt x\\) ၏ linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) သည်"
+  },
+  "fa090f2edfcd": {
+    "en": "<b>10.</b> §3.10 · The differential of \\(y=x^3\\) is",
+    "my": "<b>10.</b> §3.10 · \\(y=x^3\\) ၏ differential သည်"
+  },
+  "f253bcfb04ab": {
+    "en": "\\(dy=f'(x)\\,dx\\). Don't forget the \\(dx\\).",
+    "my": "\\(dy=f'(x)\\,dx\\)။ \\(dx\\) ကို မမေ့ပါနှင့်။"
+  },
+  "87da1152e268": {
+    "en": "<b>11.</b> §3.10 · Using \\(e^x\\approx1+x\\) near 0, \\(e^{0.02}\\approx\\)",
+    "my": "<b>11.</b> §3.10 · 0 အနီးတွင် \\(e^x\\approx1+x\\) ကို သုံး၍ \\(e^{0.02}\\approx\\)"
+  },
+  "3901ca4b58fe": {
+    "en": "No minus sign, unlike \\((\\cos x)'=-\\sin x\\).",
+    "my": "\\((\\cos x)'=-\\sin x\\) နှင့် မတူဘဲ အနုတ် လက္ခဏာ မပါ။"
+  },
+  "2da05c9f5b07": {
+    "en": "<b>13.</b> §3.11 · Which identity is true?",
+    "my": "<b>13.</b> §3.11 · မည်သည့် identity မှန်သနည်း။"
+  },
+  "05075338d45f": {
+    "en": "Plug in the definitions: \\(\\left(\\frac{e^x+e^{-x}}2\\right)^2-\\left(\\frac{e^x-e^{-x}}2\\right)^2=\\frac{4}{4}=1\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်များကို အစားသွင်းပါ— \\(\\left(\\frac{e^x+e^{-x}}2\\right)^2-\\left(\\frac{e^x-e^{-x}}2\\right)^2=\\frac{4}{4}=1\\)။"
+  },
+  "87cad40e7bf0": {
+    "en": "<b>14.</b> §3.11 · \\(\\sinh 0\\) and \\(\\cosh 0\\) are",
+    "my": "<b>14.</b> §3.11 · \\(\\sinh 0\\) နှင့် \\(\\cosh 0\\) သည်"
+  },
+  "45a471f2ae19": {
+    "en": "\\(\\sinh0=\\frac{1-1}2=0\\), \\(\\cosh0=\\frac{1+1}2=1\\). Same as \\(\\sin0\\), \\(\\cos0\\).",
+    "my": "\\(\\sinh0=\\frac{1-1}2=0\\)၊ \\(\\cosh0=\\frac{1+1}2=1\\)။ \\(\\sin0\\)၊ \\(\\cos0\\) နှင့် တူသည်။"
+  },
+  "6bd88b84a4d1": {
+    "en": "<b>15.</b> §4.1 · The critical numbers of \\(f(x)=x^3-3x\\) are",
+    "my": "<b>15.</b> §4.1 · \\(f(x)=x^3-3x\\) ၏ critical number (အရေးပါသော ကိန်း) များသည်"
+  },
+  "c46e38695afd": {
+    "en": "\\(x=0\\) only",
+    "my": "\\(x=0\\) သာ"
+  },
+  "a9fe5a1de3ac": {
+    "en": "<b>16.</b> §4.1 · On a closed interval \\([a,b]\\), the absolute max of a continuous \\(f\\) can only be at",
+    "my": "<b>16.</b> §4.1 · closed interval \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) \\(f\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) သည် ဤနေရာများတွင်သာ ရှိနိုင်သည်"
+  },
+  "7a483fb2edad": {
+    "en": "Closed Interval Method: list the critical numbers inside \\([a,b]\\) and both endpoints, evaluate \\(f\\) at each, and pick the largest.",
+    "my": "Closed Interval Method— \\([a,b]\\) အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များနှင့် အစွန်း နှစ်ခုစလုံးကို စာရင်းလုပ်၍ တစ်ခုစီတွင် \\(f\\) ကို တွက်ပြီး အကြီးဆုံးကို ရွေးပါ။"
+  },
+  "4b29de32cce8": {
+    "en": "points where \\(f'=0\\)",
+    "my": "\\(f'=0\\) ဖြစ်သည့် အမှတ်များ"
+  },
+  "b0118d42fd4e": {
+    "en": "the endpoints",
+    "my": "အစွန်းများ"
+  },
+  "5a96880d0cc1": {
+    "en": "critical numbers or endpoints",
+    "my": "critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်းများ"
+  },
+  "798bd1abe514": {
+    "en": "points where \\(f''=0\\)",
+    "my": "\\(f''=0\\) ဖြစ်သည့် အမှတ်များ"
+  },
+  "350e28770376": {
+    "en": "<b>17.</b> §4.1 · The absolute max of \\(f(x)=x^2\\) on \\([-1,2]\\) is",
+    "my": "<b>17.</b> §4.1 · \\([-1,2]\\) ပေါ်ရှိ \\(f(x)=x^2\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) သည်"
+  },
+  "fd5b7d22bdb4": {
+    "en": "Candidates: \\(f(-1)=1\\), \\(f(0)=0\\) (critical number), \\(f(2)=4\\). The max is at an endpoint.",
+    "my": "ဖြစ်နိုင်ချေများ— \\(f(-1)=1\\)၊ \\(f(0)=0\\) (critical number (အရေးပါသော ကိန်း))၊ \\(f(2)=4\\)။ max သည် အစွန်းတွင် ရှိသည်။"
+  },
+  "0e5ed4c27167": {
+    "en": "<b>18.</b> §4.1 · Is \\(x=\\tfrac12\\) a critical number of \\(p(x)=\\dfrac{x^2+2}{2x-1}\\)?",
+    "my": "<b>18.</b> §4.1 · \\(x=\\tfrac12\\) သည် \\(p(x)=\\dfrac{x^2+2}{2x-1}\\) ၏ critical number (အရေးပါသော ကိန်း) လား။"
+  },
+  "235cf723b635": {
+    "en": "A critical number must be in the domain of \\(f\\). \\(p\\) itself is undefined at \\(\\tfrac12\\).",
+    "my": "critical number (အရေးပါသော ကိန်း) သည် \\(f\\) ၏ domain (သတ်မှတ်နယ်) အတွင်း ရှိရမည်။ \\(p\\) ကိုယ်တိုင်သည် \\(\\tfrac12\\) တွင် မသတ်မှတ်ထားပါ။"
+  },
+  "4352b97c0578": {
+    "en": "Yes, \\(p'\\) is undefined there",
+    "my": "ဟုတ်သည်၊ \\(p'\\) သည် ထိုနေရာတွင် မသတ်မှတ်ထားပါ"
+  },
+  "a89a6e6b673c": {
+    "en": "No, \\(\\tfrac12\\) is not in the domain of \\(p\\)",
+    "my": "မဟုတ်ပါ၊ \\(\\tfrac12\\) သည် \\(p\\) ၏ domain (သတ်မှတ်နယ်) အတွင်း မရှိပါ"
+  },
+  "e2bc81ad7495": {
+    "en": "Yes, \\(p'(\\tfrac12)=0\\)",
+    "my": "ဟုတ်သည်၊ \\(p'(\\tfrac12)=0\\)"
+  },
+  "3f357d47eebd": {
+    "en": "Only if p is continuous there",
+    "my": "p သည် ထိုနေရာတွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်မှသာ"
+  },
+  "25c207ceac50": {
+    "en": "<b>2.</b> \\(f(x)=|x|\\) at \\(x=0\\) is…",
+    "my": "<b>2.</b> \\(x=0\\) ရှိ \\(f(x)=|x|\\) သည်…"
+  },
+  "98af0168d4f0": {
+    "en": "It has a corner: left slope −1, right slope +1.",
+    "my": "၎င်းတွင် ထောင့် ရှိသည်— ဘယ် slope (လျှောစောက်) −1၊ ညာ slope +1။"
+  },
+  "95320fc7ab0a": {
+    "en": "differentiable, f′(0) = 0",
+    "my": "differentiable၊ f′(0) = 0"
+  },
+  "bc6723c85387": {
+    "en": "continuous but not differentiable",
+    "my": "continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်သော်လည်း differentiable မဖြစ်"
+  },
+  "3f1b32b90afb": {
+    "en": "not continuous",
+    "my": "continuous (ပြတ်တောက်မှုမရှိသော) မဖြစ်"
+  },
+  "c6dc72e30e91": {
+    "en": "Chain rule: outer tan → sec², inner 4x → 4.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင် tan → sec²၊ အတွင်း 4x → 4။"
+  },
+  "03cfcd576132": {
+    "en": "<b>7.</b> For \\(x^2+y^2=25\\), \\(dy/dx\\) =",
+    "my": "<b>7.</b> \\(x^2+y^2=25\\) အတွက် \\(dy/dx\\) ="
+  },
+  "2c3309a2c26b": {
+    "en": "“co-” function → minus sign.",
+    "my": "“co-” function (ဖန်ရှင်) → အနုတ် လက္ခဏာ။"
+  },
+  "ff9b3322635d": {
+    "en": "\\((a^x)'=a^x\\ln a\\). Only base e has no extra factor.",
+    "my": "\\((a^x)'=a^x\\ln a\\)။ အခြေ e တွင်သာ အပို factor မပါ။"
+  },
+  "c4b0b6e3de1d": {
+    "en": "<b>1.</b> If \\(f'(x)<0\\) on \\((2,5)\\), then on \\((2,5)\\) \\(f\\) is…",
+    "my": "<b>1.</b> \\((2,5)\\) ပေါ်တွင် \\(f'(x)<0\\) ဖြစ်လျှင် \\((2,5)\\) ပေါ်တွင် \\(f\\) သည်…"
+  },
+  "3b5860614dde": {
+    "en": "<p>The sign of \\(f'\\) gives direction. Negative means going down.</p>",
+    "my": "<p>\\(f'\\) ၏ လက္ခဏာက ဦးတည်ချက်ကို ပေးသည်။ အနုတ် ဆိုသည်မှာ ဆင်းနေခြင်း ဖြစ်သည်။</p>"
+  },
+  "1f7b472684bb": {
+    "en": "increasing",
+    "my": "တက်နေသည်"
+  },
+  "a5b407920083": {
+    "en": "decreasing",
+    "my": "ကျနေသည်"
+  },
+  "6d0e61faa878": {
+    "en": "concave down",
+    "my": "concave down (အောက်သို့ ခွက်)"
+  },
+  "09cfa85f5690": {
+    "en": "concave up",
+    "my": "concave up (အပေါ်သို့ ခွက်)"
+  },
+  "57c9e148727c": {
+    "en": "<b>2.</b> \\(f'\\) changes from \\(-\\) to \\(+\\) at \\(c\\). Then \\(f(c)\\) is a…",
+    "my": "<b>2.</b> \\(f'\\) သည် \\(c\\) တွင် \\(-\\) မှ \\(+\\) သို့ ပြောင်းသည်။ ထို့ကြောင့် \\(f(c)\\) သည်…"
+  },
+  "5fac2393a3f6": {
+    "en": "<p>Down, then up: the bottom of a valley.</p>",
+    "my": "<p>ဆင်းပြီး တက်— ချိုင့်၏ အောက်ခြေ။</p>"
+  },
+  "217107966fd8": {
+    "en": "local max",
+    "my": "local max (ဒေသတွင်း အမြင့်ဆုံး)"
+  },
+  "335d9c3469b0": {
+    "en": "local min",
+    "my": "local min (ဒေသတွင်း အနိမ့်ဆုံး)"
+  },
+  "0e8d98c8d802": {
+    "en": "inflection point",
+    "my": "inflection point (ကွေးပြောင်း အမှတ်)"
+  },
+  "992a04a8e8d7": {
+    "en": "neither",
+    "my": "ဘယ်ဟာမှ မဟုတ်"
+  },
+  "4e5dab857822": {
+    "en": "<b>3.</b> Where is \\(f(x)=x^3-3x\\) concave up?",
+    "my": "<b>3.</b> \\(f(x)=x^3-3x\\) သည် ဘယ်နေရာတွင် concave up (အပေါ်သို့ ခွက်) ဖြစ်သနည်း။"
+  },
+  "fcc1974fe7bc": {
+    "en": "everywhere",
+    "my": "နေရာတိုင်း"
+  },
+  "3fa9bb9bb40d": {
+    "en": "<b>4.</b> \\(f'(2)=0\\) and \\(f''(2)=-3\\). Then at \\(x=2\\) there is a…",
+    "my": "<b>4.</b> \\(f'(2)=0\\) နှင့် \\(f''(2)=-3\\)။ ထို့ကြောင့် \\(x=2\\) တွင် ရှိသည်မှာ…"
+  },
+  "f5e0c17e7418": {
+    "en": "<p>Second Derivative Test: \\(f''<0\\) is a cap, so a max.</p>",
+    "my": "<p>Second Derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) Test— \\(f''<0\\) သည် ဦးထုပ် ဖြစ်သဖြင့် max။</p>"
+  },
+  "24e1ca25d319": {
+    "en": "the test fails",
+    "my": "test မအောင်မြင်ပါ"
+  },
+  "d4014c7f0bb9": {
+    "en": "<b>6.</b> Which of these is NOT an indeterminate form?",
+    "my": "<b>6.</b> အောက်ပါတို့အနက် indeterminate form (အဖြေမသေချာသော ပုံစံ) မဟုတ်သည်မှာ အဘယ်နည်း။"
+  },
+  "7277dcf5bc9c": {
+    "en": "<p>\\(\\frac0\\infty=0\\). Nothing to fight about.</p>",
+    "my": "<p>\\(\\frac0\\infty=0\\)။ ငြင်းခုံစရာ မရှိပါ။</p>"
+  },
+  "749a75006a71": {
+    "en": "<p>L'H three times gives \\(\\frac{e^x}{6}\\to\\infty\\). Exponentials beat powers.</p>",
+    "my": "<p>L'H သုံးကြိမ်က \\(\\frac{e^x}{6}\\to\\infty\\) ပေးသည်။ exponential များက power များကို နိုင်သည်။</p>"
+  },
+  "7b848148bd62": {
+    "en": "<b>9.</b> The slant asymptote of \\(y=\\frac{x^2+1}{x}\\) is…",
+    "my": "<b>9.</b> \\(y=\\frac{x^2+1}{x}\\) ၏ စောင်း asymptote (ချဉ်းကပ်မျဉ်း) သည်…"
+  },
+  "ada7afdb37cc": {
+    "en": "none",
+    "my": "မရှိ"
+  },
+  "c37416d0ee7a": {
+    "en": "<b>10.</b> Two positive numbers have sum 20. The largest possible product is…",
+    "my": "<b>10.</b> အပေါင်းကိန်း နှစ်ခု၏ ပေါင်းလဒ်သည် 20 ဖြစ်သည်။ ဖြစ်နိုင်သော အကြီးဆုံး မြှောက်လဒ်သည်…"
+  },
+  "9a8f74586b86": {
+    "en": "<p>\\(P=x(20-x)\\), \\(P'=0\\) at \\(x=10\\), so \\(10\\cdot10=100\\).</p>",
+    "my": "<p>\\(P=x(20-x)\\)၊ \\(x=10\\) တွင် \\(P'=0\\)၊ ထို့ကြောင့် \\(10\\cdot10=100\\)။</p>"
+  },
+  "bec41ec00fff": {
+    "en": "<b>1.</b> Newton's method for \\(f(x)=x^2-5\\) with \\(x_1=2\\) gives \\(x_2=\\)",
+    "my": "<b>1.</b> \\(x_1=2\\) ဖြင့် \\(f(x)=x^2-5\\) အတွက် Newton's method က \\(x_2=\\) ပေးသည်"
+  },
+  "74bb6d162ccc": {
+    "en": "<b>11.</b> The most general antiderivative of \\(\\cos x+3x^2\\) is…",
+    "my": "<b>11.</b> \\(\\cos x+3x^2\\) ၏ အထွေထွေဆုံး antiderivative (ပြောင်းပြန် derivative) သည်…"
+  },
+  "fe9f536ccf21": {
+    "en": "<p>\\(\\cos\\to\\sin\\), \\(3x^2\\to x^3\\), and don't forget \\(+C\\).</p>",
+    "my": "<p>\\(\\cos\\to\\sin\\)၊ \\(3x^2\\to x^3\\)၊ \\(+C\\) ကို မမေ့ပါနှင့်။</p>"
+  },
+  "1513b1aefe30": {
+    "en": "<b>12.</b> If \\(f'(x)=\\frac1x\\) and \\(f(1)=2\\), then \\(f(x)=\\)",
+    "my": "<b>12.</b> \\(f'(x)=\\frac1x\\) နှင့် \\(f(1)=2\\) ဖြစ်လျှင် \\(f(x)=\\)"
+  },
+  "29efd9a90d08": {
+    "en": "<p>\\(f=\\ln|x|+C\\), and \\(\\ln1=0\\), so \\(C=2\\).</p>",
+    "my": "<p>\\(f=\\ln|x|+C\\)၊ \\(\\ln1=0\\)၊ ထို့ကြောင့် \\(C=2\\)။</p>"
+  },
+  "58aa3e445b37": {
+    "en": "<b>13.</b> \\(a(t)=4\\), \\(v(0)=1\\). Then \\(v(t)=\\)",
+    "my": "<b>13.</b> \\(a(t)=4\\)၊ \\(v(0)=1\\)။ ထို့ကြောင့် \\(v(t)=\\)"
+  },
+  "7269ff9c972c": {
+    "en": "<b>2.</b> \\(R_2\\) for \\(f(x)=x\\) on \\([0,2]\\) is…",
+    "my": "<b>2.</b> \\([0,2]\\) ပေါ်ရှိ \\(f(x)=x\\) အတွက် \\(R_2\\) သည်…"
+  },
+  "641d1cb0adf6": {
+    "en": "<p>\\(\\Delta x=1\\), heights \\(f(1)+f(2)=3\\).</p>",
+    "my": "<p>\\(\\Delta x=1\\)၊ အမြင့်များ \\(f(1)+f(2)=3\\)။</p>"
+  },
+  "226119060b34": {
+    "en": "<p>Equal triangles below and above the axis cancel.</p>",
+    "my": "<p>ဝင်ရိုး အောက်နှင့် အပေါ်ရှိ တူညီသော တြိဂံများ ချေပျက်သည်။</p>"
+  },
+  "c1de3a59fad0": {
+    "en": "<p>FTC 1: plug in the upper limit.</p>",
+    "my": "<p>FTC 1— အပေါ် limit (ကန့်သတ်တန်ဖိုး) ကို အစားသွင်းပါ။</p>"
+  },
+  "d6fbc68b894a": {
+    "en": "<b>7.</b> For \\(\\int 2x\\cos(x^2)\\,dx\\), the best \\(u\\) is…",
+    "my": "<b>7.</b> \\(\\int 2x\\cos(x^2)\\,dx\\) အတွက် အကောင်းဆုံး \\(u\\) သည်…"
+  },
+  "8f2d65ef74fb": {
+    "en": "<p>The inside function, whose derivative \\(2x\\) is sitting right there.</p>",
+    "my": "<p>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) ထိုနေရာတွင် ရှိနေသော အတွင်း function (ဖန်ရှင်) ။</p>"
+  },
+  "4c6d5aaf6f08": {
+    "en": "<p>Divide by the inside constant.</p>",
+    "my": "<p>အတွင်းရှိ ကိန်းသေဖြင့် စားပါ။</p>"
+  },
+  "62168835f2c0": {
+    "en": "<p>Odd function on a symmetric interval.</p>",
+    "my": "<p>symmetric interval ပေါ်ရှိ odd function (ဖန်ရှင်) ။</p>"
+  },
+  "60e841f68366": {
+    "en": "<p>Left of 3 the bottom is a tiny negative number.</p>",
+    "my": "<p>3 ၏ ဘယ်ဘက်တွင် အောက်ပိုင်းသည် အလွန်သေးသော အနုတ်ကိန်း ဖြစ်သည်။</p>"
+  },
+  "71189d9b9bc3": {
+    "en": "<p>Equal degrees: \\(\\frac42=2\\).</p>",
+    "my": "<p>degree တူ— \\(\\frac42=2\\)။</p>"
+  },
+  "91deb9a2cc6f": {
+    "en": "<p>\\(\\sqrt{x^2}=|x|=-x\\) for \\(x<0\\).</p>",
+    "my": "<p>\\(x<0\\) အတွက် \\(\\sqrt{x^2}=|x|=-x\\)။</p>"
+  },
+  "327524befbad": {
+    "en": "<p>Conjugate: \\(\\frac1{\\sqrt x+3}\\to\\frac16\\).</p>",
+    "my": "<p>conjugate (တွဲဖက်ပုံစံ)— \\(\\frac1{\\sqrt x+3}\\to\\frac16\\)။</p>"
+  },
+  "4aff931d6208": {
+    "en": "\\(f(x)=\\frac{x^2-1}{x-1}\\) at \\(x=1\\) has a…",
+    "my": "\\(x=1\\) ရှိ \\(f(x)=\\frac{x^2-1}{x-1}\\) တွင် ရှိသည်မှာ…"
+  },
+  "d7492fe564c6": {
+    "en": "<p>It cancels to \\(x+1\\): a hole at \\((1,2)\\).</p>",
+    "my": "<p>\\(x+1\\) အထိ ချေသွားသည်— \\((1,2)\\) တွင် အပေါက်။</p>"
+  },
+  "a73f5c0d85cc": {
+    "en": "jump",
+    "my": "ခုန်ခြင်း"
+  },
+  "8d5f64bf5a99": {
+    "en": "vertical asymptote",
+    "my": "ဒေါင်လိုက် asymptote (ချဉ်းကပ်မျဉ်း)"
+  },
+  "ea54fa7429dd": {
+    "en": "removable discontinuity",
+    "my": "ဖယ်ရှားနိုင်သော discontinuity (ပြတ်တောက်မှု)"
+  },
+  "515e1688e003": {
+    "en": "no discontinuity",
+    "my": "discontinuity (ပြတ်တောက်မှု) မရှိ"
+  },
+  "0e7b321ba46a": {
+    "en": "Which guarantees a root of \\(f\\) in \\((a,b)\\)?",
+    "my": "\\((a,b)\\) အတွင်း \\(f\\) ၏ root ရှိကြောင်း မည်သည့်အရာက အာမခံသနည်း။"
+  },
+  "27967de1bb80": {
+    "en": "<p>Intermediate Value Theorem: continuous plus a sign change.</p>",
+    "my": "<p>Intermediate Value Theorem (အလယ်တန်ဖိုး သီအိုရီ)— continuous (ပြတ်တောက်မှုမရှိသော) နှင့် လက္ခဏာ ပြောင်းခြင်း။</p>"
+  },
+  "3971dfa4f599": {
+    "en": "\\(f\\) continuous and \\(f(a)f(b)<0\\)",
+    "my": "\\(f\\) continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\(f(a)f(b)<0\\)"
+  },
+  "560b90ce5861": {
+    "en": "\\(f\\) differentiable",
+    "my": "\\(f\\) differentiable"
+  },
+  "ebc9ecc36e9e": {
+    "en": "\\(\\displaystyle\\lim_{h\\to0}\\frac{(1+h)^3-1}{h}\\) equals \\(f'(1)\\) for \\(f=\\)",
+    "my": "\\(f=\\) အတွက် \\(\\displaystyle\\lim_{h\\to0}\\frac{(1+h)^3-1}{h}\\) သည် \\(f'(1)\\) နှင့် ညီသည်"
+  },
+  "9956cebf9549": {
+    "en": "<p>It is \\(\\frac{f(1+h)-f(1)}h\\) with \\(f(x)=x^3\\); value 3.</p>",
+    "my": "<p>၎င်းသည် \\(f(x)=x^3\\) ဖြင့် \\(\\frac{f(1+h)-f(1)}h\\) ဖြစ်သည်၊ တန်ဖိုး 3။</p>"
+  },
+  "baa9ad336fd5": {
+    "en": "<p>QII, reference \\(\\frac\\pi3\\), cosine negative.</p>",
+    "my": "<p>QII၊ reference \\(\\frac\\pi3\\)၊ cosine အနုတ်။</p>"
+  },
+  "4e00f10a8045": {
+    "en": "<p>Only products, quotients and powers have log rules.</p>",
+    "my": "<p>မြှောက်လဒ်၊ စားလဒ် နှင့် ထပ်ကိန်းများတွင်သာ log စည်းမျဉ်းများ ရှိသည်။</p>"
+  },
+  "432922b8ed1d": {
+    "en": "doesn't simplify",
+    "my": "မရိုးရှင်းနိုင်ပါ"
   }
 }

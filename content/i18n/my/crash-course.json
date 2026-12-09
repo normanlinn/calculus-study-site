@@ -94,5 +94,641 @@
   "0264789c3272": {
     "en": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>",
     "my": "<p class=\"callout\"><strong>အကြံပြုချက်—</strong> Midterm 2 သည် Quiz 3 နှင့် Quiz 4 ပုစ္ဆာများကို မကြာခဏ ပြန်သုံးသည်။ <a href=\"/quiz-review/\">Quiz 3 &amp; 4 ပြန်လှန်ခြင်း</a>ကို လေ့လာပြီး <a href=\"/midterm-practice/\">လေ့ကျင့်ရေး စာမေးပွဲ</a> (52 မှတ်၊ 2 နာရီ) ကို ဖြေပါ။</p>"
+  },
+  "9b167fdb3f04": {
+    "en": "Midterm 2 crash course",
+    "my": "Midterm 2 crash course"
+  },
+  "63ec7db3a180": {
+    "en": "Every section on Midterm 2, from §2.8 to §4.1, in 10 short lessons. Each lesson explains the idea, gives the recipe, and walks through examples one line at a time.",
+    "my": "§2.8 မှ §4.1 အထိ Midterm 2 ရှိ အပိုင်းတိုင်းကို သင်ခန်းစာတို 10 ခုဖြင့်။ သင်ခန်းစာတစ်ခုစီက အယူအဆကို ရှင်းပြ၍ နည်းလမ်းကို ပေးကာ ဥပမာများကို တစ်ကြောင်းချင်း လုပ်ပြသည်။"
+  },
+  "d2cf389bc97a": {
+    "en": "<p>This page is the shortest path through every section on it, from §2.8 to §4.1. Each lesson gives you:</p>\n<ol class=\"steps\">\n<li><strong>The idea in plain words</strong>: what the section is actually about.</li>\n<li><strong>The recipe</strong>: the steps you follow on the exam, every time.</li>\n<li><strong>Worked examples</strong>. Click <strong>Step through it like a debugger</strong> under each one and press <strong>Step ▶</strong> (or →) one line at a time. Before each step, try to guess the next line yourself.</li>\n</ol>\n<p class=\"callout\"><strong>How to use it the night before:</strong> Part 1 is a fast refresh of §2.8–3.6 (about an hour). Part 2 teaches §3.9, §4.1, §3.10 and §3.11 from scratch (about 1½ hours), most points first. Then take the <a href=\"/midterm-2/#mock\">mock midterm</a>. Have paper next to you and write every example down as you step through it; writing it is what makes it stick.</p>",
+    "my": "<p>ဤစာမျက်နှာသည် §2.8 မှ §4.1 အထိ အပိုင်းတိုင်းကို ဖြတ်သော အတိုဆုံး လမ်း ဖြစ်သည်။ သင်ခန်းစာတစ်ခုစီက ပေးသည်—</p>\n<ol class=\"steps\">\n<li><strong>ရိုးရိုး စကားဖြင့် အယူအဆ</strong>— အပိုင်းသည် အမှန်တကယ် ဘာအကြောင်း ဖြစ်သည်။</li>\n<li><strong>နည်းလမ်း</strong>— စာမေးပွဲတွင် အကြိမ်တိုင်း လိုက်နာရမည့် အဆင့်များ။</li>\n<li><strong>လုပ်ပြထားသော ဥပမာများ</strong>။ တစ်ခုစီ အောက်ရှိ <strong>Step through it like a debugger</strong> ကို နှိပ်၍ <strong>Step ▶</strong> (သို့မဟုတ် →) ကို တစ်ကြောင်းချင်း နှိပ်ပါ။ အဆင့်တိုင်း မတိုင်မီ နောက်စာကြောင်းကို ကိုယ်တိုင် ခန့်မှန်းကြည့်ပါ။</li>\n</ol>\n<p class=\"callout\"><strong>စာမေးပွဲ မတိုင်မီ ညတွင် သုံးပုံ—</strong> အပိုင်း 1 သည် §2.8–3.6 ကို အမြန် ပြန်လည်လန်းဆန်းစေခြင်း ဖြစ်သည် (တစ်နာရီခန့်)။ အပိုင်း 2 က §3.9၊ §4.1၊ §3.10 နှင့် §3.11 ကို အစမှ သင်ပြသည် (1½ နာရီခန့်)၊ အမှတ် အများဆုံးကို အရင်။ ထို့နောက် <a href=\"/midterm-2/#mock\">mock midterm</a> ကို ဖြေပါ။ ဘေးတွင် စက္ကူ ထား၍ ဥပမာတိုင်းကို လုပ်သွားရင်း ရေးချပါ— ရေးခြင်းက မှတ်မိစေသည်။</p>"
+  },
+  "7fab8401ca8c": {
+    "en": "Part 1 · Refresh: §2.8 to §3.6",
+    "my": "အပိုင်း 1 · ပြန်လည်လန်းဆန်းခြင်း— §2.8 မှ §3.6"
+  },
+  "71f2b12ac2fc": {
+    "en": "Lesson 1 · §2.8 The derivative from the definition (10 min)",
+    "my": "သင်ခန်းစာ 1 · §2.8 အဓိပ္ပာယ်ဖွင့်ဆိုချက်မှ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (10 မိနစ်)"
+  },
+  "cf3ed5ee96bf": {
+    "en": "<p>The derivative \\(f'(x)\\) is the <strong>slope of the curve at \\(x\\)</strong>. You can't get a slope from one point, so take a second point \\(h\\) away, find the slope between them, and let \\(h\\) shrink to 0.</p>",
+    "my": "<p>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(f'(x)\\) သည် <strong>\\(x\\) ရှိ မျဉ်းကွေး၏ slope (လျှောစောက်)</strong> ဖြစ်သည်။ အမှတ် တစ်ခုတည်းမှ slope မရနိုင်သဖြင့် \\(h\\) ကွာသော ဒုတိယ အမှတ်ကို ယူ၍ ၎င်းတို့ကြား slope ကို ရှာပြီး \\(h\\) ကို 0 သို့ ကျုံ့စေပါ။</p>"
+  },
+  "ecb64ed09834": {
+    "en": "<span class=\"tag\">The definition</span>\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p><strong>Recipe:</strong> plug in \\(x+h\\), subtract \\(f(x)\\), cancel what cancels, divide out the \\(h\\), then set \\(h=0\\).</p>",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်</span>\\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p><strong>နည်းလမ်း—</strong> \\(x+h\\) ကို အစားသွင်း၍ \\(f(x)\\) ကို နုတ်ပါ၊ ချေနိုင်သည်ကို ချေ၍ \\(h\\) ကို စားထုတ်ပြီး \\(h=0\\) ထားပါ။</p>"
+  },
+  "1f56503326db": {
+    "en": "<span class=\"tag\">Tricks</span><p>Square roots: multiply by the <strong>conjugate</strong>. Fractions like \\(\\frac1x\\): use a <strong>common denominator</strong>. If nothing cancels, you made an algebra mistake.</p>",
+    "my": "<span class=\"tag\">နည်းလမ်းကောင်းများ</span><p>square root များ— <strong>conjugate (တွဲဖက်ပုံစံ)</strong> ဖြင့် မြှောက်ပါ။ \\(\\frac1x\\) ကဲ့သို့ အပိုင်းကိန်းများ— <strong>ဘုံ ပိုင်းခြေ</strong> ကို သုံးပါ။ ဘာမှ မချေလျှင် algebra အမှား လုပ်ခဲ့သည်။</p>"
+  },
+  "c40bb7354426": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Always start by writing the definition. On the exam this line alone earns credit.</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p><strong>Step 2.</strong> Replace <b>every</b> \\(x\\) in \\(f\\) with \\((x+h)\\). Keep the parentheses.</p>\\[\\displaystyle f(x+h)=(x+h)^2-3(x+h)\\]<p><strong>Step 3.</strong> Expand: \\((x+h)^2=x^2+2xh+h^2\\) (not \\(x^2+h^2\\)!).</p>\\[\\displaystyle =x^2+2xh+h^2-3x-3h\\]<p><strong>Step 4.</strong> Subtract \\(f(x)=x^2-3x\\). The \\(x^2\\) and \\(-3x\\) cancel. Everything left has an \\(h\\) in it: that is the sign you're on track.</p>\\[\\displaystyle f(x+h)-f(x)=2xh+h^2-3h\\]<p><strong>Step 5.</strong> Factor \\(h\\) out of the top and cancel it with the bottom. This is what gets rid of the \\(\\frac00\\) problem.</p>\\[\\displaystyle \\frac{2xh+h^2-3h}{h}=2x+h-3\\]<p><strong>Step 6.</strong> Now it's safe to set \\(h=0\\). Check with the power rule: \\((x^2-3x)'=2x-3\\) ✓.</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}(2x+h-3)=2x-3\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x+h)=(x+h)^2-3(x+h)\\)</li><li>\\(\\text{top}:\\ 2xh+h^2-3h\\)</li><li>\\(f'(x)=2x-3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို ရေး၍ အမြဲ စပါ။ စာမေးပွဲတွင် ဤစာကြောင်း တစ်ကြောင်းတည်းကပင် အမှတ် ရသည်။</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\]<p><strong>အဆင့် ၂။</strong> \\(f\\) ရှိ \\(x\\) <b>တိုင်း</b>ကို \\((x+h)\\) ဖြင့် အစားထိုးပါ။ ကွင်းများကို ထားပါ။</p>\\[\\displaystyle f(x+h)=(x+h)^2-3(x+h)\\]<p><strong>အဆင့် ၃။</strong> ဖြန့်ပါ— \\((x+h)^2=x^2+2xh+h^2\\) (\\(x^2+h^2\\) မဟုတ်!)။</p>\\[\\displaystyle =x^2+2xh+h^2-3x-3h\\]<p><strong>အဆင့် ၄။</strong> \\(f(x)=x^2-3x\\) ကို နုတ်ပါ။ \\(x^2\\) နှင့် \\(-3x\\) ချေပျက်သည်။ ကျန်သမျှတွင် \\(h\\) ပါသည်— ၎င်းက လမ်းကြောင်း မှန်နေကြောင်း လက္ခဏာ ဖြစ်သည်။</p>\\[\\displaystyle f(x+h)-f(x)=2xh+h^2-3h\\]<p><strong>အဆင့် ၅။</strong> အပေါ်မှ \\(h\\) ကို factor ထုတ်၍ အောက်နှင့် ချေပါ။ ၎င်းက \\(\\frac00\\) ပြဿနာကို ဖယ်ရှားပေးသည်။</p>\\[\\displaystyle \\frac{2xh+h^2-3h}{h}=2x+h-3\\]<p><strong>အဆင့် ၆။</strong> ယခု \\(h=0\\) ထားရန် ဘေးကင်းပြီ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) ဖြင့် စစ်ပါ— \\((x^2-3x)'=2x-3\\) ✓။</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}(2x+h-3)=2x-3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x+h)=(x+h)^2-3(x+h)\\)</li><li>\\(\\text{top}:\\ 2xh+h^2-3h\\)</li><li>\\(f'(x)=2x-3\\)</li></ul></div>"
+  },
+  "f188edbde25a": {
+    "en": "Always start by writing the definition. On the exam this line alone earns credit.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို ရေး၍ အမြဲ စပါ။ စာမေးပွဲတွင် ဤစာကြောင်း တစ်ကြောင်းတည်းကပင် အမှတ် ရသည်။"
+  },
+  "cc4016bb8d20": {
+    "en": "Replace <b>every</b> \\(x\\) in \\(f\\) with \\((x+h)\\). Keep the parentheses.",
+    "my": "\\(f\\) ရှိ \\(x\\) <b>တိုင်း</b>ကို \\((x+h)\\) ဖြင့် အစားထိုးပါ။ ကွင်းများကို ထားပါ။"
+  },
+  "efc5e4f0fb2a": {
+    "en": "Expand: \\((x+h)^2=x^2+2xh+h^2\\) (not \\(x^2+h^2\\)!).",
+    "my": "ဖြန့်ပါ— \\((x+h)^2=x^2+2xh+h^2\\) (\\(x^2+h^2\\) မဟုတ်!)။"
+  },
+  "c49778006c2a": {
+    "en": "Subtract \\(f(x)=x^2-3x\\). The \\(x^2\\) and \\(-3x\\) cancel. Everything left has an \\(h\\) in it: that is the sign you're on track.",
+    "my": "\\(f(x)=x^2-3x\\) ကို နုတ်ပါ။ \\(x^2\\) နှင့် \\(-3x\\) ချေပျက်သည်။ ကျန်သမျှတွင် \\(h\\) ပါသည်— ၎င်းက လမ်းကြောင်း မှန်နေကြောင်း လက္ခဏာ ဖြစ်သည်။"
+  },
+  "f810b25446c2": {
+    "en": "Factor \\(h\\) out of the top and cancel it with the bottom. This is what gets rid of the \\(\\frac00\\) problem.",
+    "my": "အပေါ်မှ \\(h\\) ကို factor ထုတ်၍ အောက်နှင့် ချေပါ။ ၎င်းက \\(\\frac00\\) ပြဿနာကို ဖယ်ရှားပေးသည်။"
+  },
+  "58659101b117": {
+    "en": "Now it's safe to set \\(h=0\\). Check with the power rule: \\((x^2-3x)'=2x-3\\) ✓.",
+    "my": "ယခု \\(h=0\\) ထားရန် ဘေးကင်းပြီ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) ဖြင့် စစ်ပါ— \\((x^2-3x)'=2x-3\\) ✓။"
+  },
+  "e2123622bb96": {
+    "en": "Lesson 2 · §3.1–3.2 Power, product and quotient rules (10 min)",
+    "my": "သင်ခန်းစာ 2 · §3.1–3.2 power၊ product နှင့် quotient စည်းမျဉ်းများ (10 မိနစ်)"
+  },
+  "414b43fdc779": {
+    "en": "<span class=\"tag\">Power rule</span>\\[(x^n)'=nx^{n-1}\\]<p><strong>“Bring the power down, subtract one.”</strong> First rewrite roots and fractions as powers: \\(\\sqrt x=x^{1/2}\\), \\(\\frac{1}{x^2}=x^{-2}\\).</p>",
+    "my": "<span class=\"tag\">power rule (ထပ်ကိန်း စည်းမျဉ်း)</span>\\[(x^n)'=nx^{n-1}\\]<p><strong>“ထပ်ကိန်းကို ရှေ့ချ၍ တစ် နုတ်ပါ။”</strong> root များနှင့် အပိုင်းကိန်းများကို ထပ်ကိန်းများအဖြစ် အရင် ပြန်ရေးပါ— \\(\\sqrt x=x^{1/2}\\)၊ \\(\\frac{1}{x^2}=x^{-2}\\)။</p>"
+  },
+  "510560037e76": {
+    "en": "<span class=\"tag\">Product</span>\\[(fg)'=f'g+fg'\\]<p>“Derivative of the first times the second, plus the first times derivative of the second.”</p>",
+    "my": "<span class=\"tag\">မြှောက်လဒ်</span>\\[(fg)'=f'g+fg'\\]<p>“ပထမ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) × ဒုတိယ၊ ပေါင်း ပထမ × ဒုတိယ၏ derivative ။”</p>"
+  },
+  "965c0544b4f1": {
+    "en": "<span class=\"tag\">Quotient</span>\\[\\Big(\\frac{hi}{lo}\\Big)'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>“Low d-high minus high d-low, over low squared.”</strong> The order matters because of the minus.</p>",
+    "my": "<span class=\"tag\">စားလဒ်</span>\\[\\Big(\\frac{hi}{lo}\\Big)'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>“အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။”</strong> အနုတ် ပါသဖြင့် အစီအစဉ် အရေးကြီးသည်။</p>"
+  },
+  "f9df1dd4ebef": {
+    "en": "<span class=\"tag\">Also</span><p>\\((e^x)'=e^x\\). Constants: \\((c)'=0\\), \\((5f)'=5f'\\).</p>",
+    "my": "<span class=\"tag\">ထို့အပြင်</span><p>\\((e^x)'=e^x\\)။ ကိန်းသေများ— \\((c)'=0\\)၊ \\((5f)'=5f'\\)။</p>"
+  },
+  "5a82d2b56416": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rewrite first. The power rule only works on \\(x^n\\), so turn the root and the fraction into powers.</p>\\[\\displaystyle y=3x^{1/2}-4x^{-2}+5\\]<p><strong>Step 2.</strong> Bring the \\(\\frac12\\) down, subtract 1: \\(\\frac12-1=-\\frac12\\).</p>\\[\\displaystyle (3x^{1/2})'=3\\cdot\\tfrac12x^{-1/2}=\\tfrac32x^{-1/2}\\]<p><strong>Step 3.</strong> Bring the \\(-2\\) down; \\(-2-1=-3\\). Two minuses make a plus.</p>\\[\\displaystyle (-4x^{-2})'=-4\\cdot(-2)x^{-3}=8x^{-3}\\]<p><strong>Step 4.</strong> A constant has zero slope.</p>\\[\\displaystyle (5)'=0\\]<p><strong>Step 5.</strong> Rewrite negative and fractional powers back as fractions and roots.</p>\\[\\displaystyle y'=\\frac{3}{2\\sqrt x}+\\frac{8}{x^3}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{term 1}':\\ \\tfrac32x^{-1/2}\\)</li><li>\\(\\text{term 2}':\\ 8x^{-3}\\)</li><li>\\(y'=\\frac{3}{2\\sqrt x}+\\frac8{x^3}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အရင် ပြန်ရေးပါ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် \\(x^n\\) တွင်သာ အလုပ်ဖြစ်သဖြင့် root နှင့် အပိုင်းကိန်းကို ထပ်ကိန်းများအဖြစ် ပြောင်းပါ။</p>\\[\\displaystyle y=3x^{1/2}-4x^{-2}+5\\]<p><strong>အဆင့် ၂။</strong> \\(\\frac12\\) ကို ရှေ့ချ၍ 1 နုတ်ပါ— \\(\\frac12-1=-\\frac12\\)။</p>\\[\\displaystyle (3x^{1/2})'=3\\cdot\\tfrac12x^{-1/2}=\\tfrac32x^{-1/2}\\]<p><strong>အဆင့် ၃။</strong> \\(-2\\) ကို ရှေ့ချပါ၊ \\(-2-1=-3\\)။ အနုတ် နှစ်ခုက အပေါင်း ဖြစ်စေသည်။</p>\\[\\displaystyle (-4x^{-2})'=-4\\cdot(-2)x^{-3}=8x^{-3}\\]<p><strong>အဆင့် ၄။</strong> ကိန်းသေတွင် slope (လျှောစောက်) သုည ရှိသည်။</p>\\[\\displaystyle (5)'=0\\]<p><strong>အဆင့် ၅။</strong> အနုတ်နှင့် အပိုင်းကိန်း ထပ်ကိန်းများကို အပိုင်းကိန်းများနှင့် root များအဖြစ် ပြန်ရေးပါ။</p>\\[\\displaystyle y'=\\frac{3}{2\\sqrt x}+\\frac{8}{x^3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{term 1}':\\ \\tfrac32x^{-1/2}\\)</li><li>\\(\\text{term 2}':\\ 8x^{-3}\\)</li><li>\\(y'=\\frac{3}{2\\sqrt x}+\\frac8{x^3}\\)</li></ul></div>"
+  },
+  "66765bc9b8bd": {
+    "en": "Rewrite first. The power rule only works on \\(x^n\\), so turn the root and the fraction into powers.",
+    "my": "အရင် ပြန်ရေးပါ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် \\(x^n\\) တွင်သာ အလုပ်ဖြစ်သဖြင့် root နှင့် အပိုင်းကိန်းကို ထပ်ကိန်းများအဖြစ် ပြောင်းပါ။"
+  },
+  "4f1f9d862b3f": {
+    "en": "Bring the \\(\\frac12\\) down, subtract 1: \\(\\frac12-1=-\\frac12\\).",
+    "my": "\\(\\frac12\\) ကို ရှေ့ချ၍ 1 နုတ်ပါ— \\(\\frac12-1=-\\frac12\\)။"
+  },
+  "d7a496515146": {
+    "en": "Bring the \\(-2\\) down; \\(-2-1=-3\\). Two minuses make a plus.",
+    "my": "\\(-2\\) ကို ရှေ့ချပါ၊ \\(-2-1=-3\\)။ အနုတ် နှစ်ခုက အပေါင်း ဖြစ်စေသည်။"
+  },
+  "127e545d93c1": {
+    "en": "A constant has zero slope.",
+    "my": "ကိန်းသေတွင် slope (လျှောစောက်) သုည ရှိသည်။"
+  },
+  "d94b918c8bea": {
+    "en": "Rewrite negative and fractional powers back as fractions and roots.",
+    "my": "အနုတ်နှင့် အပိုင်းကိန်း ထပ်ကိန်းများကို အပိုင်းကိန်းများနှင့် root များအဖြစ် ပြန်ရေးပါ။"
+  },
+  "1601377ef3a7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A fraction of two functions: quotient rule. Name the top and bottom.</p>\\[\\begin{gathered}\\displaystyle hi=x^2+1\\\\\\displaystyle lo=x-3\\end{gathered}\\]<p><strong>Step 2.</strong> “Low d-high minus high d-low, over low squared.”</p>\\[\\displaystyle y'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>Step 3.</strong> Plug in from the Watch panel. Put parentheses around every piece.</p>\\[\\displaystyle y'=\\frac{(x-3)(2x)-(x^2+1)(1)}{(x-3)^2}\\]<p><strong>Step 4.</strong> Expand. The minus goes to <b>every</b> term of \\((x^2+1)\\): that's the most common sign mistake.</p>\\[\\displaystyle =\\frac{2x^2-6x-x^2-1}{(x-3)^2}\\]<p><strong>Step 5.</strong> Combine like terms. Leave the bottom factored.</p>\\[\\displaystyle y'=\\frac{x^2-6x-1}{(x-3)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(hi'=2x\\)</li><li>\\(lo'=1\\)</li><li>\\(y'=\\frac{x^2-6x-1}{(x-3)^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) နှစ်ခု၏ အပိုင်းကိန်း— quotient rule (စားလဒ် စည်းမျဉ်း) ။ အပေါ်နှင့် အောက်ကို နာမည်တပ်ပါ။</p>\\[\\begin{gathered}\\displaystyle hi=x^2+1\\\\\\displaystyle lo=x-3\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> “အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။”</p>\\[\\displaystyle y'=\\frac{lo\\cdot hi'-hi\\cdot lo'}{lo^2}\\]<p><strong>အဆင့် ၃။</strong> Watch panel မှ အစားသွင်းပါ။ အပိုင်းတိုင်းကို ကွင်းခတ်ပါ။</p>\\[\\displaystyle y'=\\frac{(x-3)(2x)-(x^2+1)(1)}{(x-3)^2}\\]<p><strong>အဆင့် ၄။</strong> ဖြန့်ပါ။ အနုတ်သည် \\((x^2+1)\\) ၏ term <b>တိုင်း</b>သို့ သွားသည်— ၎င်းသည် အဖြစ်အများဆုံး လက္ခဏာ အမှား ဖြစ်သည်။</p>\\[\\displaystyle =\\frac{2x^2-6x-x^2-1}{(x-3)^2}\\]<p><strong>အဆင့် ၅။</strong> တူသော term များကို ပေါင်းပါ။ အောက်ကို factor အတိုင်း ထားပါ။</p>\\[\\displaystyle y'=\\frac{x^2-6x-1}{(x-3)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(hi'=2x\\)</li><li>\\(lo'=1\\)</li><li>\\(y'=\\frac{x^2-6x-1}{(x-3)^2}\\)</li></ul></div>"
+  },
+  "1110ed607bd6": {
+    "en": "A fraction of two functions: quotient rule. Name the top and bottom.",
+    "my": "function (ဖန်ရှင်) နှစ်ခု၏ အပိုင်းကိန်း— quotient rule (စားလဒ် စည်းမျဉ်း) ။ အပေါ်နှင့် အောက်ကို နာမည်တပ်ပါ။"
+  },
+  "a54b9ec116da": {
+    "en": "“Low d-high minus high d-low, over low squared.”",
+    "my": "“အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။”"
+  },
+  "e4cd165b51d9": {
+    "en": "Plug in from the Watch panel. Put parentheses around every piece.",
+    "my": "Watch panel မှ အစားသွင်းပါ။ အပိုင်းတိုင်းကို ကွင်းခတ်ပါ။"
+  },
+  "04ce5dc192b6": {
+    "en": "Expand. The minus goes to <b>every</b> term of \\((x^2+1)\\): that's the most common sign mistake.",
+    "my": "ဖြန့်ပါ။ အနုတ်သည် \\((x^2+1)\\) ၏ term <b>တိုင်း</b>သို့ သွားသည်— ၎င်းသည် အဖြစ်အများဆုံး လက္ခဏာ အမှား ဖြစ်သည်။"
+  },
+  "6dd6285f7ba5": {
+    "en": "Combine like terms. Leave the bottom factored.",
+    "my": "တူသော term များကို ပေါင်းပါ။ အောက်ကို factor အတိုင်း ထားပါ။"
+  },
+  "fffabfa3aae8": {
+    "en": "Lesson 3 · §3.3 Trig derivatives and the trig limit (10 min)",
+    "my": "သင်ခန်းစာ 3 · §3.3 trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များနှင့် trig limit (ကန့်သတ်တန်ဖိုး) (10 မိနစ်)"
+  },
+  "3037190adf3c": {
+    "en": "<span class=\"tag\">Learn 3, get 6</span>\\[(\\sin x)'=\\cos x\\]\\[(\\tan x)'=\\sec^2x\\]\\[(\\sec x)'=\\sec x\\tan x\\]<p>The <strong>co-</strong> versions: put “co” on everything and add a minus: \\((\\cos x)'=-\\sin x\\), \\((\\cot x)'=-\\csc^2x\\), \\((\\csc x)'=-\\csc x\\cot x\\).</p>",
+    "my": "<span class=\"tag\">3 ခု သင်၍ 6 ခု ရ</span>\\[(\\sin x)'=\\cos x\\]\\[(\\tan x)'=\\sec^2x\\]\\[(\\sec x)'=\\sec x\\tan x\\]<p><strong>co-</strong> ပုံစံများ— အားလုံးတွင် “co” ထည့်၍ အနုတ် ထည့်ပါ— \\((\\cos x)'=-\\sin x\\)၊ \\((\\cot x)'=-\\csc^2x\\)၊ \\((\\csc x)'=-\\csc x\\cot x\\)။</p>"
+  },
+  "b9a7d4e82991": {
+    "en": "<span class=\"tag\">The limit</span>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]<p>Only when the angle and the denominator <strong>match exactly</strong>. Otherwise multiply and divide to make them match.</p>",
+    "my": "<span class=\"tag\">limit (ကန့်သတ်တန်ဖိုး)</span>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]<p>ထောင့်နှင့် ပိုင်းခြေ <strong>အတိအကျ ကိုက်ညီ</strong>မှသာ။ မဟုတ်လျှင် ကိုက်ညီစေရန် မြှောက်၍ စားပါ။</p>"
+  },
+  "9cff6f11adbe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Two functions multiplied: product rule.</p>\\[\\displaystyle y=\\underbrace{x^2}_{f}\\cdot\\underbrace{\\sin x}_{g}\\]<p><strong>Step 2.</strong> Product rule.</p>\\[\\displaystyle y'=f'g+fg'\\]<p><strong>Step 3.</strong> Plug in. Done.</p>\\[\\displaystyle y'=2x\\sin x+x^2\\cos x\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=2x\\)</li><li>\\(g'=\\cos x\\)</li><li>\\(y'=2x\\sin x+x^2\\cos x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) နှစ်ခု မြှောက်ထားသည်— product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y=\\underbrace{x^2}_{f}\\cdot\\underbrace{\\sin x}_{g}\\]<p><strong>အဆင့် ၂။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=f'g+fg'\\]<p><strong>အဆင့် ၃။</strong> အစားသွင်းပါ။ ပြီးပါပြီ။</p>\\[\\displaystyle y'=2x\\sin x+x^2\\cos x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=2x\\)</li><li>\\(g'=\\cos x\\)</li><li>\\(y'=2x\\sin x+x^2\\cos x\\)</li></ul></div>"
+  },
+  "1333f20a3367": {
+    "en": "Two functions multiplied: product rule.",
+    "my": "function (ဖန်ရှင်) နှစ်ခု မြှောက်ထားသည်— product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "332e6e90c802": {
+    "en": "Plug in. Done.",
+    "my": "အစားသွင်းပါ။ ပြီးပါပြီ။"
+  },
+  "a0cde2b88264": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Plugging in gives \\(\\frac00\\). The angle is \\(5x\\) but the bottom is \\(x\\): they don't match yet.</p>\\[\\displaystyle \\lim_{x\\to0}\\frac{\\sin5x}{x}\\]<p><strong>Step 2.</strong> Multiply top and bottom by 5. Now the bottom matches the angle. (\\(5\\cdot\\frac{1}{5x}=\\frac1x\\), so nothing changed.)</p>\\[\\displaystyle =\\lim_{x\\to0}5\\cdot\\frac{\\sin5x}{5x}\\]<p><strong>Step 3.</strong> As \\(x\\to0\\), \\(5x\\to0\\) too, so \\(\\frac{\\sin5x}{5x}\\to1\\).</p>\\[\\displaystyle =5\\cdot1=5\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{limit}:\\ 5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အစားသွင်းလျှင် \\(\\frac00\\) ရသည်။ ထောင့်သည် \\(5x\\) ဖြစ်သော်လည်း အောက်သည် \\(x\\) ဖြစ်သည်— မကိုက်ညီသေးပါ။</p>\\[\\displaystyle \\lim_{x\\to0}\\frac{\\sin5x}{x}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်နှင့် အောက်ကို 5 ဖြင့် မြှောက်ပါ။ ယခု အောက်ပိုင်းသည် ထောင့်နှင့် ကိုက်ညီပြီ။ (\\(5\\cdot\\frac{1}{5x}=\\frac1x\\)၊ ထို့ကြောင့် ဘာမှ မပြောင်းပါ။)</p>\\[\\displaystyle =\\lim_{x\\to0}5\\cdot\\frac{\\sin5x}{5x}\\]<p><strong>အဆင့် ၃။</strong> \\(x\\to0\\) ဖြစ်လာလျှင် \\(5x\\to0\\) လည်း ဖြစ်သဖြင့် \\(\\frac{\\sin5x}{5x}\\to1\\)။</p>\\[\\displaystyle =5\\cdot1=5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{limit}:\\ 5\\)</li></ul></div>"
+  },
+  "f74d3d3f738e": {
+    "en": "Plugging in gives \\(\\frac00\\). The angle is \\(5x\\) but the bottom is \\(x\\): they don't match yet.",
+    "my": "အစားသွင်းလျှင် \\(\\frac00\\) ရသည်။ ထောင့်သည် \\(5x\\) ဖြစ်သော်လည်း အောက်သည် \\(x\\) ဖြစ်သည်— မကိုက်ညီသေးပါ။"
+  },
+  "96b046998bb3": {
+    "en": "Multiply top and bottom by 5. Now the bottom matches the angle. (\\(5\\cdot\\frac{1}{5x}=\\frac1x\\), so nothing changed.)",
+    "my": "အပေါ်နှင့် အောက်ကို 5 ဖြင့် မြှောက်ပါ။ ယခု အောက်ပိုင်းသည် ထောင့်နှင့် ကိုက်ညီပြီ။ (\\(5\\cdot\\frac{1}{5x}=\\frac1x\\)၊ ထို့ကြောင့် ဘာမှ မပြောင်းပါ။)"
+  },
+  "9bd9ad857673": {
+    "en": "As \\(x\\to0\\), \\(5x\\to0\\) too, so \\(\\frac{\\sin5x}{5x}\\to1\\).",
+    "my": "\\(x\\to0\\) ဖြစ်လာလျှင် \\(5x\\to0\\) လည်း ဖြစ်သဖြင့် \\(\\frac{\\sin5x}{5x}\\to1\\)။"
+  },
+  "8615825c6b57": {
+    "en": "Lesson 4 · §3.4 The chain rule (10 min)",
+    "my": "သင်ခန်းစာ 4 · §3.4 chain rule (ကွင်းဆက် စည်းမျဉ်း) (10 မိနစ်)"
+  },
+  "41c7bba25118": {
+    "en": "<span class=\"tag\">Chain rule</span>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]<p><strong>“Derivative of the outside, leave the inside alone, times derivative of the inside.”</strong> With more layers, keep multiplying, outside to inside.</p>",
+    "my": "<span class=\"tag\">chain rule (ကွင်းဆက် စည်းမျဉ်း)</span>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]<p><strong>“အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ အတွင်းကို မထိဘဲ ထား၊ × အတွင်း၏ derivative ။”</strong> အလွှာ ပိုများလျှင် အပြင်မှ အတွင်းသို့ ဆက်မြှောက်ပါ။</p>"
+  },
+  "e8586dfb8e35": {
+    "en": "<span class=\"tag\">Spot the layers</span><p>Ask: what would I do <strong>last</strong> on a calculator? That's the outside. \\(\\sin^2(3x)\\): last step is squaring, then sin, then \\(3x\\).</p>",
+    "my": "<span class=\"tag\">အလွှာများကို ရှာပါ</span><p>မေးပါ— calculator ပေါ်တွင် <strong>နောက်ဆုံး</strong> ဘာလုပ်မလဲ။ ၎င်းသည် အပြင် ဖြစ်သည်။ \\(\\sin^2(3x)\\)— နောက်ဆုံး အဆင့်သည် နှစ်ထပ်တင်ခြင်း၊ ထို့နောက် sin၊ ထို့နောက် \\(3x\\)။</p>"
+  },
+  "5b05614adf0b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rewrite so the layers are visible: <b>square</b> (outside) → <b>sin</b> (middle) → <b>3x</b> (inside).</p>\\[\\displaystyle y=\\big(\\sin(3x)\\big)^2\\]<p><strong>Step 2.</strong> Power rule on the square. The inside, \\(\\sin(3x)\\), stays exactly as it is.</p>\\[\\displaystyle \\text{outside: } 2\\sin(3x)\\]<p><strong>Step 3.</strong> Derivative of sin is cos. Its inside \\(3x\\) stays.</p>\\[\\displaystyle \\text{middle: } \\cos(3x)\\]<p><strong>Step 4.</strong> Derivative of \\(3x\\).</p>\\[\\displaystyle \\text{inside: } 3\\]<p><strong>Step 5.</strong> Multiply all the layers together.</p>\\[\\displaystyle y'=2\\sin(3x)\\cdot\\cos(3x)\\cdot3=6\\sin(3x)\\cos(3x)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{outside}':\\ 2\\sin(3x)\\)</li><li>\\(\\text{middle}':\\ \\cos(3x)\\)</li><li>\\(\\text{inside}':\\ 3\\)</li><li>\\(y'=6\\sin(3x)\\cos(3x)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အလွှာများ မြင်ရအောင် ပြန်ရေးပါ— <b>နှစ်ထပ်</b> (အပြင်) → <b>sin</b> (အလယ်) → <b>3x</b> (အတွင်း)။</p>\\[\\displaystyle y=\\big(\\sin(3x)\\big)^2\\]<p><strong>အဆင့် ၂။</strong> နှစ်ထပ်တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ အတွင်း \\(\\sin(3x)\\) သည် ရှိသည့်အတိုင်း ရှိသည်။</p>\\[\\displaystyle \\text{outside: } 2\\sin(3x)\\]<p><strong>အဆင့် ၃။</strong> sin ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် cos ဖြစ်သည်။ ၎င်း၏ အတွင်း \\(3x\\) သည် ရှိနေသည်။</p>\\[\\displaystyle \\text{middle: } \\cos(3x)\\]<p><strong>အဆင့် ၄။</strong> \\(3x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle \\text{inside: } 3\\]<p><strong>အဆင့် ၅။</strong> အလွှာ အားလုံးကို မြှောက်ပါ။</p>\\[\\displaystyle y'=2\\sin(3x)\\cdot\\cos(3x)\\cdot3=6\\sin(3x)\\cos(3x)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{outside}':\\ 2\\sin(3x)\\)</li><li>\\(\\text{middle}':\\ \\cos(3x)\\)</li><li>\\(\\text{inside}':\\ 3\\)</li><li>\\(y'=6\\sin(3x)\\cos(3x)\\)</li></ul></div>"
+  },
+  "414953a4ee73": {
+    "en": "Rewrite so the layers are visible: <b>square</b> (outside) → <b>sin</b> (middle) → <b>3x</b> (inside).",
+    "my": "အလွှာများ မြင်ရအောင် ပြန်ရေးပါ— <b>နှစ်ထပ်</b> (အပြင်) → <b>sin</b> (အလယ်) → <b>3x</b> (အတွင်း)။"
+  },
+  "eac6d34a5d64": {
+    "en": "Power rule on the square. The inside, \\(\\sin(3x)\\), stays exactly as it is.",
+    "my": "နှစ်ထပ်တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ အတွင်း \\(\\sin(3x)\\) သည် ရှိသည့်အတိုင်း ရှိသည်။"
+  },
+  "11dbd8f2e34e": {
+    "en": "Derivative of sin is cos. Its inside \\(3x\\) stays.",
+    "my": "sin ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် cos ဖြစ်သည်။ ၎င်း၏ အတွင်း \\(3x\\) သည် ရှိနေသည်။"
+  },
+  "81177f158900": {
+    "en": "Multiply all the layers together.",
+    "my": "အလွှာ အားလုံးကို မြှောက်ပါ။"
+  },
+  "355cde2c6dae": {
+    "en": "Lesson 5 · §3.5 Implicit differentiation (10 min)",
+    "my": "သင်ခန်းစာ 5 · §3.5 implicit differentiation (သွယ်ဝိုက် differentiation) (10 မိနစ်)"
+  },
+  "708a1858f379": {
+    "en": "<span class=\"tag\">Recipe</span><p>1. Differentiate both sides with respect to \\(x\\). <strong>Every time you differentiate a \\(y\\), multiply by \\(y'\\).</strong><br>2. Move all \\(y'\\) terms to one side.<br>3. Factor out \\(y'\\) and divide.</p>",
+    "my": "<span class=\"tag\">နည်းလမ်း</span><p>၁. ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ <strong>\\(y\\) ကို differentiate လုပ်တိုင်း \\(y'\\) ဖြင့် မြှောက်ပါ။</strong><br>၂. \\(y'\\) term အားလုံးကို တစ်ဖက်သို့ ရွှေ့ပါ။<br>၃. \\(y'\\) ကို factor ထုတ်၍ စားပါ။</p>"
+  },
+  "70772181555f": {
+    "en": "<span class=\"tag\">Watch out</span><p>\\(xy\\) needs the <strong>product rule</strong>: \\(y+xy'\\). \\(y^2\\) needs the chain rule: \\(2y\\,y'\\). A constant goes to 0.</p>",
+    "my": "<span class=\"tag\">သတိ</span><p>\\(xy\\) သည် <strong>product rule (မြှောက်လဒ် စည်းမျဉ်း)</strong> လိုသည်— \\(y+xy'\\)။ \\(y^2\\) သည် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုသည်— \\(2y\\,y'\\)။ ကိန်းသေသည် 0 ဖြစ်သွားသည်။</p>"
+  },
+  "6ee57d9e1494": {
+    "en": "Find \\(y'\\) if \\(x^2+xy+y^2=7\\), and the slope at \\((1,2)\\).",
+    "my": "\\(x^2+xy+y^2=7\\) ဖြစ်လျှင် \\(y'\\) နှင့် \\((1,2)\\) ရှိ slope (လျှောစောက်) ကို ရှာပါ။"
+  },
+  "3d07cdfc5d54": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differentiate every term on both sides. \\(y\\) is secretly a function of \\(x\\).</p>\\[\\displaystyle \\frac{d}{dx}\\big(x^2\\big)+\\frac{d}{dx}\\big(xy\\big)+\\frac{d}{dx}\\big(y^2\\big)=\\frac{d}{dx}(7)\\]<p><strong>Step 2.</strong> \\(xy\\): product rule. \\(y^2\\): power rule then \\(\\times y'\\) (chain rule). \\(7\\to0\\).</p>\\[\\displaystyle 2x+\\big(1\\cdot y+x\\,y'\\big)+2y\\,y'=0\\]<p><strong>Step 3.</strong> Keep the \\(y'\\) terms on the left; move the rest right (signs flip).</p>\\[\\displaystyle x\\,y'+2y\\,y'=-2x-y\\]<p><strong>Step 4.</strong> Factor \\(y'\\) out.</p>\\[\\displaystyle y'(x+2y)=-(2x+y)\\]<p><strong>Step 5.</strong> Divide.</p>\\[\\displaystyle y'=-\\frac{2x+y}{x+2y}\\]<p><strong>Step 6.</strong> For a slope at a point, plug in <b>both</b> \\(x=1\\) and \\(y=2\\).</p>\\[\\displaystyle y'\\big|_{(1,2)}=-\\frac{2+2}{1+4}=-\\frac45\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-\\frac{2x+y}{x+2y}\\)</li><li>\\(\\text{slope}:\\ -\\tfrac45\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံးရှိ term တိုင်းကို differentiate လုပ်ပါ။ \\(y\\) သည် လျှို့ဝှက်စွာ \\(x\\) ၏ function (ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle \\frac{d}{dx}\\big(x^2\\big)+\\frac{d}{dx}\\big(xy\\big)+\\frac{d}{dx}\\big(y^2\\big)=\\frac{d}{dx}(7)\\]<p><strong>အဆင့် ၂။</strong> \\(xy\\)— product rule (မြှောက်လဒ် စည်းမျဉ်း) ။ \\(y^2\\)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ထို့နောက် \\(\\times y'\\) (chain rule (ကွင်းဆက် စည်းမျဉ်း))။ \\(7\\to0\\)။</p>\\[\\displaystyle 2x+\\big(1\\cdot y+x\\,y'\\big)+2y\\,y'=0\\]<p><strong>အဆင့် ၃။</strong> \\(y'\\) term များကို ဘယ်ဘက်တွင် ထား၍ ကျန်သည်ကို ညာသို့ ရွှေ့ပါ (လက္ခဏာ ပြောင်းသည်)။</p>\\[\\displaystyle x\\,y'+2y\\,y'=-2x-y\\]<p><strong>အဆင့် ၄။</strong> \\(y'\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle y'(x+2y)=-(2x+y)\\]<p><strong>အဆင့် ၅။</strong> စားပါ။</p>\\[\\displaystyle y'=-\\frac{2x+y}{x+2y}\\]<p><strong>အဆင့် ၆။</strong> အမှတ်တစ်ခုရှိ slope (လျှောစောက်) အတွက် \\(x=1\\) နှင့် \\(y=2\\) <b>နှစ်ခုစလုံး</b>ကို အစားသွင်းပါ။</p>\\[\\displaystyle y'\\big|_{(1,2)}=-\\frac{2+2}{1+4}=-\\frac45\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-\\frac{2x+y}{x+2y}\\)</li><li>\\(\\text{slope}:\\ -\\tfrac45\\)</li></ul></div>"
+  },
+  "c74dcbcf8327": {
+    "en": "<p class=\"ans\">\\(y'=-\\dfrac{2x+y}{x+2y}\\); slope at \\((1,2)\\) is \\(-\\tfrac45\\)</p>",
+    "my": "<p class=\"ans\">\\(y'=-\\dfrac{2x+y}{x+2y}\\)၊ \\((1,2)\\) ရှိ slope (လျှောစောက်) သည် \\(-\\tfrac45\\)</p>"
+  },
+  "3e4b11dc9b18": {
+    "en": "Differentiate every term on both sides. \\(y\\) is secretly a function of \\(x\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးရှိ term တိုင်းကို differentiate လုပ်ပါ။ \\(y\\) သည် လျှို့ဝှက်စွာ \\(x\\) ၏ function (ဖန်ရှင်) ဖြစ်သည်။"
+  },
+  "4c34ba645c44": {
+    "en": "\\(xy\\): product rule. \\(y^2\\): power rule then \\(\\times y'\\) (chain rule). \\(7\\to0\\).",
+    "my": "\\(xy\\)— product rule (မြှောက်လဒ် စည်းမျဉ်း) ။ \\(y^2\\)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ထို့နောက် \\(\\times y'\\) (chain rule (ကွင်းဆက် စည်းမျဉ်း))။ \\(7\\to0\\)။"
+  },
+  "baa94bdb6091": {
+    "en": "Keep the \\(y'\\) terms on the left; move the rest right (signs flip).",
+    "my": "\\(y'\\) term များကို ဘယ်ဘက်တွင် ထား၍ ကျန်သည်ကို ညာသို့ ရွှေ့ပါ (လက္ခဏာ ပြောင်းသည်)။"
+  },
+  "89796d15d79e": {
+    "en": "Factor \\(y'\\) out.",
+    "my": "\\(y'\\) ကို factor ထုတ်ပါ။"
+  },
+  "b7eb6208aad2": {
+    "en": "For a slope at a point, plug in <b>both</b> \\(x=1\\) and \\(y=2\\).",
+    "my": "အမှတ်တစ်ခုရှိ slope (လျှောစောက်) အတွက် \\(x=1\\) နှင့် \\(y=2\\) <b>နှစ်ခုစလုံး</b>ကို အစားသွင်းပါ။"
+  },
+  "697c0ea05cb5": {
+    "en": "Lesson 6 · §3.6 Logs and inverse trig (10 min)",
+    "my": "သင်ခန်းစာ 6 · §3.6 log များနှင့် inverse trig (10 မိနစ်)"
+  },
+  "dc3fd4dda2fa": {
+    "en": "<span class=\"tag\">Logs</span>\\[(\\ln u)'=\\frac{u'}{u}\\]<p>“Derivative of the inside over the inside.” Other bases: \\((\\log_b x)'=\\frac{1}{x\\ln b}\\), \\((b^x)'=b^x\\ln b\\).</p>",
+    "my": "<span class=\"tag\">log များ</span>\\[(\\ln u)'=\\frac{u'}{u}\\]<p>“အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။” အခြား အခြေများ— \\((\\log_b x)'=\\frac{1}{x\\ln b}\\)၊ \\((b^x)'=b^x\\ln b\\)။</p>"
+  },
+  "4c38dde2db59": {
+    "en": "<span class=\"tag\">Inverse trig</span>\\[(\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\]\\[(\\sin^{-1}u)'=\\frac{u'}{\\sqrt{1-u^2}}\\]<p>\\(\\cos^{-1}\\) is the same as \\(\\sin^{-1}\\) with a minus.</p>",
+    "my": "<span class=\"tag\">inverse trig</span>\\[(\\tan^{-1}u)'=\\frac{u'}{1+u^2}\\]\\[(\\sin^{-1}u)'=\\frac{u'}{\\sqrt{1-u^2}}\\]<p>\\(\\cos^{-1}\\) သည် အနုတ် ပါသော \\(\\sin^{-1}\\) နှင့် တူသည်။</p>"
+  },
+  "4ef0acdbaafe": {
+    "en": "<span class=\"tag\">x to the x</span><p>Variable in the base <strong>and</strong> the exponent: take \\(\\ln\\) of both sides first.</p>",
+    "my": "<span class=\"tag\">x ၏ x ထပ်</span><p>variable သည် အခြေ <strong>နှင့်</strong> ထပ်ကိန်း နှစ်ခုစလုံးတွင်— ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို အရင် ယူပါ။</p>"
+  },
+  "cb4a280801ae": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A sum: do each term separately.</p>\\[\\displaystyle y=\\ln(x^2+1)+\\tan^{-1}(2x)\\]<p><strong>Step 2.</strong> \\(\\frac{u'}{u}\\) with \\(u=x^2+1\\), \\(u'=2x\\).</p>\\[\\displaystyle \\big(\\ln(x^2+1)\\big)'=\\frac{2x}{x^2+1}\\]<p><strong>Step 3.</strong> \\(\\frac{u'}{1+u^2}\\) with \\(u=2x\\): \\(u'=2\\), \\(u^2=4x^2\\). Square the 2 too.</p>\\[\\displaystyle \\big(\\tan^{-1}(2x)\\big)'=\\frac{2}{1+(2x)^2}=\\frac{2}{1+4x^2}\\]<p><strong>Step 4.</strong> Add them.</p>\\[\\displaystyle y'=\\frac{2x}{x^2+1}+\\frac{2}{1+4x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{term 1}':\\ \\frac{2x}{x^2+1}\\)</li><li>\\(\\text{term 2}':\\ \\frac2{1+4x^2}\\)</li><li>\\(y'=\\frac{2x}{x^2+1}+\\frac{2}{1+4x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ပေါင်းလဒ်— term တစ်ခုစီကို သီးခြား လုပ်ပါ။</p>\\[\\displaystyle y=\\ln(x^2+1)+\\tan^{-1}(2x)\\]<p><strong>အဆင့် ၂။</strong> \\(u=x^2+1\\)၊ \\(u'=2x\\) ဖြင့် \\(\\frac{u'}{u}\\)။</p>\\[\\displaystyle \\big(\\ln(x^2+1)\\big)'=\\frac{2x}{x^2+1}\\]<p><strong>အဆင့် ၃။</strong> \\(u=2x\\) ဖြင့် \\(\\frac{u'}{1+u^2}\\)— \\(u'=2\\)၊ \\(u^2=4x^2\\)။ 2 ကိုလည်း နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle \\big(\\tan^{-1}(2x)\\big)'=\\frac{2}{1+(2x)^2}=\\frac{2}{1+4x^2}\\]<p><strong>အဆင့် ၄။</strong> ပေါင်းပါ။</p>\\[\\displaystyle y'=\\frac{2x}{x^2+1}+\\frac{2}{1+4x^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{term 1}':\\ \\frac{2x}{x^2+1}\\)</li><li>\\(\\text{term 2}':\\ \\frac2{1+4x^2}\\)</li><li>\\(y'=\\frac{2x}{x^2+1}+\\frac{2}{1+4x^2}\\)</li></ul></div>"
+  },
+  "ae0faab5f42b": {
+    "en": "A sum: do each term separately.",
+    "my": "ပေါင်းလဒ်— term တစ်ခုစီကို သီးခြား လုပ်ပါ။"
+  },
+  "b1afcb0e6cc4": {
+    "en": "\\(\\frac{u'}{u}\\) with \\(u=x^2+1\\), \\(u'=2x\\).",
+    "my": "\\(u=x^2+1\\)၊ \\(u'=2x\\) ဖြင့် \\(\\frac{u'}{u}\\)။"
+  },
+  "9b9c6f0bbb93": {
+    "en": "\\(\\frac{u'}{1+u^2}\\) with \\(u=2x\\): \\(u'=2\\), \\(u^2=4x^2\\). Square the 2 too.",
+    "my": "\\(u=2x\\) ဖြင့် \\(\\frac{u'}{1+u^2}\\)— \\(u'=2\\)၊ \\(u^2=4x^2\\)။ 2 ကိုလည်း နှစ်ထပ်တင်ပါ။"
+  },
+  "8ec120f8f10d": {
+    "en": "Add them.",
+    "my": "ပေါင်းပါ။"
+  },
+  "48f2d7bd8091": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Neither the power rule nor the exponential rule fits, so take \\(\\ln\\) of both sides. The exponent comes down in front.</p>\\[\\displaystyle \\ln y=\\ln\\big(x^x\\big)=x\\ln x\\]<p><strong>Step 2.</strong> Left: \\((\\ln y)'=\\frac{y'}{y}\\). Right: product rule on \\(x\\cdot\\ln x\\).</p>\\[\\displaystyle \\frac{y'}{y}=1\\cdot\\ln x+x\\cdot\\frac1x\\]<p><strong>Step 3.</strong> Simplify.</p>\\[\\displaystyle \\frac{y'}{y}=\\ln x+1\\]<p><strong>Step 4.</strong> Multiply both sides by \\(y\\), and replace \\(y\\) with \\(x^x\\).</p>\\[\\displaystyle y'=x^x(\\ln x+1)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=x^x(\\ln x+1)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ရော exponential rule ပါ မကိုက်ညီသဖြင့် ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။ ထပ်ကိန်းသည် ရှေ့သို့ ကျလာသည်။</p>\\[\\displaystyle \\ln y=\\ln\\big(x^x\\big)=x\\ln x\\]<p><strong>အဆင့် ၂။</strong> ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\)။ ညာ— \\(x\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\frac{y'}{y}=1\\cdot\\ln x+x\\cdot\\frac1x\\]<p><strong>အဆင့် ၃။</strong> ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle \\frac{y'}{y}=\\ln x+1\\]<p><strong>အဆင့် ၄။</strong> ဘက်နှစ်ဖက်စလုံးကို \\(y\\) ဖြင့် မြှောက်၍ \\(y\\) ကို \\(x^x\\) ဖြင့် အစားထိုးပါ။</p>\\[\\displaystyle y'=x^x(\\ln x+1)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=x^x(\\ln x+1)\\)</li></ul></div>"
+  },
+  "ebc12c28f4cb": {
+    "en": "Neither the power rule nor the exponential rule fits, so take \\(\\ln\\) of both sides. The exponent comes down in front.",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း) ရော exponential rule ပါ မကိုက်ညီသဖြင့် ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။ ထပ်ကိန်းသည် ရှေ့သို့ ကျလာသည်။"
+  },
+  "c97d98d1362e": {
+    "en": "Left: \\((\\ln y)'=\\frac{y'}{y}\\). Right: product rule on \\(x\\cdot\\ln x\\).",
+    "my": "ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\)။ ညာ— \\(x\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "333e531f54d7": {
+    "en": "Multiply both sides by \\(y\\), and replace \\(y\\) with \\(x^x\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို \\(y\\) ဖြင့် မြှောက်၍ \\(y\\) ကို \\(x^x\\) ဖြင့် အစားထိုးပါ။"
+  },
+  "d03b4e43e81f": {
+    "en": "Part 2 · Learn: §3.9, §4.1, §3.10, §3.11",
+    "my": "အပိုင်း 2 · သင်ယူ— §3.9၊ §4.1၊ §3.10၊ §3.11"
+  },
+  "0e138bffb19f": {
+    "en": "<p>These are probably the sections you haven't seen properly yet. They're in order of how many points they're usually worth: related rates and max/min are long, multi-step problems; linear approximation and hyperbolic functions are short ones.</p>",
+    "my": "<p>ဤတို့သည် သင် ကောင်းကောင်း မမြင်ဖူးသေးသော အပိုင်းများ ဖြစ်နိုင်သည်။ ၎င်းတို့သည် များသောအားဖြင့် တန်ဖိုးရှိသော အမှတ် အစီအစဉ်အတိုင်း ဖြစ်သည်— related rates (ဆက်စပ်နှုန်းများ) နှင့် max/min သည် ရှည်ပြီး အဆင့်များစွာ ပါသော ပုစ္ဆာများ၊ linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) နှင့် hyperbolic function (ဖန်ရှင်) များသည် တိုသော ပုစ္ဆာများ ဖြစ်သည်။</p>"
+  },
+  "645ff5d6a69a": {
+    "en": "Lesson 7 · §3.9 Related rates (30 min)",
+    "my": "သင်ခန်းစာ 7 · §3.9 related rates (ဆက်စပ်နှုန်းများ) (30 မိနစ်)"
+  },
+  "b8ca5a76c942": {
+    "en": "<p><strong>The idea:</strong> two quantities are connected by an equation, and both are changing over time. You're told how fast one is changing and asked how fast the other is changing <em>at one particular moment</em>.</p>\n<p>The key move: differentiate the equation <strong>with respect to time \\(t\\)</strong>. Every changing quantity then picks up its own rate (\\(x\\to\\frac{dx}{dt}\\)) by the chain rule. That's the same idea as implicit differentiation, with \\(t\\) instead of \\(x\\).</p>",
+    "my": "<p><strong>အယူအဆ—</strong> ပမာဏ နှစ်ခုကို ညီမျှခြင်း တစ်ခုက ချိတ်ဆက်ထားပြီး နှစ်ခုစလုံး အချိန်နှင့်အမျှ ပြောင်းနေသည်။ တစ်ခု မည်မျှ မြန်မြန် ပြောင်းနေသည်ကို ပြောပြပြီး အခြားတစ်ခု <em>အချိန် တစ်ခုတိတိ</em>တွင် မည်မျှ မြန်မြန် ပြောင်းနေသည်ကို မေးသည်။</p>\n<p>အဓိက လှုပ်ရှားမှု— ညီမျှခြင်းကို <strong>အချိန် \\(t\\) နှင့်ပတ်သက်၍</strong> differentiate လုပ်ပါ။ ထို့နောက် ပြောင်းနေသော ပမာဏတိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြင့် ၎င်း၏ ကိုယ်ပိုင် နှုန်း (\\(x\\to\\frac{dx}{dt}\\)) ကို ရသည်။ ၎င်းသည် \\(x\\) အစား \\(t\\) ဖြင့် implicit differentiation (သွယ်ဝိုက် differentiation) နှင့် အယူအဆ တူသည်။</p>"
+  },
+  "82f75bf43b2c": {
+    "en": "<span class=\"tag\">The recipe</span><p>1. <strong>Draw</strong> it. Letters for things that change, numbers for things that don't.<br>2. Write <strong>Given</strong> and <strong>Want</strong> as rates (\\(\\frac{dx}{dt}=2\\), want \\(\\frac{dy}{dt}\\)).<br>3. Write the <strong>equation</strong> connecting the letters.<br>4. <strong>Differentiate</strong> with respect to \\(t\\).<br>5. <strong>Plug in</strong> the numbers for this moment and solve.</p>",
+    "my": "<span class=\"tag\">နည်းလမ်း</span><p>၁. <strong>ဆွဲပါ</strong>။ ပြောင်းသော အရာများအတွက် အက္ခရာများ၊ မပြောင်းသော အရာများအတွက် ကိန်းများ။<br>၂. <strong>Given</strong> နှင့် <strong>Want</strong> ကို နှုန်းများအဖြစ် ရေးပါ (\\(\\frac{dx}{dt}=2\\)၊ want \\(\\frac{dy}{dt}\\))။<br>၃. အက္ခရာများကို ချိတ်ဆက်သော <strong>ညီမျှခြင်း</strong>ကို ရေးပါ။<br>၄. \\(t\\) နှင့်ပတ်သက်၍ <strong>differentiate</strong> လုပ်ပါ။<br>၅. ဤအချိန်အတွက် ကိန်းများကို <strong>အစားသွင်း</strong>၍ ဖြေရှင်းပါ။</p>"
+  },
+  "90fe5cbf9b4d": {
+    "en": "<span class=\"tag\">The equation is usually one of</span><p><strong>Pythagoras</strong> \\(x^2+y^2=z^2\\) (ladders, cars, planes). <strong>Sphere</strong> \\(V=\\frac43\\pi r^3\\). <strong>Cone</strong> \\(V=\\frac13\\pi r^2h\\). <strong>Similar triangles</strong> (shadows, cone tanks).</p>",
+    "my": "<span class=\"tag\">ညီမျှခြင်းသည် များသောအားဖြင့် အောက်ပါ တစ်ခုခု ဖြစ်သည်</span><p><strong>Pythagoras</strong> \\(x^2+y^2=z^2\\) (လှေကားများ၊ ကားများ၊ လေယာဉ်များ)။ <strong>sphere</strong> \\(V=\\frac43\\pi r^3\\)။ <strong>cone</strong> \\(V=\\frac13\\pi r^2h\\)။ <strong>ဆင်တူ တြိဂံများ</strong> (အရိပ်များ၊ cone ကန်များ)။</p>"
+  },
+  "3c7c59383410": {
+    "en": "<span class=\"tag\">Never plug in early</span><p>Plug numbers for changing quantities in only <strong>after</strong> step 4. Otherwise they become constants, their rates become 0, and the answer is wrong.</p>",
+    "my": "<span class=\"tag\">စောစော ဘယ်တော့မှ အစားမသွင်းပါနှင့်</span><p>ပြောင်းနေသော ပမာဏများအတွက် ကိန်းများကို အဆင့် 4 <strong>ပြီးမှ</strong> အစားသွင်းပါ။ မဟုတ်လျှင် ၎င်းတို့ ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်ကာ အဖြေ မှားသည်။</p>"
+  },
+  "a7591f302370": {
+    "en": "<span class=\"tag\">Signs</span><p>Getting smaller (sliding down, leaking, shrinking) means a <strong>negative</strong> rate.</p>",
+    "my": "<span class=\"tag\">လက္ခဏာများ</span><p>သေးလာခြင်း (လျှောဆင်း၊ ယို၊ ကျုံ့) ဆိုသည်မှာ <strong>အနုတ်</strong> နှုန်း ဖြစ်သည်။</p>"
+  },
+  "5f00822ae19f": {
+    "en": "A 10 ft ladder leans against a wall. The bottom slides away from the wall at 2 ft/s. How fast is the top sliding down when the bottom is 6 ft from the wall?",
+    "my": "10 ft လှေကားတစ်ခုသည် နံရံကို မှီထားသည်။ အောက်ခြေသည် နံရံမှ 2 ft/s ဖြင့် လျှောထွက်သည်။ အောက်ခြေသည် နံရံမှ 6 ft ဝေးသည့်အခါ ထိပ်သည် ဘယ်လောက် မြန်မြန် လျှောဆင်းသနည်း။"
+  },
+  "576154f871d4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> <b>Draw:</b> a right triangle. The wall and the ground are the legs, the ladder is the hypotenuse. The ladder's length never changes, so it's a number.</p>\\[\\begin{gathered}\\displaystyle x=\\text{bottom to wall}\\\\\\displaystyle y=\\text{height of top}\\\\\\displaystyle 10=\\text{ladder}\\end{gathered}\\]<p><strong>Step 2.</strong> <b>Equation:</b> Pythagoras.</p>\\[\\displaystyle x^2+y^2=10^2\\]<p><strong>Step 3.</strong> <b>Differentiate in \\(t\\)</b>. Each letter gets its own rate. \\(10^2=100\\) is a constant, so it becomes 0.</p>\\[\\displaystyle 2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\]<p><strong>Step 4.</strong> We need \\(y\\) at this moment. Get it from the <b>original</b> equation.</p>\\[\\displaystyle x=6\\Rightarrow y=\\sqrt{100-36}=8\\]<p><strong>Step 5.</strong> <b>Plug in</b> now that we've differentiated.</p>\\[\\displaystyle 2(6)(2)+2(8)\\frac{dy}{dt}=0\\ \\Rightarrow\\ 24+16\\frac{dy}{dt}=0\\]<p><strong>Step 6.</strong> Negative means \\(y\\) is shrinking: the top slides <b>down</b> at 1.5 ft/s.</p>\\[\\displaystyle \\frac{dy}{dt}=-\\frac{24}{16}=-\\frac32\\ \\text{ft/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(dx/dt=2\\)</li><li>\\(\\text{want}:\\ dy/dt\\text{ at }x=6\\)</li><li>\\(x=6\\)</li><li>\\(y=8\\)</li><li>\\(dy/dt=-\\tfrac32\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> <b>ဆွဲပါ—</b> ထောင့်မှန်တြိဂံ။ နံရံနှင့် မြေပြင်သည် ထောင့်မှန်အနားများ၊ လှေကားသည် hypotenuse ဖြစ်သည်။ လှေကား၏ အလျား ဘယ်တော့မှ မပြောင်းသဖြင့် ကိန်း ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle x=\\text{bottom to wall}\\\\\\displaystyle y=\\text{height of top}\\\\\\displaystyle 10=\\text{ladder}\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> <b>ညီမျှခြင်း—</b> Pythagoras။</p>\\[\\displaystyle x^2+y^2=10^2\\]<p><strong>အဆင့် ၃။</strong> <b>\\(t\\) ဖြင့် differentiate လုပ်ပါ</b>။ အက္ခရာ တစ်ခုစီသည် ၎င်း၏ ကိုယ်ပိုင် နှုန်းကို ရသည်။ \\(10^2=100\\) သည် ကိန်းသေ ဖြစ်သဖြင့် 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle 2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\]<p><strong>အဆင့် ၄။</strong> ဤအချိန်တွင် \\(y\\) ကို လိုသည်။ <b>မူလ</b> ညီမျှခြင်းမှ ရယူပါ။</p>\\[\\displaystyle x=6\\Rightarrow y=\\sqrt{100-36}=8\\]<p><strong>အဆင့် ၅။</strong> differentiate လုပ်ပြီးသဖြင့် ယခု <b>အစားသွင်းပါ</b>။</p>\\[\\displaystyle 2(6)(2)+2(8)\\frac{dy}{dt}=0\\ \\Rightarrow\\ 24+16\\frac{dy}{dt}=0\\]<p><strong>အဆင့် ၆။</strong> အနုတ် ဆိုသည်မှာ \\(y\\) ကျုံ့နေခြင်း ဖြစ်သည်— ထိပ်သည် 1.5 ft/s ဖြင့် <b>အောက်သို့</b> လျှောဆင်းသည်။</p>\\[\\displaystyle \\frac{dy}{dt}=-\\frac{24}{16}=-\\frac32\\ \\text{ft/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dx/dt=2\\)</li><li>\\(\\text{want}:\\ dy/dt\\text{ at }x=6\\)</li><li>\\(x=6\\)</li><li>\\(y=8\\)</li><li>\\(dy/dt=-\\tfrac32\\)</li></ul></div>"
+  },
+  "5860f6ef1f66": {
+    "en": "<p class=\"ans\">\\(\\frac{dy}{dt}=-\\frac32\\) ft/s: the top slides down at 1.5 ft/s</p>",
+    "my": "<p class=\"ans\">\\(\\frac{dy}{dt}=-\\frac32\\) ft/s— ထိပ်သည် 1.5 ft/s ဖြင့် လျှောဆင်းသည်</p>"
+  },
+  "2dcc0faa2725": {
+    "en": "<b>Draw:</b> a right triangle. The wall and the ground are the legs, the ladder is the hypotenuse. The ladder's length never changes, so it's a number.",
+    "my": "<b>ဆွဲပါ—</b> ထောင့်မှန်တြိဂံ။ နံရံနှင့် မြေပြင်သည် ထောင့်မှန်အနားများ၊ လှေကားသည် hypotenuse ဖြစ်သည်။ လှေကား၏ အလျား ဘယ်တော့မှ မပြောင်းသဖြင့် ကိန်း ဖြစ်သည်။"
+  },
+  "c3329d10a503": {
+    "en": "<b>Equation:</b> Pythagoras.",
+    "my": "<b>ညီမျှခြင်း—</b> Pythagoras။"
+  },
+  "4b473f665a69": {
+    "en": "<b>Differentiate in \\(t\\)</b>. Each letter gets its own rate. \\(10^2=100\\) is a constant, so it becomes 0.",
+    "my": "<b>\\(t\\) ဖြင့် differentiate လုပ်ပါ</b>။ အက္ခရာ တစ်ခုစီသည် ၎င်း၏ ကိုယ်ပိုင် နှုန်းကို ရသည်။ \\(10^2=100\\) သည် ကိန်းသေ ဖြစ်သဖြင့် 0 ဖြစ်သွားသည်။"
+  },
+  "74ba8cf877cb": {
+    "en": "We need \\(y\\) at this moment. Get it from the <b>original</b> equation.",
+    "my": "ဤအချိန်တွင် \\(y\\) ကို လိုသည်။ <b>မူလ</b> ညီမျှခြင်းမှ ရယူပါ။"
+  },
+  "d4d799766e55": {
+    "en": "<b>Plug in</b> now that we've differentiated.",
+    "my": "differentiate လုပ်ပြီးသဖြင့် ယခု <b>အစားသွင်းပါ</b>။"
+  },
+  "28a2c3ef26fa": {
+    "en": "Negative means \\(y\\) is shrinking: the top slides <b>down</b> at 1.5 ft/s.",
+    "my": "အနုတ် ဆိုသည်မှာ \\(y\\) ကျုံ့နေခြင်း ဖြစ်သည်— ထိပ်သည် 1.5 ft/s ဖြင့် <b>အောက်သို့</b> လျှောဆင်းသည်။"
+  },
+  "88972cdfbff2": {
+    "en": "Air is pumped into a spherical balloon at \\(100\\text{ cm}^3/\\text{s}\\). How fast is the radius growing when \\(r=25\\) cm?",
+    "my": "စက်လုံး ပူဖောင်း တစ်လုံးထဲသို့ လေကို \\(100\\text{ cm}^3/\\text{s}\\) ဖြင့် ထိုးထည့်သည်။ \\(r=25\\) cm ဖြစ်သည့်အခါ အချင်းဝက်သည် ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "87fb619f2707": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> <b>Given and want.</b> “Air pumped in at 100 cm³/s” is a rate of change of <b>volume</b>.</p>\\[\\begin{gathered}\\displaystyle \\frac{dV}{dt}=100\\\\\\displaystyle \\text{want }\\frac{dr}{dt}\\text{ at }r=25\\end{gathered}\\]<p><strong>Step 2.</strong> <b>Equation:</b> volume of a sphere.</p>\\[\\displaystyle V=\\frac43\\pi r^3\\]<p><strong>Step 3.</strong> <b>Differentiate in \\(t\\)</b>: \\(\\frac43\\cdot3=4\\), and \\(r^3\\to3r^2\\cdot\\frac{dr}{dt}\\).</p>\\[\\displaystyle \\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\]<p><strong>Step 4.</strong> <b>Plug in.</b> \\(25^2=625\\), \\(4\\cdot625=2500\\).</p>\\[\\displaystyle 100=4\\pi(25)^2\\frac{dr}{dt}=2500\\pi\\frac{dr}{dt}\\]<p><strong>Step 5.</strong> Solve. Leave it exact on a no-calculator exam.</p>\\[\\displaystyle \\frac{dr}{dt}=\\frac{100}{2500\\pi}=\\frac{1}{25\\pi}\\ \\text{cm/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(dV/dt=100\\)</li><li>\\(r=25\\)</li><li>\\(dr/dt=\\frac1{25\\pi}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> <b>Given နှင့် want။</b> “100 cm³/s ဖြင့် လေ ထိုးထည့်သည်” သည် <b>ထုထည်</b>၏ ပြောင်းလဲမှုနှုန်း ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle \\frac{dV}{dt}=100\\\\\\displaystyle \\text{want }\\frac{dr}{dt}\\text{ at }r=25\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> <b>ညီမျှခြင်း—</b> sphere ၏ ထုထည်။</p>\\[\\displaystyle V=\\frac43\\pi r^3\\]<p><strong>အဆင့် ၃။</strong> <b>\\(t\\) ဖြင့် differentiate လုပ်ပါ</b>— \\(\\frac43\\cdot3=4\\) နှင့် \\(r^3\\to3r^2\\cdot\\frac{dr}{dt}\\)။</p>\\[\\displaystyle \\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\]<p><strong>အဆင့် ၄။</strong> <b>အစားသွင်းပါ။</b> \\(25^2=625\\)၊ \\(4\\cdot625=2500\\)။</p>\\[\\displaystyle 100=4\\pi(25)^2\\frac{dr}{dt}=2500\\pi\\frac{dr}{dt}\\]<p><strong>အဆင့် ၅။</strong> ဖြေရှင်းပါ။ calculator မပါသော စာမေးပွဲတွင် အတိအကျ ထားပါ။</p>\\[\\displaystyle \\frac{dr}{dt}=\\frac{100}{2500\\pi}=\\frac{1}{25\\pi}\\ \\text{cm/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dV/dt=100\\)</li><li>\\(r=25\\)</li><li>\\(dr/dt=\\frac1{25\\pi}\\)</li></ul></div>"
+  },
+  "e4c005b46629": {
+    "en": "<p class=\"ans\">\\(\\frac{dr}{dt}=\\frac{1}{25\\pi}\\approx0.0127\\) cm/s</p>",
+    "my": "<p class=\"ans\">\\(\\frac{dr}{dt}=\\frac{1}{25\\pi}\\approx0.0127\\) cm/s</p>"
+  },
+  "0fef44b62eeb": {
+    "en": "<b>Given and want.</b> “Air pumped in at 100 cm³/s” is a rate of change of <b>volume</b>.",
+    "my": "<b>Given နှင့် want။</b> “100 cm³/s ဖြင့် လေ ထိုးထည့်သည်” သည် <b>ထုထည်</b>၏ ပြောင်းလဲမှုနှုန်း ဖြစ်သည်။"
+  },
+  "0f4ddf81b710": {
+    "en": "<b>Equation:</b> volume of a sphere.",
+    "my": "<b>ညီမျှခြင်း—</b> sphere ၏ ထုထည်။"
+  },
+  "8e6a4ef3cf1a": {
+    "en": "<b>Differentiate in \\(t\\)</b>: \\(\\frac43\\cdot3=4\\), and \\(r^3\\to3r^2\\cdot\\frac{dr}{dt}\\).",
+    "my": "<b>\\(t\\) ဖြင့် differentiate လုပ်ပါ</b>— \\(\\frac43\\cdot3=4\\) နှင့် \\(r^3\\to3r^2\\cdot\\frac{dr}{dt}\\)။"
+  },
+  "316f20abc219": {
+    "en": "<b>Plug in.</b> \\(25^2=625\\), \\(4\\cdot625=2500\\).",
+    "my": "<b>အစားသွင်းပါ။</b> \\(25^2=625\\)၊ \\(4\\cdot625=2500\\)။"
+  },
+  "a3f2d994ef8d": {
+    "en": "Solve. Leave it exact on a no-calculator exam.",
+    "my": "ဖြေရှင်းပါ။ calculator မပါသော စာမေးပွဲတွင် အတိအကျ ထားပါ။"
+  },
+  "a1779332530d": {
+    "en": "Water is poured at \\(2\\text{ m}^3/\\text{min}\\) into a cone-shaped tank, point down, 10 m tall with top radius 4 m. How fast is the water level rising when the water is 5 m deep?",
+    "my": "ထိပ် အောက်ဘက် လှည့်ထားသော၊ အမြင့် 10 m၊ ထိပ် အချင်းဝက် 4 m ရှိ cone ပုံ ကန်ထဲသို့ ရေကို \\(2\\text{ m}^3/\\text{min}\\) ဖြင့် လောင်းထည့်သည်။ ရေ 5 m နက်သည့်အခါ ရေမျက်နှာပြင် ဘယ်လောက် မြန်မြန် မြင့်တက်သနည်း။"
+  },
+  "62a74dfe518b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> <b>Given and want.</b> The water forms a smaller cone with radius \\(r\\) and height \\(h\\); both change.</p>\\[\\begin{gathered}\\displaystyle \\frac{dV}{dt}=2\\\\\\displaystyle \\text{want }\\frac{dh}{dt}\\text{ at }h=5\\end{gathered}\\]<p><strong>Step 2.</strong> <b>Similar triangles:</b> the water cone has the same shape as the tank. This lets us get rid of \\(r\\), because the problem gives nothing about \\(\\frac{dr}{dt}\\).</p>\\[\\displaystyle \\frac rh=\\frac{4}{10}\\ \\Rightarrow\\ r=\\frac{2h}{5}\\]<p><strong>Step 3.</strong> <b>Equation</b> with only \\(h\\) left. \\(\\big(\\frac{2h}{5}\\big)^2=\\frac{4h^2}{25}\\), times \\(\\frac13\\) gives \\(\\frac{4}{75}\\).</p>\\[\\displaystyle V=\\frac13\\pi r^2h=\\frac13\\pi\\Big(\\frac{2h}5\\Big)^2h=\\frac{4\\pi h^3}{75}\\]<p><strong>Step 4.</strong> <b>Differentiate in \\(t\\):</b> \\(\\frac{4}{75}\\cdot3=\\frac{4}{25}\\).</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{4\\pi h^2}{25}\\frac{dh}{dt}\\]<p><strong>Step 5.</strong> <b>Plug in</b> \\(h=5\\).</p>\\[\\displaystyle 2=\\frac{4\\pi(25)}{25}\\frac{dh}{dt}=4\\pi\\frac{dh}{dt}\\]<p><strong>Step 6.</strong> Solve.</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{2}{4\\pi}=\\frac{1}{2\\pi}\\ \\text{m/min}\\]<p><strong>What you found:</strong></p><ul><li>\\(dV/dt=2\\)</li><li>\\(h=5\\)</li><li>\\(r=\\tfrac{2h}5\\)</li><li>\\(dh/dt=\\frac1{2\\pi}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> <b>Given နှင့် want။</b> ရေသည် အချင်းဝက် \\(r\\) နှင့် အမြင့် \\(h\\) ရှိ ပိုသေးသော cone ကို ဖြစ်စေသည်၊ နှစ်ခုစလုံး ပြောင်းသည်။</p>\\[\\begin{gathered}\\displaystyle \\frac{dV}{dt}=2\\\\\\displaystyle \\text{want }\\frac{dh}{dt}\\text{ at }h=5\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> <b>ဆင်တူ တြိဂံများ—</b> ရေ cone သည် ကန်နှင့် ပုံသဏ္ဌာန် တူသည်။ ပုစ္ဆာက \\(\\frac{dr}{dt}\\) အကြောင်း ဘာမှ မပေးသဖြင့် \\(r\\) ကို ဖယ်ရှားနိုင်စေသည်။</p>\\[\\displaystyle \\frac rh=\\frac{4}{10}\\ \\Rightarrow\\ r=\\frac{2h}{5}\\]<p><strong>အဆင့် ၃။</strong> \\(h\\) တစ်ခုတည်း ကျန်သော <b>ညီမျှခြင်း</b>။ \\(\\big(\\frac{2h}{5}\\big)^2=\\frac{4h^2}{25}\\)၊ \\(\\frac13\\) ဖြင့် မြှောက်လျှင် \\(\\frac{4}{75}\\) ရသည်။</p>\\[\\displaystyle V=\\frac13\\pi r^2h=\\frac13\\pi\\Big(\\frac{2h}5\\Big)^2h=\\frac{4\\pi h^3}{75}\\]<p><strong>အဆင့် ၄။</strong> <b>\\(t\\) ဖြင့် differentiate လုပ်ပါ—</b> \\(\\frac{4}{75}\\cdot3=\\frac{4}{25}\\)။</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{4\\pi h^2}{25}\\frac{dh}{dt}\\]<p><strong>အဆင့် ၅။</strong> \\(h=5\\) ကို <b>အစားသွင်းပါ</b>။</p>\\[\\displaystyle 2=\\frac{4\\pi(25)}{25}\\frac{dh}{dt}=4\\pi\\frac{dh}{dt}\\]<p><strong>အဆင့် ၆။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{2}{4\\pi}=\\frac{1}{2\\pi}\\ \\text{m/min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dV/dt=2\\)</li><li>\\(h=5\\)</li><li>\\(r=\\tfrac{2h}5\\)</li><li>\\(dh/dt=\\frac1{2\\pi}\\)</li></ul></div>"
+  },
+  "140fd1465182": {
+    "en": "<p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{1}{2\\pi}\\approx0.16\\) m/min</p>",
+    "my": "<p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{1}{2\\pi}\\approx0.16\\) m/min</p>"
+  },
+  "beff75fd6b73": {
+    "en": "<b>Given and want.</b> The water forms a smaller cone with radius \\(r\\) and height \\(h\\); both change.",
+    "my": "<b>Given နှင့် want။</b> ရေသည် အချင်းဝက် \\(r\\) နှင့် အမြင့် \\(h\\) ရှိ ပိုသေးသော cone ကို ဖြစ်စေသည်၊ နှစ်ခုစလုံး ပြောင်းသည်။"
+  },
+  "0f5e5a8c8c34": {
+    "en": "<b>Similar triangles:</b> the water cone has the same shape as the tank. This lets us get rid of \\(r\\), because the problem gives nothing about \\(\\frac{dr}{dt}\\).",
+    "my": "<b>ဆင်တူ တြိဂံများ—</b> ရေ cone သည် ကန်နှင့် ပုံသဏ္ဌာန် တူသည်။ ပုစ္ဆာက \\(\\frac{dr}{dt}\\) အကြောင်း ဘာမှ မပေးသဖြင့် \\(r\\) ကို ဖယ်ရှားနိုင်စေသည်။"
+  },
+  "27836e69f859": {
+    "en": "<b>Equation</b> with only \\(h\\) left. \\(\\big(\\frac{2h}{5}\\big)^2=\\frac{4h^2}{25}\\), times \\(\\frac13\\) gives \\(\\frac{4}{75}\\).",
+    "my": "\\(h\\) တစ်ခုတည်း ကျန်သော <b>ညီမျှခြင်း</b>။ \\(\\big(\\frac{2h}{5}\\big)^2=\\frac{4h^2}{25}\\)၊ \\(\\frac13\\) ဖြင့် မြှောက်လျှင် \\(\\frac{4}{75}\\) ရသည်။"
+  },
+  "19216c90a712": {
+    "en": "<b>Differentiate in \\(t\\):</b> \\(\\frac{4}{75}\\cdot3=\\frac{4}{25}\\).",
+    "my": "<b>\\(t\\) ဖြင့် differentiate လုပ်ပါ—</b> \\(\\frac{4}{75}\\cdot3=\\frac{4}{25}\\)။"
+  },
+  "f31b7830cf93": {
+    "en": "<b>Plug in</b> \\(h=5\\).",
+    "my": "\\(h=5\\) ကို <b>အစားသွင်းပါ</b>။"
+  },
+  "960d5b53061e": {
+    "en": "Lesson 8 · §4.1 Maximum and minimum values (25 min)",
+    "my": "သင်ခန်းစာ 8 · §4.1 အများဆုံးနှင့် အနည်းဆုံး တန်ဖိုးများ (25 မိနစ်)"
+  },
+  "39c0899307f5": {
+    "en": "<p><strong>The idea:</strong> the highest and lowest points of a graph happen where the graph <strong>turns around</strong> (slope 0, or a sharp corner where the slope doesn't exist) or at the <strong>ends</strong> of the interval. So you only need to check a short list of \\(x\\)-values.</p>\n<p><strong>Absolute</strong> max/min = the highest/lowest value on the whole interval. <strong>Local</strong> max/min = a peak or valley compared with nearby points.</p>",
+    "my": "<p><strong>အယူအဆ—</strong> ဂရပ်၏ အမြင့်ဆုံးနှင့် အနိမ့်ဆုံး အမှတ်များသည် ဂရပ် <strong>လှည့်ပြန်</strong>သည့်နေရာ (slope (လျှောစောက်) 0၊ သို့မဟုတ် slope မရှိသော ထောင့်ချွန်) သို့မဟုတ် interval ၏ <strong>အစွန်း</strong>များတွင် ဖြစ်သည်။ ထို့ကြောင့် \\(x\\)-တန်ဖိုး စာရင်းတို တစ်ခုကိုသာ စစ်ရန် လိုသည်။</p>\n<p><strong>absolute</strong> max/min = interval တစ်ခုလုံးပေါ်ရှိ အမြင့်ဆုံး/အနိမ့်ဆုံး တန်ဖိုး။ <strong>local</strong> max/min = အနီးရှိ အမှတ်များနှင့် နှိုင်းယှဉ်လျှင် အထွတ် သို့မဟုတ် ချိုင့်။</p>"
+  },
+  "3ed059a301c6": {
+    "en": "<span class=\"tag\">Critical number</span><p>A number \\(c\\) <strong>in the domain</strong> of \\(f\\) where \\(f'(c)=0\\) or \\(f'(c)\\) doesn't exist.<br><strong>Find them:</strong> compute \\(f'\\), write it as one fraction, factor. <strong>Top = 0</strong> gives one kind; <strong>bottom = 0</strong> gives the other.</p>",
+    "my": "<span class=\"tag\">critical number (အရေးပါသော ကိန်း)</span><p>\\(f'(c)=0\\) သို့မဟုတ် \\(f'(c)\\) မရှိသည့် \\(f\\) ၏ <strong>domain (သတ်မှတ်နယ်) အတွင်း</strong>ရှိ ကိန်း \\(c\\)။<br><strong>ရှာပါ—</strong> \\(f'\\) ကို တွက်၍ အပိုင်းကိန်း တစ်ခုအဖြစ် ရေးပြီး factor ခွဲပါ။ <strong>အပေါ် = 0</strong> က တစ်မျိုး ပေးသည်၊ <strong>အောက် = 0</strong> က အခြားတစ်မျိုး ပေးသည်။</p>"
+  },
+  "7f1bb7547798": {
+    "en": "<span class=\"tag\">Closed Interval Method</span><p>For the absolute max and min of \\(f\\) on \\([a,b]\\):<br>1. Find critical numbers; keep only those inside \\([a,b]\\).<br>2. Make a table: \\(f\\) at each critical number and at both endpoints \\(a\\), \\(b\\).<br>3. Largest value = absolute max, smallest = absolute min.</p>",
+    "my": "<span class=\"tag\">Closed Interval Method</span><p>\\([a,b]\\) ပေါ်ရှိ \\(f\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min အတွက်—<br>၁. critical number (အရေးပါသော ကိန်း) များကို ရှာ၍ \\([a,b]\\) အတွင်းရှိသည်များကိုသာ ထားပါ။<br>၂. ဇယား လုပ်ပါ— critical number (အရေးပါသော ကိန်း) တစ်ခုစီနှင့် အစွန်း နှစ်ခုစလုံး \\(a\\)၊ \\(b\\) တွင် \\(f\\)။<br>၃. အကြီးဆုံး တန်ဖိုး = absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) ၊ အငယ်ဆုံး = absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) ။</p>"
+  },
+  "c99486e18dd9": {
+    "en": "<span class=\"tag\">Mistakes that cost points</span><p>Evaluating \\(f'\\) instead of \\(f\\) in the table. Forgetting the endpoints. Counting a point where \\(f\\) itself is undefined.</p>",
+    "my": "<span class=\"tag\">အမှတ် ဆုံးရှုံးစေသော အမှားများ</span><p>ဇယားတွင် \\(f\\) အစား \\(f'\\) ကို တွက်ခြင်း။ အစွန်းများကို မေ့ခြင်း။ \\(f\\) ကိုယ်တိုင် မသတ်မှတ်ထားသော အမှတ်ကို ထည့်တွက်ခြင်း။</p>"
+  },
+  "b7fd174c1864": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Step 1 is always the derivative.</p>\\[\\displaystyle f'(x)=3x^2-12x+9\\]<p><strong>Step 2.</strong> Factor: first the 3, then the quadratic (two numbers multiplying to 3 and adding to \\(-4\\): \\(-1\\) and \\(-3\\)).</p>\\[\\displaystyle =3(x^2-4x+3)=3(x-1)(x-3)\\]<p><strong>Step 3.</strong> Set each factor to 0. A polynomial's derivative exists everywhere, so there are no “undefined” critical numbers.</p>\\[\\begin{gathered}\\displaystyle f'=0\\ \\Rightarrow\\ x=1\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ 1,\\ 3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဆင့် 1 သည် အမြဲ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle f'(x)=3x^2-12x+9\\]<p><strong>အဆင့် ၂။</strong> factor ခွဲပါ— အရင် 3၊ ထို့နောက် quadratic (မြှောက်လျှင် 3၊ ပေါင်းလျှင် \\(-4\\) ရသော ကိန်း နှစ်ခု— \\(-1\\) နှင့် \\(-3\\))။</p>\\[\\displaystyle =3(x^2-4x+3)=3(x-1)(x-3)\\]<p><strong>အဆင့် ၃။</strong> factor တစ်ခုစီကို 0 ထားပါ။ polynomial ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် နေရာတိုင်းတွင် ရှိသဖြင့် “မသတ်မှတ်ထား” critical number (အရေးပါသော ကိန်း) မရှိပါ။</p>\\[\\begin{gathered}\\displaystyle f'=0\\ \\Rightarrow\\ x=1\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ 1,\\ 3\\)</li></ul></div>"
+  },
+  "455f9023c122": {
+    "en": "Step 1 is always the derivative.",
+    "my": "အဆင့် 1 သည် အမြဲ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။"
+  },
+  "b9b394751d1c": {
+    "en": "Factor: first the 3, then the quadratic (two numbers multiplying to 3 and adding to \\(-4\\): \\(-1\\) and \\(-3\\)).",
+    "my": "factor ခွဲပါ— အရင် 3၊ ထို့နောက် quadratic (မြှောက်လျှင် 3၊ ပေါင်းလျှင် \\(-4\\) ရသော ကိန်း နှစ်ခု— \\(-1\\) နှင့် \\(-3\\))။"
+  },
+  "116d2c83b137": {
+    "en": "Set each factor to 0. A polynomial's derivative exists everywhere, so there are no “undefined” critical numbers.",
+    "my": "factor တစ်ခုစီကို 0 ထားပါ။ polynomial ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် နေရာတိုင်းတွင် ရှိသဖြင့် “မသတ်မှတ်ထား” critical number (အရေးပါသော ကိန်း) မရှိပါ။"
+  },
+  "43ee4f360a54": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> From the previous example. Both are inside the interval, so both stay.</p>\\[\\begin{gathered}\\displaystyle \\text{critical numbers: }1\\\\\\displaystyle 3\\ \\in[-1,4]\\end{gathered}\\]<p><strong>Step 2.</strong> Add the two endpoints. These four \\(x\\)-values are the only places the max and min can be.</p>\\[\\begin{gathered}\\displaystyle \\text{check: }x=-1\\\\\\displaystyle 1\\\\\\displaystyle 3\\\\\\displaystyle 4\\end{gathered}\\]<p><strong>Step 3.</strong> Evaluate the <b>original</b> \\(f\\). Careful: \\((-1)^3=-1\\), \\(-6(-1)^2=-6\\), \\(9(-1)=-9\\).</p>\\[\\displaystyle f(-1)=-1-6-9+1=-15\\]<p><strong>Step 4.</strong> Next one.</p>\\[\\displaystyle f(1)=1-6+9+1=5\\]<p><strong>Step 5.</strong> Next one.</p>\\[\\displaystyle f(3)=27-54+27+1=1\\]<p><strong>Step 6.</strong> Last one.</p>\\[\\displaystyle f(4)=64-96+36+1=5\\]<p><strong>Step 7.</strong> Pick the biggest and smallest values. The max happens twice, and the min is at an <b>endpoint</b>; that's why you never skip the endpoints.</p>\\[\\begin{gathered}\\displaystyle \\max=5\\ (x=1,4)\\\\\\displaystyle \\min=-15\\ (x=-1)\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(-1)=-15\\)</li><li>\\(f(1)=5\\)</li><li>\\(f(3)=1\\)</li><li>\\(f(4)=5\\)</li><li>\\(\\max=5\\)</li><li>\\(\\min=-15\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ယခင် ဥပမာမှ။ နှစ်ခုစလုံး interval အတွင်း ရှိသဖြင့် နှစ်ခုစလုံး ထားသည်။</p>\\[\\begin{gathered}\\displaystyle \\text{critical numbers: }1\\\\\\displaystyle 3\\ \\in[-1,4]\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> အစွန်း နှစ်ခုကို ထည့်ပါ။ ဤ \\(x\\)-တန်ဖိုး လေးခုသည် max နှင့် min ဖြစ်နိုင်သော တစ်ခုတည်းသော နေရာများ ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle \\text{check: }x=-1\\\\\\displaystyle 1\\\\\\displaystyle 3\\\\\\displaystyle 4\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> <b>မူလ</b> \\(f\\) ကို တွက်ပါ။ သတိ— \\((-1)^3=-1\\)၊ \\(-6(-1)^2=-6\\)၊ \\(9(-1)=-9\\)။</p>\\[\\displaystyle f(-1)=-1-6-9+1=-15\\]<p><strong>အဆင့် ၄။</strong> နောက်တစ်ခု။</p>\\[\\displaystyle f(1)=1-6+9+1=5\\]<p><strong>အဆင့် ၅။</strong> နောက်တစ်ခု။</p>\\[\\displaystyle f(3)=27-54+27+1=1\\]<p><strong>အဆင့် ၆။</strong> နောက်ဆုံး တစ်ခု။</p>\\[\\displaystyle f(4)=64-96+36+1=5\\]<p><strong>အဆင့် ၇။</strong> အကြီးဆုံးနှင့် အငယ်ဆုံး တန်ဖိုးများကို ရွေးပါ။ max သည် နှစ်ကြိမ် ဖြစ်ပြီး min သည် <b>အစွန်း</b>တွင် ဖြစ်သည်၊ ထို့ကြောင့် အစွန်းများကို ဘယ်တော့မှ မကျော်ရပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=5\\ (x=1,4)\\\\\\displaystyle \\min=-15\\ (x=-1)\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(-1)=-15\\)</li><li>\\(f(1)=5\\)</li><li>\\(f(3)=1\\)</li><li>\\(f(4)=5\\)</li><li>\\(\\max=5\\)</li><li>\\(\\min=-15\\)</li></ul></div>"
+  },
+  "4a755b4e1139": {
+    "en": "<p class=\"ans\">Max \\(5\\) (at \\(x=1\\) and \\(x=4\\)); min \\(-15\\) (at \\(x=-1\\))</p>",
+    "my": "<p class=\"ans\">max \\(5\\) (\\(x=1\\) နှင့် \\(x=4\\) တွင်)၊ min \\(-15\\) (\\(x=-1\\) တွင်)</p>"
+  },
+  "53496626521a": {
+    "en": "From the previous example. Both are inside the interval, so both stay.",
+    "my": "ယခင် ဥပမာမှ။ နှစ်ခုစလုံး interval အတွင်း ရှိသဖြင့် နှစ်ခုစလုံး ထားသည်။"
+  },
+  "e1be76446007": {
+    "en": "Add the two endpoints. These four \\(x\\)-values are the only places the max and min can be.",
+    "my": "အစွန်း နှစ်ခုကို ထည့်ပါ။ ဤ \\(x\\)-တန်ဖိုး လေးခုသည် max နှင့် min ဖြစ်နိုင်သော တစ်ခုတည်းသော နေရာများ ဖြစ်သည်။"
+  },
+  "a8d482b382bc": {
+    "en": "Evaluate the <b>original</b> \\(f\\). Careful: \\((-1)^3=-1\\), \\(-6(-1)^2=-6\\), \\(9(-1)=-9\\).",
+    "my": "<b>မူလ</b> \\(f\\) ကို တွက်ပါ။ သတိ— \\((-1)^3=-1\\)၊ \\(-6(-1)^2=-6\\)၊ \\(9(-1)=-9\\)။"
+  },
+  "e897dc269f93": {
+    "en": "Next one.",
+    "my": "နောက်တစ်ခု။"
+  },
+  "a8c8108566d9": {
+    "en": "Last one.",
+    "my": "နောက်ဆုံး တစ်ခု။"
+  },
+  "4c703aad08dc": {
+    "en": "Pick the biggest and smallest values. The max happens twice, and the min is at an <b>endpoint</b>; that's why you never skip the endpoints.",
+    "my": "အကြီးဆုံးနှင့် အငယ်ဆုံး တန်ဖိုးများကို ရွေးပါ။ max သည် နှစ်ကြိမ် ဖြစ်ပြီး min သည် <b>အစွန်း</b>တွင် ဖြစ်သည်၊ ထို့ကြောင့် အစွန်းများကို ဘယ်တော့မှ မကျော်ရပါ။"
+  },
+  "81c444491ac1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Distribute first; it's easier than the product rule. \\(x^{2/3}\\cdot x=x^{5/3}\\).</p>\\[\\displaystyle f=x^{5/3}-5x^{2/3}\\]<p><strong>Step 2.</strong> Power rule on each term.</p>\\[\\displaystyle f'=\\tfrac53x^{2/3}-\\tfrac{10}{3}x^{-1/3}\\]<p><strong>Step 3.</strong> Write as one fraction: a negative power goes to the bottom, and \\(x^{2/3}\\cdot x^{1/3}=x\\) on top.</p>\\[\\displaystyle f'=\\frac{5x-10}{3x^{1/3}}=\\frac{5(x-2)}{3x^{1/3}}\\]<p><strong>Step 4.</strong> Where the slope is 0.</p>\\[\\displaystyle \\text{top}=0:\\ x=2\\]<p><strong>Step 5.</strong> Where the slope doesn't exist (a sharp point). \\(f(0)=0\\) is defined, so 0 is in the domain and counts.</p>\\[\\displaystyle \\text{bottom}=0:\\ x=0\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac{5(x-2)}{3x^{1/3}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\ 2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အရင် ဖြန့်ပါ၊ product rule (မြှောက်လဒ် စည်းမျဉ်း) ထက် လွယ်သည်။ \\(x^{2/3}\\cdot x=x^{5/3}\\)။</p>\\[\\displaystyle f=x^{5/3}-5x^{2/3}\\]<p><strong>အဆင့် ၂။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=\\tfrac53x^{2/3}-\\tfrac{10}{3}x^{-1/3}\\]<p><strong>အဆင့် ၃။</strong> အပိုင်းကိန်း တစ်ခုအဖြစ် ရေးပါ— အနုတ် ထပ်ကိန်းသည် အောက်သို့ သွား၍ \\(x^{2/3}\\cdot x^{1/3}=x\\) သည် အပေါ်တွင်။</p>\\[\\displaystyle f'=\\frac{5x-10}{3x^{1/3}}=\\frac{5(x-2)}{3x^{1/3}}\\]<p><strong>အဆင့် ၄။</strong> slope (လျှောစောက်) 0 ဖြစ်သည့်နေရာ။</p>\\[\\displaystyle \\text{top}=0:\\ x=2\\]<p><strong>အဆင့် ၅။</strong> slope (လျှောစောက်) မရှိသည့်နေရာ (ထောင့်ချွန်)။ \\(f(0)=0\\) သတ်မှတ်ထားသဖြင့် 0 သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိ၍ ထည့်တွက်သည်။</p>\\[\\displaystyle \\text{bottom}=0:\\ x=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac{5(x-2)}{3x^{1/3}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\ 2\\)</li></ul></div>"
+  },
+  "41bdb7e5e609": {
+    "en": "Distribute first; it's easier than the product rule. \\(x^{2/3}\\cdot x=x^{5/3}\\).",
+    "my": "အရင် ဖြန့်ပါ၊ product rule (မြှောက်လဒ် စည်းမျဉ်း) ထက် လွယ်သည်။ \\(x^{2/3}\\cdot x=x^{5/3}\\)။"
+  },
+  "ea1c41940fc0": {
+    "en": "Write as one fraction: a negative power goes to the bottom, and \\(x^{2/3}\\cdot x^{1/3}=x\\) on top.",
+    "my": "အပိုင်းကိန်း တစ်ခုအဖြစ် ရေးပါ— အနုတ် ထပ်ကိန်းသည် အောက်သို့ သွား၍ \\(x^{2/3}\\cdot x^{1/3}=x\\) သည် အပေါ်တွင်။"
+  },
+  "9a9369263de5": {
+    "en": "Where the slope is 0.",
+    "my": "slope (လျှောစောက်) 0 ဖြစ်သည့်နေရာ။"
+  },
+  "c9f3cc6a6690": {
+    "en": "Where the slope doesn't exist (a sharp point). \\(f(0)=0\\) is defined, so 0 is in the domain and counts.",
+    "my": "slope (လျှောစောက်) မရှိသည့်နေရာ (ထောင့်ချွန်)။ \\(f(0)=0\\) သတ်မှတ်ထားသဖြင့် 0 သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိ၍ ထည့်တွက်သည်။"
+  },
+  "91aaed7478e4": {
+    "en": "Lesson 9 · §3.10 Linear approximation and differentials (15 min)",
+    "my": "သင်ခန်းစာ 9 · §3.10 linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) နှင့် differential များ (15 မိနစ်)"
+  },
+  "3ba2ef77277d": {
+    "en": "<p><strong>The idea:</strong> zoom in close enough on a smooth curve and it looks like a straight line, its tangent line. So near a point you know, use the tangent line to estimate values that are hard to compute by hand, like \\(\\sqrt{4.1}\\).</p>",
+    "my": "<p><strong>အယူအဆ—</strong> ချောမွေ့သော မျဉ်းကွေးကို လုံလောက်စွာ ချဲ့ကြည့်လျှင် မျဉ်းဖြောင့်၊ ၎င်း၏ tangent line (ထိမျဉ်း) ကဲ့သို့ မြင်ရသည်။ ထို့ကြောင့် သိထားသော အမှတ် အနီးတွင် \\(\\sqrt{4.1}\\) ကဲ့သို့ လက်ဖြင့် တွက်ရ ခက်သော တန်ဖိုးများကို ခန့်မှန်းရန် tangent line ကို သုံးပါ။</p>"
+  },
+  "c4484ac25016": {
+    "en": "<span class=\"tag\">Linearization</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p><strong>“Start at the height, move with the slope.”</strong> Pick \\(a\\) close to your number where \\(f(a)\\) is easy.</p>",
+    "my": "<span class=\"tag\">linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်)</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p><strong>“အမြင့်မှ စ၍ slope (လျှောစောက်) ဖြင့် ရွေ့ပါ။”</strong> \\(f(a)\\) လွယ်ကူပြီး သင့်ကိန်းနှင့် နီးသော \\(a\\) ကို ရွေးပါ။</p>"
+  },
+  "d86d7dd7fd5e": {
+    "en": "<span class=\"tag\">Differentials</span>\\[dy=f'(x)\\,dx\\]<p>\\(dy\\) = change along the tangent line (the estimate). \\(\\Delta y=f(x+dx)-f(x)\\) = the real change.</p>",
+    "my": "<span class=\"tag\">differential များ</span>\\[dy=f'(x)\\,dx\\]<p>\\(dy\\) = tangent line (ထိမျဉ်း) တစ်လျှောက် ပြောင်းလဲမှု (ခန့်မှန်းချက်)။ \\(\\Delta y=f(x+dx)-f(x)\\) = အမှန် ပြောင်းလဲမှု။</p>"
+  },
+  "8af8db2e94b2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> 4 is close to 4.1, and \\(\\sqrt4=2\\) is easy.</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sqrt x\\\\\\displaystyle a=4\\end{gathered}\\]<p><strong>Step 2.</strong> The height at \\(a\\).</p>\\[\\displaystyle f(4)=2\\]<p><strong>Step 3.</strong> The slope at \\(a\\).</p>\\[\\displaystyle f'(x)=\\frac{1}{2\\sqrt x}\\ \\Rightarrow\\ f'(4)=\\frac14\\]<p><strong>Step 4.</strong> Linearization formula.</p>\\[\\displaystyle L(x)=2+\\tfrac14(x-4)\\]<p><strong>Step 5.</strong> Plug in 4.1. The real value is 2.02485…, very close.</p>\\[\\displaystyle \\sqrt{4.1}\\approx L(4.1)=2+\\tfrac14(0.1)=2.025\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=2\\)</li><li>\\(f'(a)=\\tfrac14\\)</li><li>\\(\\sqrt{4.1}=\\approx2.025\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 4 သည် 4.1 နှင့် နီးပြီး \\(\\sqrt4=2\\) လွယ်သည်။</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sqrt x\\\\\\displaystyle a=4\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(a\\) ရှိ အမြင့်။</p>\\[\\displaystyle f(4)=2\\]<p><strong>အဆင့် ၃။</strong> \\(a\\) ရှိ slope (လျှောစောက်) ။</p>\\[\\displaystyle f'(x)=\\frac{1}{2\\sqrt x}\\ \\Rightarrow\\ f'(4)=\\frac14\\]<p><strong>အဆင့် ၄။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း။</p>\\[\\displaystyle L(x)=2+\\tfrac14(x-4)\\]<p><strong>အဆင့် ၅။</strong> 4.1 ကို အစားသွင်းပါ။ အမှန် တန်ဖိုးသည် 2.02485… ဖြစ်ပြီး အလွန် နီးသည်။</p>\\[\\displaystyle \\sqrt{4.1}\\approx L(4.1)=2+\\tfrac14(0.1)=2.025\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=2\\)</li><li>\\(f'(a)=\\tfrac14\\)</li><li>\\(\\sqrt{4.1}=\\approx2.025\\)</li></ul></div>"
+  },
+  "6bc1191e51aa": {
+    "en": "4 is close to 4.1, and \\(\\sqrt4=2\\) is easy.",
+    "my": "4 သည် 4.1 နှင့် နီးပြီး \\(\\sqrt4=2\\) လွယ်သည်။"
+  },
+  "0871e8327377": {
+    "en": "The height at \\(a\\).",
+    "my": "\\(a\\) ရှိ အမြင့်။"
+  },
+  "c06c109e240e": {
+    "en": "The slope at \\(a\\).",
+    "my": "\\(a\\) ရှိ slope (လျှောစောက်) ။"
+  },
+  "d44b08246346": {
+    "en": "Linearization formula.",
+    "my": "linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း။"
+  },
+  "a246f4b4a649": {
+    "en": "Plug in 4.1. The real value is 2.02485…, very close.",
+    "my": "4.1 ကို အစားသွင်းပါ။ အမှန် တန်ဖိုးသည် 2.02485… ဖြစ်ပြီး အလွန် နီးသည်။"
+  },
+  "170b3d53475b": {
+    "en": "For \\(y=x^3\\), find \\(dy\\) and \\(\\Delta y\\) when \\(x=2\\) and \\(dx=\\Delta x=0.1\\).",
+    "my": "\\(x=2\\) နှင့် \\(dx=\\Delta x=0.1\\) ဖြစ်သည့်အခါ \\(y=x^3\\) အတွက် \\(dy\\) နှင့် \\(\\Delta y\\) ကို ရှာပါ။"
+  },
+  "7fbcb4c0595b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differential: derivative, then attach \\(dx\\).</p>\\[\\displaystyle dy=3x^2\\,dx\\]<p><strong>Step 2.</strong> Plug in \\(x=2\\), \\(dx=0.1\\).</p>\\[\\displaystyle dy=3(2)^2(0.1)=1.2\\]<p><strong>Step 3.</strong> Real change: new value minus old value.</p>\\[\\displaystyle \\Delta y=(2.1)^3-2^3=9.261-8\\]<p><strong>Step 4.</strong> Close to \\(dy\\), but not equal. The tangent line slightly underestimates because \\(x^3\\) curves upward here.</p>\\[\\displaystyle \\Delta y=1.261\\]<p><strong>What you found:</strong></p><ul><li>\\(dy=1.2\\)</li><li>\\(\\Delta y=1.261\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> differential— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ ထို့နောက် \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=3x^2\\,dx\\]<p><strong>အဆင့် ၂။</strong> \\(x=2\\)၊ \\(dx=0.1\\) ကို အစားသွင်းပါ။</p>\\[\\displaystyle dy=3(2)^2(0.1)=1.2\\]<p><strong>အဆင့် ၃။</strong> အမှန် ပြောင်းလဲမှု— တန်ဖိုး အသစ် နုတ် တန်ဖိုး အဟောင်း။</p>\\[\\displaystyle \\Delta y=(2.1)^3-2^3=9.261-8\\]<p><strong>အဆင့် ၄။</strong> \\(dy\\) နှင့် နီးသော်လည်း မညီပါ။ \\(x^3\\) သည် ဤနေရာတွင် အပေါ်သို့ ကွေးသဖြင့် tangent line (ထိမျဉ်း) က အနည်းငယ် လျော့ခန့်မှန်းသည်။</p>\\[\\displaystyle \\Delta y=1.261\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dy=1.2\\)</li><li>\\(\\Delta y=1.261\\)</li></ul></div>"
+  },
+  "89141fee9ed0": {
+    "en": "Differential: derivative, then attach \\(dx\\).",
+    "my": "differential— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ ထို့နောက် \\(dx\\) ကို တွဲပါ။"
+  },
+  "a9dd648240d5": {
+    "en": "Real change: new value minus old value.",
+    "my": "အမှန် ပြောင်းလဲမှု— တန်ဖိုး အသစ် နုတ် တန်ဖိုး အဟောင်း။"
+  },
+  "996c91f2b988": {
+    "en": "Close to \\(dy\\), but not equal. The tangent line slightly underestimates because \\(x^3\\) curves upward here.",
+    "my": "\\(dy\\) နှင့် နီးသော်လည်း မညီပါ။ \\(x^3\\) သည် ဤနေရာတွင် အပေါ်သို့ ကွေးသဖြင့် tangent line (ထိမျဉ်း) က အနည်းငယ် လျော့ခန့်မှန်းသည်။"
+  },
+  "a738f7964774": {
+    "en": "Lesson 10 · §3.11 Hyperbolic functions (15 min)",
+    "my": "သင်ခန်းစာ 10 · §3.11 hyperbolic function (ဖန်ရှင်) များ (15 မိနစ်)"
+  },
+  "fe5eae855173": {
+    "en": "<p><strong>The idea:</strong> sinh and cosh aren't new mysteries. They're just names for two combinations of \\(e^x\\) and \\(e^{-x}\\). Every question is either “use the definition” or “use the derivative table”, which looks almost exactly like the trig table.</p>",
+    "my": "<p><strong>အယူအဆ—</strong> sinh နှင့် cosh သည် ဆန်းကြယ်သော အသစ်များ မဟုတ်ပါ။ \\(e^x\\) နှင့် \\(e^{-x}\\) ၏ ပေါင်းစပ်မှု နှစ်ခုအတွက် နာမည်များ သာ ဖြစ်သည်။ မေးခွန်းတိုင်းသည် “အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး” သို့မဟုတ် “derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဇယားကို သုံး” ဖြစ်ပြီး ဇယားသည် trig ဇယားနှင့် အလွန် ဆင်တူသည်။</p>"
+  },
+  "42676054e825": {
+    "en": "<span class=\"tag\">Definitions</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p>sinh has the minus, cosh has the plus. \\(\\sinh0=0\\), \\(\\cosh0=1\\).</p>",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p>sinh တွင် အနုတ်၊ cosh တွင် အပေါင်း။ \\(\\sinh0=0\\)၊ \\(\\cosh0=1\\)။</p>"
+  },
+  "e44d8a95a3f0": {
+    "en": "<span class=\"tag\">Derivatives</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]\\[(\\tanh x)'=\\operatorname{sech}^2x\\]<p>Like trig, but <strong>cosh has no minus</strong>.</p>",
+    "my": "<span class=\"tag\">derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]\\[(\\tanh x)'=\\operatorname{sech}^2x\\]<p>trig ကဲ့သို့ပင်၊ သို့သော် <strong>cosh တွင် အနုတ် မပါ</strong>။</p>"
+  },
+  "620d6220c061": {
+    "en": "<span class=\"tag\">Identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p>A minus, unlike \\(\\sin^2+\\cos^2=1\\).</p>",
+    "my": "<span class=\"tag\">identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p>\\(\\sin^2+\\cos^2=1\\) နှင့် မတူဘဲ အနုတ်။</p>"
+  },
+  "ad26c998b9f7": {
+    "en": "<span class=\"tag\">With ln inside</span><p>\\(e^{\\ln a}=a\\) and \\(e^{-\\ln a}=\\frac1a\\). That's how \\(\\cosh(\\ln 3)\\) becomes a plain number.</p>",
+    "my": "<span class=\"tag\">အတွင်းတွင် ln ပါသော</span><p>\\(e^{\\ln a}=a\\) နှင့် \\(e^{-\\ln a}=\\frac1a\\)။ ထိုနည်းဖြင့် \\(\\cosh(\\ln 3)\\) သည် ရိုးရိုး ကိန်း ဖြစ်လာသည်။</p>"
+  },
+  "56ae22be964c": {
+    "en": "Find the exact value of \\(\\cosh(\\ln3)\\).",
+    "my": "\\(\\cosh(\\ln3)\\) ၏ တန်ဖိုး အတိအကျကို ရှာပါ။"
+  },
+  "c7407d350bbe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Use the definition with \\(x=\\ln3\\).</p>\\[\\displaystyle \\cosh(\\ln3)=\\frac{e^{\\ln3}+e^{-\\ln3}}{2}\\]<p><strong>Step 2.</strong> \\(e\\) and \\(\\ln\\) undo each other. A minus in the exponent means “one over”.</p>\\[\\begin{gathered}\\displaystyle e^{\\ln3}=3\\\\\\displaystyle e^{-\\ln3}=\\frac13\\end{gathered}\\]<p><strong>Step 3.</strong> Simplify.</p>\\[\\displaystyle =\\frac{3+\\frac13}{2}=\\frac{10/3}{2}=\\frac53\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cosh(\\ln3)=\\tfrac53\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x=\\ln3\\) ဖြင့် အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ။</p>\\[\\displaystyle \\cosh(\\ln3)=\\frac{e^{\\ln3}+e^{-\\ln3}}{2}\\]<p><strong>အဆင့် ၂။</strong> \\(e\\) နှင့် \\(\\ln\\) သည် တစ်ခုကို တစ်ခု ပြန်ဖြေသည်။ ထပ်ကိန်းတွင် အနုတ် ဆိုသည်မှာ “1 ÷” ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle e^{\\ln3}=3\\\\\\displaystyle e^{-\\ln3}=\\frac13\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle =\\frac{3+\\frac13}{2}=\\frac{10/3}{2}=\\frac53\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cosh(\\ln3)=\\tfrac53\\)</li></ul></div>"
+  },
+  "e633bc07ae17": {
+    "en": "Use the definition with \\(x=\\ln3\\).",
+    "my": "\\(x=\\ln3\\) ဖြင့် အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ။"
+  },
+  "0ff7b923207a": {
+    "en": "\\(e\\) and \\(\\ln\\) undo each other. A minus in the exponent means “one over”.",
+    "my": "\\(e\\) နှင့် \\(\\ln\\) သည် တစ်ခုကို တစ်ခု ပြန်ဖြေသည်။ ထပ်ကိန်းတွင် အနုတ် ဆိုသည်မှာ “1 ÷” ဖြစ်သည်။"
+  },
+  "59ec6c0a3210": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Table + chain rule. No minus sign for cosh.</p>\\[\\displaystyle \\big(\\cosh(3x)\\big)'=\\sinh(3x)\\cdot3\\]<p><strong>Step 2.</strong> \\((\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\) with \\(u=x^2\\).</p>\\[\\displaystyle \\big(\\tanh(x^2)\\big)'=\\operatorname{sech}^2(x^2)\\cdot2x\\]<p><strong>Step 3.</strong> Add.</p>\\[\\displaystyle y'=3\\sinh(3x)+2x\\operatorname{sech}^2(x^2)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{term 1}':\\ 3\\sinh(3x)\\)</li><li>\\(\\text{term 2}':\\ 2x\\operatorname{sech}^2(x^2)\\)</li><li>\\(y'=3\\sinh(3x)+2x\\operatorname{sech}^2(x^2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဇယား + chain rule (ကွင်းဆက် စည်းမျဉ်း) ။ cosh အတွက် အနုတ် လက္ခဏာ မပါ။</p>\\[\\displaystyle \\big(\\cosh(3x)\\big)'=\\sinh(3x)\\cdot3\\]<p><strong>အဆင့် ၂။</strong> \\(u=x^2\\) ဖြင့် \\((\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\)။</p>\\[\\displaystyle \\big(\\tanh(x^2)\\big)'=\\operatorname{sech}^2(x^2)\\cdot2x\\]<p><strong>အဆင့် ၃။</strong> ပေါင်းပါ။</p>\\[\\displaystyle y'=3\\sinh(3x)+2x\\operatorname{sech}^2(x^2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{term 1}':\\ 3\\sinh(3x)\\)</li><li>\\(\\text{term 2}':\\ 2x\\operatorname{sech}^2(x^2)\\)</li><li>\\(y'=3\\sinh(3x)+2x\\operatorname{sech}^2(x^2)\\)</li></ul></div>"
+  },
+  "3b1ee65593d8": {
+    "en": "Table + chain rule. No minus sign for cosh.",
+    "my": "ဇယား + chain rule (ကွင်းဆက် စည်းမျဉ်း) ။ cosh အတွက် အနုတ် လက္ခဏာ မပါ။"
+  },
+  "9504f94eda06": {
+    "en": "Add.",
+    "my": "ပေါင်းပါ။"
+  },
+  "d41826ffa583": {
+    "en": "Done? Test yourself",
+    "my": "ပြီးပြီလား။ ကိုယ့်ကိုယ်ကို စစ်ဆေးပါ"
+  },
+  "ab9c6bf7d04f": {
+    "en": "<ol class=\"steps\">\n<li>Take the <a href=\"/midterm-2/#mock\">11-problem mock midterm</a>, timed, on paper.</li>\n<li>For every miss, go back to that lesson above and step through its examples again.</li>\n<li>Then the <a href=\"/quick-quiz/\">quick quiz</a> in <strong>Midterm 2 · everything</strong> mode, and one round of <a href=\"/memory-tricks/\">flashcards</a>.</li>\n<li>Go to sleep. Read the <a href=\"/cheat-sheet/\">cheat sheet</a> once in the morning.</li>\n</ol>",
+    "my": "<ol class=\"steps\">\n<li><a href=\"/midterm-2/#mock\">ပုစ္ဆာ 11 ပုဒ် mock midterm</a> ကို အချိန်မှတ်၍ စက္ကူပေါ်တွင် ဖြေပါ။</li>\n<li>မှားသည်တိုင်းအတွက် အထက်ပါ ထိုသင်ခန်းစာသို့ ပြန်သွား၍ ၎င်း၏ ဥပမာများကို ထပ်မံ တစ်ဆင့်ချင်း လုပ်ပါ။</li>\n<li>ထို့နောက် <strong>Midterm 2 · everything</strong> mode ဖြင့် <a href=\"/quick-quiz/\">quick quiz</a> နှင့် <a href=\"/memory-tricks/\">flashcard</a> တစ်ကျော့။</li>\n<li>အိပ်ပါ။ မနက်တွင် <a href=\"/cheat-sheet/\">cheat sheet</a> ကို တစ်ကြိမ် ဖတ်ပါ။</li>\n</ol>"
   }
 }
