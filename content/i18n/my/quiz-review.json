@@ -1,0 +1,78 @@
+{
+  "a79bbd2232c5": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\) ကို ရှာပါ။"
+  },
+  "e9d5c77aa37c": {
+    "en": "Differentiate \\(y=3e^x+\\dfrac{4}{\\sqrt[3]{x}}\\).",
+    "my": "\\(y=3e^x+\\dfrac{4}{\\sqrt[3]{x}}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "39de876fb4aa": {
+    "en": "Differentiate \\(f(x)=\\dfrac{x^2}{1+e^x}\\).",
+    "my": "\\(f(x)=\\dfrac{x^2}{1+e^x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "bef70c957af7": {
+    "en": "Differentiate \\(f(\\theta)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}\\).",
+    "my": "\\(f(\\theta)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5c9649808463": {
+    "en": "Quotient rule.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "796fa572851f": {
+    "en": "Factor \\(x\\) out of the bottom.",
+    "my": "အောက်ပိုင်းမှ \\(x\\) ကို factor ထုတ်ပါ။"
+  },
+  "dc467e9c54d7": {
+    "en": "Differentiate \\(f(\\theta)=\\cos(\\theta^2)\\).",
+    "my": "\\(f(\\theta)=\\cos(\\theta^2)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "01b22d6d37fa": {
+    "en": "Substitute.",
+    "my": "အစားသွင်းပါ။"
+  },
+  "c502c99c08bc": {
+    "en": "Differentiate \\(y=e^{\\tan\\theta}\\).",
+    "my": "\\(y=e^{\\tan\\theta}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "e867d30b9ffb": {
+    "en": "Differentiate \\(r(t)=10^{2\\sqrt t}\\).",
+    "my": "\\(r(t)=10^{2\\sqrt t}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "f7955076f558": {
+    "en": "Derivative of \\(\\sqrt t\\) is \\(\\frac{1}{2\\sqrt t}\\).",
+    "my": "\\(\\sqrt t\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\frac{1}{2\\sqrt t}\\) ဖြစ်သည်။"
+  },
+  "91a13bd91b56": {
+    "en": "Replace \\(y'\\) with \\(-\\frac xy\\).",
+    "my": "\\(y'\\) ကို \\(-\\frac xy\\) ဖြင့် အစားထိုးပါ။"
+  },
+  "cd10dc965d5b": {
+    "en": "Differentiate \\(f(x)=\\log_{10}(1+\\cos x)\\).",
+    "my": "\\(f(x)=\\log_{10}(1+\\cos x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "4ede27678b3a": {
+    "en": "\\((e^x)'=e^x\\) and \\((\\ln x)'=\\frac1x\\).",
+    "my": "\\((e^x)'=e^x\\) နှင့် \\((\\ln x)'=\\frac1x\\)။"
+  },
+  "d878d773e3b2": {
+    "en": "\\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\) with \\(w=x^2+4\\).",
+    "my": "\\(w=x^2+4\\) ဖြင့် \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\)။"
+  },
+  "6d4551df22e6": {
+    "en": "Prove that \\(\\dfrac{d}{dx}(\\cot x)=-\\csc^2x\\).",
+    "my": "\\(\\dfrac{d}{dx}(\\cot x)=-\\csc^2x\\) ကို သက်သေပြပါ။"
+  },
+  "5b946bf215fb": {
+    "en": "Multiply by \\(y=x^{e^x}\\).",
+    "my": "\\(y=x^{e^x}\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "8332111189ae": {
+    "en": "Multiply.",
+    "my": "မြှောက်ပါ။"
+  },
+  "802ad950f97c": {
+    "en": "<p class=\"ans\">Absolute max \\(f(1)=\\tfrac12\\); absolute min \\(f(0)=0\\)</p>",
+    "my": "<p class=\"ans\">absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) \\(f(1)=\\tfrac12\\)၊ absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) \\(f(0)=0\\)</p>"
+  }
+}

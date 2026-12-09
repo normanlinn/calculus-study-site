@@ -1,0 +1,94 @@
+{
+  "2f6c834324ce": {
+    "en": "The Precise Definition of a Limit",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) ၏ တိကျသော အဓိပ္ပာယ်ဖွင့်ဆိုချက်"
+  },
+  "756ed233e599": {
+    "en": "ε–δ: how close x must be to a so that f(x) is within ε of L. Know the linear case.",
+    "my": "ε–δ— f(x) သည် L မှ ε အတွင်း ရှိစေရန် x သည် a နှင့် မည်မျှ နီးရမည်နည်း။ မျဉ်းဖြောင့် (linear) ဖြစ်ရပ်ကို သိထားပါ။"
+  },
+  "f2b714e3604a": {
+    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
+    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
+  },
+  "f6a5b6d459dd": {
+    "en": "<span class=\"tag\">Definition</span><p>\\(\\lim_{x\\to a}f(x)=L\\) means: for every \\(\\varepsilon>0\\) there is a \\(\\delta>0\\) such that \\(0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon\\).</p>",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်</span><p>\\(\\lim_{x\\to a}f(x)=L\\) ၏ အဓိပ္ပာယ်— \\(\\varepsilon>0\\) တိုင်းအတွက် \\(0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon\\) ဖြစ်စေသော \\(\\delta>0\\) တစ်ခု ရှိသည်။</p>"
+  },
+  "f0551f494149": {
+    "en": "<span class=\"tag\">Linear recipe</span><p>For \\(f(x)=mx+b\\): \\(|f(x)-L|=|m|\\,|x-a|\\), so take \\(\\delta=\\dfrac{\\varepsilon}{|m|}\\).</p>",
+    "my": "<span class=\"tag\">linear နည်းလမ်း</span><p>\\(f(x)=mx+b\\) အတွက်— \\(|f(x)-L|=|m|\\,|x-a|\\) ဖြစ်၍ \\(\\delta=\\dfrac{\\varepsilon}{|m|}\\) ဟု ယူပါ။</p>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "9d6c8f38c43f": {
+    "en": "For \\(\\lim_{x\\to3}(4x-5)=7\\), find a \\(\\delta\\) that works for \\(\\varepsilon=0.1\\).",
+    "my": "\\(\\lim_{x\\to3}(4x-5)=7\\) အတွက် \\(\\varepsilon=0.1\\) နှင့် အလုပ်ဖြစ်သော \\(\\delta\\) တစ်ခုကို ရှာပါ။"
+  },
+  "e7c6e6a0e0d4": {
+    "en": "<p>Rewrite \\(|(4x-5)-7|\\) in terms of \\(|x-3|\\).</p>",
+    "my": "<p>\\(|(4x-5)-7|\\) ကို \\(|x-3|\\) ဖြင့် ပြန်ရေးပါ။</p>"
+  },
+  "2873392ac8b8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Factor out the slope.</p>\\[\\displaystyle |(4x-5)-7|=|4x-12|=4|x-3|\\]<p><strong>Step 2.</strong> Divide by 4.</p>\\[\\displaystyle 4|x-3|<0.1\\iff|x-3|<0.025\\]<p><strong>Step 3.</strong> Any smaller \\(\\delta\\) also works.</p>\\[\\displaystyle \\delta=0.025\\]<p><strong>What you found:</strong></p><ul><li>\\(\\delta=0.025\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> slope (လျှောစောက်) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle |(4x-5)-7|=|4x-12|=4|x-3|\\]<p><strong>အဆင့် ၂။</strong> 4 ဖြင့် စားပါ။</p>\\[\\displaystyle 4|x-3|<0.1\\iff|x-3|<0.025\\]<p><strong>အဆင့် ၃။</strong> \\(\\delta\\) ထက် ငယ်သော မည်သည့်တန်ဖိုးမဆို အလုပ်ဖြစ်သည်။</p>\\[\\displaystyle \\delta=0.025\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\delta=0.025\\)</li></ul></div>"
+  },
+  "f385afbb6e84": {
+    "en": "<p>\\(|f(x)-7|=4|x-3|<0.1\\) when \\(|x-3|<0.025\\).</p><p class=\"ans\">\\(\\delta=0.025\\)</p>",
+    "my": "<p>\\(|x-3|<0.025\\) ဖြစ်လျှင် \\(|f(x)-7|=4|x-3|<0.1\\)။</p><p class=\"ans\">\\(\\delta=0.025\\)</p>"
+  },
+  "8a579074f780": {
+    "en": "Factor out the slope.",
+    "my": "slope (လျှောစောက်) ကို factor ထုတ်ပါ။"
+  },
+  "880087a55170": {
+    "en": "Divide by 4.",
+    "my": "4 ဖြင့် စားပါ။"
+  },
+  "51499cc3ab0e": {
+    "en": "Any smaller \\(\\delta\\) also works.",
+    "my": "\\(\\delta\\) ထက် ငယ်သော မည်သည့်တန်ဖိုးမဆို အလုပ်ဖြစ်သည်။"
+  },
+  "13f4a9cde4b1": {
+    "en": "Prove that \\(\\lim_{x\\to2}(3x-1)=5\\) using the ε–δ definition.",
+    "my": "ε–δ အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(\\lim_{x\\to2}(3x-1)=5\\) ကို သက်သေပြပါ။"
+  },
+  "df8ec142fefb": {
+    "en": "<p>Scratch work: \\(|(3x-1)-5|=3|x-2|\\). That suggests \\(\\delta=\\varepsilon/3\\).</p>",
+    "my": "<p>ကြမ်းတွက်— \\(|(3x-1)-5|=3|x-2|\\)။ ၎င်းက \\(\\delta=\\varepsilon/3\\) ကို အကြံပြုသည်။</p>"
+  },
+  "6470df4235d6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Scratch work: link the two distances.</p>\\[\\displaystyle |(3x-1)-5|=3|x-2|\\]<p><strong>Step 2.</strong> Start the proof with the choice.</p>\\[\\displaystyle \\text{Let }\\varepsilon>0.\\ \\text{Choose }\\delta=\\tfrac{\\varepsilon}3\\]<p><strong>Step 3.</strong> Show it works.</p>\\[\\displaystyle \\begin{aligned}&0<|x-2|<\\delta\\Rightarrow\\\\&|(3x-1)-5|=3|x-2|<3\\cdot\\tfrac\\varepsilon3=\\varepsilon\\end{aligned}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\therefore\\ \\lim_{x\\to2}(3x-1)=5\\]<p><strong>What you found:</strong></p><ul><li>\\(\\delta=\\varepsilon/3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ကြမ်းတွက်— အကွာအဝေး နှစ်ခုကို ဆက်စပ်ပါ။</p>\\[\\displaystyle |(3x-1)-5|=3|x-2|\\]<p><strong>အဆင့် ၂။</strong> သက်သေပြချက်ကို ရွေးချယ်မှုဖြင့် စပါ။</p>\\[\\displaystyle \\text{Let }\\varepsilon>0.\\ \\text{Choose }\\delta=\\tfrac{\\varepsilon}3\\]<p><strong>အဆင့် ၃။</strong> အလုပ်ဖြစ်ကြောင်း ပြပါ။</p>\\[\\displaystyle \\begin{aligned}&0<|x-2|<\\delta\\Rightarrow\\\\&|(3x-1)-5|=3|x-2|<3\\cdot\\tfrac\\varepsilon3=\\varepsilon\\end{aligned}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle \\therefore\\ \\lim_{x\\to2}(3x-1)=5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\delta=\\varepsilon/3\\)</li></ul></div>"
+  },
+  "52b07895307c": {
+    "en": "<p>Given \\(\\varepsilon>0\\), let \\(\\delta=\\varepsilon/3\\). If \\(0<|x-2|<\\delta\\), then \\(|(3x-1)-5|=3|x-2|<\\varepsilon\\).</p><p class=\"ans\">\\(\\delta=\\varepsilon/3\\) works</p>",
+    "my": "<p>\\(\\varepsilon>0\\) ပေးထားလျှင် \\(\\delta=\\varepsilon/3\\) ဟု ထားပါ။ \\(0<|x-2|<\\delta\\) ဖြစ်လျှင် \\(|(3x-1)-5|=3|x-2|<\\varepsilon\\) ဖြစ်သည်။</p><p class=\"ans\">\\(\\delta=\\varepsilon/3\\) အလုပ်ဖြစ်သည်</p>"
+  },
+  "3af663bda451": {
+    "en": "Scratch work: link the two distances.",
+    "my": "ကြမ်းတွက်— အကွာအဝေး နှစ်ခုကို ဆက်စပ်ပါ။"
+  },
+  "eee25b664c76": {
+    "en": "Start the proof with the choice.",
+    "my": "သက်သေပြချက်ကို ရွေးချယ်မှုဖြင့် စပါ။"
+  },
+  "1a4287730d9b": {
+    "en": "Show it works.",
+    "my": "အလုပ်ဖြစ်ကြောင်း ပြပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "3bc217ddf1d1": {
+    "en": "Order of the proof",
+    "my": "သက်သေပြချက်၏ အစီအစဉ်"
+  },
+  "66b399d64187": {
+    "en": "<p>Scratch work goes from \\(\\varepsilon\\) to \\(\\delta\\); the written proof starts with “Let \\(\\varepsilon>0\\), choose \\(\\delta=\\dots\\)” and ends with “\\(<\\varepsilon\\)”.</p>",
+    "my": "<p>ကြမ်းတွက်သည် \\(\\varepsilon\\) မှ \\(\\delta\\) သို့ သွားသည်၊ ရေးသားသော သက်သေပြချက်ကမူ “\\(\\varepsilon>0\\) ဟု ထားပါ၊ \\(\\delta=\\dots\\) ကို ရွေးပါ” ဖြင့် စပြီး “\\(<\\varepsilon\\)” ဖြင့် ဆုံးသည်။</p>"
+  }
+}

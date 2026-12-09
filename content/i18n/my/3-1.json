@@ -1,0 +1,338 @@
+{
+  "42b57f757006": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(0.001\\cdot5=0.005\\); \\(0.02\\cdot3=0.06\\).</p>\\[\\displaystyle f'=0.005x^4-0.06x^2\\]<p><strong>Step 2.</strong> \\(0.005\\cdot4=0.02\\); \\(0.06\\cdot2=0.12\\).</p>\\[\\displaystyle f''=0.02x^3-0.12x\\]<p><strong>What you found:</strong></p><ul><li>\\(f''=0.02x^3-0.12x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(0.001\\cdot5=0.005\\); \\(0.02\\cdot3=0.06\\).</p>\\[\\displaystyle f'=0.005x^4-0.06x^2\\]<p><strong>အဆင့် ၂။</strong> \\(0.005\\cdot4=0.02\\); \\(0.06\\cdot2=0.12\\).</p>\\[\\displaystyle f''=0.02x^3-0.12x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f''=0.02x^3-0.12x\\)</li></ul></div>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "08c23ea60344": {
+    "en": "Derivatives of Polynomials and Exponential Functions",
+    "my": "polynomial နှင့် exponential function (ဖန်ရှင်) များ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "c97a36599f3d": {
+    "en": "The shortcuts that replace the limit definition.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို အစားထိုးသော အတိုကောက် နည်းလမ်းများ။"
+  },
+  "ae77c684c1a7": {
+    "en": "<span class=\"tag\">Constant</span>\\[\\frac{d}{dx}(c)=0\\]<p class=\"note\">A horizontal line has slope 0.</p>",
+    "my": "<span class=\"tag\">ကိန်းသေ</span>\\[\\frac{d}{dx}(c)=0\\]<p class=\"note\">ရေပြင်ညီ မျဉ်း၏ slope (လျှောစောက်) သည် 0 ဖြစ်သည်။</p>"
+  },
+  "fda45520df5d": {
+    "en": "<span class=\"tag\">Power Rule (any real n)</span>\\[\\frac{d}{dx}x^n = n\\,x^{n-1}\\]<p class=\"note\">Bring the power down, subtract one.</p>",
+    "my": "<span class=\"tag\">power rule (ထပ်ကိန်း စည်းမျဉ်း) (မည်သည့် ကိန်းစစ် n မဆို)</span>\\[\\frac{d}{dx}x^n = n\\,x^{n-1}\\]<p class=\"note\">ထပ်ကိန်းကို ရှေ့သို့ ချပြီး တစ် နုတ်ပါ။</p>"
+  },
+  "89bc3415209f": {
+    "en": "<span class=\"tag\">Constant multiple</span>\\[\\frac{d}{dx}[c\\,f]=c\\,f'\\]",
+    "my": "<span class=\"tag\">ကိန်းသေ ဆတိုး</span>\\[\\frac{d}{dx}[c\\,f]=c\\,f'\\]"
+  },
+  "84f601ffd7b0": {
+    "en": "<span class=\"tag\">Sum / Difference</span>\\[(f\\pm g)'=f'\\pm g'\\]",
+    "my": "<span class=\"tag\">ပေါင်းခြင်း / နုတ်ခြင်း</span>\\[(f\\pm g)'=f'\\pm g'\\]"
+  },
+  "66604a285de6": {
+    "en": "<span class=\"tag\">Natural exponential</span>\\[\\frac{d}{dx}e^x=e^x\\]<p class=\"note\">e is the one base whose slope at 0 is exactly 1.</p>",
+    "my": "<span class=\"tag\">natural exponential</span>\\[\\frac{d}{dx}e^x=e^x\\]<p class=\"note\">e သည် 0 တွင် slope (လျှောစောက်) အတိအကျ 1 ဖြစ်သော တစ်ခုတည်းသော အခြေ ဖြစ်သည်။</p>"
+  },
+  "3ade485ecfa9": {
+    "en": "<p><strong>Rewrite before you differentiate.</strong> The Power Rule needs the form \\(x^n\\). Convert roots and fractions first:</p>\n    \\[\\sqrt{x}=x^{1/2}\\]\\[\\sqrt[3]{x^2}=x^{2/3}\\]\\[\\frac{1}{x^3}=x^{-3}\\]\\[\\frac{4}{\\sqrt[3]{x}}=4x^{-1/3}\\]\n    <p>If a fraction has a single term on the bottom, split it: \\(\\dfrac{3x^2+x^3}{x}=3x+x^2\\). No quotient rule needed.</p>",
+    "my": "<p><strong>differentiate မလုပ်မီ ပြန်ရေးပါ။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် \\(x^n\\) ပုံစံ လိုအပ်သည်။ root များနှင့် အပိုင်းကိန်းများကို အရင် ပြောင်းပါ—</p>\n    \\[\\sqrt{x}=x^{1/2}\\]\\[\\sqrt[3]{x^2}=x^{2/3}\\]\\[\\frac{1}{x^3}=x^{-3}\\]\\[\\frac{4}{\\sqrt[3]{x}}=4x^{-1/3}\\]\n    <p>အပိုင်းကိန်း၏ အောက်တွင် term တစ်ခုတည်း ရှိလျှင် ခွဲပါ— \\(\\dfrac{3x^2+x^3}{x}=3x+x^2\\)။ quotient rule (စားလဒ် စည်းမျဉ်း) မလိုပါ။</p>"
+  },
+  "36f4b1553999": {
+    "en": "<div class=\"lab-head\"><h4>Why e is special</h4><span class=\"tag\">Lab 3 · slide the base</span></div>\n<canvas aria-label=\"Graph of a to the x and its derivative\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"exp-a\">base a <input id=\"exp-a\" max=\"4\" min=\"1.3\" step=\"0.001\" type=\"range\" value=\"2\"/></label>\n<button id=\"exp-e\" type=\"button\">Snap to e ≈ 2.718</button>\n</div>\n<div class=\"readout\">\n<div>f(x) = aˣ<b class=\"c-f\" id=\"exp-av\">a = 2</b></div>\n<div>slope at x = 0, lim (aʰ − 1)/h<b class=\"c-t\" id=\"exp-m\">–</b></div>\n<div>so f′(x) = (that slope) · aˣ<b class=\"c-d\" id=\"exp-k\">–</b></div>\n</div>\n<p class=\"note\">For any base, the derivative of aˣ is aˣ times a constant (its slope at 0). When a = e that constant is exactly 1, and the pink derivative curve lands right on top of the blue curve.</p>",
+    "my": "<div class=\"lab-head\"><h4>e ဘာကြောင့် ထူးခြားသနည်း</h4><span class=\"tag\">Lab 3 · အခြေကို လျှောပါ</span></div>\n<canvas aria-label=\"Graph of a to the x and its derivative\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"exp-a\">အခြေ a <input id=\"exp-a\" max=\"4\" min=\"1.3\" step=\"0.001\" type=\"range\" value=\"2\"/></label> <button id=\"exp-e\" type=\"button\">e ≈ 2.718 သို့ ချိန်ပါ</button>\n</div>\n<div class=\"readout\">\n<div>f(x) = aˣ<b class=\"c-f\" id=\"exp-av\">a = 2</b></div>\n<div>x = 0 တွင် slope (လျှောစောက်) ၊ lim (aʰ − 1)/h<b class=\"c-t\" id=\"exp-m\">–</b></div>\n<div>ထို့ကြောင့် f′(x) = (ထို slope (လျှောစောက်)) · aˣ<b class=\"c-d\" id=\"exp-k\">–</b></div>\n</div>\n<p class=\"note\">မည်သည့် အခြေအတွက်မဆို aˣ ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် aˣ ကို ကိန်းသေ (0 တွင် ၎င်း၏ slope (လျှောစောက်)) ဖြင့် မြှောက်ထားခြင်း ဖြစ်သည်။ a = e ဖြစ်လျှင် ထိုကိန်းသေသည် အတိအကျ 1 ဖြစ်ပြီး ပန်းရောင် derivative မျဉ်းကွေးသည် အပြာရောင် မျဉ်းကွေးပေါ် တိတိကျကျ ထပ်သွားသည်။</p>"
+  },
+  "335ce665613b": {
+    "en": "Tangent and normal lines",
+    "my": "tangent line (ထိမျဉ်း) နှင့် normal line များ"
+  },
+  "32502eb45458": {
+    "en": "<p>The tangent line at \\((a,f(a))\\) is \\(y-f(a)=f'(a)(x-a)\\). The <strong>normal line</strong> is perpendicular to the tangent, so its slope is \\(-\\dfrac{1}{f'(a)}\\).</p>\n<p>A <strong>horizontal tangent</strong> happens where \\(f'(x)=0\\). Set the derivative to zero and solve.</p>",
+    "my": "<p>\\((a,f(a))\\) ရှိ tangent line (ထိမျဉ်း) သည် \\(y-f(a)=f'(a)(x-a)\\) ဖြစ်သည်။ <strong>normal line (ထောင့်မတ်မျဉ်း)</strong> သည် tangent နှင့် ထောင့်မတ် ဖြစ်သဖြင့် ၎င်း၏ slope (လျှောစောက်) သည် \\(-\\dfrac{1}{f'(a)}\\) ဖြစ်သည်။</p>\n<p><strong>ရေပြင်ညီ tangent (ထိမျဉ်း)</strong> သည် \\(f'(x)=0\\) ဖြစ်သည့်နေရာတွင် ဖြစ်သည်။ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို သုညနှင့် ညီအောင် ထားပြီး ဖြေရှင်းပါ။</p>"
+  },
+  "1c2f04f4c467": {
+    "en": "Slope of the tangent vs. the tangent line",
+    "my": "tangent (ထိမျဉ်း) ၏ slope (လျှောစောက်) နှင့် tangent line ကွာခြားချက်"
+  },
+  "309f5bdae5b5": {
+    "en": "<p>These sound alike but ask for different things. The <strong>slope</strong> is one number. The <strong>tangent line</strong> is a whole equation, and the slope is just one of its two ingredients.</p>",
+    "my": "<p>အသံတူသော်လည်း မေးသည့်အရာ မတူပါ။ <strong>slope (လျှောစောက်)</strong> သည် ကိန်းတစ်ခုတည်း ဖြစ်သည်။ <strong>tangent line (ထိမျဉ်း)</strong> သည် ညီမျှခြင်း တစ်ခုလုံး ဖြစ်ပြီး slope သည် ၎င်း၏ ပါဝင်ပစ္စည်း နှစ်ခုအနက် တစ်ခုသာ ဖြစ်သည်။</p>"
+  },
+  "d982f4653564": {
+    "en": "<span class=\"tag\">“Slope of the tangent line” → a number</span><p>One step: plug \\(a\\) into the <strong>derivative</strong>.</p><div>\\[m = f'(a)\\]</div><p class=\"note\">Same answer for “rate of change at \\(a\\)” or “find \\(f'(a)\\)”.</p>",
+    "my": "<span class=\"tag\">“Slope (လျှောစောက်) of the tangent line (ထိမျဉ်း)” → ကိန်းတစ်ခု</span><p>အဆင့်တစ်ဆင့်တည်း— \\(a\\) ကို <strong>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</strong> ထဲ အစားသွင်းပါ။</p><div>\\[m = f'(a)\\]</div><p class=\"note\">“\\(a\\) တွင် rate of change (ပြောင်းလဲနှုန်း)” သို့မဟုတ် “\\(f'(a)\\) ကို ရှာပါ” အတွက်လည်း အဖြေ အတူတူ ဖြစ်သည်။</p>"
+  },
+  "3400d39c020a": {
+    "en": "<span class=\"tag\">“Tangent line” → an equation</span><p>Three steps: a point, a slope, then point-slope form.</p><div>\\[y - f(a) = f'(a)\\,(x - a)\\]</div><p class=\"note\">The point comes from \\(f\\). The slope comes from \\(f'\\).</p>",
+    "my": "<span class=\"tag\">“Tangent line (ထိမျဉ်း)” → ညီမျှခြင်း</span><p>အဆင့် သုံးဆင့်— အမှတ်၊ slope (လျှောစောက်) ၊ ထို့နောက် point-slope ပုံစံ။</p><div>\\[y - f(a) = f'(a)\\,(x - a)\\]</div><p class=\"note\">အမှတ်သည် \\(f\\) မှ လာသည်။ slope (လျှောစောက်) သည် \\(f'\\) မှ လာသည်။</p>"
+  },
+  "335545405d7a": {
+    "en": "Slope only · practice quiz Q2",
+    "my": "slope (လျှောစောက်) သာ · practice quiz Q2"
+  },
+  "d8bff601b463": {
+    "en": "<p>Find the <strong>slope</strong> of the tangent line to \\(f(x)=x^2-4x\\) at \\(x=3\\).</p><ol class=\"steps\"><li>Differentiate: \\(f'(x)=2x-4\\).</li><li>Plug in 3: \\(f'(3)=6-4=2\\).</li><li>Answer: <strong>2</strong>. It's a number, so you're done.</li></ol>",
+    "my": "<p>\\(x=3\\) တွင် \\(f(x)=x^2-4x\\) ၏ tangent line (ထိမျဉ်း) <strong>slope (လျှောစောက်)</strong> ကို ရှာပါ။</p><ol class=\"steps\"><li>differentiate လုပ်ပါ— \\(f'(x)=2x-4\\)။</li><li>3 ကို အစားသွင်းပါ— \\(f'(3)=6-4=2\\)။</li><li>အဖြေ— <strong>2</strong>။ ကိန်းတစ်ခု ဖြစ်သဖြင့် ပြီးပါပြီ။</li></ol>"
+  },
+  "75eaa148a0d7": {
+    "en": "Full line · practice quiz Q6",
+    "my": "မျဉ်း အပြည့်အစုံ · practice quiz Q6"
+  },
+  "0c3b4e3dbe5a": {
+    "en": "<p>Find the <strong>tangent line</strong> to \\(y=x^3-2x\\) at \\(x=1\\).</p><ol class=\"steps\"><li><strong>Point</strong> (use \\(y\\)): \\(y(1)=1-2=-1\\), so \\((1,-1)\\).</li><li><strong>Slope</strong> (use \\(y'\\)): \\(y'=3x^2-2\\), so \\(y'(1)=1\\).</li><li><strong>Equation</strong>: \\(y-(-1)=1(x-1)\\), so <strong>\\(y=x-2\\)</strong>.</li></ol>",
+    "my": "<p>\\(x=1\\) တွင် \\(y=x^3-2x\\) ၏ <strong>tangent line (ထိမျဉ်း)</strong> ကို ရှာပါ။</p><ol class=\"steps\"><li><strong>အမှတ်</strong> (\\(y\\) ကို သုံးပါ)— \\(y(1)=1-2=-1\\)၊ ထို့ကြောင့် \\((1,-1)\\)။</li><li><strong>slope (လျှောစောက်)</strong> (\\(y'\\) ကို သုံးပါ)— \\(y'=3x^2-2\\)၊ ထို့ကြောင့် \\(y'(1)=1\\)။</li><li><strong>ညီမျှခြင်း</strong>— \\(y-(-1)=1(x-1)\\)၊ ထို့ကြောင့် <strong>\\(y=x-2\\)</strong>။</li></ol>"
+  },
+  "fbf46913f7a8": {
+    "en": "Same function, both questions",
+    "my": "function (ဖန်ရှင်) တစ်ခုတည်း၊ မေးခွန်း နှစ်မျိုးစလုံး"
+  },
+  "36f2b5f30b06": {
+    "en": "<p>Turn Q2 into a tangent-line question: find the tangent line to \\(f(x)=x^2-4x\\) at \\(x=3\\).</p><ol class=\"steps\"><li>Point: \\(f(3)=9-12=-3\\), so \\((3,-3)\\).</li><li>Slope: \\(f'(3)=2\\) (the Q2 answer).</li><li>Line: \\(y-(-3)=2(x-3)\\), so \\(y=2x-9\\).</li><li class=\"why\">Q2's answer (2) is the slope of this line.</li></ol>",
+    "my": "<p>Q2 ကို tangent line (ထိမျဉ်း) မေးခွန်းအဖြစ် ပြောင်းပါ— \\(x=3\\) တွင် \\(f(x)=x^2-4x\\) ၏ tangent line ကို ရှာပါ။</p><ol class=\"steps\"><li>အမှတ်— \\(f(3)=9-12=-3\\)၊ ထို့ကြောင့် \\((3,-3)\\)။</li><li>slope (လျှောစောက်)— \\(f'(3)=2\\) (Q2 ၏ အဖြေ)။</li><li>မျဉ်း— \\(y-(-3)=2(x-3)\\)၊ ထို့ကြောင့် \\(y=2x-9\\)။</li><li class=\"why\">Q2 ၏ အဖြေ (2) သည် ဤမျဉ်း၏ slope (လျှောစောက်) ဖြစ်သည်။</li></ol>"
+  },
+  "324f77c6db19": {
+    "en": "<div class=\"compare\"><table><thead><tr><th></th><th>Slope of the tangent</th><th>Tangent line</th></tr></thead><tbody><tr><th>Answer is</th><td>a number</td><td>an equation \\(y=\\dots\\)</td></tr><tr><th>Uses \\(f(a)\\)?</th><td>No</td><td>Yes, for the point</td></tr><tr><th>Uses \\(f'(a)\\)?</th><td>Yes</td><td>Yes, for the slope</td></tr><tr><th>Q2 / Q6 answer</th><td>\\(2\\)</td><td>\\(y=x-2\\)</td></tr></tbody></table></div><p><strong>Read the wording:</strong> “slope”, “rate of change” or “\\(f'(a)\\)” → give a number. “Tangent line” or “equation of the tangent line” → give \\(y=\\dots\\). “Normal line” → same point, slope \\(-\\dfrac{1}{f'(a)}\\).</p>",
+    "my": "<div class=\"compare\"><table><thead><tr><th></th><th>tangent (ထိမျဉ်း) ၏ slope (လျှောစောက်)</th><th>tangent line (ထိမျဉ်း)</th></tr></thead><tbody><tr><th>အဖြေသည်</th><td>ကိန်းတစ်ခု</td><td>ညီမျှခြင်း \\(y=\\dots\\)</td></tr><tr><th>\\(f(a)\\) ကို သုံးသလား</th><td>မဟုတ်ပါ</td><td>သုံးသည်၊ အမှတ်အတွက်</td></tr><tr><th>\\(f'(a)\\) ကို သုံးသလား</th><td>သုံးသည်</td><td>သုံးသည်၊ slope (လျှောစောက်) အတွက်</td></tr><tr><th>Q2 / Q6 အဖြေ</th><td>\\(2\\)</td><td>\\(y=x-2\\)</td></tr></tbody></table></div><p><strong>စကားလုံးကို ဖတ်ပါ—</strong> “slope (လျှောစောက်)”၊ “rate of change (ပြောင်းလဲနှုန်း)” သို့မဟုတ် “\\(f'(a)\\)” → ကိန်းတစ်ခု ပေးပါ။ “Tangent line (ထိမျဉ်း)” သို့မဟုတ် “equation of the tangent line” → \\(y=\\dots\\) ပေးပါ။ “Normal line” → အမှတ် အတူတူ၊ slope \\(-\\dfrac{1}{f'(a)}\\)။</p>"
+  },
+  "c110465e3cd5": {
+    "en": "Getting the point from f′",
+    "my": "f′ မှ အမှတ်ကို ယူခြင်း"
+  },
+  "89edf7b2e910": {
+    "en": "<p>The y-coordinate of the point is \\(f(a)\\), never \\(f'(a)\\). In Q6, \\(y(1)=-1\\) is the point and \\(y'(1)=1\\) is the slope.</p>",
+    "my": "<p>အမှတ်၏ y-ကိုဩဒိနိတ်သည် \\(f(a)\\) ဖြစ်သည်၊ \\(f'(a)\\) ဘယ်တော့မှ မဟုတ်ပါ။ Q6 တွင် \\(y(1)=-1\\) သည် အမှတ်ဖြစ်ပြီး \\(y'(1)=1\\) သည် slope (လျှောစောက်) ဖြစ်သည်။</p>"
+  },
+  "25a2e15a8d22": {
+    "en": "Stopping at the slope",
+    "my": "slope (လျှောစောက်) တွင် ရပ်လိုက်ခြင်း"
+  },
+  "dcfb624bd1b7": {
+    "en": "<p>If the question says “tangent line”, the number \\(f'(a)\\) alone gets partial credit at best. Finish with \\(y=\\dots\\).</p>",
+    "my": "<p>မေးခွန်းက “tangent line (ထိမျဉ်း)” ဟု ဆိုလျှင် \\(f'(a)\\) ကိန်းတစ်ခုတည်းသည် အကောင်းဆုံး အမှတ်တစ်စိတ်တစ်ပိုင်းသာ ရမည်။ \\(y=\\dots\\) ဖြင့် အဆုံးသတ်ပါ။</p>"
+  },
+  "9f7db29313a4": {
+    "en": "Writing a line for a slope question",
+    "my": "slope (လျှောစောက်) မေးခွန်းအတွက် မျဉ်း ရေးခြင်း"
+  },
+  "17a693c421d5": {
+    "en": "<p>If it only asks for the slope, give the number. An equation answers a different question.</p>",
+    "my": "<p>slope (လျှောစောက်) ကိုသာ မေးလျှင် ကိန်းကို ပေးပါ။ ညီမျှခြင်းသည် အခြားမေးခွန်းကို ဖြေခြင်း ဖြစ်သည်။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "bed114b370ac": {
+    "en": "Example · rewrite, then differentiate",
+    "my": "ဥပမာ · ပြန်ရေးပြီးမှ differentiate လုပ်ပါ"
+  },
+  "2bfee3674866": {
+    "en": "<p>Differentiate \\(y=\\dfrac{\\sqrt{x}+x}{x^2}\\).</p>\n<ol class=\"steps\">\n<li>Split: \\(y=\\dfrac{x^{1/2}}{x^2}+\\dfrac{x}{x^2}=x^{-3/2}+x^{-1}\\).</li>\n<li>Power rule on each: \\(y'=-\\tfrac32x^{-5/2}-x^{-2}\\).</li>\n<li>Optional cleanup: \\(y'=-\\dfrac{3}{2x^{5/2}}-\\dfrac1{x^2}\\).</li>\n</ol>",
+    "my": "<p>\\(y=\\dfrac{\\sqrt{x}+x}{x^2}\\) ကို differentiate လုပ်ပါ။</p>\n<ol class=\"steps\">\n<li>ခွဲပါ— \\(y=\\dfrac{x^{1/2}}{x^2}+\\dfrac{x}{x^2}=x^{-3/2}+x^{-1}\\)။</li>\n<li>တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(y'=-\\tfrac32x^{-5/2}-x^{-2}\\)။</li>\n<li>ရွေးချယ်နိုင်သော ရှင်းလင်းခြင်း— \\(y'=-\\dfrac{3}{2x^{5/2}}-\\dfrac1{x^2}\\)။</li>\n</ol>"
+  },
+  "969abf6d4715": {
+    "en": "Example · horizontal tangents (Stewart Ex. 7)",
+    "my": "ဥပမာ · ရေပြင်ညီ tangent (ထိမျဉ်း) များ (Stewart Ex. 7)"
+  },
+  "7c593c7054e6": {
+    "en": "<p>Find the points on \\(y=x^4-6x^2+4\\) where the tangent line is horizontal.</p>\n<ol class=\"steps\">\n<li>\\(y'=4x^3-12x=4x(x^2-3)\\).</li>\n<li>Set \\(y'=0\\): \\(x=0\\) or \\(x=\\pm\\sqrt3\\).</li>\n<li>Plug back into \\(y\\) (not \\(y'\\)): \\(y(0)=4\\), \\(y(\\pm\\sqrt3)=9-18+4=-5\\).</li>\n<li>Points: \\((0,4)\\), \\((\\sqrt3,-5)\\), \\((-\\sqrt3,-5)\\).</li>\n</ol>",
+    "my": "<p>tangent line (ထိမျဉ်း) ရေပြင်ညီ ဖြစ်သော \\(y=x^4-6x^2+4\\) ပေါ်ရှိ အမှတ်များကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>\\(y'=4x^3-12x=4x(x^2-3)\\).</li>\n<li>\\(y'=0\\) ထားပါ— \\(x=0\\) သို့မဟုတ် \\(x=\\pm\\sqrt3\\)။</li>\n<li>\\(y\\) ထဲ ပြန်အစားသွင်းပါ (\\(y'\\) မဟုတ်)— \\(y(0)=4\\)၊ \\(y(\\pm\\sqrt3)=9-18+4=-5\\)။</li>\n<li>အမှတ်များ— \\((0,4)\\)၊ \\((\\sqrt3,-5)\\)၊ \\((-\\sqrt3,-5)\\)။</li>\n</ol>"
+  },
+  "0827fd35ba5e": {
+    "en": "Differentiate \\(W(t)=\\sqrt t-2e^t\\).",
+    "my": "\\(W(t)=\\sqrt t-2e^t\\) ကို differentiate လုပ်ပါ။"
+  },
+  "eba535ca0e75": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rewrite the root as a power.</p>\\[\\displaystyle W=t^{1/2}-2e^t\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle (t^{1/2})'=\\tfrac12t^{-1/2}=\\frac{1}{2\\sqrt t}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle (2e^t)'=2e^t\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle W'(t)=\\frac{1}{2\\sqrt t}-2e^t\\]<p><strong>What you found:</strong></p><ul><li>\\(W'=\\frac{1}{2\\sqrt t}-2e^t\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> root ကို ထပ်ကိန်းအဖြစ် ပြန်ရေးပါ။</p>\\[\\displaystyle W=t^{1/2}-2e^t\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle (t^{1/2})'=\\tfrac12t^{-1/2}=\\frac{1}{2\\sqrt t}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle (2e^t)'=2e^t\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle W'(t)=\\frac{1}{2\\sqrt t}-2e^t\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(W'=\\frac{1}{2\\sqrt t}-2e^t\\)</li></ul></div>"
+  },
+  "d13b2178d810": {
+    "en": "Rewrite the root as a power.",
+    "my": "root ကို ထပ်ကိန်းအဖြစ် ပြန်ရေးပါ။"
+  },
+  "e9d5c77aa37c": {
+    "en": "Differentiate \\(y=3e^x+\\dfrac{4}{\\sqrt[3]{x}}\\).",
+    "my": "\\(y=3e^x+\\dfrac{4}{\\sqrt[3]{x}}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5cda8c7a253c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\sqrt[3]x=x^{1/3}\\), and dividing makes the power negative.</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>Step 2.</strong> \\(-\\tfrac13-1=-\\tfrac43\\).</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot(-\\tfrac13)x^{-4/3}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=3e^x-\\tfrac43x^{-4/3}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=3e^x-\\tfrac43x^{-4/3}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\sqrt[3]x=x^{1/3}\\)၊ စားခြင်းက ထပ်ကိန်းကို အနုတ် ဖြစ်စေသည်။</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>အဆင့် ၂။</strong> \\(-\\tfrac13-1=-\\tfrac43\\).</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot(-\\tfrac13)x^{-4/3}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=3e^x-\\tfrac43x^{-4/3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=3e^x-\\tfrac43x^{-4/3}\\)</li></ul></div>"
+  },
+  "a035a3b0e81c": {
+    "en": "\\(\\sqrt[3]x=x^{1/3}\\), and dividing makes the power negative.",
+    "my": "\\(\\sqrt[3]x=x^{1/3}\\)၊ စားခြင်းက ထပ်ကိန်းကို အနုတ် ဖြစ်စေသည်။"
+  },
+  "c13ec8f7d07d": {
+    "en": "Differentiate \\(f(x)=\\dfrac{3x^2+x^3}{x}\\).",
+    "my": "\\(f(x)=\\dfrac{3x^2+x^3}{x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "a0f3b369be9f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Simplify first (for \\(x\\ne0\\)). No quotient rule needed.</p>\\[\\displaystyle f=\\frac{3x^2}{x}+\\frac{x^3}{x}=3x+x^2\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'(x)=3+2x\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=3+2x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အရင် ရိုးရှင်းအောင် လုပ်ပါ (\\(x\\ne0\\) အတွက်)။ quotient rule (စားလဒ် စည်းမျဉ်း) မလိုပါ။</p>\\[\\displaystyle f=\\frac{3x^2}{x}+\\frac{x^3}{x}=3x+x^2\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f'(x)=3+2x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=3+2x\\)</li></ul></div>"
+  },
+  "6a62366c1c83": {
+    "en": "<p>Simplify first: \\(f(x)=3x+x^2\\) (for \\(x\\ne0\\)).</p><p class=\"ans\">\\(f'(x)=3+2x\\)</p>",
+    "my": "<p>အရင် ရိုးရှင်းအောင် လုပ်ပါ— \\(f(x)=3x+x^2\\) (\\(x\\ne0\\) အတွက်)။</p><p class=\"ans\">\\(f'(x)=3+2x\\)</p>"
+  },
+  "2b07754b274e": {
+    "en": "Simplify first (for \\(x\\ne0\\)). No quotient rule needed.",
+    "my": "အရင် ရိုးရှင်းအောင် လုပ်ပါ (\\(x\\ne0\\) အတွက်)။ quotient rule (စားလဒ် စည်းမျဉ်း) မလိုပါ။"
+  },
+  "05893e6ba4dc": {
+    "en": "Differentiate \\(G(r)=\\dfrac{3r^{3/2}+r^{5/2}}{r}\\).",
+    "my": "\\(G(r)=\\dfrac{3r^{3/2}+r^{5/2}}{r}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "8eb006b52977": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Divide each term by \\(r^1\\): subtract 1 from each power.</p>\\[\\displaystyle G=3r^{1/2}+r^{3/2}\\]<p><strong>Step 2.</strong> Power rule on each term.</p>\\[\\displaystyle G'=\\tfrac32r^{-1/2}+\\tfrac32r^{1/2}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =\\frac{3}{2\\sqrt r}+\\tfrac32\\sqrt r\\]<p><strong>What you found:</strong></p><ul><li>\\(G'=\\frac{3}{2\\sqrt r}+\\tfrac32\\sqrt r\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> term တစ်ခုစီကို \\(r^1\\) ဖြင့် စားပါ— ထပ်ကိန်းတစ်ခုစီမှ 1 နုတ်ပါ။</p>\\[\\displaystyle G=3r^{1/2}+r^{3/2}\\]<p><strong>အဆင့် ၂။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle G'=\\tfrac32r^{-1/2}+\\tfrac32r^{1/2}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle =\\frac{3}{2\\sqrt r}+\\tfrac32\\sqrt r\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(G'=\\frac{3}{2\\sqrt r}+\\tfrac32\\sqrt r\\)</li></ul></div>"
+  },
+  "6356977440a5": {
+    "en": "<p>Divide each term by \\(r=r^1\\): \\(G=3r^{1/2}+r^{3/2}\\).</p><p class=\"ans\">\\(G'(r)=\\tfrac32r^{-1/2}+\\tfrac32r^{1/2}=\\dfrac{3}{2\\sqrt r}+\\dfrac32\\sqrt r\\)</p>",
+    "my": "<p>term တစ်ခုစီကို \\(r=r^1\\) ဖြင့် စားပါ— \\(G=3r^{1/2}+r^{3/2}\\)။</p><p class=\"ans\">\\(G'(r)=\\tfrac32r^{-1/2}+\\tfrac32r^{1/2}=\\dfrac{3}{2\\sqrt r}+\\dfrac32\\sqrt r\\)</p>"
+  },
+  "e7aa9c4b8c0d": {
+    "en": "Divide each term by \\(r^1\\): subtract 1 from each power.",
+    "my": "term တစ်ခုစီကို \\(r^1\\) ဖြင့် စားပါ— ထပ်ကိန်းတစ်ခုစီမှ 1 နုတ်ပါ။"
+  },
+  "78fe4a525991": {
+    "en": "Power rule on each term.",
+    "my": "term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "6c5913003c18": {
+    "en": "Differentiate \\(k(r)=e^r+r^e\\).",
+    "my": "\\(k(r)=e^r+r^e\\) ကို differentiate လုပ်ပါ။"
+  },
+  "f9bc9d756603": {
+    "en": "<p>\\(e^r\\): variable in the exponent → exponential rule. \\(r^e\\): variable in the base, constant power → power rule.</p>",
+    "my": "<p>\\(e^r\\)— ထပ်ကိန်းတွင် variable → exponential rule။ \\(r^e\\)— အခြေတွင် variable၊ ကိန်းသေ ထပ်ကိန်း → power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>"
+  },
+  "260db6b99350": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Variable in the exponent: exponential rule.</p>\\[\\displaystyle (e^r)'=e^r\\]<p><strong>Step 2.</strong> Variable in the base, constant power: power rule (\\(e\\approx2.718\\) is just a number).</p>\\[\\displaystyle (r^e)'=e\\,r^{e-1}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle k'(r)=e^r+e\\,r^{e-1}\\]<p><strong>What you found:</strong></p><ul><li>\\(k'=e^r+er^{e-1}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ထပ်ကိန်းတွင် variable— exponential rule။</p>\\[\\displaystyle (e^r)'=e^r\\]<p><strong>အဆင့် ၂။</strong> အခြေတွင် variable၊ ကိန်းသေ ထပ်ကိန်း— power rule (ထပ်ကိန်း စည်းမျဉ်း) (\\(e\\approx2.718\\) သည် ကိန်းတစ်ခုသာ)။</p>\\[\\displaystyle (r^e)'=e\\,r^{e-1}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle k'(r)=e^r+e\\,r^{e-1}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(k'=e^r+er^{e-1}\\)</li></ul></div>"
+  },
+  "a6dcf40bc9a0": {
+    "en": "Variable in the exponent: exponential rule.",
+    "my": "ထပ်ကိန်းတွင် variable— exponential rule။"
+  },
+  "0a234a5394d1": {
+    "en": "Variable in the base, constant power: power rule (\\(e\\approx2.718\\) is just a number).",
+    "my": "အခြေတွင် variable၊ ကိန်းသေ ထပ်ကိန်း— power rule (ထပ်ကိန်း စည်းမျဉ်း) (\\(e\\approx2.718\\) သည် ကိန်းတစ်ခုသာ)။"
+  },
+  "e0bcaa0a9a53": {
+    "en": "Differentiate \\(G(q)=(1+q^{-1})^2\\).",
+    "my": "\\(G(q)=(1+q^{-1})^2\\) ကို differentiate လုပ်ပါ။"
+  },
+  "12bb86b6e702": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Expand the square, so only the power rule is needed.</p>\\[\\displaystyle G=(1+q^{-1})^2=1+2q^{-1}+q^{-2}\\]<p><strong>Step 2.</strong> \\(2\\cdot(-1)=-2\\); \\(1\\cdot(-2)=-2\\).</p>\\[\\displaystyle G'=-2q^{-2}-2q^{-3}\\]<p><strong>What you found:</strong></p><ul><li>\\(G'=-2q^{-2}-2q^{-3}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ထပ်ကို ဖြန့်ပါ၊ ထို့ကြောင့် power rule (ထပ်ကိန်း စည်းမျဉ်း) သာ လိုသည်။</p>\\[\\displaystyle G=(1+q^{-1})^2=1+2q^{-1}+q^{-2}\\]<p><strong>အဆင့် ၂။</strong> \\(2\\cdot(-1)=-2\\); \\(1\\cdot(-2)=-2\\).</p>\\[\\displaystyle G'=-2q^{-2}-2q^{-3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(G'=-2q^{-2}-2q^{-3}\\)</li></ul></div>"
+  },
+  "0e287987fbcb": {
+    "en": "<p>Expand (no chain rule yet): \\(G=1+2q^{-1}+q^{-2}\\).</p><p class=\"ans\">\\(G'(q)=-2q^{-2}-2q^{-3}\\)</p>",
+    "my": "<p>ဖြန့်ပါ (chain rule (ကွင်းဆက် စည်းမျဉ်း) မသုံးရသေး)— \\(G=1+2q^{-1}+q^{-2}\\)။</p><p class=\"ans\">\\(G'(q)=-2q^{-2}-2q^{-3}\\)</p>"
+  },
+  "299c2e26e338": {
+    "en": "Expand the square, so only the power rule is needed.",
+    "my": "နှစ်ထပ်ကို ဖြန့်ပါ၊ ထို့ကြောင့် power rule (ထပ်ကိန်း စည်းမျဉ်း) သာ လိုသည်။"
+  },
+  "875f0e7a6116": {
+    "en": "Find the tangent line to \\(y=2x^3-x^2+2\\) at \\((1,3)\\).",
+    "my": "\\((1,3)\\) တွင် \\(y=2x^3-x^2+2\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "c9b66c5aa32c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle y'=6x^2-2x\\]<p><strong>Step 2.</strong> Slope at the point \\((1,3)\\).</p>\\[\\displaystyle y'(1)=6-2=4\\]<p><strong>Step 3.</strong> Point-slope form.</p>\\[\\displaystyle y-3=4(x-1)\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y=4x-1\\]<p><strong>What you found:</strong></p><ul><li>\\(m=4\\)</li><li>\\(\\text{line}:\\ y=4x-1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle y'=6x^2-2x\\]<p><strong>အဆင့် ၂။</strong> အမှတ် \\((1,3)\\) တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle y'(1)=6-2=4\\]<p><strong>အဆင့် ၃။</strong> point-slope ပုံစံ။</p>\\[\\displaystyle y-3=4(x-1)\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle y=4x-1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=4\\)</li><li>\\(\\text{line}:\\ y=4x-1\\)</li></ul></div>"
+  },
+  "d8d54962053d": {
+    "en": "<p>\\(y'=6x^2-2x\\), so the slope at 1 is \\(6-2=4\\).</p><p>\\(y-3=4(x-1)\\)</p><p class=\"ans\">\\(y=4x-1\\)</p>",
+    "my": "<p>\\(y'=6x^2-2x\\)၊ ထို့ကြောင့် 1 တွင် slope (လျှောစောက်) သည် \\(6-2=4\\)။</p><p>\\(y-3=4(x-1)\\)</p><p class=\"ans\">\\(y=4x-1\\)</p>"
+  },
+  "522028b0fde8": {
+    "en": "Slope at the point \\((1,3)\\).",
+    "my": "အမှတ် \\((1,3)\\) တွင် slope (လျှောစောက်) ။"
+  },
+  "83cd2d176dae": {
+    "en": "Point-slope form.",
+    "my": "point-slope ပုံစံ။"
+  },
+  "1f0ca392451c": {
+    "en": "Find the tangent and normal lines to \\(y=x^4+2e^x\\) at \\((0,2)\\).",
+    "my": "\\((0,2)\\) တွင် \\(y=x^4+2e^x\\) ၏ tangent line (ထိမျဉ်း) နှင့် normal line ကို ရှာပါ။"
+  },
+  "891ff79ef11d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle y'=4x^3+2e^x\\]<p><strong>Step 2.</strong> Tangent slope at \\((0,2)\\).</p>\\[\\displaystyle y'(0)=0+2=2\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\text{tangent: }y=2x+2\\]<p><strong>Step 4.</strong> The normal line is perpendicular: negative reciprocal.</p>\\[\\displaystyle m_{\\perp}=-\\tfrac12\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle \\text{normal: }y=-\\tfrac12x+2\\]<p><strong>What you found:</strong></p><ul><li>\\(m=2\\)</li><li>\\(\\text{tangent}:\\ y=2x+2\\)</li><li>\\(\\text{normal}:\\ y=-\\tfrac12x+2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle y'=4x^3+2e^x\\]<p><strong>အဆင့် ၂။</strong> \\((0,2)\\) တွင် tangent (ထိမျဉ်း) slope (လျှောစောက်) ။</p>\\[\\displaystyle y'(0)=0+2=2\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\text{tangent: }y=2x+2\\]<p><strong>အဆင့် ၄။</strong> normal line သည် ထောင့်မတ်— အနုတ် ပြောင်းပြန်ကိန်း။</p>\\[\\displaystyle m_{\\perp}=-\\tfrac12\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle \\text{normal: }y=-\\tfrac12x+2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=2\\)</li><li>\\(\\text{tangent}:\\ y=2x+2\\)</li><li>\\(\\text{normal}:\\ y=-\\tfrac12x+2\\)</li></ul></div>"
+  },
+  "341f49be274b": {
+    "en": "<p>\\(y'=4x^3+2e^x\\); at 0: \\(0+2=2\\).</p><p>Tangent: \\(y-2=2x\\Rightarrow y=2x+2\\).</p><p>Normal slope \\(=-\\tfrac12\\): \\(y=-\\tfrac12x+2\\).</p><p class=\"ans\">Tangent \\(y=2x+2\\); normal \\(y=-\\tfrac12x+2\\).</p>",
+    "my": "<p>\\(y'=4x^3+2e^x\\)၊ 0 တွင်— \\(0+2=2\\)။</p><p>tangent (ထိမျဉ်း)— \\(y-2=2x\\Rightarrow y=2x+2\\)။</p><p>normal slope (လျှောစောက်) \\(=-\\tfrac12\\)— \\(y=-\\tfrac12x+2\\)။</p><p class=\"ans\">tangent (ထိမျဉ်း) \\(y=2x+2\\)၊ normal \\(y=-\\tfrac12x+2\\)။</p>"
+  },
+  "ab049d72be2a": {
+    "en": "Tangent slope at \\((0,2)\\).",
+    "my": "\\((0,2)\\) တွင် tangent (ထိမျဉ်း) slope (လျှောစောက်) ။"
+  },
+  "ed20b0cadb4f": {
+    "en": "The normal line is perpendicular: negative reciprocal.",
+    "my": "normal line သည် ထောင့်မတ်— အနုတ် ပြောင်းပြန်ကိန်း။"
+  },
+  "87318d528df0": {
+    "en": "Find \\(f'\\) and \\(f''\\) for \\(f(x)=0.001x^5-0.02x^3\\).",
+    "my": "\\(f(x)=0.001x^5-0.02x^3\\) အတွက် \\(f'\\) နှင့် \\(f''\\) ကို ရှာပါ။"
+  },
+  "399022f9cbbd": {
+    "en": "A particle moves by \\(s=t^3-6t^2+9t\\) (meters, seconds). When is it at rest? What is its acceleration then?",
+    "my": "အမှုန်တစ်ခုသည် \\(s=t^3-6t^2+9t\\) အတိုင်း ရွေ့လျားသည် (မီတာ၊ စက္ကန့်)။ ဘယ်အချိန်တွင် ငြိမ်နေသနည်း။ ထိုအချိန် acceleration (အရှိန်) ဘာလဲ။"
+  },
+  "44d18ffff1a3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Velocity is the derivative of position.</p>\\[\\displaystyle v=s'=3t^2-12t+9\\]<p><strong>Step 2.</strong> Factor.</p>\\[\\displaystyle =3(t-1)(t-3)\\]<p><strong>Step 3.</strong> At rest means velocity 0.</p>\\[\\begin{gathered}\\displaystyle v=0\\Rightarrow t=1\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle a=v'=6t-12\\]<p><strong>Step 5.</strong> In m/s².</p>\\[\\begin{gathered}\\displaystyle a(1)=-6\\\\\\displaystyle a(3)=6\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(t=1,\\ 3\\)</li><li>\\(a=-6,\\ 6\\ \\text{m/s}^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> velocity (အလျင်) သည် တည်နေရာ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle v=s'=3t^2-12t+9\\]<p><strong>အဆင့် ၂။</strong> factor ခွဲပါ။</p>\\[\\displaystyle =3(t-1)(t-3)\\]<p><strong>အဆင့် ၃။</strong> ငြိမ်နေသည် ဆိုသည်မှာ velocity (အလျင်) 0 ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle v=0\\Rightarrow t=1\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle a=v'=6t-12\\]<p><strong>အဆင့် ၅။</strong> m/s² ဖြင့်။</p>\\[\\begin{gathered}\\displaystyle a(1)=-6\\\\\\displaystyle a(3)=6\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(t=1,\\ 3\\)</li><li>\\(a=-6,\\ 6\\ \\text{m/s}^2\\)</li></ul></div>"
+  },
+  "95ed28172c67": {
+    "en": "<p>\\(v=s'=3t^2-12t+9=3(t-1)(t-3)\\). At rest when \\(v=0\\): \\(t=1\\) and \\(t=3\\).</p><p>\\(a=v'=6t-12\\): \\(a(1)=-6\\), \\(a(3)=6\\) m/s².</p><p class=\"ans\">At rest at t = 1 s (a = −6 m/s²) and t = 3 s (a = 6 m/s²).</p>",
+    "my": "<p>\\(v=s'=3t^2-12t+9=3(t-1)(t-3)\\)။ \\(v=0\\) ဖြစ်လျှင် ငြိမ်နေသည်— \\(t=1\\) နှင့် \\(t=3\\)။</p><p>\\(a=v'=6t-12\\): \\(a(1)=-6\\), \\(a(3)=6\\) m/s².</p><p class=\"ans\">t = 1 s (a = −6 m/s²) နှင့် t = 3 s (a = 6 m/s²) တွင် ငြိမ်နေသည်။</p>"
+  },
+  "dd6fb4700a51": {
+    "en": "Velocity is the derivative of position.",
+    "my": "velocity (အလျင်) သည် တည်နေရာ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။"
+  },
+  "9908303814d7": {
+    "en": "Factor.",
+    "my": "factor ခွဲပါ။"
+  },
+  "c027148378d1": {
+    "en": "At rest means velocity 0.",
+    "my": "ငြိမ်နေသည် ဆိုသည်မှာ velocity (အလျင်) 0 ဖြစ်သည်။"
+  },
+  "5dab453333a6": {
+    "en": "In m/s².",
+    "my": "m/s² ဖြင့်။"
+  },
+  "7cee02579288": {
+    "en": "Power rule on eˣ",
+    "my": "eˣ တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) သုံးခြင်း"
+  },
+  "8ad9ef1a0ac3": {
+    "en": "<p>\\(\\frac{d}{dx}e^x\\neq xe^{x-1}\\). The power rule is for variable base, constant exponent.</p>",
+    "my": "<p>\\(\\frac{d}{dx}e^x\\neq xe^{x-1}\\)။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် variable အခြေ၊ ကိန်းသေ ထပ်ကိန်း အတွက် ဖြစ်သည်။</p>"
+  },
+  "6c8714165f56": {
+    "en": "Derivative of a constant like e² or π³",
+    "my": "e² သို့မဟုတ် π³ ကဲ့သို့ ကိန်းသေ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)"
+  },
+  "1e53601e4c39": {
+    "en": "<p>These are numbers. Their derivative is 0.</p>",
+    "my": "<p>ဤတို့သည် ကိန်းများ ဖြစ်သည်။ ၎င်းတို့၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။</p>"
+  },
+  "1c240c864be8": {
+    "en": "Negative exponents",
+    "my": "အနုတ် ထပ်ကိန်းများ"
+  },
+  "820b91ef9949": {
+    "en": "<p>\\(\\frac{d}{dx}x^{-3}=-3x^{-4}\\), not \\(-3x^{-2}\\). Subtracting 1 makes it more negative.</p>",
+    "my": "<p>\\(\\frac{d}{dx}x^{-3}=-3x^{-4}\\)၊ \\(-3x^{-2}\\) မဟုတ်ပါ။ 1 နုတ်ခြင်းက ပို၍ အနုတ် ဖြစ်စေသည်။</p>"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "e305e53ccdc8": {
+    "en": "The Product and Quotient Rules",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) နှင့် quotient rule (စားလဒ် စည်းမျဉ်း)"
+  },
+  "a74809e546e5": {
+    "en": "The derivative of a product is not the product of the derivatives.",
+    "my": "မြှောက်လဒ်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် derivative များ၏ မြှောက်လဒ် မဟုတ်ပါ။"
+  },
+  "d0aa3809b910": {
+    "en": "<span class=\"tag\">Product Rule</span>\\[(fg)' = f\\,g' + g\\,f'\\]<p class=\"note\">“first · d(second) + second · d(first)”</p>",
+    "my": "<span class=\"tag\">product rule (မြှောက်လဒ် စည်းမျဉ်း)</span>\\[(fg)' = f\\,g' + g\\,f'\\]<p class=\"note\">“ပထမ · d(ဒုတိယ) + ဒုတိယ · d(ပထမ)”</p>"
+  },
+  "bc3c6220a90a": {
+    "en": "<span class=\"tag\">Quotient Rule</span>\\[\\left(\\frac fg\\right)' = \\frac{g\\,f' - f\\,g'}{g^2}\\]<p class=\"note\">“low d-high minus high d-low, over low squared”. The order matters because of the minus.</p>",
+    "my": "<span class=\"tag\">quotient rule (စားလဒ် စည်းမျဉ်း)</span>\\[\\left(\\frac fg\\right)' = \\frac{g\\,f' - f\\,g'}{g^2}\\]<p class=\"note\">“အောက် d-အပေါ် နုတ် အပေါ် d-အောက်၊ အောက်နှစ်ထပ်ဖြင့် စား”။ အနုတ်ကြောင့် အစီအစဉ် အရေးကြီးသည်။</p>"
+  },
+  "613843e077b9": {
+    "en": "<div class=\"lab-head\"><h4>The product rule is an area picture</h4><span class=\"tag\">Lab 4 · grow the rectangle</span></div>\n<canvas aria-label=\"Rectangle of width u and height v with growth strips\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"pr-x\">x <input id=\"pr-x\" max=\"2\" min=\"0.6\" step=\"0.01\" type=\"range\" value=\"1.4\"/></label>\n<label for=\"pr-dx\">Δx <input id=\"pr-dx\" max=\"0.6\" min=\"0\" step=\"0.005\" type=\"range\" value=\"0.35\"/></label>\n</div>\n<div class=\"readout\">\n<div>u = x (width), v = x² (height)<b id=\"pr-uv\">–</b></div>\n<div class=\"c-f\">u·Δv (top strip)<b id=\"pr-a\">–</b></div>\n<div class=\"c-d\">v·Δu (side strip)<b id=\"pr-b\">–</b></div>\n<div class=\"c-t\">Δu·Δv (corner)<b id=\"pr-c\">–</b></div>\n<div>Δ(uv) / Δx<b id=\"pr-q\">–</b></div>\n<div>u v′ + v u′ = x·2x + x²·1<b id=\"pr-d\">–</b></div>\n</div>\n<p class=\"note\">The area uv grows by two strips plus a tiny corner: Δ(uv) = u·Δv + v·Δu + Δu·Δv. Divide by Δx and let Δx → 0. The corner is a product of two small numbers, so it disappears, leaving (uv)′ = u v′ + v u′. Drag Δx toward 0 and watch the two bottom numbers meet.</p>",
+    "my": "<div class=\"lab-head\"><h4>product rule (မြှောက်လဒ် စည်းမျဉ်း) သည် ဧရိယာ ပုံတစ်ခု ဖြစ်သည်</h4><span class=\"tag\">Lab 4 · ထောင့်မှန်စတုဂံကို ချဲ့ပါ</span></div>\n<canvas aria-label=\"Rectangle of width u and height v with growth strips\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"pr-x\">x <input id=\"pr-x\" max=\"2\" min=\"0.6\" step=\"0.01\" type=\"range\" value=\"1.4\"/></label>\n<label for=\"pr-dx\">Δx <input id=\"pr-dx\" max=\"0.6\" min=\"0\" step=\"0.005\" type=\"range\" value=\"0.35\"/></label>\n</div>\n<div class=\"readout\">\n<div>u = x (အနံ)၊ v = x² (အမြင့်)<b id=\"pr-uv\">–</b></div>\n<div class=\"c-f\">u·Δv (အပေါ် အစင်း)<b id=\"pr-a\">–</b></div>\n<div class=\"c-d\">v·Δu (ဘေး အစင်း)<b id=\"pr-b\">–</b></div>\n<div class=\"c-t\">Δu·Δv (ထောင့်)<b id=\"pr-c\">–</b></div>\n<div>Δ(uv) / Δx<b id=\"pr-q\">–</b></div>\n<div>u v′ + v u′ = x·2x + x²·1<b id=\"pr-d\">–</b></div>\n</div>\n<p class=\"note\">ဧရိယာ uv သည် အစင်းနှစ်ခုနှင့် ထောင့်သေးသေးလေး တစ်ခုဖြင့် ကြီးလာသည်— Δ(uv) = u·Δv + v·Δu + Δu·Δv။ Δx ဖြင့် စားပြီး Δx → 0 ဖြစ်စေပါ။ ထောင့်သည် ကိန်းသေးနှစ်ခု၏ မြှောက်လဒ် ဖြစ်သဖြင့် ပျောက်သွားပြီး (uv)′ = u v′ + v u′ ကျန်သည်။ Δx ကို 0 ဘက်သို့ ဆွဲပြီး အောက်ရှိ ကိန်းနှစ်ခု တွေ့ဆုံသည်ကို ကြည့်ပါ။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "c3488c7b7f6a": {
+    "en": "Example · product rule with eˣ",
+    "my": "ဥပမာ · eˣ ပါသော product rule (မြှောက်လဒ် စည်းမျဉ်း)"
+  },
+  "1b68993f41af": {
+    "en": "<p>Differentiate \\(f(x)=xe^x\\), then find \\(f''\\).</p>\n<ol class=\"steps\">\n<li>First \\(=x\\), second \\(=e^x\\). \\(f'=x\\cdot e^x+e^x\\cdot1=(x+1)e^x\\).</li>\n<li>Again: \\(f''=(x+1)e^x+e^x\\cdot1=(x+2)e^x\\).</li>\n<li class=\"why\">Pattern: the n-th derivative is \\((x+n)e^x\\).</li>\n</ol>",
+    "my": "<p>\\(f(x)=xe^x\\) ကို differentiate လုပ်ပြီး \\(f''\\) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>ပထမ \\(=x\\)၊ ဒုတိယ \\(=e^x\\)။ \\(f'=x\\cdot e^x+e^x\\cdot1=(x+1)e^x\\)။</li>\n<li>ထပ်မံ— \\(f''=(x+1)e^x+e^x\\cdot1=(x+2)e^x\\)။</li>\n<li class=\"why\">ပုံစံ— n ကြိမ်မြောက် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\((x+n)e^x\\) ဖြစ်သည်။</li>\n</ol>"
+  },
+  "c76a41152685": {
+    "en": "Example · quotient rule",
+    "my": "ဥပမာ · quotient rule (စားလဒ် စည်းမျဉ်း)"
+  },
+  "91137d46e2c3": {
+    "en": "<p>Differentiate \\(y=\\dfrac{x^2+x-2}{x^3+6}\\).</p>\n<ol class=\"steps\">\n<li>High \\(=x^2+x-2\\), d-high \\(=2x+1\\). Low \\(=x^3+6\\), d-low \\(=3x^2\\).</li>\n<li>\\(y'=\\dfrac{(x^3+6)(2x+1)-(x^2+x-2)(3x^2)}{(x^3+6)^2}\\)</li>\n<li>Expand: \\((2x^4+x^3+12x+6)-(3x^4+3x^3-6x^2)\\)</li>\n<li>\\(y'=\\dfrac{-x^4-2x^3+6x^2+12x+6}{(x^3+6)^2}\\)</li>\n</ol>",
+    "my": "<p>\\(y=\\dfrac{x^2+x-2}{x^3+6}\\) ကို differentiate လုပ်ပါ။</p>\n<ol class=\"steps\">\n<li>အပေါ် \\(=x^2+x-2\\)၊ d-အပေါ် \\(=2x+1\\)။ အောက် \\(=x^3+6\\)၊ d-အောက် \\(=3x^2\\)။</li>\n<li>\\(y'=\\dfrac{(x^3+6)(2x+1)-(x^2+x-2)(3x^2)}{(x^3+6)^2}\\)</li>\n<li>ဖြန့်ပါ— \\((2x^4+x^3+12x+6)-(3x^4+3x^3-6x^2)\\)</li>\n<li>\\(y'=\\dfrac{-x^4-2x^3+6x^2+12x+6}{(x^3+6)^2}\\)</li>\n</ol>"
+  },
+  "76957b30c697": {
+    "en": "Example · from a table (very common exam question)",
+    "my": "ဥပမာ · ဇယားမှ (စာမေးပွဲတွင် အလွန်ပါတတ်သော မေးခွန်း)"
+  },
+  "559b336647aa": {
+    "en": "<p>Given \\(f(5)=1,\\ f'(5)=6,\\ g(5)=-3,\\ g'(5)=2\\). Find \\((fg)'(5)\\), \\((f/g)'(5)\\), \\((g/f)'(5)\\).</p>\n<ol class=\"steps\">\n<li>\\((fg)'(5)=f(5)g'(5)+g(5)f'(5)=1(2)+(-3)(6)=-16\\).</li>\n<li>\\((f/g)'(5)=\\dfrac{g f'-f g'}{g^2}=\\dfrac{(-3)(6)-(1)(2)}{9}=-\\dfrac{20}{9}\\).</li>\n<li>\\((g/f)'(5)=\\dfrac{f g'-g f'}{f^2}=\\dfrac{(1)(2)-(-3)(6)}{1}=20\\).</li>\n</ol>",
+    "my": "<p>\\(f(5)=1,\\ f'(5)=6,\\ g(5)=-3,\\ g'(5)=2\\) ပေးထားသည်။ \\((fg)'(5)\\)၊ \\((f/g)'(5)\\)၊ \\((g/f)'(5)\\) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>\\((fg)'(5)=f(5)g'(5)+g(5)f'(5)=1(2)+(-3)(6)=-16\\).</li>\n<li>\\((f/g)'(5)=\\dfrac{g f'-f g'}{g^2}=\\dfrac{(-3)(6)-(1)(2)}{9}=-\\dfrac{20}{9}\\).</li>\n<li>\\((g/f)'(5)=\\dfrac{f g'-g f'}{f^2}=\\dfrac{(1)(2)-(-3)(6)}{1}=20\\).</li>\n</ol>"
+  },
+  "52527b1fae3b": {
+    "en": "Differentiate \\(f(x)=(1+2x^2)(x-x^2)\\) two ways: Product Rule, and multiplying out first. Do they agree?",
+    "my": "\\(f(x)=(1+2x^2)(x-x^2)\\) ကို နည်းနှစ်မျိုးဖြင့် differentiate လုပ်ပါ— product rule (မြှောက်လဒ် စည်းမျဉ်း) နှင့် အရင် မြှောက်ဖြန့်ခြင်း။ အဖြေ တူသလား။"
+  },
+  "78505cba79fe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule: (first)' × second + first × (second)'.</p>\\[\\displaystyle f'=4x(x-x^2)+(1+2x^2)(1-2x)\\]<p><strong>Step 2.</strong> Multiply out.</p>\\[\\displaystyle =4x^2-4x^3+1-2x+2x^2-4x^3\\]<p><strong>Step 3.</strong> Combine like terms.</p>\\[\\displaystyle =1-2x+6x^2-8x^3\\]<p><strong>Step 4.</strong> Second way: multiply out first.</p>\\[\\displaystyle f=x-x^2+2x^3-2x^4\\]<p><strong>Step 5.</strong> Power rule. Same answer, so they agree.</p>\\[\\displaystyle f'=1-2x+6x^2-8x^3\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=1-2x+6x^2-8x^3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း)— (ပထမ)' × ဒုတိယ + ပထမ × (ဒုတိယ)'။</p>\\[\\displaystyle f'=4x(x-x^2)+(1+2x^2)(1-2x)\\]<p><strong>အဆင့် ၂။</strong> မြှောက်ဖြန့်ပါ။</p>\\[\\displaystyle =4x^2-4x^3+1-2x+2x^2-4x^3\\]<p><strong>အဆင့် ၃။</strong> တူညီသော term များကို ပေါင်းပါ။</p>\\[\\displaystyle =1-2x+6x^2-8x^3\\]<p><strong>အဆင့် ၄။</strong> ဒုတိယနည်း— အရင် မြှောက်ဖြန့်ပါ။</p>\\[\\displaystyle f=x-x^2+2x^3-2x^4\\]<p><strong>အဆင့် ၅။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ အဖြေ တူသဖြင့် ကိုက်ညီသည်။</p>\\[\\displaystyle f'=1-2x+6x^2-8x^3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=1-2x+6x^2-8x^3\\)</li></ul></div>"
+  },
+  "0756baca0fa9": {
+    "en": "<p>Product: \\(4x(x-x^2)+(1+2x^2)(1-2x)=4x^2-4x^3+1-2x+2x^2-4x^3\\)</p>\n<p>Multiply first: \\(f=x-x^2+2x^3-2x^4\\Rightarrow f'=1-2x+6x^2-8x^3\\).</p>\n<p class=\"ans\">Both give \\(f'(x)=1-2x+6x^2-8x^3\\).</p>",
+    "my": "<p>product— \\(4x(x-x^2)+(1+2x^2)(1-2x)=4x^2-4x^3+1-2x+2x^2-4x^3\\)</p>\n<p>အရင် မြှောက်ပါ— \\(f=x-x^2+2x^3-2x^4\\Rightarrow f'=1-2x+6x^2-8x^3\\)။</p>\n<p class=\"ans\">နှစ်မျိုးစလုံး \\(f'(x)=1-2x+6x^2-8x^3\\) ရသည်။</p>"
+  },
+  "289eefe767e0": {
+    "en": "Product rule: (first)' × second + first × (second)'.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း)— (ပထမ)' × ဒုတိယ + ပထမ × (ဒုတိယ)'။"
+  },
+  "62e47ead6b8a": {
+    "en": "Multiply out.",
+    "my": "မြှောက်ဖြန့်ပါ။"
+  },
+  "496980f4904c": {
+    "en": "Combine like terms.",
+    "my": "တူညီသော term များကို ပေါင်းပါ။"
+  },
+  "841f0ad88383": {
+    "en": "Second way: multiply out first.",
+    "my": "ဒုတိယနည်း— အရင် မြှောက်ဖြန့်ပါ။"
+  },
+  "e757440cb787": {
+    "en": "Power rule. Same answer, so they agree.",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ အဖြေ တူသဖြင့် ကိုက်ညီသည်။"
+  },
+  "92abc596519f": {
+    "en": "Differentiate \\(y=x^3e^x\\).",
+    "my": "\\(y=x^3e^x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "b0af925b82a5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle y'=(x^3)'e^x+x^3(e^x)'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =3x^2e^x+x^3e^x\\]<p><strong>Step 3.</strong> Factor.</p>\\[\\displaystyle =x^2e^x(x+3)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=x^2e^x(x+3)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=(x^3)'e^x+x^3(e^x)'\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =3x^2e^x+x^3e^x\\]<p><strong>အဆင့် ၃။</strong> factor ခွဲပါ။</p>\\[\\displaystyle =x^2e^x(x+3)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=x^2e^x(x+3)\\)</li></ul></div>"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "9908303814d7": {
+    "en": "Factor.",
+    "my": "factor ခွဲပါ။"
+  },
+  "a33f0d638dbf": {
+    "en": "Differentiate \\(y=\\dfrac{x}{e^x}\\).",
+    "my": "\\(y=\\dfrac{x}{e^x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "983cc3a80ea5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule: low d-high minus high d-low.</p>\\[\\displaystyle y'=\\frac{e^x\\cdot1-x\\cdot e^x}{(e^x)^2}\\]<p><strong>Step 2.</strong> Factor \\(e^x\\) from the top; \\((e^x)^2=e^{2x}\\).</p>\\[\\displaystyle =\\frac{e^x(1-x)}{e^{2x}}\\]<p><strong>Step 3.</strong> Cancel one \\(e^x\\).</p>\\[\\displaystyle y'=\\frac{1-x}{e^x}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{1-x}{e^x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း)— အောက် d-အပေါ် နုတ် အပေါ် d-အောက်။</p>\\[\\displaystyle y'=\\frac{e^x\\cdot1-x\\cdot e^x}{(e^x)^2}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်မှ \\(e^x\\) ကို factor ထုတ်ပါ၊ \\((e^x)^2=e^{2x}\\)။</p>\\[\\displaystyle =\\frac{e^x(1-x)}{e^{2x}}\\]<p><strong>အဆင့် ၃။</strong> \\(e^x\\) တစ်ခုကို ချေပါ။</p>\\[\\displaystyle y'=\\frac{1-x}{e^x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{1-x}{e^x}\\)</li></ul></div>"
+  },
+  "95eb3f0e2e54": {
+    "en": "Quotient rule: low d-high minus high d-low.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း)— အောက် d-အပေါ် နုတ် အပေါ် d-အောက်။"
+  },
+  "09c6beecbfc6": {
+    "en": "Factor \\(e^x\\) from the top; \\((e^x)^2=e^{2x}\\).",
+    "my": "အပေါ်မှ \\(e^x\\) ကို factor ထုတ်ပါ၊ \\((e^x)^2=e^{2x}\\)။"
+  },
+  "e983fca9597d": {
+    "en": "Cancel one \\(e^x\\).",
+    "my": "\\(e^x\\) တစ်ခုကို ချေပါ။"
+  },
+  "c14af78cc310": {
+    "en": "Differentiate \\(g(t)=\\dfrac{3-2t}{5t+1}\\).",
+    "my": "\\(g(t)=\\dfrac{3-2t}{5t+1}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "9b4e54abef7b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Low d-high minus high d-low.</p>\\[\\displaystyle g'=\\frac{(5t+1)(-2)-(3-2t)(5)}{(5t+1)^2}\\]<p><strong>Step 2.</strong> Expand. Careful: \\(-(3-2t)(5)=-15+10t\\).</p>\\[\\displaystyle =\\frac{-10t-2-15+10t}{(5t+1)^2}\\]<p><strong>Step 3.</strong> The \\(t\\) terms cancel.</p>\\[\\displaystyle g'(t)=\\frac{-17}{(5t+1)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(g'=-17/(5t+1)^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အောက် d-အပေါ် နုတ် အပေါ် d-အောက်။</p>\\[\\displaystyle g'=\\frac{(5t+1)(-2)-(3-2t)(5)}{(5t+1)^2}\\]<p><strong>အဆင့် ၂။</strong> ဖြန့်ပါ။ သတိ— \\(-(3-2t)(5)=-15+10t\\)။</p>\\[\\displaystyle =\\frac{-10t-2-15+10t}{(5t+1)^2}\\]<p><strong>အဆင့် ၃။</strong> \\(t\\) term များ ချေပျက်သည်။</p>\\[\\displaystyle g'(t)=\\frac{-17}{(5t+1)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g'=-17/(5t+1)^2\\)</li></ul></div>"
+  },
+  "e61673e74cee": {
+    "en": "Low d-high minus high d-low.",
+    "my": "အောက် d-အပေါ် နုတ် အပေါ် d-အောက်။"
+  },
+  "3d8997ca2165": {
+    "en": "Expand. Careful: \\(-(3-2t)(5)=-15+10t\\).",
+    "my": "ဖြန့်ပါ။ သတိ— \\(-(3-2t)(5)=-15+10t\\)။"
+  },
+  "b6d69454190e": {
+    "en": "The \\(t\\) terms cancel.",
+    "my": "\\(t\\) term များ ချေပျက်သည်။"
+  },
+  "42bc689d6433": {
+    "en": "Differentiate \\(f(t)=\\dfrac{5t}{t^3-t-1}\\).",
+    "my": "\\(f(t)=\\dfrac{5t}{t^3-t-1}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "e697b4edc47a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule.</p>\\[\\displaystyle f'=\\frac{(t^3-t-1)(5)-5t(3t^2-1)}{(t^3-t-1)^2}\\]<p><strong>Step 2.</strong> Expand both products.</p>\\[\\displaystyle =\\frac{5t^3-5t-5-15t^3+5t}{(t^3-t-1)^2}\\]<p><strong>Step 3.</strong> Combine.</p>\\[\\displaystyle f'(t)=\\frac{-10t^3-5}{(t^3-t-1)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac{-10t^3-5}{(t^3-t-1)^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=\\frac{(t^3-t-1)(5)-5t(3t^2-1)}{(t^3-t-1)^2}\\]<p><strong>အဆင့် ၂။</strong> မြှောက်လဒ် နှစ်ခုစလုံးကို ဖြန့်ပါ။</p>\\[\\displaystyle =\\frac{5t^3-5t-5-15t^3+5t}{(t^3-t-1)^2}\\]<p><strong>အဆင့် ၃။</strong> ပေါင်းပါ။</p>\\[\\displaystyle f'(t)=\\frac{-10t^3-5}{(t^3-t-1)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac{-10t^3-5}{(t^3-t-1)^2}\\)</li></ul></div>"
+  },
+  "5c9649808463": {
+    "en": "Quotient rule.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "0a99db56f88d": {
+    "en": "Expand both products.",
+    "my": "မြှောက်လဒ် နှစ်ခုစလုံးကို ဖြန့်ပါ။"
+  },
+  "c45c8d4ccd50": {
+    "en": "Combine.",
+    "my": "ပေါင်းပါ။"
+  },
+  "0eb7e83b7fa4": {
+    "en": "Differentiate \\(f(x)=\\dfrac{x^2e^x}{x^2+e^x}\\).",
+    "my": "\\(f(x)=\\dfrac{x^2e^x}{x^2+e^x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "eae9ca41d0c2": {
+    "en": "<p>The top \\(x^2e^x\\) needs the Product Rule inside the Quotient Rule: \\((x^2e^x)'=e^x(x^2+2x)\\).</p>",
+    "my": "<p>အပေါ်ပိုင်း \\(x^2e^x\\) သည် quotient rule (စားလဒ် စည်းမျဉ်း) အတွင်း product rule (မြှောက်လဒ် စည်းမျဉ်း) လိုအပ်သည်— \\((x^2e^x)'=e^x(x^2+2x)\\)။</p>"
+  },
+  "09460464d4da": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The top needs its own product rule.</p>\\[\\displaystyle (x^2e^x)'=e^x(x^2+2x)\\]<p><strong>Step 2.</strong> Derivative of the bottom.</p>\\[\\displaystyle (x^2+e^x)'=2x+e^x\\]<p><strong>Step 3.</strong> Quotient rule.</p>\\[\\displaystyle f'=\\frac{\\text{low}\\cdot\\text{d-high}-\\text{high}\\cdot\\text{d-low}}{(x^2+e^x)^2}\\]<p><strong>Step 4.</strong> Plug the four pieces in.</p>\\[\\displaystyle \\begin{aligned}\\text{top}=&\\,(x^2+e^x)\\,e^x(x^2+2x)\\\\&-x^2e^x(2x+e^x)\\end{aligned}\\]<p><strong>Step 5.</strong> Factor out \\(e^x\\) and expand.</p>\\[\\displaystyle \\text{top}=e^x[x^4+2x^3+x^2e^x+2xe^x-2x^3-x^2e^x]\\]<p><strong>Step 6.</strong> Most terms cancel.</p>\\[\\displaystyle =e^x(x^4+2xe^x)=xe^x(x^3+2e^x)\\]<p><strong>Step 7.</strong></p>\\[\\displaystyle f'=\\frac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပေါ်ပိုင်းသည် ကိုယ်ပိုင် product rule (မြှောက်လဒ် စည်းမျဉ်း) လိုသည်။</p>\\[\\displaystyle (x^2e^x)'=e^x(x^2+2x)\\]<p><strong>အဆင့် ၂။</strong> အောက်ပိုင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle (x^2+e^x)'=2x+e^x\\]<p><strong>အဆင့် ၃။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=\\frac{\\text{low}\\cdot\\text{d-high}-\\text{high}\\cdot\\text{d-low}}{(x^2+e^x)^2}\\]<p><strong>အဆင့် ၄။</strong> အပိုင်း လေးခုကို အစားသွင်းပါ။</p>\\[\\displaystyle \\begin{aligned}\\text{top}=&\\,(x^2+e^x)\\,e^x(x^2+2x)\\\\&-x^2e^x(2x+e^x)\\end{aligned}\\]<p><strong>အဆင့် ၅။</strong> \\(e^x\\) ကို factor ထုတ်ပြီး ဖြန့်ပါ။</p>\\[\\displaystyle \\text{top}=e^x[x^4+2x^3+x^2e^x+2xe^x-2x^3-x^2e^x]\\]<p><strong>အဆင့် ၆။</strong> term အများစု ချေပျက်သည်။</p>\\[\\displaystyle =e^x(x^4+2xe^x)=xe^x(x^3+2e^x)\\]<p><strong>အဆင့် ၇။</strong></p>\\[\\displaystyle f'=\\frac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\)</li></ul></div>"
+  },
+  "f008370c7fc6": {
+    "en": "<p>\\(f'=\\dfrac{(x^2+e^x)\\,e^x(x^2+2x)-x^2e^x(2x+e^x)}{(x^2+e^x)^2}\\)</p>\n<p>Factor \\(e^x\\) from the numerator: \\(e^x[x^4+2x^3+x^2e^x+2xe^x-2x^3-x^2e^x]=e^x(x^4+2xe^x)\\).</p>\n<p class=\"ans\">\\(f'(x)=\\dfrac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\)</p>",
+    "my": "<p>\\(f'=\\dfrac{(x^2+e^x)\\,e^x(x^2+2x)-x^2e^x(2x+e^x)}{(x^2+e^x)^2}\\)</p>\n<p>numerator (ပိုင်းဝေ) မှ \\(e^x\\) ကို factor ထုတ်ပါ— \\(e^x[x^4+2x^3+x^2e^x+2xe^x-2x^3-x^2e^x]=e^x(x^4+2xe^x)\\)။</p>\n<p class=\"ans\">\\(f'(x)=\\dfrac{xe^x(x^3+2e^x)}{(x^2+e^x)^2}\\)</p>"
+  },
+  "b1a50c5fae39": {
+    "en": "The top needs its own product rule.",
+    "my": "အပေါ်ပိုင်းသည် ကိုယ်ပိုင် product rule (မြှောက်လဒ် စည်းမျဉ်း) လိုသည်။"
+  },
+  "4119c02dba58": {
+    "en": "Derivative of the bottom.",
+    "my": "အောက်ပိုင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "dacd697224bb": {
+    "en": "Plug the four pieces in.",
+    "my": "အပိုင်း လေးခုကို အစားသွင်းပါ။"
+  },
+  "595fa04f1105": {
+    "en": "Factor out \\(e^x\\) and expand.",
+    "my": "\\(e^x\\) ကို factor ထုတ်ပြီး ဖြန့်ပါ။"
+  },
+  "b69076b589f8": {
+    "en": "Most terms cancel.",
+    "my": "term အများစု ချေပျက်သည်။"
+  },
+  "ba7e948d45f3": {
+    "en": "Find \\(f'\\) and \\(f''\\) for \\(f(x)=x^2e^x\\).",
+    "my": "\\(f(x)=x^2e^x\\) အတွက် \\(f'\\) နှင့် \\(f''\\) ကို ရှာပါ။"
+  },
+  "f645988ed33d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle f'=2xe^x+x^2e^x=e^x(x^2+2x)\\]<p><strong>Step 2.</strong> Product rule again on \\(e^x\\cdot(x^2+2x)\\).</p>\\[\\displaystyle f''=e^x(x^2+2x)+e^x(2x+2)\\]<p><strong>Step 3.</strong> Combine inside the bracket.</p>\\[\\displaystyle f''=e^x(x^2+4x+2)\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=e^x(x^2+2x)\\)</li><li>\\(f''=e^x(x^2+4x+2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=2xe^x+x^2e^x=e^x(x^2+2x)\\]<p><strong>အဆင့် ၂။</strong> \\(e^x\\cdot(x^2+2x)\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ထပ်သုံးပါ။</p>\\[\\displaystyle f''=e^x(x^2+2x)+e^x(2x+2)\\]<p><strong>အဆင့် ၃။</strong> ကွင်းအတွင်း ပေါင်းပါ။</p>\\[\\displaystyle f''=e^x(x^2+4x+2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=e^x(x^2+2x)\\)</li><li>\\(f''=e^x(x^2+4x+2)\\)</li></ul></div>"
+  },
+  "9fda366ae6da": {
+    "en": "<p>\\(f'=e^x(x^2+2x)\\). Then \\(f''=e^x(x^2+2x)+e^x(2x+2)\\).</p><p class=\"ans\">\\(f'=e^x(x^2+2x)\\), \\(f''=e^x(x^2+4x+2)\\)</p>",
+    "my": "<p>\\(f'=e^x(x^2+2x)\\)။ ထို့နောက် \\(f''=e^x(x^2+2x)+e^x(2x+2)\\)။</p><p class=\"ans\">\\(f'=e^x(x^2+2x)\\), \\(f''=e^x(x^2+4x+2)\\)</p>"
+  },
+  "7361d8a3fe04": {
+    "en": "Product rule again on \\(e^x\\cdot(x^2+2x)\\).",
+    "my": "\\(e^x\\cdot(x^2+2x)\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ထပ်သုံးပါ။"
+  },
+  "f77fcb2d6ac1": {
+    "en": "Combine inside the bracket.",
+    "my": "ကွင်းအတွင်း ပေါင်းပါ။"
+  },
+  "d23f88da32a5": {
+    "en": "Find the tangent line to \\(y=\\dfrac{x^2}{1+x}\\) at \\(\\left(1,\\tfrac12\\right)\\).",
+    "my": "\\(\\left(1,\\tfrac12\\right)\\) တွင် \\(y=\\dfrac{x^2}{1+x}\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "00d247204db2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule.</p>\\[\\displaystyle y'=\\frac{(1+x)(2x)-x^2(1)}{(1+x)^2}\\]<p><strong>Step 2.</strong> \\(2x+2x^2-x^2=x^2+2x\\).</p>\\[\\displaystyle =\\frac{x^2+2x}{(1+x)^2}\\]<p><strong>Step 3.</strong> Slope at \\(x=1\\).</p>\\[\\displaystyle y'(1)=\\frac{3}{4}\\]<p><strong>Step 4.</strong> Point-slope form.</p>\\[\\displaystyle y-\\tfrac12=\\tfrac34(x-1)\\]<p><strong>Step 5.</strong> \\(-\\tfrac34+\\tfrac12=-\\tfrac14\\).</p>\\[\\displaystyle y=\\tfrac34x-\\tfrac14\\]<p><strong>What you found:</strong></p><ul><li>\\(m=3/4\\)</li><li>\\(\\text{line}:\\ y=\\tfrac34x-\\tfrac14\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=\\frac{(1+x)(2x)-x^2(1)}{(1+x)^2}\\]<p><strong>အဆင့် ၂။</strong> \\(2x+2x^2-x^2=x^2+2x\\).</p>\\[\\displaystyle =\\frac{x^2+2x}{(1+x)^2}\\]<p><strong>အဆင့် ၃။</strong> \\(x=1\\) တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle y'(1)=\\frac{3}{4}\\]<p><strong>အဆင့် ၄။</strong> point-slope ပုံစံ။</p>\\[\\displaystyle y-\\tfrac12=\\tfrac34(x-1)\\]<p><strong>အဆင့် ၅။</strong> \\(-\\tfrac34+\\tfrac12=-\\tfrac14\\).</p>\\[\\displaystyle y=\\tfrac34x-\\tfrac14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=3/4\\)</li><li>\\(\\text{line}:\\ y=\\tfrac34x-\\tfrac14\\)</li></ul></div>"
+  },
+  "bbf365240dc2": {
+    "en": "<p>\\(y'=\\dfrac{(1+x)(2x)-x^2}{(1+x)^2}=\\dfrac{x^2+2x}{(1+x)^2}\\); at 1: \\(\\tfrac34\\).</p><p>\\(y-\\tfrac12=\\tfrac34(x-1)\\)</p><p class=\"ans\">\\(y=\\tfrac34x-\\tfrac14\\)</p>",
+    "my": "<p>\\(y'=\\dfrac{(1+x)(2x)-x^2}{(1+x)^2}=\\dfrac{x^2+2x}{(1+x)^2}\\)၊ 1 တွင်— \\(\\tfrac34\\)။</p><p>\\(y-\\tfrac12=\\tfrac34(x-1)\\)</p><p class=\"ans\">\\(y=\\tfrac34x-\\tfrac14\\)</p>"
+  },
+  "d99617329781": {
+    "en": "Slope at \\(x=1\\).",
+    "my": "\\(x=1\\) တွင် slope (လျှောစောက်) ။"
+  },
+  "83cd2d176dae": {
+    "en": "Point-slope form.",
+    "my": "point-slope ပုံစံ။"
+  },
+  "b937ed2e316c": {
+    "en": "Find the tangent line to the witch of Agnesi \\(y=\\dfrac{1}{1+x^2}\\) at \\(\\left(-1,\\tfrac12\\right)\\).",
+    "my": "\\(\\left(-1,\\tfrac12\\right)\\) တွင် witch of Agnesi \\(y=\\dfrac{1}{1+x^2}\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "73bc8755721b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule; the top is the constant 1.</p>\\[\\displaystyle y'=\\frac{(1+x^2)(0)-1(2x)}{(1+x^2)^2}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\frac{-2x}{(1+x^2)^2}\\]<p><strong>Step 3.</strong> Slope at \\(x=-1\\).</p>\\[\\displaystyle y'(-1)=\\frac{2}{4}=\\frac12\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y-\\tfrac12=\\tfrac12(x+1)\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle y=\\tfrac12x+1\\]<p><strong>What you found:</strong></p><ul><li>\\(m=1/2\\)</li><li>\\(\\text{line}:\\ y=\\tfrac12x+1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ၊ အပေါ်ပိုင်းသည် ကိန်းသေ 1 ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{(1+x^2)(0)-1(2x)}{(1+x^2)^2}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =\\frac{-2x}{(1+x^2)^2}\\]<p><strong>အဆင့် ၃။</strong> \\(x=-1\\) တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle y'(-1)=\\frac{2}{4}=\\frac12\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle y-\\tfrac12=\\tfrac12(x+1)\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle y=\\tfrac12x+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=1/2\\)</li><li>\\(\\text{line}:\\ y=\\tfrac12x+1\\)</li></ul></div>"
+  },
+  "5eb5d92dfcd1": {
+    "en": "<p>\\(y'=\\dfrac{(1+x^2)(0)-1(2x)}{(1+x^2)^2}=\\dfrac{-2x}{(1+x^2)^2}\\); at \\(-1\\): \\(\\dfrac{2}{4}=\\tfrac12\\).</p><p class=\"ans\">\\(y=\\tfrac12x+1\\)</p>",
+    "my": "<p>\\(y'=\\dfrac{(1+x^2)(0)-1(2x)}{(1+x^2)^2}=\\dfrac{-2x}{(1+x^2)^2}\\)၊ \\(-1\\) တွင်— \\(\\dfrac{2}{4}=\\tfrac12\\)။</p><p class=\"ans\">\\(y=\\tfrac12x+1\\)</p>"
+  },
+  "7aede99d1a37": {
+    "en": "Quotient rule; the top is the constant 1.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ၊ အပေါ်ပိုင်းသည် ကိန်းသေ 1 ဖြစ်သည်။"
+  },
+  "346714014ce2": {
+    "en": "Slope at \\(x=-1\\).",
+    "my": "\\(x=-1\\) တွင် slope (လျှောစောက်) ။"
+  },
+  "811d0793ca3d": {
+    "en": "If \\(h(x)=\\dfrac{f(x)}{x}\\), \\(f(2)=-3\\), \\(f'(2)=4\\), find \\(h'(2)\\).",
+    "my": "\\(h(x)=\\dfrac{f(x)}{x}\\)၊ \\(f(2)=-3\\)၊ \\(f'(2)=4\\) ဖြစ်လျှင် \\(h'(2)\\) ကို ရှာပါ။"
+  },
+  "a9bfb85013f1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule with \\(f\\) on top and \\(x\\) on the bottom.</p>\\[\\displaystyle h'=\\frac{x\\,f'(x)-f(x)\\cdot1}{x^2}\\]<p><strong>Step 2.</strong> Plug in \\(f(2)=-3\\), \\(f'(2)=4\\).</p>\\[\\displaystyle h'(2)=\\frac{2(4)-(-3)}{4}\\]<p><strong>Step 3.</strong> \\(8+3=11\\).</p>\\[\\displaystyle =\\frac{11}{4}\\]<p><strong>What you found:</strong></p><ul><li>\\(h'(2)=11/4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပေါ်တွင် \\(f\\)၊ အောက်တွင် \\(x\\) ဖြင့် quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle h'=\\frac{x\\,f'(x)-f(x)\\cdot1}{x^2}\\]<p><strong>အဆင့် ၂။</strong> \\(f(2)=-3\\)၊ \\(f'(2)=4\\) ကို အစားသွင်းပါ။</p>\\[\\displaystyle h'(2)=\\frac{2(4)-(-3)}{4}\\]<p><strong>အဆင့် ၃။</strong> \\(8+3=11\\).</p>\\[\\displaystyle =\\frac{11}{4}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(h'(2)=11/4\\)</li></ul></div>"
+  },
+  "87e24f6a48e7": {
+    "en": "Quotient rule with \\(f\\) on top and \\(x\\) on the bottom.",
+    "my": "အပေါ်တွင် \\(f\\)၊ အောက်တွင် \\(x\\) ဖြင့် quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "e0fada956cc8": {
+    "en": "Plug in \\(f(2)=-3\\), \\(f'(2)=4\\).",
+    "my": "\\(f(2)=-3\\)၊ \\(f'(2)=4\\) ကို အစားသွင်းပါ။"
+  },
+  "337e72fd91ea": {
+    "en": "(fg)′ = f′g′",
+    "my": "(fg)′ = f′g′"
+  },
+  "09341d0805e8": {
+    "en": "<p>False. Check with \\(x\\cdot x=x^2\\): \\(f'g'=1\\), but \\((x^2)'=2x\\).</p>",
+    "my": "<p>မှားသည်။ \\(x\\cdot x=x^2\\) ဖြင့် စစ်ပါ— \\(f'g'=1\\)၊ သို့သော် \\((x^2)'=2x\\)။</p>"
+  },
+  "4d2a37a5d821": {
+    "en": "Flipping the quotient numerator",
+    "my": "quotient ၏ numerator (ပိုင်းဝေ) ကို ပြောင်းပြန် ရေးခြင်း"
+  },
+  "063aa88d275c": {
+    "en": "<p>It's \\(g f' - f g'\\), bottom first. Swapping them flips the sign of your answer.</p>",
+    "my": "<p>\\(g f' - f g'\\) ဖြစ်သည်၊ အောက်ကိန်း အရင်။ ၎င်းတို့ကို လဲလိုက်လျှင် အဖြေ၏ လက္ခဏာ ပြောင်းပြန် ဖြစ်သွားသည်။</p>"
+  },
+  "feda7126d64a": {
+    "en": "Using quotient rule when you don't need to",
+    "my": "မလိုအပ်ဘဲ quotient rule (စားလဒ် စည်းမျဉ်း) သုံးခြင်း"
+  },
+  "de31f6610f47": {
+    "en": "<p>\\(\\dfrac{x^3+1}{x}\\) or \\(\\dfrac{\\sin x}{5}\\): simplify or pull out the constant instead.</p>",
+    "my": "<p>\\(\\dfrac{x^3+1}{x}\\) သို့မဟုတ် \\(\\dfrac{\\sin x}{5}\\)— ယင်းအစား ရိုးရှင်းအောင် လုပ်ပါ သို့မဟုတ် ကိန်းသေကို ထုတ်ပါ။</p>"
+  }
+}

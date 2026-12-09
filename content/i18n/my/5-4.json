@@ -1,0 +1,22 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "3944bdec11e1": {
+    "en": "Find \\(\\displaystyle\\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx\\).",
+    "my": "\\(\\displaystyle\\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx\\) ကို ရှာပါ။"
+  },
+  "54dc1ab06ae1": {
+    "en": "Find \\(\\displaystyle\\int(1+\\sqrt x)^2\\,dx\\).",
+    "my": "\\(\\displaystyle\\int(1+\\sqrt x)^2\\,dx\\) ကို ရှာပါ။"
+  },
+  "f79f1e0092db": {
+    "en": "Find \\(\\displaystyle\\int\\frac{\\sin\\theta}{\\cos^2\\theta}\\,d\\theta\\).",
+    "my": "\\(\\displaystyle\\int\\frac{\\sin\\theta}{\\cos^2\\theta}\\,d\\theta\\) ကို ရှာပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  }
+}

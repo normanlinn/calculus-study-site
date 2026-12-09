@@ -1,0 +1,1270 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "ade76377ff55": {
+    "en": "Derivatives of Logarithmic and Inverse Trig Functions",
+    "my": "logarithmic နှင့် inverse trig function (ဖန်ရှင်) များ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "32b4fbd15970": {
+    "en": "ln, other logs, logarithmic differentiation, and inverse trig with the chain rule (like tan⁻¹(eˣ)).",
+    "my": "ln၊ အခြား log များ၊ logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation) နှင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါသော inverse trig (tan⁻¹(eˣ) ကဲ့သို့)။"
+  },
+  "dad29d1c1a71": {
+    "en": "<p>Two new families: <strong>logarithms</strong> and <strong>inverse trig functions</strong>. Every formula comes from implicit differentiation: if \\(y=\\ln x\\) then \\(e^y=x\\), so \\(e^y\\,y'=1\\) and \\(y'=\\frac{1}{e^y}=\\frac1x\\).</p>",
+    "my": "<p>မိသားစု အသစ် နှစ်ခု— <strong>logarithm (လော့ဂရစ်သမ်) များ</strong> နှင့် <strong>inverse trig function (ဖန်ရှင်) များ</strong>။ ပုံသေနည်းတိုင်းသည် implicit differentiation (သွယ်ဝိုက် differentiation) မှ လာသည်— \\(y=\\ln x\\) ဖြစ်လျှင် \\(e^y=x\\)၊ ထို့ကြောင့် \\(e^y\\,y'=1\\) နှင့် \\(y'=\\frac{1}{e^y}=\\frac1x\\)။</p>"
+  },
+  "b47fcdb6b199": {
+    "en": "<span class=\"tag\">Natural log</span>\\[\\frac{d}{dx}\\ln x=\\frac1x\\]\\[\\frac{d}{dx}\\ln|x|=\\frac1x\\]",
+    "my": "<span class=\"tag\">natural log</span>\\[\\frac{d}{dx}\\ln x=\\frac1x\\]\\[\\frac{d}{dx}\\ln|x|=\\frac1x\\]"
+  },
+  "9690c7fc8f50": {
+    "en": "<span class=\"tag\">Chain rule version</span>\\[\\frac{d}{dx}\\ln u=\\frac{u'}{u}\\]<p class=\"note\">“Derivative of the inside over the inside.”</p>",
+    "my": "<span class=\"tag\">chain rule (ကွင်းဆက် စည်းမျဉ်း) ပုံစံ</span>\\[\\frac{d}{dx}\\ln u=\\frac{u'}{u}\\]<p class=\"note\">“အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။”</p>"
+  },
+  "f277d1dbe5a9": {
+    "en": "<span class=\"tag\">Other bases</span>\\[\\frac{d}{dx}\\log_b x=\\frac{1}{x\\ln b}\\]\\[\\frac{d}{dx}b^x=b^x\\ln b\\]",
+    "my": "<span class=\"tag\">အခြား အခြေများ</span>\\[\\frac{d}{dx}\\log_b x=\\frac{1}{x\\ln b}\\]\\[\\frac{d}{dx}b^x=b^x\\ln b\\]"
+  },
+  "2dd936ac7e76": {
+    "en": "<span class=\"tag\">Log laws (use first!)</span><p>\\(\\ln(ab)=\\ln a+\\ln b\\), \\(\\ln\\frac ab=\\ln a-\\ln b\\), \\(\\ln a^n=n\\ln a\\). Splitting first turns one hard quotient rule into easy pieces.</p>",
+    "my": "<span class=\"tag\">log law များ (အရင် သုံးပါ!)</span><p>\\(\\ln(ab)=\\ln a+\\ln b\\)၊ \\(\\ln\\frac ab=\\ln a-\\ln b\\)၊ \\(\\ln a^n=n\\ln a\\)။ အရင် ခွဲလိုက်ခြင်းက ခက်ခဲသော quotient rule (စားလဒ် စည်းမျဉ်း) တစ်ခုကို လွယ်ကူသော အပိုင်းများအဖြစ် ပြောင်းပေးသည်။</p>"
+  },
+  "d28699fd44fe": {
+    "en": "<div class=\"lab-head\"><h4>The slope of ln x is 1/x</h4><span class=\"tag\">Lab · drag on the graph</span></div>\n<canvas class=\"tall\" id=\"ln-cv\" aria-label=\"Graph of ln x with a tangent line; its slope is traced against 1/x\"></canvas>\n<div class=\"controls\">\n  <label for=\"ln-x\">x <input id=\"ln-x\" type=\"range\" min=\"0.25\" max=\"6\" step=\"0.01\" value=\"2\"></label>\n  <label for=\"ln-base\">curve\n    <select id=\"ln-base\">\n      <option value=\"e\">ln x</option>\n      <option value=\"2\">log₂ x</option>\n      <option value=\"10\">log₁₀ x</option>\n    </select>\n  </label>\n  <button type=\"button\" id=\"ln-anim\">Sweep</button>\n</div>\n<div class=\"readout\">\n  <div>x<b id=\"ln-xv\">–</b></div>\n  <div>slope of the tangent<b class=\"c-t\" id=\"ln-m\">–</b></div>\n  <div>formula 1 / (x ln b)<b class=\"c-d\" id=\"ln-f\">–</b></div>\n</div>\n<p class=\"note\">The pink dashed curve is 1/(x ln b). Its height always equals the slope of the blue curve. For ln x the base is e and ln e = 1, so the slope is simply 1/x. Other bases pick up the extra factor 1/ln b.</p>",
+    "my": "<div class=\"lab-head\"><h4>ln x ၏ slope (လျှောစောက်) သည် 1/x ဖြစ်သည်</h4><span class=\"tag\">Lab · ဂရပ်ပေါ်တွင် ဆွဲပါ</span></div>\n<canvas class=\"tall\" id=\"ln-cv\" aria-label=\"Graph of ln x with a tangent line; its slope is traced against 1/x\"></canvas>\n<div class=\"controls\">\n  <label for=\"ln-x\">x <input id=\"ln-x\" type=\"range\" min=\"0.25\" max=\"6\" step=\"0.01\" value=\"2\"></label> <label for=\"ln-base\">မျဉ်းကွေး <select id=\"ln-base\"> <option value=\"e\">ln x</option> <option value=\"2\">log₂ x</option> <option value=\"10\">log₁₀ x</option> </select> </label> <button type=\"button\" id=\"ln-anim\">ဖြတ်ပြပါ</button>\n</div>\n<div class=\"readout\">\n  <div>x<b id=\"ln-xv\">–</b></div>\n  <div>tangent (ထိမျဉ်း) ၏ slope (လျှောစောက်)<b class=\"c-t\" id=\"ln-m\">–</b></div>\n  <div>ပုံသေနည်း 1 / (x ln b)<b class=\"c-d\" id=\"ln-f\">–</b></div>\n</div>\n<p class=\"note\">ပန်းရောင် အစက်မျဉ်းကွေးသည် 1/(x ln b) ဖြစ်သည်။ ၎င်း၏ အမြင့်သည် အပြာရောင် မျဉ်းကွေး၏ slope (လျှောစောက်) နှင့် အမြဲ ညီသည်။ ln x အတွက် အခြေသည် e ဖြစ်ပြီး ln e = 1 ဖြစ်၍ slope သည် 1/x သာ ဖြစ်သည်။ အခြား အခြေများတွင် factor 1/ln b ပိုပါလာသည်။</p>"
+  },
+  "8cf6c8592b11": {
+    "en": "Logarithmic differentiation",
+    "my": "logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation)"
+  },
+  "d08ddba2303a": {
+    "en": "<p>For messy products/quotients/powers, and for <strong>variable to a variable power</strong> like \\(x^x\\), take \\(\\ln\\) of both sides first:</p><ol class=\"steps\"><li>Take \\(\\ln\\) of both sides: \\(\\ln y=\\ln(\\dots)\\).</li><li>Use the log laws to break it into sums.</li><li>Differentiate implicitly: the left side becomes \\(\\dfrac{y'}{y}\\).</li><li>Multiply by \\(y\\) and substitute the original function back in.</li></ol><p class=\"callout\">Neither the power rule nor the exponential rule works for \\(x^x\\): the power rule needs a constant exponent, and \\(b^x\\) needs a constant base. Logarithmic differentiation is the way.</p>",
+    "my": "<p>ရှုပ်ထွေးသော မြှောက်လဒ်/စားလဒ်/ထပ်ကိန်းများအတွက်နှင့် \\(x^x\\) ကဲ့သို့ <strong>variable ၏ variable ထပ်ကိန်း</strong>အတွက် ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို အရင် ယူပါ—</p><ol class=\"steps\"><li>ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ— \\(\\ln y=\\ln(\\dots)\\)။</li><li>log law များကို သုံး၍ ပေါင်းလဒ်များအဖြစ် ခွဲပါ။</li><li>implicit နည်းဖြင့် differentiate လုပ်ပါ— ဘယ်ဘက်သည် \\(\\dfrac{y'}{y}\\) ဖြစ်လာသည်။</li><li>\\(y\\) ဖြင့် မြှောက်ပြီး မူလ function (ဖန်ရှင်) ကို ပြန်အစားသွင်းပါ။</li></ol><p class=\"callout\">\\(x^x\\) အတွက် power rule (ထပ်ကိန်း စည်းမျဉ်း) ရော exponential rule ပါ အလုပ်မဖြစ်ပါ— power rule သည် ကိန်းသေ ထပ်ကိန်း လိုပြီး \\(b^x\\) သည် ကိန်းသေ အခြေ လိုသည်။ logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation) သာ နည်းလမ်း ဖြစ်သည်။</p>"
+  },
+  "1142b9c13147": {
+    "en": "Inverse trig derivatives",
+    "my": "inverse trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "4aeff979130f": {
+    "en": "<span class=\"tag\">sin⁻¹ and cos⁻¹</span>\\[\\frac{d}{dx}\\sin^{-1}x=\\frac{1}{\\sqrt{1-x^2}}\\]\\[\\frac{d}{dx}\\cos^{-1}x=-\\frac{1}{\\sqrt{1-x^2}}\\]",
+    "my": "<span class=\"tag\">sin⁻¹ နှင့် cos⁻¹</span>\\[\\frac{d}{dx}\\sin^{-1}x=\\frac{1}{\\sqrt{1-x^2}}\\]\\[\\frac{d}{dx}\\cos^{-1}x=-\\frac{1}{\\sqrt{1-x^2}}\\]"
+  },
+  "dff617adeb8f": {
+    "en": "<span class=\"tag\">tan⁻¹ and cot⁻¹</span>\\[\\frac{d}{dx}\\tan^{-1}x=\\frac{1}{1+x^2}\\]\\[\\frac{d}{dx}\\cot^{-1}x=-\\frac{1}{1+x^2}\\]",
+    "my": "<span class=\"tag\">tan⁻¹ နှင့် cot⁻¹</span>\\[\\frac{d}{dx}\\tan^{-1}x=\\frac{1}{1+x^2}\\]\\[\\frac{d}{dx}\\cot^{-1}x=-\\frac{1}{1+x^2}\\]"
+  },
+  "f252ae232b53": {
+    "en": "<span class=\"tag\">sec⁻¹ and csc⁻¹</span>\\[\\frac{d}{dx}\\sec^{-1}x=\\frac{1}{x\\sqrt{x^2-1}}\\]\\[\\frac{d}{dx}\\csc^{-1}x=-\\frac{1}{x\\sqrt{x^2-1}}\\]",
+    "my": "<span class=\"tag\">sec⁻¹ နှင့် csc⁻¹</span>\\[\\frac{d}{dx}\\sec^{-1}x=\\frac{1}{x\\sqrt{x^2-1}}\\]\\[\\frac{d}{dx}\\csc^{-1}x=-\\frac{1}{x\\sqrt{x^2-1}}\\]"
+  },
+  "a417e48cb64a": {
+    "en": "<span class=\"tag\">Pattern</span><p>Same “co gets a minus” rule as in §3.3. With an inside \\(u\\), multiply by \\(u'\\): \\(\\frac{d}{dx}\\tan^{-1}(x^2)=\\frac{2x}{1+x^4}\\).</p>",
+    "my": "<span class=\"tag\">ပုံစံ</span><p>§3.3 ကဲ့သို့ပင် “co ဆိုလျှင် အနုတ်” စည်းမျဉ်း။ အတွင်း \\(u\\) ပါလျှင် \\(u'\\) ဖြင့် မြှောက်ပါ— \\(\\frac{d}{dx}\\tan^{-1}(x^2)=\\frac{2x}{1+x^4}\\)။</p>"
+  },
+  "45cec900fe14": {
+    "en": "Inverse trig + chain rule, step by step",
+    "my": "inverse trig + chain rule (ကွင်းဆက် စည်းမျဉ်း) ၊ တစ်ဆင့်ချင်း"
+  },
+  "202bf3d6e831": {
+    "en": "<p>Almost every inverse trig problem on a quiz has an <em>inside</em> function, like \\(\\tan^{-1}(e^x)\\) or \\(\\sin^{-1}(x^2)\\). The rule is the plain formula with \\(u\\) in place of \\(x\\), times \\(u'\\):</p>\n<div>\\[\\frac{d}{dx}\\tan^{-1}u=\\frac{u'}{1+u^2}\\]\\[\\frac{d}{dx}\\sin^{-1}u=\\frac{u'}{\\sqrt{1-u^2}}\\]\\[\\frac{d}{dx}\\cos^{-1}u=-\\frac{u'}{\\sqrt{1-u^2}}\\]</div>\n<p><strong>The 5-step recipe</strong> (works every time):</p><ol class=\"steps\"><li><strong>Name the inside</strong> \\(u\\). In \\(\\tan^{-1}(e^x)\\), \\(u=e^x\\).</li><li><strong>Find \\(u'\\)</strong>. Here \\(u'=e^x\\).</li><li><strong>Find \\(u^2\\)</strong>. Square the <em>whole</em> inside: \\((e^x)^2=e^{2x}\\).</li><li><strong>Plug into the pattern</strong> \\(\\dfrac{u'}{1+u^2}\\) (or \\(\\dfrac{u'}{\\sqrt{1-u^2}}\\) for \\(\\sin^{-1}\\)).</li><li><strong>Simplify</strong> if you can.</li></ol>",
+    "my": "<p>quiz ရှိ inverse trig ပုစ္ဆာ အားလုံးနီးပါးတွင် \\(\\tan^{-1}(e^x)\\) သို့မဟုတ် \\(\\sin^{-1}(x^2)\\) ကဲ့သို့ <em>အတွင်း</em> function (ဖန်ရှင်) ပါသည်။ စည်းမျဉ်းမှာ \\(x\\) နေရာတွင် \\(u\\) ထည့်ထားသော ရိုးရိုး ပုံသေနည်းကို \\(u'\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်—</p>\n<div>\\[\\frac{d}{dx}\\tan^{-1}u=\\frac{u'}{1+u^2}\\]\\[\\frac{d}{dx}\\sin^{-1}u=\\frac{u'}{\\sqrt{1-u^2}}\\]\\[\\frac{d}{dx}\\cos^{-1}u=-\\frac{u'}{\\sqrt{1-u^2}}\\]</div>\n<p><strong>အဆင့် ၅ ဆင့် နည်းလမ်း</strong> (အမြဲ အလုပ်ဖြစ်သည်)—</p><ol class=\"steps\"><li><strong>အတွင်းကို နာမည်ပေးပါ</strong> \\(u\\)။ \\(\\tan^{-1}(e^x)\\) တွင် \\(u=e^x\\)။</li><li><strong>\\(u'\\) ကို ရှာပါ</strong>။ ဤနေရာတွင် \\(u'=e^x\\)။</li><li><strong>\\(u^2\\) ကို ရှာပါ</strong>။ အတွင်း <em>တစ်ခုလုံး</em>ကို နှစ်ထပ်တင်ပါ— \\((e^x)^2=e^{2x}\\)။</li><li><strong>ပုံစံထဲ အစားသွင်းပါ</strong> \\(\\dfrac{u'}{1+u^2}\\) (\\(\\sin^{-1}\\) အတွက် \\(\\dfrac{u'}{\\sqrt{1-u^2}}\\))။</li><li>ဖြစ်နိုင်လျှင် <strong>ရိုးရှင်းအောင် လုပ်ပါ</strong>။</li></ol>"
+  },
+  "752e7fe81edf": {
+    "en": "<p><strong>The insides you'll see most</strong>, already worked out:</p><div class=\"compare\"><table><thead><tr><th>Inside \\(u\\)</th><th>\\(u'\\)</th><th>\\(u^2\\)</th><th>\\(\\frac{d}{dx}\\tan^{-1}u=\\frac{u'}{1+u^2}\\)</th></tr></thead><tbody>\n<tr><th>\\(e^x\\)</th><td>\\(e^x\\)</td><td>\\(e^{2x}\\)</td><td>\\(\\dfrac{e^x}{1+e^{2x}}\\)</td></tr>\n<tr><th>\\(x^2\\)</th><td>\\(2x\\)</td><td>\\(x^4\\)</td><td>\\(\\dfrac{2x}{1+x^4}\\)</td></tr>\n<tr><th>\\(3x\\)</th><td>\\(3\\)</td><td>\\(9x^2\\)</td><td>\\(\\dfrac{3}{1+9x^2}\\)</td></tr>\n<tr><th>\\(\\sqrt x\\)</th><td>\\(\\frac{1}{2\\sqrt x}\\)</td><td>\\(x\\)</td><td>\\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\)</td></tr>\n<tr><th>\\(\\ln x\\)</th><td>\\(\\frac1x\\)</td><td>\\((\\ln x)^2\\)</td><td>\\(\\dfrac{1}{x\\,(1+(\\ln x)^2)}\\)</td></tr>\n<tr><th>\\(\\frac1x\\)</th><td>\\(-\\frac{1}{x^2}\\)</td><td>\\(\\frac{1}{x^2}\\)</td><td>\\(-\\dfrac{1}{1+x^2}\\)</td></tr>\n</tbody></table></div>",
+    "my": "<p><strong>အများဆုံး တွေ့ရမည့် အတွင်းများ</strong>၊ တွက်ပြီးသား—</p><div class=\"compare\"><table><thead><tr><th>အတွင်း \\(u\\)</th><th>\\(u'\\)</th><th>\\(u^2\\)</th><th>\\(\\frac{d}{dx}\\tan^{-1}u=\\frac{u'}{1+u^2}\\)</th></tr></thead><tbody>\n<tr><th>\\(e^x\\)</th><td>\\(e^x\\)</td><td>\\(e^{2x}\\)</td><td>\\(\\dfrac{e^x}{1+e^{2x}}\\)</td></tr>\n<tr><th>\\(x^2\\)</th><td>\\(2x\\)</td><td>\\(x^4\\)</td><td>\\(\\dfrac{2x}{1+x^4}\\)</td></tr>\n<tr><th>\\(3x\\)</th><td>\\(3\\)</td><td>\\(9x^2\\)</td><td>\\(\\dfrac{3}{1+9x^2}\\)</td></tr>\n<tr><th>\\(\\sqrt x\\)</th><td>\\(\\frac{1}{2\\sqrt x}\\)</td><td>\\(x\\)</td><td>\\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\)</td></tr>\n<tr><th>\\(\\ln x\\)</th><td>\\(\\frac1x\\)</td><td>\\((\\ln x)^2\\)</td><td>\\(\\dfrac{1}{x\\,(1+(\\ln x)^2)}\\)</td></tr>\n<tr><th>\\(\\frac1x\\)</th><td>\\(-\\frac{1}{x^2}\\)</td><td>\\(\\frac{1}{x^2}\\)</td><td>\\(-\\dfrac{1}{1+x^2}\\)</td></tr>\n</tbody></table></div>"
+  },
+  "d55047096b39": {
+    "en": "Where does 1/(1 + x²) come from?",
+    "my": "1/(1 + x²) ဘယ်ကလာသနည်း"
+  },
+  "14371034c89c": {
+    "en": "<p>If you understand this once, you never have to memorize it blindly. Let \\(y=\\tan^{-1}x\\). That means \\(\\tan y=x\\). Differentiate both sides (implicit differentiation, §3.5):</p>\n<div>\\[\\sec^2y\\cdot y'=1\\]\\[\\Longrightarrow\\ y'=\\frac{1}{\\sec^2y}=\\frac{1}{1+\\tan^2y}=\\frac{1}{1+x^2}\\]</div>\n<p class=\"why\">We used \\(\\sec^2y=1+\\tan^2y\\) and \\(\\tan y=x\\). The same trick with \\(\\sin y=x\\) gives \\(\\frac{1}{\\sqrt{1-x^2}}\\).</p>",
+    "my": "<p>ဤအရာကို တစ်ကြိမ် နားလည်လျှင် မျက်စိမှိတ် အလွတ်ကျက်ရန် မလိုတော့ပါ။ \\(y=\\tan^{-1}x\\) ဟု ထားပါ။ ဆိုလိုသည်မှာ \\(\\tan y=x\\)။ ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ (implicit differentiation (သွယ်ဝိုက် differentiation) ၊ §3.5)—</p>\n<div>\\[\\sec^2y\\cdot y'=1\\]\\[\\Longrightarrow\\ y'=\\frac{1}{\\sec^2y}=\\frac{1}{1+\\tan^2y}=\\frac{1}{1+x^2}\\]</div>\n<p class=\"why\">\\(\\sec^2y=1+\\tan^2y\\) နှင့် \\(\\tan y=x\\) ကို သုံးခဲ့သည်။ \\(\\sin y=x\\) ဖြင့် နည်းလမ်းတူ လုပ်လျှင် \\(\\frac{1}{\\sqrt{1-x^2}}\\) ရသည်။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "444ff306b814": {
+    "en": "The one from your quiz: tan⁻¹(eˣ)",
+    "my": "သင့် quiz မှ ပုစ္ဆာ— tan⁻¹(eˣ)"
+  },
+  "01dec636cc91": {
+    "en": "<p>Find \\(y'\\) if \\(y=\\tan^{-1}(e^x)\\).</p><ol class=\"steps\"><li><strong>Inside:</strong> \\(u=e^x\\).</li><li><strong>Its derivative:</strong> \\(u'=e^x\\) (e is lazy).</li><li><strong>Square the inside:</strong> \\(u^2=(e^x)^2=e^{2x}\\). <span class='why'>Not \\(e^{x^2}\\). Squaring \\(e^x\\) doubles the exponent: \\((e^x)^2=e^x\\cdot e^x=e^{2x}\\).</span></li><li><strong>Plug in:</strong> \\(y'=\\dfrac{u'}{1+u^2}=\\dfrac{e^x}{1+e^{2x}}\\).</li><li><strong>Check at \\(x=0\\):</strong> \\(y'(0)=\\frac{1}{1+1}=\\frac12\\). The graph of \\(\\tan^{-1}(e^x)\\) passes through \\((0,\\frac\\pi4)\\) with slope \\(\\frac12\\). ✓</li></ol><p class='ans'>\\(y'=\\dfrac{e^x}{1+e^{2x}}\\)</p>",
+    "my": "<p>\\(y=\\tan^{-1}(e^x)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။</p><ol class=\"steps\"><li><strong>အတွင်း—</strong> \\(u=e^x\\)။</li><li><strong>၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)—</strong> \\(u'=e^x\\) (e သည် မပြောင်းလဲ)။</li><li><strong>အတွင်းကို နှစ်ထပ်တင်ပါ—</strong> \\(u^2=(e^x)^2=e^{2x}\\)။ <span class='why'>\\(e^{x^2}\\) မဟုတ်ပါ။ \\(e^x\\) ကို နှစ်ထပ်တင်လျှင် ထပ်ကိန်း နှစ်ဆ ဖြစ်သည်— \\((e^x)^2=e^x\\cdot e^x=e^{2x}\\)။</span></li><li><strong>အစားသွင်းပါ—</strong> \\(y'=\\dfrac{u'}{1+u^2}=\\dfrac{e^x}{1+e^{2x}}\\)။</li><li><strong>\\(x=0\\) တွင် စစ်ပါ—</strong> \\(y'(0)=\\frac{1}{1+1}=\\frac12\\)။ \\(\\tan^{-1}(e^x)\\) ၏ ဂရပ်သည် \\((0,\\frac\\pi4)\\) ကို slope (လျှောစောက်) \\(\\frac12\\) ဖြင့် ဖြတ်သွားသည်။ ✓</li></ol><p class='ans'>\\(y'=\\dfrac{e^x}{1+e^{2x}}\\)</p>"
+  },
+  "03f1b06aedc7": {
+    "en": "sin⁻¹ with an inside",
+    "my": "အတွင်း ပါသော sin⁻¹"
+  },
+  "198ea6d78f8a": {
+    "en": "<p>Differentiate \\(y=\\sin^{-1}(x^2)\\).</p><ol class=\"steps\"><li>\\(u=x^2\\), \\(u'=2x\\), \\(u^2=x^4\\).</li><li>\\(y'=\\dfrac{u'}{\\sqrt{1-u^2}}=\\dfrac{2x}{\\sqrt{1-x^4}}\\).</li></ol>",
+    "my": "<p>\\(y=\\sin^{-1}(x^2)\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>\\(u=x^2\\), \\(u'=2x\\), \\(u^2=x^4\\).</li><li>\\(y'=\\dfrac{u'}{\\sqrt{1-u^2}}=\\dfrac{2x}{\\sqrt{1-x^4}}\\).</li></ol>"
+  },
+  "1da15ba033cb": {
+    "en": "Careful: the inverse trig is on the inside",
+    "my": "သတိ— inverse trig သည် အတွင်းတွင် ရှိသည်"
+  },
+  "15ab71131dbc": {
+    "en": "<p>Differentiate \\(y=(\\tan^{-1}x)^2\\).</p><ol class=\"steps\"><li>The <strong>last</strong> thing computed is squaring, so the outside is \\(u^2\\) and the inside is \\(u=\\tan^{-1}x\\).</li><li>Power rule + chain rule: \\(y'=2\\tan^{-1}x\\cdot\\dfrac{1}{1+x^2}\\).</li></ol><p class='ans'>\\(y'=\\dfrac{2\\tan^{-1}x}{1+x^2}\\)</p>",
+    "my": "<p>\\(y=(\\tan^{-1}x)^2\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li><strong>နောက်ဆုံး</strong> တွက်သည့်အရာမှာ နှစ်ထပ်တင်ခြင်း ဖြစ်သဖြင့် အပြင်သည် \\(u^2\\) ဖြစ်ပြီး အတွင်းသည် \\(u=\\tan^{-1}x\\) ဖြစ်သည်။</li><li>power rule (ထပ်ကိန်း စည်းမျဉ်း) + chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(y'=2\\tan^{-1}x\\cdot\\dfrac{1}{1+x^2}\\)။</li></ol><p class='ans'>\\(y'=\\dfrac{2\\tan^{-1}x}{1+x^2}\\)</p>"
+  },
+  "07aa5f42b440": {
+    "en": "Product with inverse trig",
+    "my": "inverse trig ပါသော မြှောက်လဒ်"
+  },
+  "f60de0774055": {
+    "en": "<p>Differentiate \\(y=x\\tan^{-1}x\\).</p><ol class=\"steps\"><li>Product rule: first · d(second) + second · d(first).</li><li>\\(y'=x\\cdot\\dfrac{1}{1+x^2}+\\tan^{-1}x\\cdot1\\).</li></ol><p class='ans'>\\(y'=\\tan^{-1}x+\\dfrac{x}{1+x^2}\\)</p>",
+    "my": "<p>\\(y=x\\tan^{-1}x\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>product rule (မြှောက်လဒ် စည်းမျဉ်း)— ပထမ · d(ဒုတိယ) + ဒုတိယ · d(ပထမ)။</li><li>\\(y'=x\\cdot\\dfrac{1}{1+x^2}+\\tan^{-1}x\\cdot1\\).</li></ol><p class='ans'>\\(y'=\\tan^{-1}x+\\dfrac{x}{1+x^2}\\)</p>"
+  },
+  "fe41b7c84f1e": {
+    "en": "Inverse trig practice",
+    "my": "inverse trig လေ့ကျင့်ခန်း"
+  },
+  "757ef8240752": {
+    "en": "Find \\(y'\\) if \\(y=\\tan^{-1}(e^x)\\).",
+    "my": "\\(y=\\tan^{-1}(e^x)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "540814a9a3ff": {
+    "en": "<p>Square the inside: \\((e^x)^2=e^{2x}\\).</p>",
+    "my": "<p>အတွင်းကို နှစ်ထပ်တင်ပါ— \\((e^x)^2=e^{2x}\\)။</p>"
+  },
+  "d90b76b46b84": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).</p>\\[\\displaystyle y=\\tan^{-1}\\big(e^x\\big)\\]<p><strong>Step 2.</strong> The derivative of \\(e^x\\) is itself, \\(e^x\\). That never changes.</p>\\[\\displaystyle u'=e^x\\]<p><strong>Step 3.</strong> The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.</p>\\[\\displaystyle u^2=e^{2x}\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 5.</strong> Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.</p>\\[\\displaystyle y'=\\frac{e^x}{1+e^{2x}}\\]<p><strong>Step 6.</strong> Already simplest. Common trap: \\((e^x)^2=e^{2x}\\), <b>not</b> \\(e^{x^2}\\). Exponent rule: \\((e^a)^b=e^{ab}\\).</p>\\[\\displaystyle y'=\\frac{e^x}{1+e^{2x}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=e^x\\)</li><li>\\(u'=e^x\\)</li><li>\\(u^2=e^{2x}\\)</li><li>\\(y'=\\frac{e^x}{1+e^{2x}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။</p>\\[\\displaystyle y=\\tan^{-1}\\big(e^x\\big)\\]<p><strong>အဆင့် ၂။</strong> \\(e^x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် ၎င်းကိုယ်တိုင် \\(e^x\\) ဖြစ်သည်။ ၎င်း ဘယ်တော့မှ မပြောင်းပါ။</p>\\[\\displaystyle u'=e^x\\]<p><strong>အဆင့် ၃။</strong> ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=e^{2x}\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၅။</strong> Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။</p>\\[\\displaystyle y'=\\frac{e^x}{1+e^{2x}}\\]<p><strong>အဆင့် ၆။</strong> အရိုးရှင်းဆုံး ဖြစ်ပြီးသား။ အဖြစ်များသော ထောင်ချောက်— \\((e^x)^2=e^{2x}\\)၊ \\(e^{x^2}\\) <b>မဟုတ်ပါ</b>။ ထပ်ကိန်း စည်းမျဉ်း— \\((e^a)^b=e^{ab}\\)။</p>\\[\\displaystyle y'=\\frac{e^x}{1+e^{2x}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=e^x\\)</li><li>\\(u'=e^x\\)</li><li>\\(u^2=e^{2x}\\)</li><li>\\(y'=\\frac{e^x}{1+e^{2x}}\\)</li></ul></div>"
+  },
+  "50651c37549d": {
+    "en": "Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).",
+    "my": "function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။"
+  },
+  "ef580b6b0196": {
+    "en": "The derivative of \\(e^x\\) is itself, \\(e^x\\). That never changes.",
+    "my": "\\(e^x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် ၎င်းကိုယ်တိုင် \\(e^x\\) ဖြစ်သည်။ ၎င်း ဘယ်တော့မှ မပြောင်းပါ။"
+  },
+  "c9a034439350": {
+    "en": "The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.",
+    "my": "ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။"
+  },
+  "bd23a38c3438": {
+    "en": "Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.",
+    "my": "စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။"
+  },
+  "c760ffc6b661": {
+    "en": "Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.",
+    "my": "Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။"
+  },
+  "2b989b39af43": {
+    "en": "Already simplest. Common trap: \\((e^x)^2=e^{2x}\\), <b>not</b> \\(e^{x^2}\\). Exponent rule: \\((e^a)^b=e^{ab}\\).",
+    "my": "အရိုးရှင်းဆုံး ဖြစ်ပြီးသား။ အဖြစ်များသော ထောင်ချောက်— \\((e^x)^2=e^{2x}\\)၊ \\(e^{x^2}\\) <b>မဟုတ်ပါ</b>။ ထပ်ကိန်း စည်းမျဉ်း— \\((e^a)^b=e^{ab}\\)။"
+  },
+  "285f9ec8a097": {
+    "en": "Find \\(f'(x)\\) if \\(f(x)=\\tan^{-1}(3x)\\).",
+    "my": "\\(f(x)=\\tan^{-1}(3x)\\) ဖြစ်လျှင် \\(f'(x)\\) ကို ရှာပါ။"
+  },
+  "7256da59e375": {
+    "en": "<p>Don't forget to square the 3 as well.</p>",
+    "my": "<p>3 ကိုလည်း နှစ်ထပ်တင်ရန် မမေ့ပါနှင့်။</p>"
+  },
+  "72f231c70d70": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).</p>\\[\\displaystyle f=\\tan^{-1}\\big(3x\\big)\\]<p><strong>Step 2.</strong> Derivative of \\(3x\\) is \\(3\\) (the slope of a line).</p>\\[\\displaystyle u'=3\\]<p><strong>Step 3.</strong> The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.</p>\\[\\displaystyle u^2=9x^2\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 5.</strong> Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.</p>\\[\\displaystyle y'=\\frac{3}{1+9x^2}\\]<p><strong>Step 6.</strong> Done. Trap: \\((3x)^2=9x^2\\), not \\(3x^2\\). The 3 gets squared too.</p>\\[\\displaystyle y'=\\frac{3}{1+9x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=3x\\)</li><li>\\(u'=3\\)</li><li>\\(u^2=9x^2\\)</li><li>\\(y'=\\frac{3}{1+9x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။</p>\\[\\displaystyle f=\\tan^{-1}\\big(3x\\big)\\]<p><strong>အဆင့် ၂။</strong> \\(3x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(3\\) (မျဉ်းဖြောင့်၏ slope (လျှောစောက်)) ဖြစ်သည်။</p>\\[\\displaystyle u'=3\\]<p><strong>အဆင့် ၃။</strong> ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=9x^2\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၅။</strong> Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။</p>\\[\\displaystyle y'=\\frac{3}{1+9x^2}\\]<p><strong>အဆင့် ၆။</strong> ပြီးပါပြီ။ ထောင်ချောက်— \\((3x)^2=9x^2\\)၊ \\(3x^2\\) မဟုတ်ပါ။ 3 ကိုလည်း နှစ်ထပ်တင်ရသည်။</p>\\[\\displaystyle y'=\\frac{3}{1+9x^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=3x\\)</li><li>\\(u'=3\\)</li><li>\\(u^2=9x^2\\)</li><li>\\(y'=\\frac{3}{1+9x^2}\\)</li></ul></div>"
+  },
+  "e0992deed295": {
+    "en": "Derivative of \\(3x\\) is \\(3\\) (the slope of a line).",
+    "my": "\\(3x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(3\\) (မျဉ်းဖြောင့်၏ slope (လျှောစောက်)) ဖြစ်သည်။"
+  },
+  "94ac0a6e3d4a": {
+    "en": "Done. Trap: \\((3x)^2=9x^2\\), not \\(3x^2\\). The 3 gets squared too.",
+    "my": "ပြီးပါပြီ။ ထောင်ချောက်— \\((3x)^2=9x^2\\)၊ \\(3x^2\\) မဟုတ်ပါ။ 3 ကိုလည်း နှစ်ထပ်တင်ရသည်။"
+  },
+  "372ae823a7e8": {
+    "en": "Find \\(y'\\) if \\(y=\\tan^{-1}(\\sqrt x)\\).",
+    "my": "\\(y=\\tan^{-1}(\\sqrt x)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "45291b7da2d5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).</p>\\[\\displaystyle y=\\tan^{-1}\\big(\\sqrt x\\big)\\]<p><strong>Step 2.</strong> \\(\\sqrt x=x^{1/2}\\), power rule: \\(\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\). Memorize this one; it appears constantly.</p>\\[\\displaystyle u'=\\frac{1}{2\\sqrt x}\\]<p><strong>Step 3.</strong> The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.</p>\\[\\displaystyle u^2=x\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 5.</strong> Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.</p>\\[\\displaystyle y'=\\frac{\\frac{1}{2\\sqrt x}}{1+x}\\]<p><strong>Step 6.</strong> A fraction on top of a fraction: dividing by \\((1+x)\\) is the same as multiplying the denominator by it, so \\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\).</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac{1}{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။</p>\\[\\displaystyle y=\\tan^{-1}\\big(\\sqrt x\\big)\\]<p><strong>အဆင့် ၂။</strong> \\(\\sqrt x=x^{1/2}\\)၊ power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\)။ ဤတစ်ခုကို အလွတ်ကျက်ပါ၊ မကြာခဏ ပါသည်။</p>\\[\\displaystyle u'=\\frac{1}{2\\sqrt x}\\]<p><strong>အဆင့် ၃။</strong> ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=x\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၅။</strong> Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။</p>\\[\\displaystyle y'=\\frac{\\frac{1}{2\\sqrt x}}{1+x}\\]<p><strong>အဆင့် ၆။</strong> အပိုင်းကိန်းပေါ်ရှိ အပိုင်းကိန်း— \\((1+x)\\) ဖြင့် စားခြင်းသည် ပိုင်းခြေကို ၎င်းဖြင့် မြှောက်ခြင်းနှင့် အတူတူ ဖြစ်၍ \\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\)။</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac{1}{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(y'=\\frac{1}{2\\sqrt x\\,(1+x)}\\)</li></ul></div>"
+  },
+  "11be0a32e577": {
+    "en": "\\(\\sqrt x=x^{1/2}\\), power rule: \\(\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\). Memorize this one; it appears constantly.",
+    "my": "\\(\\sqrt x=x^{1/2}\\)၊ power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(\\tfrac12x^{-1/2}=\\dfrac{1}{2\\sqrt x}\\)။ ဤတစ်ခုကို အလွတ်ကျက်ပါ၊ မကြာခဏ ပါသည်။"
+  },
+  "8debfb48f623": {
+    "en": "A fraction on top of a fraction: dividing by \\((1+x)\\) is the same as multiplying the denominator by it, so \\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\).",
+    "my": "အပိုင်းကိန်းပေါ်ရှိ အပိုင်းကိန်း— \\((1+x)\\) ဖြင့် စားခြင်းသည် ပိုင်းခြေကို ၎င်းဖြင့် မြှောက်ခြင်းနှင့် အတူတူ ဖြစ်၍ \\(\\dfrac{1}{2\\sqrt x\\,(1+x)}\\)။"
+  },
+  "8c87d6df353c": {
+    "en": "Find \\(y'\\) if \\(y=\\tan^{-1}(\\ln x)\\).",
+    "my": "\\(y=\\tan^{-1}(\\ln x)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "c6b6fd2a0513": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).</p>\\[\\displaystyle y=\\tan^{-1}\\big(\\ln x\\big)\\]<p><strong>Step 2.</strong> Derivative of \\(\\ln x\\) is \\(\\dfrac1x\\).</p>\\[\\displaystyle u'=\\frac1x\\]<p><strong>Step 3.</strong> The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.</p>\\[\\displaystyle u^2=(\\ln x)^2\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 5.</strong> Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.</p>\\[\\displaystyle y'=\\frac{1/x}{1+(\\ln x)^2}\\]<p><strong>Step 6.</strong> Move the \\(x\\) from the small fraction into the main denominator. Note \\((\\ln x)^2\\) is <b>not</b> \\(\\ln(x^2)\\); keep the parentheses.</p>\\[\\displaystyle y'=\\frac{1}{x\\big(1+(\\ln x)^2\\big)}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\ln x\\)</li><li>\\(u'=\\frac1x\\)</li><li>\\(u^2=(\\ln x)^2\\)</li><li>\\(y'=\\frac{1}{x\\big(1+(\\ln x)^2\\big)}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။</p>\\[\\displaystyle y=\\tan^{-1}\\big(\\ln x\\big)\\]<p><strong>အဆင့် ၂။</strong> \\(\\ln x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\dfrac1x\\) ဖြစ်သည်။</p>\\[\\displaystyle u'=\\frac1x\\]<p><strong>အဆင့် ၃။</strong> ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=(\\ln x)^2\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၅။</strong> Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။</p>\\[\\displaystyle y'=\\frac{1/x}{1+(\\ln x)^2}\\]<p><strong>အဆင့် ၆။</strong> အပိုင်းကိန်းငယ်ရှိ \\(x\\) ကို အဓိက ပိုင်းခြေထဲ ရွှေ့ပါ။ \\((\\ln x)^2\\) သည် \\(\\ln(x^2)\\) <b>မဟုတ်</b>ကြောင်း သတိပြုပါ၊ ကွင်းကို ထားပါ။</p>\\[\\displaystyle y'=\\frac{1}{x\\big(1+(\\ln x)^2\\big)}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\ln x\\)</li><li>\\(u'=\\frac1x\\)</li><li>\\(u^2=(\\ln x)^2\\)</li><li>\\(y'=\\frac{1}{x\\big(1+(\\ln x)^2\\big)}\\)</li></ul></div>"
+  },
+  "c3c9879c3ed1": {
+    "en": "Derivative of \\(\\ln x\\) is \\(\\dfrac1x\\).",
+    "my": "\\(\\ln x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\dfrac1x\\) ဖြစ်သည်။"
+  },
+  "266cb95b38e3": {
+    "en": "Move the \\(x\\) from the small fraction into the main denominator. Note \\((\\ln x)^2\\) is <b>not</b> \\(\\ln(x^2)\\); keep the parentheses.",
+    "my": "အပိုင်းကိန်းငယ်ရှိ \\(x\\) ကို အဓိက ပိုင်းခြေထဲ ရွှေ့ပါ။ \\((\\ln x)^2\\) သည် \\(\\ln(x^2)\\) <b>မဟုတ်</b>ကြောင်း သတိပြုပါ၊ ကွင်းကို ထားပါ။"
+  },
+  "a50c533dbfdc": {
+    "en": "Find \\(y'\\) if \\(y=\\tan^{-1}(x^2)\\).",
+    "my": "\\(y=\\tan^{-1}(x^2)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "49f6678a00df": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure first, like reading a function call: the <b>outer</b> function is \\(\\tan^{-1}(\\,\\cdot\\,)\\) and the <b>inner</b> one is what sits in the parentheses. Name the inside \\(u\\).</p>\\[\\displaystyle y=\\tan^{-1}\\big(x^2\\big)\\]<p><strong>Step 2.</strong> Power rule: \\(x^2\\to2x\\).</p>\\[\\displaystyle u'=2x\\]<p><strong>Step 3.</strong> The formula needs \\(u^2\\) in the denominator, so square the inside now. Square the <i>whole</i> inside, not just part of it.</p>\\[\\displaystyle u^2=x^4\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>Step 5.</strong> Substitute the values from the Watch panel: \\(u'\\) on top, \\(1+u^2\\) on the bottom. Nothing new happens here; it is pure plugging in.</p>\\[\\displaystyle y'=\\frac{2x}{1+x^4}\\]<p><strong>Step 6.</strong> Done. \\((x^2)^2=x^4\\): powers multiply.</p>\\[\\displaystyle y'=\\frac{2x}{1+x^4}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=x^2\\)</li><li>\\(u'=2x\\)</li><li>\\(u^2=x^4\\)</li><li>\\(y'=\\frac{2x}{1+x^4}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) call ကို ဖတ်သကဲ့သို့ ဖွဲ့စည်းပုံကို အရင် ဖတ်ပါ— <b>အပြင်</b> function သည် \\(\\tan^{-1}(\\,\\cdot\\,)\\) ဖြစ်ပြီး <b>အတွင်း</b> function သည် ကွင်းထဲရှိ အရာ ဖြစ်သည်။ အတွင်းကို \\(u\\) ဟု နာမည်ပေးပါ။</p>\\[\\displaystyle y=\\tan^{-1}\\big(x^2\\big)\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(x^2\\to2x\\)။</p>\\[\\displaystyle u'=2x\\]<p><strong>အဆင့် ၃။</strong> ပုံသေနည်းသည် ပိုင်းခြေတွင် \\(u^2\\) လိုသဖြင့် အတွင်းကို ယခု နှစ်ထပ်တင်ပါ။ တစ်စိတ်တစ်ပိုင်း မဟုတ်ဘဲ အတွင်း <i>တစ်ခုလုံး</i>ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=x^4\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၅။</strong> Watch panel မှ တန်ဖိုးများကို အစားသွင်းပါ— အပေါ်တွင် \\(u'\\)၊ အောက်တွင် \\(1+u^2\\)။ ဤနေရာတွင် အသစ် ဘာမှ မဖြစ်ပါ၊ အစားသွင်းရုံသာ။</p>\\[\\displaystyle y'=\\frac{2x}{1+x^4}\\]<p><strong>အဆင့် ၆။</strong> ပြီးပါပြီ။ \\((x^2)^2=x^4\\)— ထပ်ကိန်းများ မြှောက်သည်။</p>\\[\\displaystyle y'=\\frac{2x}{1+x^4}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=x^2\\)</li><li>\\(u'=2x\\)</li><li>\\(u^2=x^4\\)</li><li>\\(y'=\\frac{2x}{1+x^4}\\)</li></ul></div>"
+  },
+  "276f6e14fd4b": {
+    "en": "Power rule: \\(x^2\\to2x\\).",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(x^2\\to2x\\)။"
+  },
+  "95b100108374": {
+    "en": "Done. \\((x^2)^2=x^4\\): powers multiply.",
+    "my": "ပြီးပါပြီ။ \\((x^2)^2=x^4\\)— ထပ်ကိန်းများ မြှောက်သည်။"
+  },
+  "6e52e3a784a5": {
+    "en": "Find \\(y'\\) if \\(y=(\\tan^{-1}x)^2\\).",
+    "my": "\\(y=(\\tan^{-1}x)^2\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "6d1c68a0d293": {
+    "en": "<p>What's computed last? Here it's the square, not the arctan.</p>",
+    "my": "<p>နောက်ဆုံး ဘာကို တွက်သနည်း။ ဤနေရာတွင် arctan မဟုတ်ဘဲ နှစ်ထပ် ဖြစ်သည်။</p>"
+  },
+  "fb71a2b12e04": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Careful: this time the <b>outer</b> operation is squaring and the <b>inner</b> one is \\(\\tan^{-1}x\\). The last thing you would do on a calculator is square, so squaring is the outside.</p>\\[\\displaystyle y=\\big(\\tan^{-1}x\\big)^2\\]<p><strong>Step 2.</strong> Chain rule with the power rule: bring the 2 down, lower the power by one, keep the inside unchanged, then multiply by the derivative of the inside.</p>\\[\\displaystyle y'=2\\big(\\tan^{-1}x\\big)^{1}\\cdot\\big(\\tan^{-1}x\\big)'\\]<p><strong>Step 3.</strong> Basic arctan derivative (here \\(u=x\\), so \\(u'=1\\)).</p>\\[\\displaystyle \\big(\\tan^{-1}x\\big)'=\\frac{1}{1+x^2}\\]<p><strong>Step 4.</strong> Multiply the pieces together and write as one fraction.</p>\\[\\displaystyle y'=\\frac{2\\tan^{-1}x}{1+x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{outer}:\\ (\\ )^2\\)</li><li>\\(\\text{inner}:\\ \\tan^{-1}x\\)</li><li>\\((\\tan^{-1}x)'=\\frac{1}{1+x^2}\\)</li><li>\\(y'=\\frac{2\\tan^{-1}x}{1+x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> သတိ— ဤတစ်ကြိမ်တွင် <b>အပြင်</b> လုပ်ဆောင်ချက်မှာ နှစ်ထပ်တင်ခြင်း ဖြစ်ပြီး <b>အတွင်း</b>မှာ \\(\\tan^{-1}x\\) ဖြစ်သည်။ calculator ပေါ်တွင် နောက်ဆုံး လုပ်မည့်အရာမှာ နှစ်ထပ်တင်ခြင်း ဖြစ်၍ နှစ်ထပ်တင်ခြင်းသည် အပြင် ဖြစ်သည်။</p>\\[\\displaystyle y=\\big(\\tan^{-1}x\\big)^2\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ပါသော chain rule (ကွင်းဆက် စည်းမျဉ်း)— 2 ကို ရှေ့ချ၊ ထပ်ကိန်းကို တစ် လျှော့၊ အတွင်းကို မပြောင်းဘဲ ထား၊ ထို့နောက် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=2\\big(\\tan^{-1}x\\big)^{1}\\cdot\\big(\\tan^{-1}x\\big)'\\]<p><strong>အဆင့် ၃။</strong> အခြေခံ arctan derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (ဤနေရာတွင် \\(u=x\\)၊ ထို့ကြောင့် \\(u'=1\\))။</p>\\[\\displaystyle \\big(\\tan^{-1}x\\big)'=\\frac{1}{1+x^2}\\]<p><strong>အဆင့် ၄။</strong> အပိုင်းများကို မြှောက်ပြီး အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် ရေးပါ။</p>\\[\\displaystyle y'=\\frac{2\\tan^{-1}x}{1+x^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{outer}:\\ (\\ )^2\\)</li><li>\\(\\text{inner}:\\ \\tan^{-1}x\\)</li><li>\\((\\tan^{-1}x)'=\\frac{1}{1+x^2}\\)</li><li>\\(y'=\\frac{2\\tan^{-1}x}{1+x^2}\\)</li></ul></div>"
+  },
+  "474564de94e9": {
+    "en": "<p>Outside is squaring; inside is \\(\\tan^{-1}x\\).</p><p>\\(y'=2\\tan^{-1}x\\cdot\\frac{1}{1+x^2}\\).</p><p class=\"ans\">\\(y'=\\dfrac{2\\tan^{-1}x}{1+x^2}\\)</p>",
+    "my": "<p>အပြင်သည် နှစ်ထပ်တင်ခြင်း၊ အတွင်းသည် \\(\\tan^{-1}x\\)။</p><p>\\(y'=2\\tan^{-1}x\\cdot\\frac{1}{1+x^2}\\).</p><p class=\"ans\">\\(y'=\\dfrac{2\\tan^{-1}x}{1+x^2}\\)</p>"
+  },
+  "da3317ba3a50": {
+    "en": "Careful: this time the <b>outer</b> operation is squaring and the <b>inner</b> one is \\(\\tan^{-1}x\\). The last thing you would do on a calculator is square, so squaring is the outside.",
+    "my": "သတိ— ဤတစ်ကြိမ်တွင် <b>အပြင်</b> လုပ်ဆောင်ချက်မှာ နှစ်ထပ်တင်ခြင်း ဖြစ်ပြီး <b>အတွင်း</b>မှာ \\(\\tan^{-1}x\\) ဖြစ်သည်။ calculator ပေါ်တွင် နောက်ဆုံး လုပ်မည့်အရာမှာ နှစ်ထပ်တင်ခြင်း ဖြစ်၍ နှစ်ထပ်တင်ခြင်းသည် အပြင် ဖြစ်သည်။"
+  },
+  "5c9a8ecee158": {
+    "en": "Chain rule with the power rule: bring the 2 down, lower the power by one, keep the inside unchanged, then multiply by the derivative of the inside.",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း) ပါသော chain rule (ကွင်းဆက် စည်းမျဉ်း)— 2 ကို ရှေ့ချ၊ ထပ်ကိန်းကို တစ် လျှော့၊ အတွင်းကို မပြောင်းဘဲ ထား၊ ထို့နောက် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်ပါ။"
+  },
+  "14cc2612ae0e": {
+    "en": "Basic arctan derivative (here \\(u=x\\), so \\(u'=1\\)).",
+    "my": "အခြေခံ arctan derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (ဤနေရာတွင် \\(u=x\\)၊ ထို့ကြောင့် \\(u'=1\\))။"
+  },
+  "87837379ffd8": {
+    "en": "Multiply the pieces together and write as one fraction.",
+    "my": "အပိုင်းများကို မြှောက်ပြီး အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် ရေးပါ။"
+  },
+  "3a5171684735": {
+    "en": "Find \\(y'\\) if \\(y=x\\tan^{-1}x\\).",
+    "my": "\\(y=x\\tan^{-1}x\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "34919c5bd7c9": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Two functions <b>multiplied</b> together means product rule. Label them \\(f\\) and \\(g\\).</p>\\[\\displaystyle y=\\underbrace{x}_{f}\\cdot\\underbrace{\\tan^{-1}x}_{g}\\]<p><strong>Step 2.</strong> Differentiate each piece on its own before combining. This keeps the bookkeeping clean.</p>\\[\\begin{gathered}\\displaystyle f'=1\\\\\\displaystyle g'=\\frac{1}{1+x^2}\\end{gathered}\\]<p><strong>Step 3.</strong> Product rule: derivative of the first times the second, plus the first times derivative of the second.</p>\\[\\displaystyle y'=f'g+fg'\\]<p><strong>Step 4.</strong> Plug in from the Watch panel.</p>\\[\\displaystyle y'=1\\cdot\\tan^{-1}x+x\\cdot\\frac{1}{1+x^2}\\]<p><strong>Step 5.</strong> Clean up the \\(1\\cdot\\) and merge \\(x\\) into the fraction.</p>\\[\\displaystyle y'=\\tan^{-1}x+\\frac{x}{1+x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(f=x\\)</li><li>\\(g=\\tan^{-1}x\\)</li><li>\\(f'=1\\)</li><li>\\(g'=\\frac{1}{1+x^2}\\)</li><li>\\(y'=\\tan^{-1}x+\\frac{x}{1+x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) နှစ်ခုကို <b>မြှောက်</b>ထားလျှင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။ ၎င်းတို့ကို \\(f\\) နှင့် \\(g\\) ဟု အမှတ်အသား ပြုပါ။</p>\\[\\displaystyle y=\\underbrace{x}_{f}\\cdot\\underbrace{\\tan^{-1}x}_{g}\\]<p><strong>အဆင့် ၂။</strong> မပေါင်းမီ အပိုင်းတစ်ခုစီကို သီးခြား differentiate လုပ်ပါ။ ၎င်းက မှတ်တမ်းကို သန့်ရှင်းစေသည်။</p>\\[\\begin{gathered}\\displaystyle f'=1\\\\\\displaystyle g'=\\frac{1}{1+x^2}\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း)— ပထမ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) × ဒုတိယ + ပထမ × ဒုတိယ၏ derivative ။</p>\\[\\displaystyle y'=f'g+fg'\\]<p><strong>အဆင့် ၄။</strong> Watch panel မှ အစားသွင်းပါ။</p>\\[\\displaystyle y'=1\\cdot\\tan^{-1}x+x\\cdot\\frac{1}{1+x^2}\\]<p><strong>အဆင့် ၅။</strong> \\(1\\cdot\\) ကို ရှင်းပြီး \\(x\\) ကို အပိုင်းကိန်းထဲ ပေါင်းထည့်ပါ။</p>\\[\\displaystyle y'=\\tan^{-1}x+\\frac{x}{1+x^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f=x\\)</li><li>\\(g=\\tan^{-1}x\\)</li><li>\\(f'=1\\)</li><li>\\(g'=\\frac{1}{1+x^2}\\)</li><li>\\(y'=\\tan^{-1}x+\\frac{x}{1+x^2}\\)</li></ul></div>"
+  },
+  "b7c36598cb8c": {
+    "en": "<p>Product rule: \\(x\\cdot\\frac{1}{1+x^2}+\\tan^{-1}x\\cdot1\\).</p><p class=\"ans\">\\(y'=\\tan^{-1}x+\\dfrac{x}{1+x^2}\\)</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(x\\cdot\\frac{1}{1+x^2}+\\tan^{-1}x\\cdot1\\)။</p><p class=\"ans\">\\(y'=\\tan^{-1}x+\\dfrac{x}{1+x^2}\\)</p>"
+  },
+  "0a1843b7c397": {
+    "en": "Two functions <b>multiplied</b> together means product rule. Label them \\(f\\) and \\(g\\).",
+    "my": "function (ဖန်ရှင်) နှစ်ခုကို <b>မြှောက်</b>ထားလျှင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။ ၎င်းတို့ကို \\(f\\) နှင့် \\(g\\) ဟု အမှတ်အသား ပြုပါ။"
+  },
+  "d7e5111ac494": {
+    "en": "Differentiate each piece on its own before combining. This keeps the bookkeeping clean.",
+    "my": "မပေါင်းမီ အပိုင်းတစ်ခုစီကို သီးခြား differentiate လုပ်ပါ။ ၎င်းက မှတ်တမ်းကို သန့်ရှင်းစေသည်။"
+  },
+  "b4977b0a3b20": {
+    "en": "Product rule: derivative of the first times the second, plus the first times derivative of the second.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း)— ပထမ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) × ဒုတိယ + ပထမ × ဒုတိယ၏ derivative ။"
+  },
+  "9c07b6acea72": {
+    "en": "Plug in from the Watch panel.",
+    "my": "Watch panel မှ အစားသွင်းပါ။"
+  },
+  "51028bd9f76c": {
+    "en": "Clean up the \\(1\\cdot\\) and merge \\(x\\) into the fraction.",
+    "my": "\\(1\\cdot\\) ကို ရှင်းပြီး \\(x\\) ကို အပိုင်းကိန်းထဲ ပေါင်းထည့်ပါ။"
+  },
+  "5d3941d68fe6": {
+    "en": "Find \\(y'\\) if \\(y=\\tan^{-1}\\!\\left(\\dfrac1x\\right)\\).",
+    "my": "\\(y=\\tan^{-1}\\!\\left(\\dfrac1x\\right)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "7ad7e7a2d64b": {
+    "en": "<p>After plugging in, clear the small fractions by multiplying top and bottom by \\(x^2\\).</p>",
+    "my": "<p>အစားသွင်းပြီးနောက် အပေါ်နှင့် အောက်ကို \\(x^2\\) ဖြင့် မြှောက်၍ အပိုင်းကိန်းငယ်များကို ရှင်းပါ။</p>"
+  },
+  "992f77c281c5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\tan^{-1}\\), inner \\(u=\\frac1x=x^{-1}\\).</p>\\[\\displaystyle y=\\tan^{-1}\\Big(\\frac1x\\Big)\\]<p><strong>Step 2.</strong> Power rule on \\(x^{-1}\\): bring down \\(-1\\), subtract one from the exponent to get \\(-2\\).</p>\\[\\displaystyle u'=-x^{-2}=-\\frac{1}{x^2}\\]<p><strong>Step 3.</strong> Square the inside.</p>\\[\\displaystyle u^2=\\frac{1}{x^2}\\]<p><strong>Step 4.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{-1/x^2}{1+1/x^2}\\]<p><strong>Step 5.</strong> Compound fraction trick: multiply top and bottom by \\(x^2\\), the common denominator of the small fractions. Top: \\(-1\\). Bottom: \\(x^2+1\\).</p>\\[\\displaystyle y'=\\frac{-1/x^2}{1+1/x^2}\\cdot\\frac{x^2}{x^2}=\\frac{-1}{x^2+1}\\]<p><strong>Step 6.</strong> Interesting: this is exactly the negative of \\((\\tan^{-1}x)'\\). That is why \\(\\tan^{-1}x+\\tan^{-1}(1/x)\\) is constant for \\(x>0\\).</p>\\[\\displaystyle y'=-\\frac{1}{1+x^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=x^{-1}\\)</li><li>\\(u'=-\\frac{1}{x^2}\\)</li><li>\\(u^2=\\frac1{x^2}\\)</li><li>\\(y'=-\\frac1{1+x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\tan^{-1}\\)၊ အတွင်း \\(u=\\frac1x=x^{-1}\\)။</p>\\[\\displaystyle y=\\tan^{-1}\\Big(\\frac1x\\Big)\\]<p><strong>အဆင့် ၂။</strong> \\(x^{-1}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-1\\) ကို ရှေ့ချ၍ ထပ်ကိန်းမှ တစ် နုတ်ပြီး \\(-2\\) ရယူပါ။</p>\\[\\displaystyle u'=-x^{-2}=-\\frac{1}{x^2}\\]<p><strong>အဆင့် ၃။</strong> အတွင်းကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle u^2=\\frac{1}{x^2}\\]<p><strong>အဆင့် ၄။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{-1/x^2}{1+1/x^2}\\]<p><strong>အဆင့် ၅။</strong> ပေါင်းစပ် အပိုင်းကိန်း နည်းလမ်း— အပိုင်းကိန်းငယ်များ၏ ပိုင်းခြေတူ \\(x^2\\) ဖြင့် အပေါ်နှင့် အောက်ကို မြှောက်ပါ။ အပေါ်— \\(-1\\)။ အောက်— \\(x^2+1\\)။</p>\\[\\displaystyle y'=\\frac{-1/x^2}{1+1/x^2}\\cdot\\frac{x^2}{x^2}=\\frac{-1}{x^2+1}\\]<p><strong>အဆင့် ၆။</strong> စိတ်ဝင်စားစရာ— ၎င်းသည် \\((\\tan^{-1}x)'\\) ၏ အနုတ် အတိအကျ ဖြစ်သည်။ ထို့ကြောင့် \\(x>0\\) အတွက် \\(\\tan^{-1}x+\\tan^{-1}(1/x)\\) သည် ကိန်းသေ ဖြစ်သည်။</p>\\[\\displaystyle y'=-\\frac{1}{1+x^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=x^{-1}\\)</li><li>\\(u'=-\\frac{1}{x^2}\\)</li><li>\\(u^2=\\frac1{x^2}\\)</li><li>\\(y'=-\\frac1{1+x^2}\\)</li></ul></div>"
+  },
+  "3006c34e6643": {
+    "en": "<p>\\(u=\\frac1x\\), \\(u'=-\\frac1{x^2}\\), \\(u^2=\\frac{1}{x^2}\\).</p><p>\\(y'=\\dfrac{-1/x^2}{1+1/x^2}\\). Multiply top and bottom by \\(x^2\\): \\(\\dfrac{-1}{x^2+1}\\).</p><p class=\"ans\">\\(y'=-\\dfrac{1}{1+x^2}\\)</p>",
+    "my": "<p>\\(u=\\frac1x\\), \\(u'=-\\frac1{x^2}\\), \\(u^2=\\frac{1}{x^2}\\).</p><p>\\(y'=\\dfrac{-1/x^2}{1+1/x^2}\\)။ အပေါ်နှင့် အောက်ကို \\(x^2\\) ဖြင့် မြှောက်ပါ— \\(\\dfrac{-1}{x^2+1}\\)။</p><p class=\"ans\">\\(y'=-\\dfrac{1}{1+x^2}\\)</p>"
+  },
+  "cce6129f184e": {
+    "en": "Outer \\(\\tan^{-1}\\), inner \\(u=\\frac1x=x^{-1}\\).",
+    "my": "အပြင် \\(\\tan^{-1}\\)၊ အတွင်း \\(u=\\frac1x=x^{-1}\\)။"
+  },
+  "0fb2c5e82152": {
+    "en": "Power rule on \\(x^{-1}\\): bring down \\(-1\\), subtract one from the exponent to get \\(-2\\).",
+    "my": "\\(x^{-1}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-1\\) ကို ရှေ့ချ၍ ထပ်ကိန်းမှ တစ် နုတ်ပြီး \\(-2\\) ရယူပါ။"
+  },
+  "0bbb2fef3b33": {
+    "en": "Square the inside.",
+    "my": "အတွင်းကို နှစ်ထပ်တင်ပါ။"
+  },
+  "9fc79a0a6ee1": {
+    "en": "Compound fraction trick: multiply top and bottom by \\(x^2\\), the common denominator of the small fractions. Top: \\(-1\\). Bottom: \\(x^2+1\\).",
+    "my": "ပေါင်းစပ် အပိုင်းကိန်း နည်းလမ်း— အပိုင်းကိန်းငယ်များ၏ ပိုင်းခြေတူ \\(x^2\\) ဖြင့် အပေါ်နှင့် အောက်ကို မြှောက်ပါ။ အပေါ်— \\(-1\\)။ အောက်— \\(x^2+1\\)။"
+  },
+  "8763f30a868a": {
+    "en": "Interesting: this is exactly the negative of \\((\\tan^{-1}x)'\\). That is why \\(\\tan^{-1}x+\\tan^{-1}(1/x)\\) is constant for \\(x>0\\).",
+    "my": "စိတ်ဝင်စားစရာ— ၎င်းသည် \\((\\tan^{-1}x)'\\) ၏ အနုတ် အတိအကျ ဖြစ်သည်။ ထို့ကြောင့် \\(x>0\\) အတွက် \\(\\tan^{-1}x+\\tan^{-1}(1/x)\\) သည် ကိန်းသေ ဖြစ်သည်။"
+  },
+  "16ae8ed3d3e8": {
+    "en": "Find \\(f'(x)\\) if \\(f(x)=\\sin^{-1}(5x)\\).",
+    "my": "\\(f(x)=\\sin^{-1}(5x)\\) ဖြစ်လျှင် \\(f'(x)\\) ကို ရှာပါ။"
+  },
+  "cf66de8cbd92": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\sin^{-1}\\), inner \\(u=5x\\).</p>\\[\\displaystyle f=\\sin^{-1}(5x)\\]<p><strong>Step 2.</strong> Collect both things the formula needs. Square <i>all</i> of \\(5x\\): \\(25x^2\\).</p>\\[\\begin{gathered}\\displaystyle u'=5\\\\\\displaystyle u^2=25x^2\\end{gathered}\\]<p><strong>Step 3.</strong> Rule: \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\). Again the \\(u'\\) on top is the chain rule.</p>\\[\\displaystyle f'=\\frac{u'}{\\sqrt{1-u^2}}\\]<p><strong>Step 4.</strong> Substitute. Done.</p>\\[\\displaystyle f'=\\frac{5}{\\sqrt{1-25x^2}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=5x\\)</li><li>\\(u'=5\\)</li><li>\\(u^2=25x^2\\)</li><li>\\(f'=\\frac5{\\sqrt{1-25x^2}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\sin^{-1}\\)၊ အတွင်း \\(u=5x\\)။</p>\\[\\displaystyle f=\\sin^{-1}(5x)\\]<p><strong>အဆင့် ၂။</strong> ပုံသေနည်း လိုအပ်သော အရာ နှစ်ခုစလုံးကို စုပါ။ \\(5x\\) <i>အားလုံး</i>ကို နှစ်ထပ်တင်ပါ— \\(25x^2\\)။</p>\\[\\begin{gathered}\\displaystyle u'=5\\\\\\displaystyle u^2=25x^2\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\)။ အပေါ်ရှိ \\(u'\\) သည် ထပ်မံ၍ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။</p>\\[\\displaystyle f'=\\frac{u'}{\\sqrt{1-u^2}}\\]<p><strong>အဆင့် ၄။</strong> အစားသွင်းပါ။ ပြီးပါပြီ။</p>\\[\\displaystyle f'=\\frac{5}{\\sqrt{1-25x^2}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=5x\\)</li><li>\\(u'=5\\)</li><li>\\(u^2=25x^2\\)</li><li>\\(f'=\\frac5{\\sqrt{1-25x^2}}\\)</li></ul></div>"
+  },
+  "b88efe35899b": {
+    "en": "Outer \\(\\sin^{-1}\\), inner \\(u=5x\\).",
+    "my": "အပြင် \\(\\sin^{-1}\\)၊ အတွင်း \\(u=5x\\)။"
+  },
+  "8204d1f96ec5": {
+    "en": "Collect both things the formula needs. Square <i>all</i> of \\(5x\\): \\(25x^2\\).",
+    "my": "ပုံသေနည်း လိုအပ်သော အရာ နှစ်ခုစလုံးကို စုပါ။ \\(5x\\) <i>အားလုံး</i>ကို နှစ်ထပ်တင်ပါ— \\(25x^2\\)။"
+  },
+  "0fde018da15b": {
+    "en": "Rule: \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\). Again the \\(u'\\) on top is the chain rule.",
+    "my": "စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\)။ အပေါ်ရှိ \\(u'\\) သည် ထပ်မံ၍ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။"
+  },
+  "99aa72d78abe": {
+    "en": "Substitute. Done.",
+    "my": "အစားသွင်းပါ။ ပြီးပါပြီ။"
+  },
+  "0205a880d847": {
+    "en": "Find \\(g'(x)\\) if \\(g(x)=\\cos^{-1}\\sqrt x\\).",
+    "my": "\\(g(x)=\\cos^{-1}\\sqrt x\\) ဖြစ်လျှင် \\(g'(x)\\) ကို ရှာပါ။"
+  },
+  "3313effba6b5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\cos^{-1}\\), inner \\(u=\\sqrt x\\).</p>\\[\\displaystyle g=\\cos^{-1}\\sqrt x\\]<p><strong>Step 2.</strong> Square root derivative, and squaring a square root gives back \\(x\\).</p>\\[\\begin{gathered}\\displaystyle u'=\\frac{1}{2\\sqrt x}\\\\\\displaystyle u^2=x\\end{gathered}\\]<p><strong>Step 3.</strong> Rule: \\(\\cos^{-1}\\) is the same as \\(\\sin^{-1}\\) but with a <b>minus</b>. Memory trick: every “co” inverse (\\(\\cos^{-1},\\cot^{-1},\\csc^{-1}\\)) gets a minus.</p>\\[\\displaystyle g'=-\\frac{u'}{\\sqrt{1-u^2}}\\]<p><strong>Step 4.</strong> Substitute.</p>\\[\\displaystyle g'=-\\frac{\\frac{1}{2\\sqrt x}}{\\sqrt{1-x}}\\]<p><strong>Step 5.</strong> Push the \\(2\\sqrt x\\) into the denominator.</p>\\[\\displaystyle g'=-\\frac{1}{2\\sqrt x\\,\\sqrt{1-x}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac1{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(g'=-\\frac1{2\\sqrt x\\sqrt{1-x}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\cos^{-1}\\)၊ အတွင်း \\(u=\\sqrt x\\)။</p>\\[\\displaystyle g=\\cos^{-1}\\sqrt x\\]<p><strong>အဆင့် ၂။</strong> square root derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ square root ကို နှစ်ထပ်တင်လျှင် \\(x\\) ပြန်ရသည်။</p>\\[\\begin{gathered}\\displaystyle u'=\\frac{1}{2\\sqrt x}\\\\\\displaystyle u^2=x\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း— \\(\\cos^{-1}\\) သည် \\(\\sin^{-1}\\) နှင့် အတူတူ ဖြစ်သော်လည်း <b>အနုတ်</b> ပါသည်။ မှတ်ဉာဏ် နည်းလမ်း— “co” inverse တိုင်း (\\(\\cos^{-1},\\cot^{-1},\\csc^{-1}\\)) တွင် အနုတ် ပါသည်။</p>\\[\\displaystyle g'=-\\frac{u'}{\\sqrt{1-u^2}}\\]<p><strong>အဆင့် ၄။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle g'=-\\frac{\\frac{1}{2\\sqrt x}}{\\sqrt{1-x}}\\]<p><strong>အဆင့် ၅။</strong> \\(2\\sqrt x\\) ကို ပိုင်းခြေထဲ တွန်းထည့်ပါ။</p>\\[\\displaystyle g'=-\\frac{1}{2\\sqrt x\\,\\sqrt{1-x}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\sqrt x\\)</li><li>\\(u'=\\frac1{2\\sqrt x}\\)</li><li>\\(u^2=x\\)</li><li>\\(g'=-\\frac1{2\\sqrt x\\sqrt{1-x}}\\)</li></ul></div>"
+  },
+  "a9e51cec8b6a": {
+    "en": "<p>\\(u=\\sqrt x\\), \\(u'=\\frac1{2\\sqrt x}\\), \\(u^2=x\\).</p><p>\\(\\cos^{-1}\\) has a minus: \\(g'=-\\dfrac{u'}{\\sqrt{1-u^2}}\\).</p><p class=\"ans\">\\(g'(x)=-\\dfrac{1}{2\\sqrt x\\,\\sqrt{1-x}}\\)</p>",
+    "my": "<p>\\(u=\\sqrt x\\), \\(u'=\\frac1{2\\sqrt x}\\), \\(u^2=x\\).</p><p>\\(\\cos^{-1}\\) တွင် အနုတ် ပါသည်— \\(g'=-\\dfrac{u'}{\\sqrt{1-u^2}}\\)။</p><p class=\"ans\">\\(g'(x)=-\\dfrac{1}{2\\sqrt x\\,\\sqrt{1-x}}\\)</p>"
+  },
+  "8450fae57366": {
+    "en": "Outer \\(\\cos^{-1}\\), inner \\(u=\\sqrt x\\).",
+    "my": "အပြင် \\(\\cos^{-1}\\)၊ အတွင်း \\(u=\\sqrt x\\)။"
+  },
+  "ec534c3a340d": {
+    "en": "Square root derivative, and squaring a square root gives back \\(x\\).",
+    "my": "square root derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ square root ကို နှစ်ထပ်တင်လျှင် \\(x\\) ပြန်ရသည်။"
+  },
+  "56f96794d79b": {
+    "en": "Rule: \\(\\cos^{-1}\\) is the same as \\(\\sin^{-1}\\) but with a <b>minus</b>. Memory trick: every “co” inverse (\\(\\cos^{-1},\\cot^{-1},\\csc^{-1}\\)) gets a minus.",
+    "my": "စည်းမျဉ်း— \\(\\cos^{-1}\\) သည် \\(\\sin^{-1}\\) နှင့် အတူတူ ဖြစ်သော်လည်း <b>အနုတ်</b> ပါသည်။ မှတ်ဉာဏ် နည်းလမ်း— “co” inverse တိုင်း (\\(\\cos^{-1},\\cot^{-1},\\csc^{-1}\\)) တွင် အနုတ် ပါသည်။"
+  },
+  "01b22d6d37fa": {
+    "en": "Substitute.",
+    "my": "အစားသွင်းပါ။"
+  },
+  "0f083d7c1e6f": {
+    "en": "Push the \\(2\\sqrt x\\) into the denominator.",
+    "my": "\\(2\\sqrt x\\) ကို ပိုင်းခြေထဲ တွန်းထည့်ပါ။"
+  },
+  "1c7aecb2ef12": {
+    "en": "Find \\(h'(x)\\) if \\(h(x)=(\\sin^{-1}x)\\ln x\\).",
+    "my": "\\(h(x)=(\\sin^{-1}x)\\ln x\\) ဖြစ်လျှင် \\(h'(x)\\) ကို ရှာပါ။"
+  },
+  "79aac62cc276": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A product, so product rule.</p>\\[\\displaystyle h=\\underbrace{\\sin^{-1}x}_{f}\\cdot\\underbrace{\\ln x}_{g}\\]<p><strong>Step 2.</strong> Two basic derivatives you must know cold.</p>\\[\\begin{gathered}\\displaystyle f'=\\frac{1}{\\sqrt{1-x^2}}\\\\\\displaystyle g'=\\frac1x\\end{gathered}\\]<p><strong>Step 3.</strong> Product rule.</p>\\[\\displaystyle h'=f'g+fg'\\]<p><strong>Step 4.</strong> Plug in and write each term as one fraction.</p>\\[\\displaystyle h'=\\frac{\\ln x}{\\sqrt{1-x^2}}+\\frac{\\sin^{-1}x}{x}\\]<p><strong>What you found:</strong></p><ul><li>\\(f=\\sin^{-1}x\\)</li><li>\\(g=\\ln x\\)</li><li>\\(f'=\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(g'=\\frac1x\\)</li><li>\\(h'=\\frac{\\ln x}{\\sqrt{1-x^2}}+\\frac{\\sin^{-1}x}{x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မြှောက်လဒ် ဖြစ်၍ product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle h=\\underbrace{\\sin^{-1}x}_{f}\\cdot\\underbrace{\\ln x}_{g}\\]<p><strong>အဆင့် ၂။</strong> ကျွမ်းကျင်စွာ သိထားရမည့် အခြေခံ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှစ်ခု။</p>\\[\\begin{gathered}\\displaystyle f'=\\frac{1}{\\sqrt{1-x^2}}\\\\\\displaystyle g'=\\frac1x\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle h'=f'g+fg'\\]<p><strong>အဆင့် ၄။</strong> အစားသွင်းပြီး term တစ်ခုစီကို အပိုင်းကိန်း တစ်ခုအဖြစ် ရေးပါ။</p>\\[\\displaystyle h'=\\frac{\\ln x}{\\sqrt{1-x^2}}+\\frac{\\sin^{-1}x}{x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f=\\sin^{-1}x\\)</li><li>\\(g=\\ln x\\)</li><li>\\(f'=\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(g'=\\frac1x\\)</li><li>\\(h'=\\frac{\\ln x}{\\sqrt{1-x^2}}+\\frac{\\sin^{-1}x}{x}\\)</li></ul></div>"
+  },
+  "53ac661ab3de": {
+    "en": "<p>Product rule: \\(\\frac{1}{\\sqrt{1-x^2}}\\cdot\\ln x+\\sin^{-1}x\\cdot\\frac1x\\).</p><p class=\"ans\">\\(h'(x)=\\dfrac{\\ln x}{\\sqrt{1-x^2}}+\\dfrac{\\sin^{-1}x}{x}\\)</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(\\frac{1}{\\sqrt{1-x^2}}\\cdot\\ln x+\\sin^{-1}x\\cdot\\frac1x\\)။</p><p class=\"ans\">\\(h'(x)=\\dfrac{\\ln x}{\\sqrt{1-x^2}}+\\dfrac{\\sin^{-1}x}{x}\\)</p>"
+  },
+  "93798f325c00": {
+    "en": "A product, so product rule.",
+    "my": "မြှောက်လဒ် ဖြစ်၍ product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "ce7e4cb262a8": {
+    "en": "Two basic derivatives you must know cold.",
+    "my": "ကျွမ်းကျင်စွာ သိထားရမည့် အခြေခံ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှစ်ခု။"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "03ec4b3db779": {
+    "en": "Plug in and write each term as one fraction.",
+    "my": "အစားသွင်းပြီး term တစ်ခုစီကို အပိုင်းကိန်း တစ်ခုအဖြစ် ရေးပါ။"
+  },
+  "9071379a5160": {
+    "en": "Find \\(g'(t)\\) if \\(g(t)=\\ln\\big(\\tan^{-1}(t^4)\\big)\\).",
+    "my": "\\(g(t)=\\ln\\big(\\tan^{-1}(t^4)\\big)\\) ဖြစ်လျှင် \\(g'(t)\\) ကို ရှာပါ။"
+  },
+  "0992bbfbc352": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Three layers, outside to inside: \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\). Peel them one at a time like an onion. Call the middle layer \\(w=\\tan^{-1}(t^4)\\).</p>\\[\\displaystyle g=\\ln\\Big(\\tan^{-1}\\big(t^4\\big)\\Big)\\]<p><strong>Step 2.</strong> Rule: \\((\\ln w)'=\\dfrac{w'}{w}\\). So the whole problem reduces to finding \\(w'\\).</p>\\[\\displaystyle g'=\\frac{w'}{w}\\]<p><strong>Step 3.</strong> \\(w\\) is itself an arctan of something, so use the arctan chain rule with inner \\(t^4\\): derivative \\(4t^3\\), square \\(t^8\\).</p>\\[\\displaystyle w'=\\frac{(t^4)'}{1+(t^4)^2}=\\frac{4t^3}{1+t^8}\\]<p><strong>Step 4.</strong> Substitute \\(w'\\) and \\(w\\).</p>\\[\\displaystyle g'=\\frac{4t^3/(1+t^8)}{\\tan^{-1}(t^4)}\\]<p><strong>Step 5.</strong> Combine into one fraction.</p>\\[\\displaystyle g'=\\frac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\]<p><strong>What you found:</strong></p><ul><li>\\(w=\\tan^{-1}(t^4)\\)</li><li>\\(w'=\\frac{4t^3}{1+t^8}\\)</li><li>\\(g'=\\frac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အလွှာ သုံးလွှာ၊ အပြင်မှ အတွင်းသို့— \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\)။ ကြက်သွန်နီလို တစ်လွှာချင်း ခွာပါ။ အလယ်အလွှာကို \\(w=\\tan^{-1}(t^4)\\) ဟု ခေါ်ပါ။</p>\\[\\displaystyle g=\\ln\\Big(\\tan^{-1}\\big(t^4\\big)\\Big)\\]<p><strong>အဆင့် ၂။</strong> စည်းမျဉ်း— \\((\\ln w)'=\\dfrac{w'}{w}\\)။ ထို့ကြောင့် ပုစ္ဆာတစ်ခုလုံးသည် \\(w'\\) ကို ရှာခြင်းအဖြစ် ကျုံ့သွားသည်။</p>\\[\\displaystyle g'=\\frac{w'}{w}\\]<p><strong>အဆင့် ၃။</strong> \\(w\\) သည် တစ်ခုခု၏ arctan ဖြစ်သဖြင့် အတွင်း \\(t^4\\) ဖြင့် arctan chain rule (ကွင်းဆက် စည်းမျဉ်း) ကို သုံးပါ— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(4t^3\\)၊ နှစ်ထပ် \\(t^8\\)။</p>\\[\\displaystyle w'=\\frac{(t^4)'}{1+(t^4)^2}=\\frac{4t^3}{1+t^8}\\]<p><strong>အဆင့် ၄။</strong> \\(w'\\) နှင့် \\(w\\) ကို အစားသွင်းပါ။</p>\\[\\displaystyle g'=\\frac{4t^3/(1+t^8)}{\\tan^{-1}(t^4)}\\]<p><strong>အဆင့် ၅။</strong> အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် ပေါင်းပါ။</p>\\[\\displaystyle g'=\\frac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(w=\\tan^{-1}(t^4)\\)</li><li>\\(w'=\\frac{4t^3}{1+t^8}\\)</li><li>\\(g'=\\frac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\)</li></ul></div>"
+  },
+  "acf5c5dd4bd2": {
+    "en": "<p>Three layers: \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\).</p><p>\\(\\ln w\\to\\frac{w'}{w}\\) with \\(w=\\tan^{-1}(t^4)\\), and \\(w'=\\dfrac{4t^3}{1+t^8}\\).</p><p class=\"ans\">\\(g'(t)=\\dfrac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\)</p>",
+    "my": "<p>အလွှာ သုံးလွှာ— \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\)။</p><p>\\(w=\\tan^{-1}(t^4)\\) ဖြင့် \\(\\ln w\\to\\frac{w'}{w}\\) နှင့် \\(w'=\\dfrac{4t^3}{1+t^8}\\)။</p><p class=\"ans\">\\(g'(t)=\\dfrac{4t^3}{(1+t^8)\\tan^{-1}(t^4)}\\)</p>"
+  },
+  "8ea662a7aa2c": {
+    "en": "Three layers, outside to inside: \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\). Peel them one at a time like an onion. Call the middle layer \\(w=\\tan^{-1}(t^4)\\).",
+    "my": "အလွှာ သုံးလွှာ၊ အပြင်မှ အတွင်းသို့— \\(\\ln\\) → \\(\\tan^{-1}\\) → \\(t^4\\)။ ကြက်သွန်နီလို တစ်လွှာချင်း ခွာပါ။ အလယ်အလွှာကို \\(w=\\tan^{-1}(t^4)\\) ဟု ခေါ်ပါ။"
+  },
+  "509701200cb2": {
+    "en": "Rule: \\((\\ln w)'=\\dfrac{w'}{w}\\). So the whole problem reduces to finding \\(w'\\).",
+    "my": "စည်းမျဉ်း— \\((\\ln w)'=\\dfrac{w'}{w}\\)။ ထို့ကြောင့် ပုစ္ဆာတစ်ခုလုံးသည် \\(w'\\) ကို ရှာခြင်းအဖြစ် ကျုံ့သွားသည်။"
+  },
+  "81235c9385ca": {
+    "en": "\\(w\\) is itself an arctan of something, so use the arctan chain rule with inner \\(t^4\\): derivative \\(4t^3\\), square \\(t^8\\).",
+    "my": "\\(w\\) သည် တစ်ခုခု၏ arctan ဖြစ်သဖြင့် အတွင်း \\(t^4\\) ဖြင့် arctan chain rule (ကွင်းဆက် စည်းမျဉ်း) ကို သုံးပါ— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(4t^3\\)၊ နှစ်ထပ် \\(t^8\\)။"
+  },
+  "edb3dc89e0ab": {
+    "en": "Substitute \\(w'\\) and \\(w\\).",
+    "my": "\\(w'\\) နှင့် \\(w\\) ကို အစားသွင်းပါ။"
+  },
+  "40615c18f0b2": {
+    "en": "Combine into one fraction.",
+    "my": "အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် ပေါင်းပါ။"
+  },
+  "76983b4f83b0": {
+    "en": "Find \\(f'(z)\\) if \\(f(z)=e^{\\sin^{-1}(z^2)}\\).",
+    "my": "\\(f(z)=e^{\\sin^{-1}(z^2)}\\) ဖြစ်လျှင် \\(f'(z)\\) ကို ရှာပါ။"
+  },
+  "3aecbe7ad9b8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer: \\(e^{(\\,\\cdot\\,)}\\). Middle: \\(w=\\sin^{-1}(z^2)\\). Inner: \\(z^2\\).</p>\\[\\displaystyle f=e^{\\sin^{-1}(z^2)}\\]<p><strong>Step 2.</strong> Rule: \\((e^w)'=e^w\\cdot w'\\). The exponential copies itself, then multiplies by the derivative of the exponent.</p>\\[\\displaystyle f'=e^{w}\\cdot w'\\]<p><strong>Step 3.</strong> Arcsin chain rule with inner \\(z^2\\): derivative \\(2z\\), square \\(z^4\\).</p>\\[\\displaystyle w'=\\frac{2z}{\\sqrt{1-(z^2)^2}}=\\frac{2z}{\\sqrt{1-z^4}}\\]<p><strong>Step 4.</strong> Multiply \\(e^w\\) by \\(w'\\).</p>\\[\\displaystyle f'=\\frac{2z\\,e^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\]<p><strong>What you found:</strong></p><ul><li>\\(w=\\sin^{-1}(z^2)\\)</li><li>\\(w'=\\frac{2z}{\\sqrt{1-z^4}}\\)</li><li>\\(f'=\\frac{2ze^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင်— \\(e^{(\\,\\cdot\\,)}\\)။ အလယ်— \\(w=\\sin^{-1}(z^2)\\)။ အတွင်း— \\(z^2\\)။</p>\\[\\displaystyle f=e^{\\sin^{-1}(z^2)}\\]<p><strong>အဆင့် ၂။</strong> စည်းမျဉ်း— \\((e^w)'=e^w\\cdot w'\\)။ exponential သည် မိမိကိုယ်ကို ကူးယူပြီး ထပ်ကိန်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်သည်။</p>\\[\\displaystyle f'=e^{w}\\cdot w'\\]<p><strong>အဆင့် ၃။</strong> အတွင်း \\(z^2\\) ဖြင့် arcsin chain rule (ကွင်းဆက် စည်းမျဉ်း)— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2z\\)၊ နှစ်ထပ် \\(z^4\\)။</p>\\[\\displaystyle w'=\\frac{2z}{\\sqrt{1-(z^2)^2}}=\\frac{2z}{\\sqrt{1-z^4}}\\]<p><strong>အဆင့် ၄။</strong> \\(e^w\\) ကို \\(w'\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle f'=\\frac{2z\\,e^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(w=\\sin^{-1}(z^2)\\)</li><li>\\(w'=\\frac{2z}{\\sqrt{1-z^4}}\\)</li><li>\\(f'=\\frac{2ze^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\)</li></ul></div>"
+  },
+  "119894cd3181": {
+    "en": "<p>\\((e^w)'=e^w\\cdot w'\\) with \\(w=\\sin^{-1}(z^2)\\).</p><p>\\(w'=\\dfrac{2z}{\\sqrt{1-z^4}}\\).</p><p class=\"ans\">\\(f'(z)=\\dfrac{2z\\,e^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\)</p>",
+    "my": "<p>\\(w=\\sin^{-1}(z^2)\\) ဖြင့် \\((e^w)'=e^w\\cdot w'\\)။</p><p>\\(w'=\\dfrac{2z}{\\sqrt{1-z^4}}\\).</p><p class=\"ans\">\\(f'(z)=\\dfrac{2z\\,e^{\\sin^{-1}(z^2)}}{\\sqrt{1-z^4}}\\)</p>"
+  },
+  "7fcacc0f24f5": {
+    "en": "Outer: \\(e^{(\\,\\cdot\\,)}\\). Middle: \\(w=\\sin^{-1}(z^2)\\). Inner: \\(z^2\\).",
+    "my": "အပြင်— \\(e^{(\\,\\cdot\\,)}\\)။ အလယ်— \\(w=\\sin^{-1}(z^2)\\)။ အတွင်း— \\(z^2\\)။"
+  },
+  "bae9b7f2fa4c": {
+    "en": "Rule: \\((e^w)'=e^w\\cdot w'\\). The exponential copies itself, then multiplies by the derivative of the exponent.",
+    "my": "စည်းမျဉ်း— \\((e^w)'=e^w\\cdot w'\\)။ exponential သည် မိမိကိုယ်ကို ကူးယူပြီး ထပ်ကိန်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြင့် မြှောက်သည်။"
+  },
+  "0775eaa97a8e": {
+    "en": "Arcsin chain rule with inner \\(z^2\\): derivative \\(2z\\), square \\(z^4\\).",
+    "my": "အတွင်း \\(z^2\\) ဖြင့် arcsin chain rule (ကွင်းဆက် စည်းမျဉ်း)— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2z\\)၊ နှစ်ထပ် \\(z^4\\)။"
+  },
+  "15d026ea0855": {
+    "en": "Multiply \\(e^w\\) by \\(w'\\).",
+    "my": "\\(e^w\\) ကို \\(w'\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "72380a544b91": {
+    "en": "Find \\(R'(t)\\) if \\(R(t)=\\sin^{-1}\\!\\left(\\dfrac1t\\right)\\), for \\(t>1\\).",
+    "my": "\\(t>1\\) အတွက် \\(R(t)=\\sin^{-1}\\!\\left(\\dfrac1t\\right)\\) ဖြစ်လျှင် \\(R'(t)\\) ကို ရှာပါ။"
+  },
+  "b027de77a115": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\sin^{-1}\\), inner \\(u=\\frac1t\\).</p>\\[\\displaystyle R=\\sin^{-1}\\Big(\\frac1t\\Big)\\]<p><strong>Step 2.</strong> Power rule on \\(t^{-1}\\).</p>\\[\\displaystyle u'=-\\frac1{t^2}\\]<p><strong>Step 3.</strong> Build the expression under the root first and combine it over one denominator. This is what makes the simplification possible.</p>\\[\\displaystyle 1-u^2=1-\\frac1{t^2}=\\frac{t^2-1}{t^2}\\]<p><strong>Step 4.</strong> Root of top over root of bottom; \\(\\sqrt{t^2}=|t|=t\\) because the problem says \\(t>1\\).</p>\\[\\displaystyle \\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}{t}\\]<p><strong>Step 5.</strong> Rule: \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\). Again the \\(u'\\) on top is the chain rule.</p>\\[\\displaystyle R'=\\frac{-1/t^2}{\\sqrt{t^2-1}/t}\\]<p><strong>Step 6.</strong> Dividing by a fraction = multiplying by its flip. One \\(t\\) cancels.</p>\\[\\displaystyle R'=-\\frac1{t^2}\\cdot\\frac{t}{\\sqrt{t^2-1}}=-\\frac{1}{t\\sqrt{t^2-1}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\frac1t\\)</li><li>\\(u'=-\\frac1{t^2}\\)</li><li>\\(1-u^2=\\frac{t^2-1}{t^2}\\)</li><li>\\(\\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}t\\)</li><li>\\(R'=-\\frac1{t\\sqrt{t^2-1}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\sin^{-1}\\)၊ အတွင်း \\(u=\\frac1t\\)။</p>\\[\\displaystyle R=\\sin^{-1}\\Big(\\frac1t\\Big)\\]<p><strong>အဆင့် ၂။</strong> \\(t^{-1}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle u'=-\\frac1{t^2}\\]<p><strong>အဆင့် ၃။</strong> root အောက်ရှိ ပုံစံကို အရင် တည်ဆောက်ပြီး ပိုင်းခြေ တစ်ခုတည်းဖြင့် ပေါင်းပါ။ ဤအရာက ရိုးရှင်းအောင် လုပ်ခြင်းကို ဖြစ်နိုင်စေသည်။</p>\\[\\displaystyle 1-u^2=1-\\frac1{t^2}=\\frac{t^2-1}{t^2}\\]<p><strong>အဆင့် ၄။</strong> အပေါ်၏ root ÷ အောက်၏ root၊ ပုစ္ဆာက \\(t>1\\) ဟု ဆိုသဖြင့် \\(\\sqrt{t^2}=|t|=t\\)။</p>\\[\\displaystyle \\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}{t}\\]<p><strong>အဆင့် ၅။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\)။ အပေါ်ရှိ \\(u'\\) သည် ထပ်မံ၍ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။</p>\\[\\displaystyle R'=\\frac{-1/t^2}{\\sqrt{t^2-1}/t}\\]<p><strong>အဆင့် ၆။</strong> အပိုင်းကိန်းဖြင့် စားခြင်း = ၎င်း၏ ပြောင်းပြန်ဖြင့် မြှောက်ခြင်း။ \\(t\\) တစ်ခု ချေပျက်သည်။</p>\\[\\displaystyle R'=-\\frac1{t^2}\\cdot\\frac{t}{\\sqrt{t^2-1}}=-\\frac{1}{t\\sqrt{t^2-1}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\frac1t\\)</li><li>\\(u'=-\\frac1{t^2}\\)</li><li>\\(1-u^2=\\frac{t^2-1}{t^2}\\)</li><li>\\(\\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}t\\)</li><li>\\(R'=-\\frac1{t\\sqrt{t^2-1}}\\)</li></ul></div>"
+  },
+  "b9b72cbdd2fe": {
+    "en": "<p>\\(u=\\frac1t\\), \\(u'=-\\frac1{t^2}\\), \\(1-u^2=1-\\frac1{t^2}=\\frac{t^2-1}{t^2}\\).</p><p>\\(\\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}{t}\\) (for \\(t>0\\)). So \\(R'=\\dfrac{-1/t^2}{\\sqrt{t^2-1}/t}\\).</p><p class=\"ans\">\\(R'(t)=-\\dfrac{1}{t\\sqrt{t^2-1}}\\)</p>",
+    "my": "<p>\\(u=\\frac1t\\), \\(u'=-\\frac1{t^2}\\), \\(1-u^2=1-\\frac1{t^2}=\\frac{t^2-1}{t^2}\\).</p><p>\\(\\sqrt{1-u^2}=\\frac{\\sqrt{t^2-1}}{t}\\) (\\(t>0\\) အတွက်)။ ထို့ကြောင့် \\(R'=\\dfrac{-1/t^2}{\\sqrt{t^2-1}/t}\\)။</p><p class=\"ans\">\\(R'(t)=-\\dfrac{1}{t\\sqrt{t^2-1}}\\)</p>"
+  },
+  "15cde043a747": {
+    "en": "Outer \\(\\sin^{-1}\\), inner \\(u=\\frac1t\\).",
+    "my": "အပြင် \\(\\sin^{-1}\\)၊ အတွင်း \\(u=\\frac1t\\)။"
+  },
+  "19f09baa8b22": {
+    "en": "Power rule on \\(t^{-1}\\).",
+    "my": "\\(t^{-1}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "d0ae6b6c8a9a": {
+    "en": "Build the expression under the root first and combine it over one denominator. This is what makes the simplification possible.",
+    "my": "root အောက်ရှိ ပုံစံကို အရင် တည်ဆောက်ပြီး ပိုင်းခြေ တစ်ခုတည်းဖြင့် ပေါင်းပါ။ ဤအရာက ရိုးရှင်းအောင် လုပ်ခြင်းကို ဖြစ်နိုင်စေသည်။"
+  },
+  "4e6c5a977934": {
+    "en": "Root of top over root of bottom; \\(\\sqrt{t^2}=|t|=t\\) because the problem says \\(t>1\\).",
+    "my": "အပေါ်၏ root ÷ အောက်၏ root၊ ပုစ္ဆာက \\(t>1\\) ဟု ဆိုသဖြင့် \\(\\sqrt{t^2}=|t|=t\\)။"
+  },
+  "7d6c7372047c": {
+    "en": "Dividing by a fraction = multiplying by its flip. One \\(t\\) cancels.",
+    "my": "အပိုင်းကိန်းဖြင့် စားခြင်း = ၎င်း၏ ပြောင်းပြန်ဖြင့် မြှောက်ခြင်း။ \\(t\\) တစ်ခု ချေပျက်သည်။"
+  },
+  "4ef58b2e7425": {
+    "en": "Find \\(y'\\) if \\(y=x\\sin^{-1}x+\\sqrt{1-x^2}\\).",
+    "my": "\\(y=x\\sin^{-1}x+\\sqrt{1-x^2}\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "9b83e7eadffc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A sum: differentiate each term separately. \\(A\\) needs the product rule, \\(B\\) needs the chain rule.</p>\\[\\displaystyle y=\\underbrace{x\\sin^{-1}x}_{A}+\\underbrace{\\sqrt{1-x^2}}_{B}\\]<p><strong>Step 2.</strong> Product rule on \\(x\\cdot\\sin^{-1}x\\).</p>\\[\\displaystyle A'=1\\cdot\\sin^{-1}x+x\\cdot\\frac{1}{\\sqrt{1-x^2}}\\]<p><strong>Step 3.</strong> Chain rule on \\(\\sqrt{u}\\) with \\(u=1-x^2\\): \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\), \\(u'=-2x\\). The 2s cancel.</p>\\[\\displaystyle B'=\\frac{1}{2\\sqrt{1-x^2}}\\cdot(-2x)=-\\frac{x}{\\sqrt{1-x^2}}\\]<p><strong>Step 4.</strong> Add \\(A'+B'\\).</p>\\[\\displaystyle y'=\\sin^{-1}x+\\frac{x}{\\sqrt{1-x^2}}-\\frac{x}{\\sqrt{1-x^2}}\\]<p><strong>Step 5.</strong> The fractions are equal and opposite, so they cancel. Clean answers like this are a sign you did it right.</p>\\[\\displaystyle y'=\\sin^{-1}x\\]<p><strong>What you found:</strong></p><ul><li>\\(A'=\\sin^{-1}x+\\frac{x}{\\sqrt{1-x^2}}\\)</li><li>\\(B'=-\\frac{x}{\\sqrt{1-x^2}}\\)</li><li>\\(y'=\\sin^{-1}x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ပေါင်းလဒ်— term တစ်ခုစီကို သီးခြား differentiate လုပ်ပါ။ \\(A\\) သည် product rule (မြှောက်လဒ် စည်းမျဉ်း) လို၍ \\(B\\) သည် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုသည်။</p>\\[\\displaystyle y=\\underbrace{x\\sin^{-1}x}_{A}+\\underbrace{\\sqrt{1-x^2}}_{B}\\]<p><strong>အဆင့် ၂။</strong> \\(x\\cdot\\sin^{-1}x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle A'=1\\cdot\\sin^{-1}x+x\\cdot\\frac{1}{\\sqrt{1-x^2}}\\]<p><strong>အဆင့် ၃။</strong> \\(u=1-x^2\\) ဖြင့် \\(\\sqrt{u}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\)၊ \\(u'=-2x\\)။ 2 များ ချေပျက်သည်။</p>\\[\\displaystyle B'=\\frac{1}{2\\sqrt{1-x^2}}\\cdot(-2x)=-\\frac{x}{\\sqrt{1-x^2}}\\]<p><strong>အဆင့် ၄။</strong> \\(A'+B'\\) ကို ပေါင်းပါ။</p>\\[\\displaystyle y'=\\sin^{-1}x+\\frac{x}{\\sqrt{1-x^2}}-\\frac{x}{\\sqrt{1-x^2}}\\]<p><strong>အဆင့် ၅။</strong> အပိုင်းကိန်းများသည် တန်ဖိုးတူ လက္ခဏာဆန့်ကျင် ဖြစ်၍ ချေပျက်သည်။ ဤကဲ့သို့ သန့်ရှင်းသော အဖြေများသည် မှန်ကန်စွာ တွက်ခဲ့ကြောင်း လက္ခဏာ ဖြစ်သည်။</p>\\[\\displaystyle y'=\\sin^{-1}x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(A'=\\sin^{-1}x+\\frac{x}{\\sqrt{1-x^2}}\\)</li><li>\\(B'=-\\frac{x}{\\sqrt{1-x^2}}\\)</li><li>\\(y'=\\sin^{-1}x\\)</li></ul></div>"
+  },
+  "ae31f2b89c51": {
+    "en": "<p>Product rule on the first term: \\(\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^2}}\\).</p><p>Chain rule on the second: \\(\\dfrac{-2x}{2\\sqrt{1-x^2}}=-\\dfrac{x}{\\sqrt{1-x^2}}\\).</p><p>They cancel.</p><p class=\"ans\">\\(y'=\\sin^{-1}x\\)</p>",
+    "my": "<p>ပထမ term တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^2}}\\)။</p><p>ဒုတိယတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(\\dfrac{-2x}{2\\sqrt{1-x^2}}=-\\dfrac{x}{\\sqrt{1-x^2}}\\)။</p><p>၎င်းတို့ ချေပျက်သည်။</p><p class=\"ans\">\\(y'=\\sin^{-1}x\\)</p>"
+  },
+  "b988178312d0": {
+    "en": "A sum: differentiate each term separately. \\(A\\) needs the product rule, \\(B\\) needs the chain rule.",
+    "my": "ပေါင်းလဒ်— term တစ်ခုစီကို သီးခြား differentiate လုပ်ပါ။ \\(A\\) သည် product rule (မြှောက်လဒ် စည်းမျဉ်း) လို၍ \\(B\\) သည် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုသည်။"
+  },
+  "811dbaf6f5aa": {
+    "en": "Product rule on \\(x\\cdot\\sin^{-1}x\\).",
+    "my": "\\(x\\cdot\\sin^{-1}x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "94ccd3abf016": {
+    "en": "Chain rule on \\(\\sqrt{u}\\) with \\(u=1-x^2\\): \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\), \\(u'=-2x\\). The 2s cancel.",
+    "my": "\\(u=1-x^2\\) ဖြင့် \\(\\sqrt{u}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\)၊ \\(u'=-2x\\)။ 2 များ ချေပျက်သည်။"
+  },
+  "f3304b59333a": {
+    "en": "Add \\(A'+B'\\).",
+    "my": "\\(A'+B'\\) ကို ပေါင်းပါ။"
+  },
+  "2433147b9c53": {
+    "en": "The fractions are equal and opposite, so they cancel. Clean answers like this are a sign you did it right.",
+    "my": "အပိုင်းကိန်းများသည် တန်ဖိုးတူ လက္ခဏာဆန့်ကျင် ဖြစ်၍ ချေပျက်သည်။ ဤကဲ့သို့ သန့်ရှင်းသော အဖြေများသည် မှန်ကန်စွာ တွက်ခဲ့ကြောင်း လက္ခဏာ ဖြစ်သည်။"
+  },
+  "c4619a8c036a": {
+    "en": "Find \\(h'(t)\\) if \\(h(t)=\\cot^{-1}(t)+\\cot^{-1}(1/t)\\).",
+    "my": "\\(h(t)=\\cot^{-1}(t)+\\cot^{-1}(1/t)\\) ဖြစ်လျှင် \\(h'(t)\\) ကို ရှာပါ။"
+  },
+  "5c209d90f137": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A sum of two arccot terms. Differentiate each.</p>\\[\\displaystyle h=\\cot^{-1}t+\\cot^{-1}\\Big(\\frac1t\\Big)\\]<p><strong>Step 2.</strong> Rule: arccot is arctan with a minus (it is a “co” function).</p>\\[\\displaystyle \\big(\\cot^{-1}u\\big)'=-\\frac{u'}{1+u^2}\\]<p><strong>Step 3.</strong> First term: \\(u=t\\), \\(u'=1\\).</p>\\[\\displaystyle \\big(\\cot^{-1}t\\big)'=-\\frac{1}{1+t^2}\\]<p><strong>Step 4.</strong> Second term: \\(u=\\frac1t\\), \\(u'=-\\frac1{t^2}\\). The two minuses make a plus; multiply top and bottom by \\(t^2\\).</p>\\[\\displaystyle \\Big(\\cot^{-1}\\tfrac1t\\Big)'=-\\frac{-1/t^2}{1+1/t^2}=\\frac{1}{t^2+1}\\]<p><strong>Step 5.</strong> They cancel. Derivative zero means \\(h\\) is constant on each interval of its domain (\\(t>0\\) and \\(t<0\\) separately).</p>\\[\\displaystyle h'=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{term 1}':\\ -\\frac1{1+t^2}\\)</li><li>\\(\\text{term 2}':\\ \\frac1{1+t^2}\\)</li><li>\\(h'=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> arccot term နှစ်ခု၏ ပေါင်းလဒ်။ တစ်ခုစီကို differentiate လုပ်ပါ။</p>\\[\\displaystyle h=\\cot^{-1}t+\\cot^{-1}\\Big(\\frac1t\\Big)\\]<p><strong>အဆင့် ၂။</strong> စည်းမျဉ်း— arccot သည် အနုတ်ပါသော arctan ဖြစ်သည် (“co” function (ဖန်ရှင်) ဖြစ်၍)။</p>\\[\\displaystyle \\big(\\cot^{-1}u\\big)'=-\\frac{u'}{1+u^2}\\]<p><strong>အဆင့် ၃။</strong> ပထမ term— \\(u=t\\)၊ \\(u'=1\\)။</p>\\[\\displaystyle \\big(\\cot^{-1}t\\big)'=-\\frac{1}{1+t^2}\\]<p><strong>အဆင့် ၄။</strong> ဒုတိယ term— \\(u=\\frac1t\\)၊ \\(u'=-\\frac1{t^2}\\)။ အနုတ် နှစ်ခုက အပေါင်း ဖြစ်စေသည်၊ အပေါ်နှင့် အောက်ကို \\(t^2\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle \\Big(\\cot^{-1}\\tfrac1t\\Big)'=-\\frac{-1/t^2}{1+1/t^2}=\\frac{1}{t^2+1}\\]<p><strong>အဆင့် ၅။</strong> ၎င်းတို့ ချေပျက်သည်။ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သုည ဆိုသည်မှာ \\(h\\) သည် ၎င်း၏ domain (သတ်မှတ်နယ်) ၏ interval တစ်ခုစီတွင် (\\(t>0\\) နှင့် \\(t<0\\) သီးခြား) ကိန်းသေ ဖြစ်သည်။</p>\\[\\displaystyle h'=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{term 1}':\\ -\\frac1{1+t^2}\\)</li><li>\\(\\text{term 2}':\\ \\frac1{1+t^2}\\)</li><li>\\(h'=0\\)</li></ul></div>"
+  },
+  "a75e0a52dc01": {
+    "en": "<p>\\((\\cot^{-1}u)'=-\\dfrac{u'}{1+u^2}\\).</p><p>First term: \\(-\\dfrac{1}{1+t^2}\\). Second: \\(-\\dfrac{-1/t^2}{1+1/t^2}=\\dfrac{1}{t^2+1}\\).</p><p class=\"ans\">\\(h'(t)=0\\) (so \\(h\\) is constant on each side of 0)</p>",
+    "my": "<p>\\((\\cot^{-1}u)'=-\\dfrac{u'}{1+u^2}\\).</p><p>ပထမ term— \\(-\\dfrac{1}{1+t^2}\\)။ ဒုတိယ— \\(-\\dfrac{-1/t^2}{1+1/t^2}=\\dfrac{1}{t^2+1}\\)။</p><p class=\"ans\">\\(h'(t)=0\\) (ထို့ကြောင့် \\(h\\) သည် 0 ၏ ဘက်တစ်ဖက်စီတွင် ကိန်းသေ)</p>"
+  },
+  "be7461a66099": {
+    "en": "A sum of two arccot terms. Differentiate each.",
+    "my": "arccot term နှစ်ခု၏ ပေါင်းလဒ်။ တစ်ခုစီကို differentiate လုပ်ပါ။"
+  },
+  "3854d895646d": {
+    "en": "Rule: arccot is arctan with a minus (it is a “co” function).",
+    "my": "စည်းမျဉ်း— arccot သည် အနုတ်ပါသော arctan ဖြစ်သည် (“co” function (ဖန်ရှင်) ဖြစ်၍)။"
+  },
+  "3a33ac3d7fd1": {
+    "en": "First term: \\(u=t\\), \\(u'=1\\).",
+    "my": "ပထမ term— \\(u=t\\)၊ \\(u'=1\\)။"
+  },
+  "4014e1711780": {
+    "en": "Second term: \\(u=\\frac1t\\), \\(u'=-\\frac1{t^2}\\). The two minuses make a plus; multiply top and bottom by \\(t^2\\).",
+    "my": "ဒုတိယ term— \\(u=\\frac1t\\)၊ \\(u'=-\\frac1{t^2}\\)။ အနုတ် နှစ်ခုက အပေါင်း ဖြစ်စေသည်၊ အပေါ်နှင့် အောက်ကို \\(t^2\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "286e538b1b99": {
+    "en": "They cancel. Derivative zero means \\(h\\) is constant on each interval of its domain (\\(t>0\\) and \\(t<0\\) separately).",
+    "my": "၎င်းတို့ ချေပျက်သည်။ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သုည ဆိုသည်မှာ \\(h\\) သည် ၎င်း၏ domain (သတ်မှတ်နယ်) ၏ interval တစ်ခုစီတွင် (\\(t>0\\) နှင့် \\(t<0\\) သီးခြား) ကိန်းသေ ဖြစ်သည်။"
+  },
+  "c95442114f4e": {
+    "en": "Find the tangent line to \\(y=\\tan^{-1}x\\) at \\(x=1\\).",
+    "my": "\\(x=1\\) တွင် \\(y=\\tan^{-1}x\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "862459c0d5cc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A tangent line needs a <b>point</b> and a <b>slope</b>. Point first: which angle has tangent 1? \\(45^\\circ=\\frac\\pi4\\).</p>\\[\\displaystyle y_0=\\tan^{-1}(1)=\\frac\\pi4\\]<p><strong>Step 2.</strong> Derivative of arctan.</p>\\[\\displaystyle y'=\\frac{1}{1+x^2}\\]<p><strong>Step 3.</strong> Slope = derivative evaluated at \\(x=1\\).</p>\\[\\displaystyle m=y'(1)=\\frac{1}{1+1}=\\frac12\\]<p><strong>Step 4.</strong> Point-slope form \\(y-y_0=m(x-x_0)\\).</p>\\[\\displaystyle y-\\frac\\pi4=\\frac12(x-1)\\]<p><strong>Step 5.</strong> Optional: solve for \\(y\\). Either form is accepted.</p>\\[\\displaystyle y=\\frac12x-\\frac12+\\frac\\pi4\\]<p><strong>What you found:</strong></p><ul><li>\\((x_0,y_0)=(1,\\tfrac\\pi4)\\)</li><li>\\(m=\\tfrac12\\)</li><li>\\(\\text{line}:\\ y=\\tfrac12(x-1)+\\tfrac\\pi4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> tangent line (ထိမျဉ်း) တစ်ခုသည် <b>အမှတ်</b> တစ်ခုနှင့် <b>slope (လျှောစောက်)</b> တစ်ခု လိုသည်။ အမှတ်ကို အရင်— tangent 1 ဖြစ်သော ထောင့်မှာ ဘာလဲ။ \\(45^\\circ=\\frac\\pi4\\)။</p>\\[\\displaystyle y_0=\\tan^{-1}(1)=\\frac\\pi4\\]<p><strong>အဆင့် ၂။</strong> arctan ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle y'=\\frac{1}{1+x^2}\\]<p><strong>အဆင့် ၃။</strong> slope (လျှောစောက်) = \\(x=1\\) တွင် တွက်ထားသော derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle m=y'(1)=\\frac{1}{1+1}=\\frac12\\]<p><strong>အဆင့် ၄။</strong> point-slope ပုံစံ \\(y-y_0=m(x-x_0)\\)။</p>\\[\\displaystyle y-\\frac\\pi4=\\frac12(x-1)\\]<p><strong>အဆင့် ၅။</strong> ရွေးချယ်နိုင်သည်— \\(y\\) အတွက် ဖြေရှင်းပါ။ မည်သည့်ပုံစံမဆို လက်ခံသည်။</p>\\[\\displaystyle y=\\frac12x-\\frac12+\\frac\\pi4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((x_0,y_0)=(1,\\tfrac\\pi4)\\)</li><li>\\(m=\\tfrac12\\)</li><li>\\(\\text{line}:\\ y=\\tfrac12(x-1)+\\tfrac\\pi4\\)</li></ul></div>"
+  },
+  "a7f022874b25": {
+    "en": "<p>Point: \\(\\tan^{-1}1=\\frac\\pi4\\).</p><p>Slope: \\(\\frac{1}{1+1^2}=\\frac12\\).</p><p class=\"ans\">\\(y=\\frac12(x-1)+\\frac\\pi4\\)</p>",
+    "my": "<p>အမှတ်— \\(\\tan^{-1}1=\\frac\\pi4\\)။</p><p>slope (လျှောစောက်)— \\(\\frac{1}{1+1^2}=\\frac12\\)။</p><p class=\"ans\">\\(y=\\frac12(x-1)+\\frac\\pi4\\)</p>"
+  },
+  "067d5e5e12e8": {
+    "en": "A tangent line needs a <b>point</b> and a <b>slope</b>. Point first: which angle has tangent 1? \\(45^\\circ=\\frac\\pi4\\).",
+    "my": "tangent line (ထိမျဉ်း) တစ်ခုသည် <b>အမှတ်</b> တစ်ခုနှင့် <b>slope (လျှောစောက်)</b> တစ်ခု လိုသည်။ အမှတ်ကို အရင်— tangent 1 ဖြစ်သော ထောင့်မှာ ဘာလဲ။ \\(45^\\circ=\\frac\\pi4\\)။"
+  },
+  "8fb043ba6c82": {
+    "en": "Derivative of arctan.",
+    "my": "arctan ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "665310d31887": {
+    "en": "Slope = derivative evaluated at \\(x=1\\).",
+    "my": "slope (လျှောစောက်) = \\(x=1\\) တွင် တွက်ထားသော derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "acba70633a71": {
+    "en": "Point-slope form \\(y-y_0=m(x-x_0)\\).",
+    "my": "point-slope ပုံစံ \\(y-y_0=m(x-x_0)\\)။"
+  },
+  "4398b755d0be": {
+    "en": "Optional: solve for \\(y\\). Either form is accepted.",
+    "my": "ရွေးချယ်နိုင်သည်— \\(y\\) အတွက် ဖြေရှင်းပါ။ မည်သည့်ပုံစံမဆို လက်ခံသည်။"
+  },
+  "1d2428d45b86": {
+    "en": "Find the slope of \\(y=\\tan^{-1}(e^{2x})\\) at \\(x=0\\).",
+    "my": "\\(x=0\\) တွင် \\(y=\\tan^{-1}(e^{2x})\\) ၏ slope (လျှောစောက်) ကို ရှာပါ။"
+  },
+  "87c8f3ba1365": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer arctan, inner \\(e^{2x}\\).</p>\\[\\displaystyle u=e^{2x}\\]<p><strong>Step 2.</strong> Chain rule on \\(e^{2x}\\) brings out the 2. Squaring doubles the exponent.</p>\\[\\begin{gathered}\\displaystyle u'=2e^{2x}\\\\\\displaystyle u^2=e^{4x}\\end{gathered}\\]<p><strong>Step 3.</strong> Rule: \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\). It is the chain rule built in: the \\(u'\\) on top is the derivative of the inside.</p>\\[\\displaystyle y'=\\frac{2e^{2x}}{1+e^{4x}}\\]<p><strong>Step 4.</strong> Only now plug in \\(x=0\\). Always differentiate first, then substitute. \\(e^0=1\\).</p>\\[\\displaystyle y'(0)=\\frac{2e^0}{1+e^0}=\\frac{2}{2}=1\\]<p><strong>What you found:</strong></p><ul><li>\\(u=e^{2x}\\)</li><li>\\(u'=2e^{2x}\\)</li><li>\\(u^2=e^{4x}\\)</li><li>\\(\\text{slope}:\\ 1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် arctan၊ အတွင်း \\(e^{2x}\\)။</p>\\[\\displaystyle u=e^{2x}\\]<p><strong>အဆင့် ၂။</strong> \\(e^{2x}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က 2 ကို ထုတ်ပေးသည်။ နှစ်ထပ်တင်ခြင်းက ထပ်ကိန်းကို နှစ်ဆ ဖြစ်စေသည်။</p>\\[\\begin{gathered}\\displaystyle u'=2e^{2x}\\\\\\displaystyle u^2=e^{4x}\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း— \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါပြီးသား ဖြစ်သည်— အပေါ်ရှိ \\(u'\\) သည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\displaystyle y'=\\frac{2e^{2x}}{1+e^{4x}}\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ \\(x=0\\) ကို အစားသွင်းပါ။ အမြဲ အရင် differentiate လုပ်ပြီးမှ အစားသွင်းပါ။ \\(e^0=1\\)။</p>\\[\\displaystyle y'(0)=\\frac{2e^0}{1+e^0}=\\frac{2}{2}=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=e^{2x}\\)</li><li>\\(u'=2e^{2x}\\)</li><li>\\(u^2=e^{4x}\\)</li><li>\\(\\text{slope}:\\ 1\\)</li></ul></div>"
+  },
+  "a58e5ce901df": {
+    "en": "Outer arctan, inner \\(e^{2x}\\).",
+    "my": "အပြင် arctan၊ အတွင်း \\(e^{2x}\\)။"
+  },
+  "c3102c67b29d": {
+    "en": "Chain rule on \\(e^{2x}\\) brings out the 2. Squaring doubles the exponent.",
+    "my": "\\(e^{2x}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က 2 ကို ထုတ်ပေးသည်။ နှစ်ထပ်တင်ခြင်းက ထပ်ကိန်းကို နှစ်ဆ ဖြစ်စေသည်။"
+  },
+  "92ecbf9cde07": {
+    "en": "Only now plug in \\(x=0\\). Always differentiate first, then substitute. \\(e^0=1\\).",
+    "my": "ယခုမှသာ \\(x=0\\) ကို အစားသွင်းပါ။ အမြဲ အရင် differentiate လုပ်ပြီးမှ အစားသွင်းပါ။ \\(e^0=1\\)။"
+  },
+  "a5429d7d0c64": {
+    "en": "Differentiate \\(f(x)=\\sin(\\ln x)\\).",
+    "my": "\\(f(x)=\\sin(\\ln x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "585fcfb89e7c": {
+    "en": "Differentiate \\(g(x)=\\ln\\big(xe^{-2x}\\big)\\).",
+    "my": "\\(g(x)=\\ln\\big(xe^{-2x}\\big)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "946a218a54fc": {
+    "en": "Differentiate \\(y=\\log_8(x^2+3x)\\).",
+    "my": "\\(y=\\log_8(x^2+3x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "f9b0d003b73c": {
+    "en": "<p>\\(\\dfrac{d}{dx}\\log_b u=\\dfrac{u'}{u\\ln b}\\), with \\(u=x^2+3x\\), \\(u'=2x+3\\).</p><p class=\"ans\">\\(y'=\\dfrac{2x+3}{(x^2+3x)\\ln 8}\\)</p>",
+    "my": "<p>\\(\\dfrac{d}{dx}\\log_b u=\\dfrac{u'}{u\\ln b}\\)၊ \\(u=x^2+3x\\)၊ \\(u'=2x+3\\) ဖြင့်။</p><p class=\"ans\">\\(y'=\\dfrac{2x+3}{(x^2+3x)\\ln 8}\\)</p>"
+  },
+  "682990d1b967": {
+    "en": "Differentiate \\(F(s)=\\ln(\\ln s)\\).",
+    "my": "\\(F(s)=\\ln(\\ln s)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "53158771c63c": {
+    "en": "Differentiate \\(T(z)=2^z\\log_2 z\\).",
+    "my": "\\(T(z)=2^z\\log_2 z\\) ကို differentiate လုပ်ပါ။"
+  },
+  "ef4dc55956b4": {
+    "en": "Differentiate \\(y=\\ln|3-2x^5|\\).",
+    "my": "\\(y=\\ln|3-2x^5|\\) ကို differentiate လုပ်ပါ။"
+  },
+  "bfba04947fc8": {
+    "en": "Differentiate \\(y=\\ln\\big(e^{-x}+xe^{-x}\\big)\\).",
+    "my": "\\(y=\\ln\\big(e^{-x}+xe^{-x}\\big)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "31eda66cd740": {
+    "en": "Find \\(y'\\) and \\(y''\\) for \\(y=\\sqrt{x}\\,\\ln x\\).",
+    "my": "\\(y=\\sqrt{x}\\,\\ln x\\) အတွက် \\(y'\\) နှင့် \\(y''\\) ကို ရှာပါ။"
+  },
+  "ee6cf23d004e": {
+    "en": "\\(\\frac1x\\cdot2\\sqrt x=\\frac2{\\sqrt x}\\). Then \\(2-(\\ln x+2)=-\\ln x\\).",
+    "my": "\\(\\frac1x\\cdot2\\sqrt x=\\frac2{\\sqrt x}\\)။ ထို့နောက် \\(2-(\\ln x+2)=-\\ln x\\)။"
+  },
+  "6bfc8b6bd92e": {
+    "en": "Find the tangent line to \\(y=\\ln(x^2-3x+1)\\) at \\((3,0)\\).",
+    "my": "\\((3,0)\\) တွင် \\(y=\\ln(x^2-3x+1)\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "d81729e2bca9": {
+    "en": "Differentiate \\(y=x^{\\sin x}\\).",
+    "my": "\\(y=x^{\\sin x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "9a817c261685": {
+    "en": "Differentiate \\(y=x^{\\ln x}\\).",
+    "my": "\\(y=x^{\\ln x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "4f171a6e2450": {
+    "en": "Find \\(y'\\) if \\(y=\\ln(x^2+y^2)\\).",
+    "my": "\\(y=\\ln(x^2+y^2)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။"
+  },
+  "0ffea3f349c3": {
+    "en": "<p>\\(u=e^{2x}\\), \\(u'=2e^{2x}\\), \\(u^2=e^{4x}\\). So \\(y'=\\dfrac{2e^{2x}}{1+e^{4x}}\\).</p><p>At \\(x=0\\): \\(\\frac{2}{1+1}\\).</p><p class=\"ans\">Slope \\(=1\\)</p>",
+    "my": "<p>\\(u=e^{2x}\\)၊ \\(u'=2e^{2x}\\)၊ \\(u^2=e^{4x}\\)။ ထို့ကြောင့် \\(y'=\\dfrac{2e^{2x}}{1+e^{4x}}\\)။</p><p>\\(x=0\\) တွင်— \\(\\frac{2}{1+1}\\)။</p><p class=\"ans\">slope (လျှောစောက်) \\(=1\\)</p>"
+  },
+  "2045acf9816e": {
+    "en": "Prove that \\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\).",
+    "my": "\\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\) ကို သက်သေပြပါ။"
+  },
+  "38a717830219": {
+    "en": "<p>Rewrite \\(y=\\sin^{-1}x\\) as \\(\\sin y=x\\), then differentiate implicitly.</p>",
+    "my": "<p>\\(y=\\sin^{-1}x\\) ကို \\(\\sin y=x\\) အဖြစ် ပြန်ရေးပြီး implicit နည်းဖြင့် differentiate လုပ်ပါ။</p>"
+  },
+  "1dd992e6fca0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Strategy for every inverse-function proof: undo the inverse. If \\(y\\) is the angle whose sine is \\(x\\), then \\(\\sin y=x\\). The range of arcsin is \\([-\\frac\\pi2,\\frac\\pi2]\\); we will need it.</p>\\[\\begin{gathered}\\displaystyle y=\\sin^{-1}x\\iff \\sin y=x\\\\\\displaystyle -\\tfrac\\pi2\\le y\\le\\tfrac\\pi2\\end{gathered}\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to \\(x\\). Left side uses the chain rule because \\(y\\) depends on \\(x\\) (implicit differentiation).</p>\\[\\displaystyle \\cos y\\cdot y'=1\\]<p><strong>Step 3.</strong> Solve for \\(y'\\). But the answer must be in terms of \\(x\\), not \\(y\\).</p>\\[\\displaystyle y'=\\frac{1}{\\cos y}\\]<p><strong>Step 4.</strong> Pythagorean identity \\(\\sin^2y+\\cos^2y=1\\). We take the <b>positive</b> root because \\(\\cos y\\ge0\\) when \\(y\\in[-\\frac\\pi2,\\frac\\pi2]\\). That is why the range mattered.</p>\\[\\displaystyle \\cos y=\\sqrt{1-\\sin^2y}\\]<p><strong>Step 5.</strong> Replace \\(\\sin y\\) with \\(x\\) (from line 1).</p>\\[\\displaystyle \\cos y=\\sqrt{1-x^2}\\]<p><strong>Step 6.</strong> Substitute into line 3. Proof complete.</p>\\[\\displaystyle \\frac{d}{dx}\\sin^{-1}x=\\frac{1}{\\sqrt{1-x^2}}\\ \\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(\\cos y=\\sqrt{1-x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> inverse function (ဖန်ရှင်) သက်သေပြချက်တိုင်းအတွက် နည်းဗျူဟာ— inverse ကို ပြန်ဖြေပါ။ \\(y\\) သည် sine \\(x\\) ရှိသော ထောင့် ဖြစ်လျှင် \\(\\sin y=x\\)။ arcsin ၏ range သည် \\([-\\frac\\pi2,\\frac\\pi2]\\) ဖြစ်သည်၊ ၎င်းကို လိုအပ်မည်။</p>\\[\\begin{gathered}\\displaystyle y=\\sin^{-1}x\\iff \\sin y=x\\\\\\displaystyle -\\tfrac\\pi2\\le y\\le\\tfrac\\pi2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ \\(y\\) သည် \\(x\\) ပေါ် မူတည်သဖြင့် ဘယ်ဘက်တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) သုံးသည် (implicit differentiation (သွယ်ဝိုက် differentiation))။</p>\\[\\displaystyle \\cos y\\cdot y'=1\\]<p><strong>အဆင့် ၃။</strong> \\(y'\\) အတွက် ဖြေရှင်းပါ။ သို့သော် အဖြေသည် \\(y\\) ဖြင့် မဟုတ်ဘဲ \\(x\\) ဖြင့် ဖြစ်ရမည်။</p>\\[\\displaystyle y'=\\frac{1}{\\cos y}\\]<p><strong>အဆင့် ၄။</strong> Pythagorean identity \\(\\sin^2y+\\cos^2y=1\\)။ \\(y\\in[-\\frac\\pi2,\\frac\\pi2]\\) ဖြစ်လျှင် \\(\\cos y\\ge0\\) ဖြစ်သဖြင့် <b>အပေါင်း</b> root ကို ယူသည်။ ထို့ကြောင့် range အရေးကြီးခဲ့သည်။</p>\\[\\displaystyle \\cos y=\\sqrt{1-\\sin^2y}\\]<p><strong>အဆင့် ၅။</strong> \\(\\sin y\\) ကို \\(x\\) ဖြင့် အစားထိုးပါ (စာကြောင်း ၁ မှ)။</p>\\[\\displaystyle \\cos y=\\sqrt{1-x^2}\\]<p><strong>အဆင့် ၆။</strong> စာကြောင်း ၃ ထဲ အစားသွင်းပါ။ သက်သေပြချက် ပြီးဆုံးသည်။</p>\\[\\displaystyle \\frac{d}{dx}\\sin^{-1}x=\\frac{1}{\\sqrt{1-x^2}}\\ \\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(\\cos y=\\sqrt{1-x^2}\\)</li></ul></div>"
+  },
+  "bac957920295": {
+    "en": "<p>Let \\(y=\\sin^{-1}x\\), so \\(\\sin y=x\\) with \\(-\\frac\\pi2\\le y\\le\\frac\\pi2\\).</p><p>Differentiate implicitly: \\(\\cos y\\cdot y'=1\\Rightarrow y'=\\dfrac{1}{\\cos y}\\).</p><p>On \\([-\\frac\\pi2,\\frac\\pi2]\\), \\(\\cos y\\ge0\\), so \\(\\cos y=\\sqrt{1-\\sin^2y}=\\sqrt{1-x^2}\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\) ✓</p>",
+    "my": "<p>\\(y=\\sin^{-1}x\\) ဟု ထားပါ၊ ထို့ကြောင့် \\(-\\frac\\pi2\\le y\\le\\frac\\pi2\\) ဖြင့် \\(\\sin y=x\\)။</p><p>implicit နည်းဖြင့် differentiate လုပ်ပါ— \\(\\cos y\\cdot y'=1\\Rightarrow y'=\\dfrac{1}{\\cos y}\\)။</p><p>\\([-\\frac\\pi2,\\frac\\pi2]\\) ပေါ်တွင် \\(\\cos y\\ge0\\)၊ ထို့ကြောင့် \\(\\cos y=\\sqrt{1-\\sin^2y}=\\sqrt{1-x^2}\\)။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\) ✓</p>"
+  },
+  "cce568040ca8": {
+    "en": "Strategy for every inverse-function proof: undo the inverse. If \\(y\\) is the angle whose sine is \\(x\\), then \\(\\sin y=x\\). The range of arcsin is \\([-\\frac\\pi2,\\frac\\pi2]\\); we will need it.",
+    "my": "inverse function (ဖန်ရှင်) သက်သေပြချက်တိုင်းအတွက် နည်းဗျူဟာ— inverse ကို ပြန်ဖြေပါ။ \\(y\\) သည် sine \\(x\\) ရှိသော ထောင့် ဖြစ်လျှင် \\(\\sin y=x\\)။ arcsin ၏ range သည် \\([-\\frac\\pi2,\\frac\\pi2]\\) ဖြစ်သည်၊ ၎င်းကို လိုအပ်မည်။"
+  },
+  "fca947069801": {
+    "en": "Differentiate both sides with respect to \\(x\\). Left side uses the chain rule because \\(y\\) depends on \\(x\\) (implicit differentiation).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ \\(y\\) သည် \\(x\\) ပေါ် မူတည်သဖြင့် ဘယ်ဘက်တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) သုံးသည် (implicit differentiation (သွယ်ဝိုက် differentiation))။"
+  },
+  "d11b71e7bfb6": {
+    "en": "Solve for \\(y'\\). But the answer must be in terms of \\(x\\), not \\(y\\).",
+    "my": "\\(y'\\) အတွက် ဖြေရှင်းပါ။ သို့သော် အဖြေသည် \\(y\\) ဖြင့် မဟုတ်ဘဲ \\(x\\) ဖြင့် ဖြစ်ရမည်။"
+  },
+  "3baf4ca06ad1": {
+    "en": "Pythagorean identity \\(\\sin^2y+\\cos^2y=1\\). We take the <b>positive</b> root because \\(\\cos y\\ge0\\) when \\(y\\in[-\\frac\\pi2,\\frac\\pi2]\\). That is why the range mattered.",
+    "my": "Pythagorean identity \\(\\sin^2y+\\cos^2y=1\\)။ \\(y\\in[-\\frac\\pi2,\\frac\\pi2]\\) ဖြစ်လျှင် \\(\\cos y\\ge0\\) ဖြစ်သဖြင့် <b>အပေါင်း</b> root ကို ယူသည်။ ထို့ကြောင့် range အရေးကြီးခဲ့သည်။"
+  },
+  "b9cb04f8de83": {
+    "en": "Replace \\(\\sin y\\) with \\(x\\) (from line 1).",
+    "my": "\\(\\sin y\\) ကို \\(x\\) ဖြင့် အစားထိုးပါ (စာကြောင်း ၁ မှ)။"
+  },
+  "0fc0b3d3d3ae": {
+    "en": "Substitute into line 3. Proof complete.",
+    "my": "စာကြောင်း ၃ ထဲ အစားသွင်းပါ။ သက်သေပြချက် ပြီးဆုံးသည်။"
+  },
+  "7166efe5612a": {
+    "en": "Prove that \\(\\dfrac{d}{dx}\\cos^{-1}x=-\\dfrac{1}{\\sqrt{1-x^2}}\\).",
+    "my": "\\(\\dfrac{d}{dx}\\cos^{-1}x=-\\dfrac{1}{\\sqrt{1-x^2}}\\) ကို သက်သေပြပါ။"
+  },
+  "b2c6afe8a39c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Undo the inverse. Range of arccos is \\([0,\\pi]\\).</p>\\[\\begin{gathered}\\displaystyle y=\\cos^{-1}x\\iff\\cos y=x\\\\\\displaystyle 0\\le y\\le\\pi\\end{gathered}\\]<p><strong>Step 2.</strong> Differentiate implicitly. \\((\\cos y)'=-\\sin y\\cdot y'\\).</p>\\[\\displaystyle -\\sin y\\cdot y'=1\\]<p><strong>Step 3.</strong> Solve for \\(y'\\).</p>\\[\\displaystyle y'=-\\frac{1}{\\sin y}\\]<p><strong>Step 4.</strong> Positive root because \\(\\sin y\\ge0\\) on \\([0,\\pi]\\) (upper half of the unit circle). Then \\(\\cos y=x\\).</p>\\[\\displaystyle \\sin y=\\sqrt{1-\\cos^2y}=\\sqrt{1-x^2}\\]<p><strong>Step 5.</strong> Substitute. The minus came from \\((\\cos y)'=-\\sin y\\).</p>\\[\\displaystyle \\frac{d}{dx}\\cos^{-1}x=-\\frac{1}{\\sqrt{1-x^2}}\\ \\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(\\sin y=\\sqrt{1-x^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> inverse ကို ပြန်ဖြေပါ။ arccos ၏ range သည် \\([0,\\pi]\\) ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle y=\\cos^{-1}x\\iff\\cos y=x\\\\\\displaystyle 0\\le y\\le\\pi\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> implicit နည်းဖြင့် differentiate လုပ်ပါ။ \\((\\cos y)'=-\\sin y\\cdot y'\\)။</p>\\[\\displaystyle -\\sin y\\cdot y'=1\\]<p><strong>အဆင့် ၃။</strong> \\(y'\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle y'=-\\frac{1}{\\sin y}\\]<p><strong>အဆင့် ၄။</strong> \\([0,\\pi]\\) ပေါ်တွင် \\(\\sin y\\ge0\\) (unit circle (ယူနစ် စက်ဝိုင်း) ၏ အပေါ်တစ်ဝက်) ဖြစ်သဖြင့် အပေါင်း root။ ထို့နောက် \\(\\cos y=x\\)။</p>\\[\\displaystyle \\sin y=\\sqrt{1-\\cos^2y}=\\sqrt{1-x^2}\\]<p><strong>အဆင့် ၅။</strong> အစားသွင်းပါ။ အနုတ်သည် \\((\\cos y)'=-\\sin y\\) မှ လာသည်။</p>\\[\\displaystyle \\frac{d}{dx}\\cos^{-1}x=-\\frac{1}{\\sqrt{1-x^2}}\\ \\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-\\frac1{\\sqrt{1-x^2}}\\)</li><li>\\(\\sin y=\\sqrt{1-x^2}\\)</li></ul></div>"
+  },
+  "7ae1baa9da77": {
+    "en": "<p>Let \\(y=\\cos^{-1}x\\), so \\(\\cos y=x\\) with \\(0\\le y\\le\\pi\\).</p><p>Differentiate: \\(-\\sin y\\cdot y'=1\\Rightarrow y'=-\\dfrac{1}{\\sin y}\\).</p><p>On \\([0,\\pi]\\), \\(\\sin y\\ge0\\), so \\(\\sin y=\\sqrt{1-\\cos^2y}=\\sqrt{1-x^2}\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\cos^{-1}x=-\\dfrac{1}{\\sqrt{1-x^2}}\\) ✓</p>",
+    "my": "<p>\\(y=\\cos^{-1}x\\) ဟု ထားပါ၊ ထို့ကြောင့် \\(0\\le y\\le\\pi\\) ဖြင့် \\(\\cos y=x\\)။</p><p>differentiate လုပ်ပါ— \\(-\\sin y\\cdot y'=1\\Rightarrow y'=-\\dfrac{1}{\\sin y}\\)။</p><p>\\([0,\\pi]\\) ပေါ်တွင် \\(\\sin y\\ge0\\)၊ ထို့ကြောင့် \\(\\sin y=\\sqrt{1-\\cos^2y}=\\sqrt{1-x^2}\\)။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\cos^{-1}x=-\\dfrac{1}{\\sqrt{1-x^2}}\\) ✓</p>"
+  },
+  "61120f250a52": {
+    "en": "Undo the inverse. Range of arccos is \\([0,\\pi]\\).",
+    "my": "inverse ကို ပြန်ဖြေပါ။ arccos ၏ range သည် \\([0,\\pi]\\) ဖြစ်သည်။"
+  },
+  "fd17a539bd95": {
+    "en": "Differentiate implicitly. \\((\\cos y)'=-\\sin y\\cdot y'\\).",
+    "my": "implicit နည်းဖြင့် differentiate လုပ်ပါ။ \\((\\cos y)'=-\\sin y\\cdot y'\\)။"
+  },
+  "07092130e6e0": {
+    "en": "Solve for \\(y'\\).",
+    "my": "\\(y'\\) အတွက် ဖြေရှင်းပါ။"
+  },
+  "a287d34e9ed8": {
+    "en": "Positive root because \\(\\sin y\\ge0\\) on \\([0,\\pi]\\) (upper half of the unit circle). Then \\(\\cos y=x\\).",
+    "my": "\\([0,\\pi]\\) ပေါ်တွင် \\(\\sin y\\ge0\\) (unit circle (ယူနစ် စက်ဝိုင်း) ၏ အပေါ်တစ်ဝက်) ဖြစ်သဖြင့် အပေါင်း root။ ထို့နောက် \\(\\cos y=x\\)။"
+  },
+  "1b7a1b4ed570": {
+    "en": "Substitute. The minus came from \\((\\cos y)'=-\\sin y\\).",
+    "my": "အစားသွင်းပါ။ အနုတ်သည် \\((\\cos y)'=-\\sin y\\) မှ လာသည်။"
+  },
+  "c2f35b6d4bdc": {
+    "en": "(eˣ)² written as e^(x²)",
+    "my": "(eˣ)² ကို e^(x²) ဟု ရေးခြင်း"
+  },
+  "f316b89fc639": {
+    "en": "<p>\\((e^x)^2=e^{2x}\\). Squaring doubles the exponent; it doesn't square it.</p>",
+    "my": "<p>\\((e^x)^2=e^{2x}\\)။ နှစ်ထပ်တင်ခြင်းက ထပ်ကိန်းကို နှစ်ဆ ဖြစ်စေသည်၊ ထပ်ကိန်းကို နှစ်ထပ်မတင်ပါ။</p>"
+  },
+  "66c2a9e762a8": {
+    "en": "Forgetting u′",
+    "my": "u′ ကို မေ့ခြင်း"
+  },
+  "2a9148ad26f6": {
+    "en": "<p>\\(\\frac{d}{dx}\\tan^{-1}(3x)\\) is \\(\\frac{3}{1+9x^2}\\), not \\(\\frac{1}{1+9x^2}\\).</p>",
+    "my": "<p>\\(\\frac{d}{dx}\\tan^{-1}(3x)\\) သည် \\(\\frac{3}{1+9x^2}\\) ဖြစ်သည်၊ \\(\\frac{1}{1+9x^2}\\) မဟုတ်ပါ။</p>"
+  },
+  "eda46d18425f": {
+    "en": "Squaring only part of u",
+    "my": "u ၏ တစ်စိတ်တစ်ပိုင်းကိုသာ နှစ်ထပ်တင်ခြင်း"
+  },
+  "61c49d3a485c": {
+    "en": "<p>For \\(u=3x\\), \\(u^2=9x^2\\), not \\(3x^2\\).</p>",
+    "my": "<p>\\(u=3x\\) အတွက် \\(u^2=9x^2\\)၊ \\(3x^2\\) မဟုတ်ပါ။</p>"
+  },
+  "66f1cff6f543": {
+    "en": "tan⁻¹ is not 1/tan",
+    "my": "tan⁻¹ သည် 1/tan မဟုတ်"
+  },
+  "84b5673e45c3": {
+    "en": "<p>\\(\\tan^{-1}x\\) means arctan, the inverse function, not \\(\\cot x\\).</p>",
+    "my": "<p>\\(\\tan^{-1}x\\) ဆိုသည်မှာ arctan (inverse function (ဖန်ရှင်)) ဖြစ်သည်၊ \\(\\cot x\\) မဟုတ်ပါ။</p>"
+  },
+  "e30303d8e465": {
+    "en": "ln of a polynomial (§3.6 #3)",
+    "my": "polynomial ၏ ln (§3.6 #3)"
+  },
+  "d78b6c8a5398": {
+    "en": "<p>Differentiate \\(f(x)=\\ln(x^2+3x+5)\\).</p><ol class=\"steps\"><li>Inside \\(u=x^2+3x+5\\), \\(u'=2x+3\\).</li><li>\\(\\dfrac{u'}{u}\\): \\(f'(x)=\\dfrac{2x+3}{x^2+3x+5}\\).</li></ol>",
+    "my": "<p>\\(f(x)=\\ln(x^2+3x+5)\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>အတွင်း \\(u=x^2+3x+5\\)၊ \\(u'=2x+3\\)။</li><li>\\(\\dfrac{u'}{u}\\): \\(f'(x)=\\dfrac{2x+3}{x^2+3x+5}\\).</li></ol>"
+  },
+  "92d8f0b35cfd": {
+    "en": "Log laws first (§3.6 #24 style)",
+    "my": "log law များကို အရင် (§3.6 #24 ပုံစံ)"
+  },
+  "bdedc04dcd1f": {
+    "en": "<p>Differentiate \\(y=\\ln\\sqrt{\\dfrac{1+2x}{1-2x}}\\).</p><ol class=\"steps\"><li>Rewrite: \\(y=\\tfrac12\\big[\\ln(1+2x)-\\ln(1-2x)\\big]\\).</li><li>Differentiate each piece: \\(y'=\\tfrac12\\Big[\\dfrac{2}{1+2x}-\\dfrac{-2}{1-2x}\\Big]=\\dfrac{1}{1+2x}+\\dfrac{1}{1-2x}\\).</li><li>Combine: \\(y'=\\dfrac{(1-2x)+(1+2x)}{(1+2x)(1-2x)}=\\dfrac{2}{1-4x^2}\\).</li></ol>",
+    "my": "<p>\\(y=\\ln\\sqrt{\\dfrac{1+2x}{1-2x}}\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>ပြန်ရေးပါ— \\(y=\\tfrac12\\big[\\ln(1+2x)-\\ln(1-2x)\\big]\\)။</li><li>အပိုင်းတစ်ခုစီကို differentiate လုပ်ပါ— \\(y'=\\tfrac12\\Big[\\dfrac{2}{1+2x}-\\dfrac{-2}{1-2x}\\Big]=\\dfrac{1}{1+2x}+\\dfrac{1}{1-2x}\\)။</li><li>ပေါင်းပါ— \\(y'=\\dfrac{(1-2x)+(1+2x)}{(1+2x)(1-2x)}=\\dfrac{2}{1-4x^2}\\)။</li></ol>"
+  },
+  "9f1f5969e203": {
+    "en": "Variable to a variable power (§3.6 #49)",
+    "my": "variable ၏ variable ထပ်ကိန်း (§3.6 #49)"
+  },
+  "8ecbefd720b2": {
+    "en": "<p>Differentiate \\(y=x^x\\).</p><ol class=\"steps\"><li>\\(\\ln y=x\\ln x\\)</li><li>Differentiate: \\(\\dfrac{y'}{y}=1\\cdot\\ln x+x\\cdot\\dfrac1x=\\ln x+1\\)</li><li>Multiply by \\(y\\): \\(y'=x^x(\\ln x+1)\\).</li></ol>",
+    "my": "<p>\\(y=x^x\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>\\(\\ln y=x\\ln x\\)</li><li>differentiate လုပ်ပါ— \\(\\dfrac{y'}{y}=1\\cdot\\ln x+x\\cdot\\dfrac1x=\\ln x+1\\)</li><li>\\(y\\) ဖြင့် မြှောက်ပါ— \\(y'=x^x(\\ln x+1)\\)။</li></ol>"
+  },
+  "90947da6e544": {
+    "en": "Inverse trig with chain rule",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါသော inverse trig"
+  },
+  "e6cfdf8ff4b7": {
+    "en": "<p>Differentiate \\(y=\\tan^{-1}(x^2)\\).</p><ol class=\"steps\"><li>Outside: \\(\\tan^{-1}u\\to\\dfrac{1}{1+u^2}\\). Inside \\(u=x^2\\), \\(u'=2x\\).</li><li>\\(y'=\\dfrac{1}{1+(x^2)^2}\\cdot 2x=\\dfrac{2x}{1+x^4}\\).</li></ol>",
+    "my": "<p>\\(y=\\tan^{-1}(x^2)\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>အပြင်— \\(\\tan^{-1}u\\to\\dfrac{1}{1+u^2}\\)။ အတွင်း \\(u=x^2\\)၊ \\(u'=2x\\)။</li><li>\\(y'=\\dfrac{1}{1+(x^2)^2}\\cdot 2x=\\dfrac{2x}{1+x^4}\\).</li></ol>"
+  },
+  "efc985c20a39": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the structure: outer \\(\\sin(\\,\\cdot\\,)\\), inner \\(u=\\ln x\\).</p>\\[\\displaystyle f=\\sin(\\ln x)\\]<p><strong>Step 2.</strong> Derivative of \\(\\ln x\\).</p>\\[\\displaystyle u'=\\frac1x\\]<p><strong>Step 3.</strong> Chain rule: derivative of the outside (evaluated at the untouched inside) times derivative of the inside.</p>\\[\\displaystyle (\\sin u)'=\\cos u\\cdot u'\\]<p><strong>Step 4.</strong> Plug in \\(u\\) and \\(u'\\). Keep \\(\\ln x\\) inside the cosine; do not differentiate it there.</p>\\[\\displaystyle f'=\\cos(\\ln x)\\cdot\\frac1x\\]<p><strong>Step 5.</strong> Tidy into one fraction.</p>\\[\\displaystyle f'=\\frac{\\cos(\\ln x)}{x}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\ln x\\)</li><li>\\(u'=\\frac1x\\)</li><li>\\(f'=\\frac{\\cos(\\ln x)}x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဖွဲ့စည်းပုံကို ဖတ်ပါ— အပြင် \\(\\sin(\\,\\cdot\\,)\\)၊ အတွင်း \\(u=\\ln x\\)။</p>\\[\\displaystyle f=\\sin(\\ln x)\\]<p><strong>အဆင့် ၂။</strong> \\(\\ln x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle u'=\\frac1x\\]<p><strong>အဆင့် ၃။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (မထိရသေးသော အတွင်းတွင် တွက်) × အတွင်း၏ derivative ။</p>\\[\\displaystyle (\\sin u)'=\\cos u\\cdot u'\\]<p><strong>အဆင့် ၄။</strong> \\(u\\) နှင့် \\(u'\\) ကို အစားသွင်းပါ။ \\(\\ln x\\) ကို cosine ထဲ ထားပါ၊ ထိုနေရာတွင် differentiate မလုပ်ပါနှင့်။</p>\\[\\displaystyle f'=\\cos(\\ln x)\\cdot\\frac1x\\]<p><strong>အဆင့် ၅။</strong> အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် သပ်ရပ်အောင် ရေးပါ။</p>\\[\\displaystyle f'=\\frac{\\cos(\\ln x)}{x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\ln x\\)</li><li>\\(u'=\\frac1x\\)</li><li>\\(f'=\\frac{\\cos(\\ln x)}x\\)</li></ul></div>"
+  },
+  "59bdd265679d": {
+    "en": "<p>Outside \\(\\sin u\\), inside \\(u=\\ln x\\), \\(u'=\\tfrac1x\\).</p><p class=\"ans\">\\(f'(x)=\\dfrac{\\cos(\\ln x)}{x}\\)</p>",
+    "my": "<p>အပြင် \\(\\sin u\\)၊ အတွင်း \\(u=\\ln x\\)၊ \\(u'=\\tfrac1x\\)။</p><p class=\"ans\">\\(f'(x)=\\dfrac{\\cos(\\ln x)}{x}\\)</p>"
+  },
+  "2f08b85d8c85": {
+    "en": "Read the structure: outer \\(\\sin(\\,\\cdot\\,)\\), inner \\(u=\\ln x\\).",
+    "my": "ဖွဲ့စည်းပုံကို ဖတ်ပါ— အပြင် \\(\\sin(\\,\\cdot\\,)\\)၊ အတွင်း \\(u=\\ln x\\)။"
+  },
+  "5435d3d61788": {
+    "en": "Derivative of \\(\\ln x\\).",
+    "my": "\\(\\ln x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "fa2cd594a9f7": {
+    "en": "Chain rule: derivative of the outside (evaluated at the untouched inside) times derivative of the inside.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (မထိရသေးသော အတွင်းတွင် တွက်) × အတွင်း၏ derivative ။"
+  },
+  "2de0dbcc186a": {
+    "en": "Plug in \\(u\\) and \\(u'\\). Keep \\(\\ln x\\) inside the cosine; do not differentiate it there.",
+    "my": "\\(u\\) နှင့် \\(u'\\) ကို အစားသွင်းပါ။ \\(\\ln x\\) ကို cosine ထဲ ထားပါ၊ ထိုနေရာတွင် differentiate မလုပ်ပါနှင့်။"
+  },
+  "f47667e55f7a": {
+    "en": "Tidy into one fraction.",
+    "my": "အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် သပ်ရပ်အောင် ရေးပါ။"
+  },
+  "0b1c99f9ebfa": {
+    "en": "<p>Split the product with \\(\\ln(ab)=\\ln a+\\ln b\\), and remember \\(\\ln e^{k}=k\\).</p>",
+    "my": "<p>\\(\\ln(ab)=\\ln a+\\ln b\\) ဖြင့် မြှောက်လဒ်ကို ခွဲပြီး \\(\\ln e^{k}=k\\) ကို သတိရပါ။</p>"
+  },
+  "6fb6866a23fe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Before differentiating a log, ask: can log laws make it simpler? A product inside a log splits into a sum.</p>\\[\\displaystyle g=\\ln\\big(x\\,e^{-2x}\\big)\\]<p><strong>Step 2.</strong> Log law: \\(\\ln(ab)=\\ln a+\\ln b\\).</p>\\[\\displaystyle g=\\ln x+\\ln e^{-2x}\\]<p><strong>Step 3.</strong> \\(\\ln\\) and \\(e\\) undo each other: \\(\\ln e^{k}=k\\).</p>\\[\\displaystyle g=\\ln x-2x\\]<p><strong>Step 4.</strong> Now it is easy: \\((\\ln x)'=\\frac1x\\), \\((-2x)'=-2\\). No chain or product rule needed.</p>\\[\\displaystyle g'=\\frac1x-2\\]<p><strong>What you found:</strong></p><ul><li>\\(g=\\ln x-2x\\)</li><li>\\(g'=\\frac1x-2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> log ကို differentiate မလုပ်မီ မေးပါ— log law များက ပိုရိုးရှင်းအောင် လုပ်ပေးနိုင်သလား။ log ထဲရှိ မြှောက်လဒ်သည် ပေါင်းလဒ်အဖြစ် ခွဲနိုင်သည်။</p>\\[\\displaystyle g=\\ln\\big(x\\,e^{-2x}\\big)\\]<p><strong>အဆင့် ၂။</strong> log law— \\(\\ln(ab)=\\ln a+\\ln b\\)။</p>\\[\\displaystyle g=\\ln x+\\ln e^{-2x}\\]<p><strong>အဆင့် ၃။</strong> \\(\\ln\\) နှင့် \\(e\\) သည် တစ်ခုကို တစ်ခု ပြန်ဖြေသည်— \\(\\ln e^{k}=k\\)။</p>\\[\\displaystyle g=\\ln x-2x\\]<p><strong>အဆင့် ၄။</strong> ယခု လွယ်ပြီ— \\((\\ln x)'=\\frac1x\\)၊ \\((-2x)'=-2\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) သို့မဟုတ် product rule (မြှောက်လဒ် စည်းမျဉ်း) မလိုပါ။</p>\\[\\displaystyle g'=\\frac1x-2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g=\\ln x-2x\\)</li><li>\\(g'=\\frac1x-2\\)</li></ul></div>"
+  },
+  "0095debf8f66": {
+    "en": "<p>Log laws first: \\(g(x)=\\ln x+\\ln e^{-2x}=\\ln x-2x\\).</p><p class=\"ans\">\\(g'(x)=\\dfrac1x-2\\)</p>",
+    "my": "<p>log law များကို အရင်— \\(g(x)=\\ln x+\\ln e^{-2x}=\\ln x-2x\\)။</p><p class=\"ans\">\\(g'(x)=\\dfrac1x-2\\)</p>"
+  },
+  "8c0588903d53": {
+    "en": "Before differentiating a log, ask: can log laws make it simpler? A product inside a log splits into a sum.",
+    "my": "log ကို differentiate မလုပ်မီ မေးပါ— log law များက ပိုရိုးရှင်းအောင် လုပ်ပေးနိုင်သလား။ log ထဲရှိ မြှောက်လဒ်သည် ပေါင်းလဒ်အဖြစ် ခွဲနိုင်သည်။"
+  },
+  "12498e5df1ca": {
+    "en": "Log law: \\(\\ln(ab)=\\ln a+\\ln b\\).",
+    "my": "log law— \\(\\ln(ab)=\\ln a+\\ln b\\)။"
+  },
+  "b7ede16196f4": {
+    "en": "\\(\\ln\\) and \\(e\\) undo each other: \\(\\ln e^{k}=k\\).",
+    "my": "\\(\\ln\\) နှင့် \\(e\\) သည် တစ်ခုကို တစ်ခု ပြန်ဖြေသည်— \\(\\ln e^{k}=k\\)။"
+  },
+  "40e3f2ee120c": {
+    "en": "Now it is easy: \\((\\ln x)'=\\frac1x\\), \\((-2x)'=-2\\). No chain or product rule needed.",
+    "my": "ယခု လွယ်ပြီ— \\((\\ln x)'=\\frac1x\\)၊ \\((-2x)'=-2\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) သို့မဟုတ် product rule (မြှောက်လဒ် စည်းမျဉ်း) မလိုပါ။"
+  },
+  "2a7907ecdfc8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A log with base 8, not \\(e\\). Inner \\(u=x^2+3x\\).</p>\\[\\displaystyle y=\\log_8\\big(x^2+3x\\big)\\]<p><strong>Step 2.</strong> Power rule term by term.</p>\\[\\displaystyle u'=2x+3\\]<p><strong>Step 3.</strong> Rule: same as \\(\\ln\\) but divide by an extra \\(\\ln b\\). Reason: \\(\\log_b u=\\frac{\\ln u}{\\ln b}\\), and \\(\\ln b\\) is just a constant.</p>\\[\\displaystyle \\big(\\log_b u\\big)'=\\frac{u'}{u\\,\\ln b}\\]<p><strong>Step 4.</strong> Substitute with \\(b=8\\).</p>\\[\\displaystyle y'=\\frac{2x+3}{(x^2+3x)\\ln8}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=x^2+3x\\)</li><li>\\(u'=2x+3\\)</li><li>\\(y'=\\frac{2x+3}{(x^2+3x)\\ln8}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(e\\) မဟုတ်ဘဲ အခြေ 8 ရှိသော log။ အတွင်း \\(u=x^2+3x\\)။</p>\\[\\displaystyle y=\\log_8\\big(x^2+3x\\big)\\]<p><strong>အဆင့် ၂။</strong> term တစ်ခုချင်း power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle u'=2x+3\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း— \\(\\ln\\) နှင့် အတူတူ ဖြစ်သော်လည်း \\(\\ln b\\) ဖြင့် ထပ်စားပါ။ အကြောင်း— \\(\\log_b u=\\frac{\\ln u}{\\ln b}\\)၊ \\(\\ln b\\) သည် ကိန်းသေသာ ဖြစ်သည်။</p>\\[\\displaystyle \\big(\\log_b u\\big)'=\\frac{u'}{u\\,\\ln b}\\]<p><strong>အဆင့် ၄။</strong> \\(b=8\\) ဖြင့် အစားသွင်းပါ။</p>\\[\\displaystyle y'=\\frac{2x+3}{(x^2+3x)\\ln8}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=x^2+3x\\)</li><li>\\(u'=2x+3\\)</li><li>\\(y'=\\frac{2x+3}{(x^2+3x)\\ln8}\\)</li></ul></div>"
+  },
+  "3ac10329168e": {
+    "en": "A log with base 8, not \\(e\\). Inner \\(u=x^2+3x\\).",
+    "my": "\\(e\\) မဟုတ်ဘဲ အခြေ 8 ရှိသော log။ အတွင်း \\(u=x^2+3x\\)။"
+  },
+  "a1cc436fc517": {
+    "en": "Power rule term by term.",
+    "my": "term တစ်ခုချင်း power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "2bbbdd33f237": {
+    "en": "Rule: same as \\(\\ln\\) but divide by an extra \\(\\ln b\\). Reason: \\(\\log_b u=\\frac{\\ln u}{\\ln b}\\), and \\(\\ln b\\) is just a constant.",
+    "my": "စည်းမျဉ်း— \\(\\ln\\) နှင့် အတူတူ ဖြစ်သော်လည်း \\(\\ln b\\) ဖြင့် ထပ်စားပါ။ အကြောင်း— \\(\\log_b u=\\frac{\\ln u}{\\ln b}\\)၊ \\(\\ln b\\) သည် ကိန်းသေသာ ဖြစ်သည်။"
+  },
+  "62445b13023b": {
+    "en": "Substitute with \\(b=8\\).",
+    "my": "\\(b=8\\) ဖြင့် အစားသွင်းပါ။"
+  },
+  "3bf6c02792d8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Log of a log. Outer \\(\\ln\\), inner \\(u=\\ln s\\).</p>\\[\\displaystyle F=\\ln(\\ln s)\\]<p><strong>Step 2.</strong> Derivative of the inner log.</p>\\[\\displaystyle u'=\\frac1s\\]<p><strong>Step 3.</strong> Rule \\((\\ln u)'=\\frac{u'}{u}\\).</p>\\[\\displaystyle F'=\\frac{u'}{u}=\\frac{1/s}{\\ln s}\\]<p><strong>Step 4.</strong> Move the \\(s\\) down.</p>\\[\\displaystyle F'=\\frac{1}{s\\ln s}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\ln s\\)</li><li>\\(u'=\\frac1s\\)</li><li>\\(F'=\\frac1{s\\ln s}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> log ၏ log။ အပြင် \\(\\ln\\)၊ အတွင်း \\(u=\\ln s\\)။</p>\\[\\displaystyle F=\\ln(\\ln s)\\]<p><strong>အဆင့် ၂။</strong> အတွင်း log ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle u'=\\frac1s\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း \\((\\ln u)'=\\frac{u'}{u}\\)။</p>\\[\\displaystyle F'=\\frac{u'}{u}=\\frac{1/s}{\\ln s}\\]<p><strong>အဆင့် ၄။</strong> \\(s\\) ကို အောက်သို့ ရွှေ့ပါ။</p>\\[\\displaystyle F'=\\frac{1}{s\\ln s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\ln s\\)</li><li>\\(u'=\\frac1s\\)</li><li>\\(F'=\\frac1{s\\ln s}\\)</li></ul></div>"
+  },
+  "559fe965dacc": {
+    "en": "<p>Inside \\(u=\\ln s\\), \\(u'=\\tfrac1s\\). So \\(F'=\\dfrac{1/s}{\\ln s}\\).</p><p class=\"ans\">\\(F'(s)=\\dfrac{1}{s\\ln s}\\)</p>",
+    "my": "<p>အတွင်း \\(u=\\ln s\\)၊ \\(u'=\\tfrac1s\\)။ ထို့ကြောင့် \\(F'=\\dfrac{1/s}{\\ln s}\\)။</p><p class=\"ans\">\\(F'(s)=\\dfrac{1}{s\\ln s}\\)</p>"
+  },
+  "8f217be5ba26": {
+    "en": "Log of a log. Outer \\(\\ln\\), inner \\(u=\\ln s\\).",
+    "my": "log ၏ log။ အပြင် \\(\\ln\\)၊ အတွင်း \\(u=\\ln s\\)။"
+  },
+  "81479316337f": {
+    "en": "Derivative of the inner log.",
+    "my": "အတွင်း log ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "e6914c1ff7a4": {
+    "en": "Rule \\((\\ln u)'=\\frac{u'}{u}\\).",
+    "my": "စည်းမျဉ်း \\((\\ln u)'=\\frac{u'}{u}\\)။"
+  },
+  "4727846fca8d": {
+    "en": "Move the \\(s\\) down.",
+    "my": "\\(s\\) ကို အောက်သို့ ရွှေ့ပါ။"
+  },
+  "abe0f70df6a2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A product, so product rule.</p>\\[\\displaystyle T=\\underbrace{2^z}_{f}\\cdot\\underbrace{\\log_2z}_{g}\\]<p><strong>Step 2.</strong> Rule: \\((b^z)'=b^z\\ln b\\). Like \\(e^z\\), but with an extra \\(\\ln b\\) multiplied.</p>\\[\\displaystyle f'=2^z\\ln2\\]<p><strong>Step 3.</strong> Rule: \\((\\log_b z)'=\\frac1{z\\ln b}\\). Notice: exponentials <b>multiply</b> by \\(\\ln b\\), logs <b>divide</b> by it.</p>\\[\\displaystyle g'=\\frac{1}{z\\ln2}\\]<p><strong>Step 4.</strong> Product rule.</p>\\[\\displaystyle T'=f'g+fg'\\]<p><strong>Step 5.</strong> Substitute.</p>\\[\\displaystyle T'=2^z\\ln2\\,\\log_2z+\\frac{2^z}{z\\ln2}\\]<p><strong>What you found:</strong></p><ul><li>\\(f=2^z\\)</li><li>\\(g=\\log_2 z\\)</li><li>\\(f'=2^z\\ln2\\)</li><li>\\(g'=\\frac1{z\\ln2}\\)</li><li>\\(T'=2^z\\ln2\\log_2z+\\frac{2^z}{z\\ln2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မြှောက်လဒ် ဖြစ်၍ product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle T=\\underbrace{2^z}_{f}\\cdot\\underbrace{\\log_2z}_{g}\\]<p><strong>အဆင့် ၂။</strong> စည်းမျဉ်း— \\((b^z)'=b^z\\ln b\\)။ \\(e^z\\) နှင့် တူသော်လည်း \\(\\ln b\\) ကို ထပ်မြှောက်ထားသည်။</p>\\[\\displaystyle f'=2^z\\ln2\\]<p><strong>အဆင့် ၃။</strong> စည်းမျဉ်း— \\((\\log_b z)'=\\frac1{z\\ln b}\\)။ သတိပြုပါ— exponential များသည် \\(\\ln b\\) ဖြင့် <b>မြှောက်</b>ပြီး log များသည် ၎င်းဖြင့် <b>စား</b>သည်။</p>\\[\\displaystyle g'=\\frac{1}{z\\ln2}\\]<p><strong>အဆင့် ၄။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle T'=f'g+fg'\\]<p><strong>အဆင့် ၅။</strong> အစားသွင်းပါ။</p>\\[\\displaystyle T'=2^z\\ln2\\,\\log_2z+\\frac{2^z}{z\\ln2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f=2^z\\)</li><li>\\(g=\\log_2 z\\)</li><li>\\(f'=2^z\\ln2\\)</li><li>\\(g'=\\frac1{z\\ln2}\\)</li><li>\\(T'=2^z\\ln2\\log_2z+\\frac{2^z}{z\\ln2}\\)</li></ul></div>"
+  },
+  "624f69b6f045": {
+    "en": "<p>Product rule with \\((2^z)'=2^z\\ln2\\) and \\((\\log_2 z)'=\\dfrac{1}{z\\ln 2}\\).</p><p class=\"ans\">\\(T'(z)=2^z\\ln 2\\,\\log_2 z+\\dfrac{2^z}{z\\ln 2}\\)</p>",
+    "my": "<p>\\((2^z)'=2^z\\ln2\\) နှင့် \\((\\log_2 z)'=\\dfrac{1}{z\\ln 2}\\) ဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p><p class=\"ans\">\\(T'(z)=2^z\\ln 2\\,\\log_2 z+\\dfrac{2^z}{z\\ln 2}\\)</p>"
+  },
+  "81e419faa336": {
+    "en": "Rule: \\((b^z)'=b^z\\ln b\\). Like \\(e^z\\), but with an extra \\(\\ln b\\) multiplied.",
+    "my": "စည်းမျဉ်း— \\((b^z)'=b^z\\ln b\\)။ \\(e^z\\) နှင့် တူသော်လည်း \\(\\ln b\\) ကို ထပ်မြှောက်ထားသည်။"
+  },
+  "3ae4ca3535e9": {
+    "en": "Rule: \\((\\log_b z)'=\\frac1{z\\ln b}\\). Notice: exponentials <b>multiply</b> by \\(\\ln b\\), logs <b>divide</b> by it.",
+    "my": "စည်းမျဉ်း— \\((\\log_b z)'=\\frac1{z\\ln b}\\)။ သတိပြုပါ— exponential များသည် \\(\\ln b\\) ဖြင့် <b>မြှောက်</b>ပြီး log များသည် ၎င်းဖြင့် <b>စား</b>သည်။"
+  },
+  "9c7ed374f8a2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Absolute value inside \\(\\ln\\). Good news: \\(\\ln|u|\\) has the same derivative as \\(\\ln u\\), namely \\(\\frac{u'}{u}\\).</p>\\[\\displaystyle y=\\ln|3-2x^5|\\]<p><strong>Step 2.</strong> \\((-2x^5)'=-2\\cdot5x^4\\).</p>\\[\\displaystyle u'=-10x^4\\]<p><strong>Step 3.</strong> Apply \\(\\frac{u'}{u}\\). Drop the absolute value bars in the answer.</p>\\[\\displaystyle y'=\\frac{-10x^4}{3-2x^5}\\]<p><strong>Step 4.</strong> Optional: multiply top and bottom by \\(-1\\) to remove the leading minus.</p>\\[\\displaystyle y'=\\frac{10x^4}{2x^5-3}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=3-2x^5\\)</li><li>\\(u'=-10x^4\\)</li><li>\\(y'=\\frac{10x^4}{2x^5-3}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\ln\\) ထဲတွင် absolute value။ သတင်းကောင်း— \\(\\ln|u|\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\ln u\\) နှင့် တူပြီး \\(\\frac{u'}{u}\\) ဖြစ်သည်။</p>\\[\\displaystyle y=\\ln|3-2x^5|\\]<p><strong>အဆင့် ၂။</strong> \\((-2x^5)'=-2\\cdot5x^4\\).</p>\\[\\displaystyle u'=-10x^4\\]<p><strong>အဆင့် ၃။</strong> \\(\\frac{u'}{u}\\) ကို သုံးပါ။ အဖြေတွင် absolute value ကွင်းကို ဖြုတ်ပါ။</p>\\[\\displaystyle y'=\\frac{-10x^4}{3-2x^5}\\]<p><strong>အဆင့် ၄။</strong> ရွေးချယ်နိုင်သည်— ရှေ့ဆုံး အနုတ်ကို ဖယ်ရန် အပေါ်နှင့် အောက်ကို \\(-1\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=\\frac{10x^4}{2x^5-3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=3-2x^5\\)</li><li>\\(u'=-10x^4\\)</li><li>\\(y'=\\frac{10x^4}{2x^5-3}\\)</li></ul></div>"
+  },
+  "cd62e9becc23": {
+    "en": "<p>\\(\\ln|u|\\) has the same derivative \\(\\dfrac{u'}{u}\\). Here \\(u'=-10x^4\\).</p><p class=\"ans\">\\(y'=\\dfrac{-10x^4}{3-2x^5}=\\dfrac{10x^4}{2x^5-3}\\)</p>",
+    "my": "<p>\\(\\ln|u|\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\dfrac{u'}{u}\\) အတူတူ ဖြစ်သည်။ ဤနေရာတွင် \\(u'=-10x^4\\)။</p><p class=\"ans\">\\(y'=\\dfrac{-10x^4}{3-2x^5}=\\dfrac{10x^4}{2x^5-3}\\)</p>"
+  },
+  "596a268a49f0": {
+    "en": "Absolute value inside \\(\\ln\\). Good news: \\(\\ln|u|\\) has the same derivative as \\(\\ln u\\), namely \\(\\frac{u'}{u}\\).",
+    "my": "\\(\\ln\\) ထဲတွင် absolute value။ သတင်းကောင်း— \\(\\ln|u|\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\ln u\\) နှင့် တူပြီး \\(\\frac{u'}{u}\\) ဖြစ်သည်။"
+  },
+  "e9d51d09f031": {
+    "en": "Apply \\(\\frac{u'}{u}\\). Drop the absolute value bars in the answer.",
+    "my": "\\(\\frac{u'}{u}\\) ကို သုံးပါ။ အဖြေတွင် absolute value ကွင်းကို ဖြုတ်ပါ။"
+  },
+  "da4a20a65369": {
+    "en": "Optional: multiply top and bottom by \\(-1\\) to remove the leading minus.",
+    "my": "ရွေးချယ်နိုင်သည်— ရှေ့ဆုံး အနုတ်ကို ဖယ်ရန် အပေါ်နှင့် အောက်ကို \\(-1\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "efd2b90f2203": {
+    "en": "<p>Factor \\(e^{-x}\\) out of the inside, then use log laws.</p>",
+    "my": "<p>အတွင်းမှ \\(e^{-x}\\) ကို factor ထုတ်ပြီး log law များကို သုံးပါ။</p>"
+  },
+  "71fa45528ec1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Messy inside. Look for a common factor first.</p>\\[\\displaystyle y=\\ln\\big(e^{-x}+xe^{-x}\\big)\\]<p><strong>Step 2.</strong> Factor out \\(e^{-x}\\).</p>\\[\\displaystyle y=\\ln\\big(e^{-x}(1+x)\\big)\\]<p><strong>Step 3.</strong> Log of a product splits; \\(\\ln e^{-x}=-x\\).</p>\\[\\displaystyle y=\\ln e^{-x}+\\ln(1+x)=-x+\\ln(1+x)\\]<p><strong>Step 4.</strong> Differentiate the simpler form term by term.</p>\\[\\displaystyle y'=-1+\\frac{1}{1+x}\\]<p><strong>Step 5.</strong> Common denominator.</p>\\[\\displaystyle y'=\\frac{-(1+x)+1}{1+x}\\]<p><strong>Step 6.</strong> Simplify the top: \\(-1-x+1=-x\\).</p>\\[\\displaystyle y'=-\\frac{x}{1+x}\\]<p><strong>What you found:</strong></p><ul><li>\\(y=-x+\\ln(1+x)\\)</li><li>\\(y'=-\\frac{x}{1+x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း ရှုပ်ထွေးသည်။ ဘုံ factor ကို အရင် ရှာပါ။</p>\\[\\displaystyle y=\\ln\\big(e^{-x}+xe^{-x}\\big)\\]<p><strong>အဆင့် ၂။</strong> \\(e^{-x}\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle y=\\ln\\big(e^{-x}(1+x)\\big)\\]<p><strong>အဆင့် ၃။</strong> မြှောက်လဒ်၏ log ကို ခွဲနိုင်သည်၊ \\(\\ln e^{-x}=-x\\)။</p>\\[\\displaystyle y=\\ln e^{-x}+\\ln(1+x)=-x+\\ln(1+x)\\]<p><strong>အဆင့် ၄။</strong> ပိုရိုးရှင်းသော ပုံစံကို term တစ်ခုချင်း differentiate လုပ်ပါ။</p>\\[\\displaystyle y'=-1+\\frac{1}{1+x}\\]<p><strong>အဆင့် ၅။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle y'=\\frac{-(1+x)+1}{1+x}\\]<p><strong>အဆင့် ၆။</strong> အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ— \\(-1-x+1=-x\\)။</p>\\[\\displaystyle y'=-\\frac{x}{1+x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y=-x+\\ln(1+x)\\)</li><li>\\(y'=-\\frac{x}{1+x}\\)</li></ul></div>"
+  },
+  "3dcb5f7e2bbb": {
+    "en": "<p>Factor inside: \\(e^{-x}(1+x)\\). Then \\(y=\\ln e^{-x}+\\ln(1+x)=-x+\\ln(1+x)\\).</p><p>\\(y'=-1+\\dfrac{1}{1+x}=\\dfrac{-(1+x)+1}{1+x}\\).</p><p class=\"ans\">\\(y'=-\\dfrac{x}{1+x}\\)</p>",
+    "my": "<p>အတွင်းကို factor ခွဲပါ— \\(e^{-x}(1+x)\\)။ ထို့နောက် \\(y=\\ln e^{-x}+\\ln(1+x)=-x+\\ln(1+x)\\)။</p><p>\\(y'=-1+\\dfrac{1}{1+x}=\\dfrac{-(1+x)+1}{1+x}\\).</p><p class=\"ans\">\\(y'=-\\dfrac{x}{1+x}\\)</p>"
+  },
+  "acfd3c876f98": {
+    "en": "Messy inside. Look for a common factor first.",
+    "my": "အတွင်း ရှုပ်ထွေးသည်။ ဘုံ factor ကို အရင် ရှာပါ။"
+  },
+  "7cb7cb2915b7": {
+    "en": "Factor out \\(e^{-x}\\).",
+    "my": "\\(e^{-x}\\) ကို factor ထုတ်ပါ။"
+  },
+  "0a86ac1743ee": {
+    "en": "Log of a product splits; \\(\\ln e^{-x}=-x\\).",
+    "my": "မြှောက်လဒ်၏ log ကို ခွဲနိုင်သည်၊ \\(\\ln e^{-x}=-x\\)။"
+  },
+  "16aafcf97859": {
+    "en": "Differentiate the simpler form term by term.",
+    "my": "ပိုရိုးရှင်းသော ပုံစံကို term တစ်ခုချင်း differentiate လုပ်ပါ။"
+  },
+  "816aa796e50f": {
+    "en": "Simplify the top: \\(-1-x+1=-x\\).",
+    "my": "အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ— \\(-1-x+1=-x\\)။"
+  },
+  "fda79369f42c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule for \\(y'\\).</p>\\[\\displaystyle y=\\underbrace{\\sqrt x}_{f}\\cdot\\underbrace{\\ln x}_{g}\\]<p><strong>Step 2.</strong> \\(f'g+fg'\\).</p>\\[\\displaystyle y'=\\frac{\\ln x}{2\\sqrt x}+\\sqrt x\\cdot\\frac1x\\]<p><strong>Step 3.</strong> Simplify the second term and rewrite it over \\(2\\sqrt x\\) so the fractions can be added.</p>\\[\\displaystyle \\sqrt x\\cdot\\frac1x=\\frac{1}{\\sqrt x}=\\frac{2}{2\\sqrt x}\\]<p><strong>Step 4.</strong> Add the numerators.</p>\\[\\displaystyle y'=\\frac{\\ln x+2}{2\\sqrt x}\\]<p><strong>Step 5.</strong> Quotient rule on \\(y'\\): (bottom·top′ − top·bottom′)/bottom². Top′ \\(=\\frac1x\\), bottom′ \\(=(2\\sqrt x)'=\\frac1{\\sqrt x}\\).</p>\\[\\displaystyle y''=\\frac{\\frac1x\\cdot2\\sqrt x-(\\ln x+2)\\cdot\\frac1{\\sqrt x}}{(2\\sqrt x)^2}\\]<p><strong>Step 6.</strong> \\(\\frac1x\\cdot2\\sqrt x=\\frac2{\\sqrt x}\\). Then \\(2-(\\ln x+2)=-\\ln x\\).</p>\\[\\displaystyle =\\frac{\\frac{2}{\\sqrt x}-\\frac{\\ln x+2}{\\sqrt x}}{4x}=\\frac{-\\ln x}{\\sqrt x\\cdot4x}\\]<p><strong>Step 7.</strong> \\(x\\sqrt x=x^{3/2}\\).</p>\\[\\displaystyle y''=-\\frac{\\ln x}{4x^{3/2}}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac1{2\\sqrt x}\\)</li><li>\\(g'=\\frac1x\\)</li><li>\\(y'=\\frac{\\ln x+2}{2\\sqrt x}\\)</li><li>\\(y''=-\\frac{\\ln x}{4x^{3/2}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(y'\\) အတွက် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y=\\underbrace{\\sqrt x}_{f}\\cdot\\underbrace{\\ln x}_{g}\\]<p><strong>အဆင့် ၂။</strong> \\(f'g+fg'\\).</p>\\[\\displaystyle y'=\\frac{\\ln x}{2\\sqrt x}+\\sqrt x\\cdot\\frac1x\\]<p><strong>အဆင့် ၃။</strong> အပိုင်းကိန်းများ ပေါင်းနိုင်စေရန် ဒုတိယ term ကို ရိုးရှင်းအောင် လုပ်ပြီး \\(2\\sqrt x\\) ပေါ်တွင် ပြန်ရေးပါ။</p>\\[\\displaystyle \\sqrt x\\cdot\\frac1x=\\frac{1}{\\sqrt x}=\\frac{2}{2\\sqrt x}\\]<p><strong>အဆင့် ၄။</strong> numerator (ပိုင်းဝေ) များကို ပေါင်းပါ။</p>\\[\\displaystyle y'=\\frac{\\ln x+2}{2\\sqrt x}\\]<p><strong>အဆင့် ၅။</strong> \\(y'\\) တွင် quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။ အပေါ်′ \\(=\\frac1x\\)၊ အောက်′ \\(=(2\\sqrt x)'=\\frac1{\\sqrt x}\\)။</p>\\[\\displaystyle y''=\\frac{\\frac1x\\cdot2\\sqrt x-(\\ln x+2)\\cdot\\frac1{\\sqrt x}}{(2\\sqrt x)^2}\\]<p><strong>အဆင့် ၆။</strong> \\(\\frac1x\\cdot2\\sqrt x=\\frac2{\\sqrt x}\\)။ ထို့နောက် \\(2-(\\ln x+2)=-\\ln x\\)။</p>\\[\\displaystyle =\\frac{\\frac{2}{\\sqrt x}-\\frac{\\ln x+2}{\\sqrt x}}{4x}=\\frac{-\\ln x}{\\sqrt x\\cdot4x}\\]<p><strong>အဆင့် ၇။</strong> \\(x\\sqrt x=x^{3/2}\\).</p>\\[\\displaystyle y''=-\\frac{\\ln x}{4x^{3/2}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac1{2\\sqrt x}\\)</li><li>\\(g'=\\frac1x\\)</li><li>\\(y'=\\frac{\\ln x+2}{2\\sqrt x}\\)</li><li>\\(y''=-\\frac{\\ln x}{4x^{3/2}}\\)</li></ul></div>"
+  },
+  "81f7aa518f76": {
+    "en": "<p>\\(y'=\\dfrac{1}{2\\sqrt x}\\ln x+\\sqrt x\\cdot\\dfrac1x=\\dfrac{\\ln x+2}{2\\sqrt x}\\).</p><p>Quotient rule: \\(y''=\\dfrac{\\frac1x\\cdot2\\sqrt x-(\\ln x+2)\\cdot\\frac{1}{\\sqrt x}}{4x}=\\dfrac{2-\\ln x-2}{4x\\sqrt x}\\).</p><p class=\"ans\">\\(y'=\\dfrac{\\ln x+2}{2\\sqrt x}\\), \\(y''=-\\dfrac{\\ln x}{4x^{3/2}}\\)</p>",
+    "my": "<p>\\(y'=\\dfrac{1}{2\\sqrt x}\\ln x+\\sqrt x\\cdot\\dfrac1x=\\dfrac{\\ln x+2}{2\\sqrt x}\\).</p><p>quotient rule (စားလဒ် စည်းမျဉ်း)— \\(y''=\\dfrac{\\frac1x\\cdot2\\sqrt x-(\\ln x+2)\\cdot\\frac{1}{\\sqrt x}}{4x}=\\dfrac{2-\\ln x-2}{4x\\sqrt x}\\)။</p><p class=\"ans\">\\(y'=\\dfrac{\\ln x+2}{2\\sqrt x}\\), \\(y''=-\\dfrac{\\ln x}{4x^{3/2}}\\)</p>"
+  },
+  "b70b680ebfe0": {
+    "en": "Product rule for \\(y'\\).",
+    "my": "\\(y'\\) အတွက် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "c8c88c35bb0c": {
+    "en": "Simplify the second term and rewrite it over \\(2\\sqrt x\\) so the fractions can be added.",
+    "my": "အပိုင်းကိန်းများ ပေါင်းနိုင်စေရန် ဒုတိယ term ကို ရိုးရှင်းအောင် လုပ်ပြီး \\(2\\sqrt x\\) ပေါ်တွင် ပြန်ရေးပါ။"
+  },
+  "180da3b95a77": {
+    "en": "Add the numerators.",
+    "my": "numerator (ပိုင်းဝေ) များကို ပေါင်းပါ။"
+  },
+  "707f409e9bcf": {
+    "en": "Quotient rule on \\(y'\\): (bottom·top′ − top·bottom′)/bottom². Top′ \\(=\\frac1x\\), bottom′ \\(=(2\\sqrt x)'=\\frac1{\\sqrt x}\\).",
+    "my": "\\(y'\\) တွင် quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။ အပေါ်′ \\(=\\frac1x\\)၊ အောက်′ \\(=(2\\sqrt x)'=\\frac1{\\sqrt x}\\)။"
+  },
+  "6280fa4fbe6f": {
+    "en": "Differentiate \\(f(x)=\\ln(x^2-2x)\\) and find the domain of \\(f\\).",
+    "my": "\\(f(x)=\\ln(x^2-2x)\\) ကို differentiate လုပ်ပြီး \\(f\\) ၏ domain (သတ်မှတ်နယ်) ကို ရှာပါ။"
+  },
+  "954a95f59901": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Two tasks: derivative and domain. Inner \\(u=x^2-2x\\).</p>\\[\\displaystyle f=\\ln(x^2-2x)\\]<p><strong>Step 2.</strong> \\(\\frac{u'}{u}\\), then factor top and bottom.</p>\\[\\displaystyle f'=\\frac{2x-2}{x^2-2x}=\\frac{2(x-1)}{x(x-2)}\\]<p><strong>Step 3.</strong> Domain: you can only take \\(\\ln\\) of a <b>positive</b> number, so the inside must be \\(>0\\).</p>\\[\\displaystyle \\text{need } x(x-2)>0\\]<p><strong>Step 4.</strong> Sign chart: zeros at 0 and 2. Test \\(x=-1\\): \\((-)(-)>0\\) ✓. Test \\(x=1\\): \\((+)(-)<0\\) ✗. Test \\(x=3\\): \\((+)(+)>0\\) ✓.</p>\\[\\displaystyle x<0\\ \\text{ or }\\ x>2\\]<p><strong>Step 5.</strong> Write in interval notation.</p>\\[\\displaystyle \\text{Domain}=(-\\infty,0)\\cup(2,\\infty)\\]<p><strong>What you found:</strong></p><ul><li>\\(u=x^2-2x\\)</li><li>\\(u'=2x-2\\)</li><li>\\(f'=\\frac{2(x-1)}{x(x-2)}\\)</li><li>\\(\\text{domain}:\\ (-\\infty,0)\\cup(2,\\infty)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အလုပ် နှစ်ခု— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် domain (သတ်မှတ်နယ်) ။ အတွင်း \\(u=x^2-2x\\)။</p>\\[\\displaystyle f=\\ln(x^2-2x)\\]<p><strong>အဆင့် ၂။</strong> \\(\\frac{u'}{u}\\)၊ ထို့နောက် အပေါ်နှင့် အောက်ကို factor ခွဲပါ။</p>\\[\\displaystyle f'=\\frac{2x-2}{x^2-2x}=\\frac{2(x-1)}{x(x-2)}\\]<p><strong>အဆင့် ၃။</strong> domain (သတ်မှတ်နယ်)— <b>အပေါင်း</b> ကိန်း၏ \\(\\ln\\) ကိုသာ ယူနိုင်သဖြင့် အတွင်းသည် \\(>0\\) ဖြစ်ရမည်။</p>\\[\\displaystyle \\text{need } x(x-2)>0\\]<p><strong>အဆင့် ၄။</strong> sign chart— 0 နှင့် 2 တွင် သုည။ \\(x=-1\\) စမ်းပါ— \\((-)(-)>0\\) ✓။ \\(x=1\\) စမ်းပါ— \\((+)(-)<0\\) ✗။ \\(x=3\\) စမ်းပါ— \\((+)(+)>0\\) ✓။</p>\\[\\displaystyle x<0\\ \\text{ or }\\ x>2\\]<p><strong>အဆင့် ၅။</strong> interval သင်္ကေတဖြင့် ရေးပါ။</p>\\[\\displaystyle \\text{Domain}=(-\\infty,0)\\cup(2,\\infty)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=x^2-2x\\)</li><li>\\(u'=2x-2\\)</li><li>\\(f'=\\frac{2(x-1)}{x(x-2)}\\)</li><li>\\(\\text{domain}:\\ (-\\infty,0)\\cup(2,\\infty)\\)</li></ul></div>"
+  },
+  "91569985feec": {
+    "en": "<p>\\(f'(x)=\\dfrac{2x-2}{x^2-2x}\\).</p><p>Domain: need \\(x^2-2x=x(x-2)>0\\), which happens when \\(x<0\\) or \\(x>2\\).</p><p class=\"ans\">\\(f'(x)=\\dfrac{2(x-1)}{x(x-2)}\\); domain \\((-\\infty,0)\\cup(2,\\infty)\\)</p>",
+    "my": "<p>\\(f'(x)=\\dfrac{2x-2}{x^2-2x}\\).</p><p>domain (သတ်မှတ်နယ်)— \\(x^2-2x=x(x-2)>0\\) လိုသည်၊ ၎င်းသည် \\(x<0\\) သို့မဟုတ် \\(x>2\\) ဖြစ်လျှင် ဖြစ်သည်။</p><p class=\"ans\">\\(f'(x)=\\dfrac{2(x-1)}{x(x-2)}\\)၊ domain (သတ်မှတ်နယ်) \\((-\\infty,0)\\cup(2,\\infty)\\)</p>"
+  },
+  "655ea40d3eeb": {
+    "en": "Two tasks: derivative and domain. Inner \\(u=x^2-2x\\).",
+    "my": "အလုပ် နှစ်ခု— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် domain (သတ်မှတ်နယ်) ။ အတွင်း \\(u=x^2-2x\\)။"
+  },
+  "2963ae4cc30e": {
+    "en": "\\(\\frac{u'}{u}\\), then factor top and bottom.",
+    "my": "\\(\\frac{u'}{u}\\)၊ ထို့နောက် အပေါ်နှင့် အောက်ကို factor ခွဲပါ။"
+  },
+  "3550b13b1e26": {
+    "en": "Domain: you can only take \\(\\ln\\) of a <b>positive</b> number, so the inside must be \\(>0\\).",
+    "my": "domain (သတ်မှတ်နယ်)— <b>အပေါင်း</b> ကိန်း၏ \\(\\ln\\) ကိုသာ ယူနိုင်သဖြင့် အတွင်းသည် \\(>0\\) ဖြစ်ရမည်။"
+  },
+  "2fe3f1cb5de2": {
+    "en": "Sign chart: zeros at 0 and 2. Test \\(x=-1\\): \\((-)(-)>0\\) ✓. Test \\(x=1\\): \\((+)(-)<0\\) ✗. Test \\(x=3\\): \\((+)(+)>0\\) ✓.",
+    "my": "sign chart— 0 နှင့် 2 တွင် သုည။ \\(x=-1\\) စမ်းပါ— \\((-)(-)>0\\) ✓။ \\(x=1\\) စမ်းပါ— \\((+)(-)<0\\) ✗။ \\(x=3\\) စမ်းပါ— \\((+)(+)>0\\) ✓။"
+  },
+  "94f221c0cfcc": {
+    "en": "Write in interval notation.",
+    "my": "interval သင်္ကေတဖြင့် ရေးပါ။"
+  },
+  "54c36140aee4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Tangent line needs a slope. \\(\\frac{u'}{u}\\) with \\(u=x^2-3x+1\\).</p>\\[\\displaystyle y'=\\frac{2x-3}{x^2-3x+1}\\]<p><strong>Step 2.</strong> Evaluate at the point's \\(x\\)-value.</p>\\[\\displaystyle m=y'(3)=\\frac{6-3}{9-9+1}=3\\]<p><strong>Step 3.</strong> Point-slope with \\((3,0)\\).</p>\\[\\displaystyle y-0=3(x-3)\\]<p><strong>Step 4.</strong> Simplify.</p>\\[\\displaystyle y=3x-9\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2x-3}{x^2-3x+1}\\)</li><li>\\(m=3\\)</li><li>\\(\\text{line}:\\ y=3x-9\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> tangent line (ထိမျဉ်း) သည် slope (လျှောစောက်) လိုသည်။ \\(u=x^2-3x+1\\) ဖြင့် \\(\\frac{u'}{u}\\)။</p>\\[\\displaystyle y'=\\frac{2x-3}{x^2-3x+1}\\]<p><strong>အဆင့် ၂။</strong> အမှတ်၏ \\(x\\)-တန်ဖိုးတွင် တွက်ပါ။</p>\\[\\displaystyle m=y'(3)=\\frac{6-3}{9-9+1}=3\\]<p><strong>အဆင့် ၃။</strong> \\((3,0)\\) ဖြင့် point-slope။</p>\\[\\displaystyle y-0=3(x-3)\\]<p><strong>အဆင့် ၄။</strong> ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle y=3x-9\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2x-3}{x^2-3x+1}\\)</li><li>\\(m=3\\)</li><li>\\(\\text{line}:\\ y=3x-9\\)</li></ul></div>"
+  },
+  "3aefecbeb437": {
+    "en": "<p>\\(y'=\\dfrac{2x-3}{x^2-3x+1}\\). At \\(x=3\\): \\(\\dfrac{3}{1}=3\\).</p><p>\\(y-0=3(x-3)\\).</p><p class=\"ans\">\\(y=3x-9\\)</p>",
+    "my": "<p>\\(y'=\\dfrac{2x-3}{x^2-3x+1}\\)။ \\(x=3\\) တွင်— \\(\\dfrac{3}{1}=3\\)။</p><p>\\(y-0=3(x-3)\\).</p><p class=\"ans\">\\(y=3x-9\\)</p>"
+  },
+  "760d18d8f5e4": {
+    "en": "Tangent line needs a slope. \\(\\frac{u'}{u}\\) with \\(u=x^2-3x+1\\).",
+    "my": "tangent line (ထိမျဉ်း) သည် slope (လျှောစောက်) လိုသည်။ \\(u=x^2-3x+1\\) ဖြင့် \\(\\frac{u'}{u}\\)။"
+  },
+  "bfacaf671ecf": {
+    "en": "Evaluate at the point's \\(x\\)-value.",
+    "my": "အမှတ်၏ \\(x\\)-တန်ဖိုးတွင် တွက်ပါ။"
+  },
+  "f77f54fc3a8f": {
+    "en": "Point-slope with \\((3,0)\\).",
+    "my": "\\((3,0)\\) ဖြင့် point-slope။"
+  },
+  "b66f722cf9c0": {
+    "en": "Simplify.",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "50b7c5cd1ac8": {
+    "en": "Let \\(f(x)=cx+\\ln(\\cos x)\\). For what \\(c\\) is \\(f'(\\pi/4)=6\\)?",
+    "my": "\\(f(x)=cx+\\ln(\\cos x)\\) ဟု ထားပါ။ \\(c\\) မည်သည့်တန်ဖိုးအတွက် \\(f'(\\pi/4)=6\\) ဖြစ်သနည်း။"
+  },
+  "02166a5be7cf": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(c\\) is an unknown constant. Differentiate as usual, treating \\(c\\) like a number.</p>\\[\\displaystyle f=cx+\\ln(\\cos x)\\]<p><strong>Step 2.</strong> \\(\\frac{u'}{u}\\) with \\(u=\\cos x\\), \\(u'=-\\sin x\\). Sine over cosine is tangent.</p>\\[\\displaystyle \\big(\\ln\\cos x\\big)'=\\frac{-\\sin x}{\\cos x}=-\\tan x\\]<p><strong>Step 3.</strong> \\((cx)'=c\\).</p>\\[\\displaystyle f'=c-\\tan x\\]<p><strong>Step 4.</strong> \\(\\tan\\frac\\pi4=1\\). Set equal to the given 6.</p>\\[\\displaystyle f'(\\tfrac\\pi4)=c-1=6\\]<p><strong>Step 5.</strong> Solve.</p>\\[\\displaystyle c=7\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=c-\\tan x\\)</li><li>\\(c=7\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(c\\) သည် မသိသော ကိန်းသေ ဖြစ်သည်။ \\(c\\) ကို ကိန်းတစ်ခုလို သဘောထား၍ ပုံမှန်အတိုင်း differentiate လုပ်ပါ။</p>\\[\\displaystyle f=cx+\\ln(\\cos x)\\]<p><strong>အဆင့် ၂။</strong> \\(u=\\cos x\\)၊ \\(u'=-\\sin x\\) ဖြင့် \\(\\frac{u'}{u}\\)။ sine ÷ cosine သည် tangent (ထိမျဉ်း) ဖြစ်သည်။</p>\\[\\displaystyle \\big(\\ln\\cos x\\big)'=\\frac{-\\sin x}{\\cos x}=-\\tan x\\]<p><strong>အဆင့် ၃။</strong> \\((cx)'=c\\).</p>\\[\\displaystyle f'=c-\\tan x\\]<p><strong>အဆင့် ၄။</strong> \\(\\tan\\frac\\pi4=1\\)။ ပေးထားသော 6 နှင့် ညီအောင် ထားပါ။</p>\\[\\displaystyle f'(\\tfrac\\pi4)=c-1=6\\]<p><strong>အဆင့် ၅။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle c=7\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=c-\\tan x\\)</li><li>\\(c=7\\)</li></ul></div>"
+  },
+  "e6d329938d0f": {
+    "en": "\\(c\\) is an unknown constant. Differentiate as usual, treating \\(c\\) like a number.",
+    "my": "\\(c\\) သည် မသိသော ကိန်းသေ ဖြစ်သည်။ \\(c\\) ကို ကိန်းတစ်ခုလို သဘောထား၍ ပုံမှန်အတိုင်း differentiate လုပ်ပါ။"
+  },
+  "ab94832b0523": {
+    "en": "\\(\\frac{u'}{u}\\) with \\(u=\\cos x\\), \\(u'=-\\sin x\\). Sine over cosine is tangent.",
+    "my": "\\(u=\\cos x\\)၊ \\(u'=-\\sin x\\) ဖြင့် \\(\\frac{u'}{u}\\)။ sine ÷ cosine သည် tangent (ထိမျဉ်း) ဖြစ်သည်။"
+  },
+  "e9b1d28d86aa": {
+    "en": "\\(\\tan\\frac\\pi4=1\\). Set equal to the given 6.",
+    "my": "\\(\\tan\\frac\\pi4=1\\)။ ပေးထားသော 6 နှင့် ညီအောင် ထားပါ။"
+  },
+  "8bdfb7da370c": {
+    "en": "Solve.",
+    "my": "ဖြေရှင်းပါ။"
+  },
+  "3ce6506fd6af": {
+    "en": "Use logarithmic differentiation: \\(y=(x^2+2)^2(x^4+4)^4\\).",
+    "my": "logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation) ကို သုံးပါ— \\(y=(x^2+2)^2(x^4+4)^4\\)။"
+  },
+  "6b9f0e830f35": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Logarithmic differentiation: take \\(\\ln\\) of both sides. Why? Logs turn products into sums and powers into multipliers, which are much easier to differentiate.</p>\\[\\displaystyle \\ln y=\\ln\\!\\big[(x^2+2)^2(x^4+4)^4\\big]\\]<p><strong>Step 2.</strong> Log laws: \\(\\ln(ab)=\\ln a+\\ln b\\) and \\(\\ln a^n=n\\ln a\\).</p>\\[\\displaystyle \\ln y=2\\ln(x^2+2)+4\\ln(x^4+4)\\]<p><strong>Step 3.</strong> Differentiate both sides. Left: \\((\\ln y)'=\\frac{y'}{y}\\) (chain rule, since \\(y\\) depends on \\(x\\)). Right: \\(\\frac{u'}{u}\\) for each log.</p>\\[\\displaystyle \\frac{y'}{y}=2\\cdot\\frac{2x}{x^2+2}+4\\cdot\\frac{4x^3}{x^4+4}\\]<p><strong>Step 4.</strong> Multiply both sides by \\(y\\).</p>\\[\\displaystyle y'=y\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\]<p><strong>Step 5.</strong> Replace \\(y\\) with the original function. Always do this last step.</p>\\[\\displaystyle y'=(x^2+2)^2(x^4+4)^4\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=y\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation)— ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။ ဘာကြောင့်လဲ။ log များသည် မြှောက်လဒ်များကို ပေါင်းလဒ်များအဖြစ်၊ ထပ်ကိန်းများကို မြှောက်ကိန်းများအဖြစ် ပြောင်းပေးပြီး ၎င်းတို့ကို differentiate လုပ်ရန် ပိုလွယ်သည်။</p>\\[\\displaystyle \\ln y=\\ln\\!\\big[(x^2+2)^2(x^4+4)^4\\big]\\]<p><strong>အဆင့် ၂။</strong> log law များ— \\(\\ln(ab)=\\ln a+\\ln b\\) နှင့် \\(\\ln a^n=n\\ln a\\)။</p>\\[\\displaystyle \\ln y=2\\ln(x^2+2)+4\\ln(x^4+4)\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ။ ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\) (\\(y\\) သည် \\(x\\) ပေါ် မူတည်သဖြင့် chain rule (ကွင်းဆက် စည်းမျဉ်း))။ ညာ— log တစ်ခုစီအတွက် \\(\\frac{u'}{u}\\)။</p>\\[\\displaystyle \\frac{y'}{y}=2\\cdot\\frac{2x}{x^2+2}+4\\cdot\\frac{4x^3}{x^4+4}\\]<p><strong>အဆင့် ၄။</strong> ဘက်နှစ်ဖက်စလုံးကို \\(y\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=y\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\]<p><strong>အဆင့် ၅။</strong> \\(y\\) ကို မူလ function (ဖန်ရှင်) ဖြင့် အစားထိုးပါ။ ဤနောက်ဆုံးအဆင့်ကို အမြဲ လုပ်ပါ။</p>\\[\\displaystyle y'=(x^2+2)^2(x^4+4)^4\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=y\\left(\\frac{4x}{x^2+2}+\\frac{16x^3}{x^4+4}\\right)\\)</li></ul></div>"
+  },
+  "ea0fee3b5f21": {
+    "en": "Logarithmic differentiation: take \\(\\ln\\) of both sides. Why? Logs turn products into sums and powers into multipliers, which are much easier to differentiate.",
+    "my": "logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation)— ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။ ဘာကြောင့်လဲ။ log များသည် မြှောက်လဒ်များကို ပေါင်းလဒ်များအဖြစ်၊ ထပ်ကိန်းများကို မြှောက်ကိန်းများအဖြစ် ပြောင်းပေးပြီး ၎င်းတို့ကို differentiate လုပ်ရန် ပိုလွယ်သည်။"
+  },
+  "0c75913f6a0a": {
+    "en": "Log laws: \\(\\ln(ab)=\\ln a+\\ln b\\) and \\(\\ln a^n=n\\ln a\\).",
+    "my": "log law များ— \\(\\ln(ab)=\\ln a+\\ln b\\) နှင့် \\(\\ln a^n=n\\ln a\\)။"
+  },
+  "daa544c6cb15": {
+    "en": "Differentiate both sides. Left: \\((\\ln y)'=\\frac{y'}{y}\\) (chain rule, since \\(y\\) depends on \\(x\\)). Right: \\(\\frac{u'}{u}\\) for each log.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ။ ဘယ်— \\((\\ln y)'=\\frac{y'}{y}\\) (\\(y\\) သည် \\(x\\) ပေါ် မူတည်သဖြင့် chain rule (ကွင်းဆက် စည်းမျဉ်း))။ ညာ— log တစ်ခုစီအတွက် \\(\\frac{u'}{u}\\)။"
+  },
+  "40541765d841": {
+    "en": "Multiply both sides by \\(y\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို \\(y\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "0acb0ae11fff": {
+    "en": "Replace \\(y\\) with the original function. Always do this last step.",
+    "my": "\\(y\\) ကို မူလ function (ဖန်ရှင်) ဖြင့် အစားထိုးပါ။ ဤနောက်ဆုံးအဆင့်ကို အမြဲ လုပ်ပါ။"
+  },
+  "e0b2b3c2dd49": {
+    "en": "<p>Variable base and variable exponent: take ln of both sides.</p>",
+    "my": "<p>variable အခြေနှင့် variable ထပ်ကိန်း— ဘက်နှစ်ဖက်စလုံး၏ ln ကို ယူပါ။</p>"
+  },
+  "764e735e8b1b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Variable in the base <b>and</b> the exponent. Power rule (needs a constant exponent) and exponential rule (needs a constant base) both fail. Only log differentiation works.</p>\\[\\displaystyle y=x^{\\sin x}\\]<p><strong>Step 2.</strong> Take \\(\\ln\\); the exponent comes down in front.</p>\\[\\displaystyle \\ln y=\\sin x\\cdot\\ln x\\]<p><strong>Step 3.</strong> Left: implicit. Right: product rule on \\(\\sin x\\cdot\\ln x\\).</p>\\[\\displaystyle \\frac{y'}{y}=\\cos x\\ln x+\\sin x\\cdot\\frac1x\\]<p><strong>Step 4.</strong> Multiply by \\(y=x^{\\sin x}\\).</p>\\[\\displaystyle y'=x^{\\sin x}\\left(\\cos x\\ln x+\\frac{\\sin x}{x}\\right)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=x^{\\sin x}\\left(\\cos x\\ln x+\\frac{\\sin x}x\\right)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အခြေ <b>နှင့်</b> ထပ်ကိန်း နှစ်ခုစလုံးတွင် variable ပါသည်။ power rule (ထပ်ကိန်း စည်းမျဉ်း) (ကိန်းသေ ထပ်ကိန်း လို) နှင့် exponential rule (ကိန်းသေ အခြေ လို) နှစ်ခုစလုံး အလုပ်မဖြစ်ပါ။ log differentiation သာ အလုပ်ဖြစ်သည်။</p>\\[\\displaystyle y=x^{\\sin x}\\]<p><strong>အဆင့် ၂။</strong> \\(\\ln\\) ကို ယူပါ၊ ထပ်ကိန်းသည် ရှေ့သို့ ကျလာသည်။</p>\\[\\displaystyle \\ln y=\\sin x\\cdot\\ln x\\]<p><strong>အဆင့် ၃။</strong> ဘယ်— implicit။ ညာ— \\(\\sin x\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\frac{y'}{y}=\\cos x\\ln x+\\sin x\\cdot\\frac1x\\]<p><strong>အဆင့် ၄။</strong> \\(y=x^{\\sin x}\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=x^{\\sin x}\\left(\\cos x\\ln x+\\frac{\\sin x}{x}\\right)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=x^{\\sin x}\\left(\\cos x\\ln x+\\frac{\\sin x}x\\right)\\)</li></ul></div>"
+  },
+  "7cffae4bdd4a": {
+    "en": "<p>\\(\\ln y=\\sin x\\,\\ln x\\).</p><p>\\(\\dfrac{y'}{y}=\\cos x\\ln x+\\dfrac{\\sin x}{x}\\) (product rule).</p><p class=\"ans\">\\(y'=x^{\\sin x}\\left(\\cos x\\ln x+\\dfrac{\\sin x}{x}\\right)\\)</p>",
+    "my": "<p>\\(\\ln y=\\sin x\\,\\ln x\\).</p><p>\\(\\dfrac{y'}{y}=\\cos x\\ln x+\\dfrac{\\sin x}{x}\\) (product rule (မြှောက်လဒ် စည်းမျဉ်း))။</p><p class=\"ans\">\\(y'=x^{\\sin x}\\left(\\cos x\\ln x+\\dfrac{\\sin x}{x}\\right)\\)</p>"
+  },
+  "5a7d69f53d11": {
+    "en": "Variable in the base <b>and</b> the exponent. Power rule (needs a constant exponent) and exponential rule (needs a constant base) both fail. Only log differentiation works.",
+    "my": "အခြေ <b>နှင့်</b> ထပ်ကိန်း နှစ်ခုစလုံးတွင် variable ပါသည်။ power rule (ထပ်ကိန်း စည်းမျဉ်း) (ကိန်းသေ ထပ်ကိန်း လို) နှင့် exponential rule (ကိန်းသေ အခြေ လို) နှစ်ခုစလုံး အလုပ်မဖြစ်ပါ။ log differentiation သာ အလုပ်ဖြစ်သည်။"
+  },
+  "e763b65b89e4": {
+    "en": "Take \\(\\ln\\); the exponent comes down in front.",
+    "my": "\\(\\ln\\) ကို ယူပါ၊ ထပ်ကိန်းသည် ရှေ့သို့ ကျလာသည်။"
+  },
+  "9ae28c40e024": {
+    "en": "Left: implicit. Right: product rule on \\(\\sin x\\cdot\\ln x\\).",
+    "my": "ဘယ်— implicit။ ညာ— \\(\\sin x\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "fb1787ef6cd0": {
+    "en": "Multiply by \\(y=x^{\\sin x}\\).",
+    "my": "\\(y=x^{\\sin x}\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "307b1cc3e9fe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Variable base and variable exponent: log differentiation.</p>\\[\\displaystyle y=x^{\\ln x}\\]<p><strong>Step 2.</strong> Bring the exponent down.</p>\\[\\displaystyle \\ln y=\\ln x\\cdot\\ln x=(\\ln x)^2\\]<p><strong>Step 3.</strong> Chain rule on \\((\\ln x)^2\\): power rule on the outside, times \\((\\ln x)'=\\frac1x\\).</p>\\[\\displaystyle \\frac{y'}{y}=2\\ln x\\cdot\\frac1x\\]<p><strong>Step 4.</strong> Multiply by \\(y\\).</p>\\[\\displaystyle y'=\\frac{2\\ln x}{x}\\,x^{\\ln x}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2\\ln x}x\\,x^{\\ln x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> variable အခြေနှင့် variable ထပ်ကိန်း— log differentiation။</p>\\[\\displaystyle y=x^{\\ln x}\\]<p><strong>အဆင့် ၂။</strong> ထပ်ကိန်းကို ရှေ့သို့ ချပါ။</p>\\[\\displaystyle \\ln y=\\ln x\\cdot\\ln x=(\\ln x)^2\\]<p><strong>အဆင့် ၃။</strong> \\((\\ln x)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ \\((\\ln x)'=\\frac1x\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle \\frac{y'}{y}=2\\ln x\\cdot\\frac1x\\]<p><strong>အဆင့် ၄။</strong> \\(y\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=\\frac{2\\ln x}{x}\\,x^{\\ln x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2\\ln x}x\\,x^{\\ln x}\\)</li></ul></div>"
+  },
+  "364051453fab": {
+    "en": "Variable base and variable exponent: log differentiation.",
+    "my": "variable အခြေနှင့် variable ထပ်ကိန်း— log differentiation။"
+  },
+  "fa383731feca": {
+    "en": "Bring the exponent down.",
+    "my": "ထပ်ကိန်းကို ရှေ့သို့ ချပါ။"
+  },
+  "98b668e06eb4": {
+    "en": "Chain rule on \\((\\ln x)^2\\): power rule on the outside, times \\((\\ln x)'=\\frac1x\\).",
+    "my": "\\((\\ln x)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ \\((\\ln x)'=\\frac1x\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "8b3e3a448abe": {
+    "en": "Multiply by \\(y\\).",
+    "my": "\\(y\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "13ac53e598d5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(y\\) appears on both sides, so this is <b>implicit</b> differentiation. Every time you differentiate something with \\(y\\), multiply by \\(y'\\).</p>\\[\\displaystyle y=\\ln(x^2+y^2)\\]<p><strong>Step 2.</strong> Right side: \\(\\frac{u'}{u}\\) with \\(u=x^2+y^2\\), \\(u'=2x+2yy'\\).</p>\\[\\displaystyle y'=\\frac{2x+2y\\,y'}{x^2+y^2}\\]<p><strong>Step 3.</strong> Clear the fraction by multiplying both sides by \\(x^2+y^2\\).</p>\\[\\displaystyle y'(x^2+y^2)=2x+2y\\,y'\\]<p><strong>Step 4.</strong> Collect all \\(y'\\) terms on one side.</p>\\[\\displaystyle y'(x^2+y^2)-2y\\,y'=2x\\]<p><strong>Step 5.</strong> Factor out \\(y'\\).</p>\\[\\displaystyle y'(x^2+y^2-2y)=2x\\]<p><strong>Step 6.</strong> Divide.</p>\\[\\displaystyle y'=\\frac{2x}{x^2+y^2-2y}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2x}{x^2+y^2-2y}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(y\\) သည် ဘက်နှစ်ဖက်စလုံးတွင် ပါသဖြင့် ၎င်းသည် <b>implicit</b> differentiation ဖြစ်သည်။ \\(y\\) ပါသော အရာကို differentiate လုပ်တိုင်း \\(y'\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y=\\ln(x^2+y^2)\\]<p><strong>အဆင့် ၂။</strong> ညာဘက်— \\(u=x^2+y^2\\)၊ \\(u'=2x+2yy'\\) ဖြင့် \\(\\frac{u'}{u}\\)။</p>\\[\\displaystyle y'=\\frac{2x+2y\\,y'}{x^2+y^2}\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို \\(x^2+y^2\\) ဖြင့် မြှောက်၍ အပိုင်းကိန်းကို ရှင်းပါ။</p>\\[\\displaystyle y'(x^2+y^2)=2x+2y\\,y'\\]<p><strong>အဆင့် ၄။</strong> \\(y'\\) term အားလုံးကို တစ်ဖက်တည်းတွင် စုပါ။</p>\\[\\displaystyle y'(x^2+y^2)-2y\\,y'=2x\\]<p><strong>အဆင့် ၅။</strong> \\(y'\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle y'(x^2+y^2-2y)=2x\\]<p><strong>အဆင့် ၆။</strong> စားပါ။</p>\\[\\displaystyle y'=\\frac{2x}{x^2+y^2-2y}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2x}{x^2+y^2-2y}\\)</li></ul></div>"
+  },
+  "a2b4b958c257": {
+    "en": "<p>Implicit: \\(y'=\\dfrac{2x+2yy'}{x^2+y^2}\\).</p><p>Multiply out: \\(y'(x^2+y^2)=2x+2yy'\\Rightarrow y'(x^2+y^2-2y)=2x\\).</p><p class=\"ans\">\\(y'=\\dfrac{2x}{x^2+y^2-2y}\\)</p>",
+    "my": "<p>implicit— \\(y'=\\dfrac{2x+2yy'}{x^2+y^2}\\)။</p><p>မြှောက်ဖြန့်ပါ— \\(y'(x^2+y^2)=2x+2yy'\\Rightarrow y'(x^2+y^2-2y)=2x\\)။</p><p class=\"ans\">\\(y'=\\dfrac{2x}{x^2+y^2-2y}\\)</p>"
+  },
+  "73cbfd139343": {
+    "en": "\\(y\\) appears on both sides, so this is <b>implicit</b> differentiation. Every time you differentiate something with \\(y\\), multiply by \\(y'\\).",
+    "my": "\\(y\\) သည် ဘက်နှစ်ဖက်စလုံးတွင် ပါသဖြင့် ၎င်းသည် <b>implicit</b> differentiation ဖြစ်သည်။ \\(y\\) ပါသော အရာကို differentiate လုပ်တိုင်း \\(y'\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "121832736746": {
+    "en": "Right side: \\(\\frac{u'}{u}\\) with \\(u=x^2+y^2\\), \\(u'=2x+2yy'\\).",
+    "my": "ညာဘက်— \\(u=x^2+y^2\\)၊ \\(u'=2x+2yy'\\) ဖြင့် \\(\\frac{u'}{u}\\)။"
+  },
+  "58879ad1b223": {
+    "en": "Clear the fraction by multiplying both sides by \\(x^2+y^2\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို \\(x^2+y^2\\) ဖြင့် မြှောက်၍ အပိုင်းကိန်းကို ရှင်းပါ။"
+  },
+  "b3b134184bb0": {
+    "en": "Collect all \\(y'\\) terms on one side.",
+    "my": "\\(y'\\) term အားလုံးကို တစ်ဖက်တည်းတွင် စုပါ။"
+  },
+  "f4611a89c6aa": {
+    "en": "Factor out \\(y'\\).",
+    "my": "\\(y'\\) ကို factor ထုတ်ပါ။"
+  },
+  "274d861ac633": {
+    "en": "Divide.",
+    "my": "စားပါ။"
+  },
+  "0229096cbc28": {
+    "en": "Find a formula for \\(f^{(n)}(x)\\) if \\(f(x)=\\ln(x-1)\\).",
+    "my": "\\(f(x)=\\ln(x-1)\\) ဖြစ်လျှင် \\(f^{(n)}(x)\\) အတွက် ပုံသေနည်းကို ရှာပါ။"
+  },
+  "6776065df05f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Find a pattern by computing several derivatives. Write in power form so the power rule is easy.</p>\\[\\displaystyle f'=(x-1)^{-1}\\]<p><strong>Step 2.</strong> Power rule: bring down \\(-1\\).</p>\\[\\displaystyle f''=-1\\,(x-1)^{-2}\\]<p><strong>Step 3.</strong> Bring down \\(-2\\).</p>\\[\\displaystyle f'''=(-1)(-2)(x-1)^{-3}=2(x-1)^{-3}\\]<p><strong>Step 4.</strong> Bring down \\(-3\\).</p>\\[\\displaystyle f^{(4)}=2(-3)(x-1)^{-4}=-6(x-1)^{-4}\\]<p><strong>Step 5.</strong> Spot the pattern: signs alternate starting with \\(+\\) at \\(n=1\\); sizes are \\(0!,1!,2!,3!\\). The exponent is always \\(-n\\).</p>\\[\\begin{gathered}\\displaystyle 1\\\\\\displaystyle -1\\\\\\displaystyle 2\\\\\\displaystyle -6\\ =\\ (-1)^{n-1}(n-1)!\\end{gathered}\\]<p><strong>Step 6.</strong> Write the general formula. Check with \\(n=3\\): \\(\\frac{(+1)(2)}{(x-1)^3}\\) ✓.</p>\\[\\displaystyle f^{(n)}(x)=\\frac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=(x-1)^{-1}\\)</li><li>\\(f''=-(x-1)^{-2}\\)</li><li>\\(f'''=2(x-1)^{-3}\\)</li><li>\\(f^{(4)}=-6(x-1)^{-4}\\)</li><li>\\(f^{(n)}=\\frac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အများအပြား တွက်၍ ပုံစံကို ရှာပါ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) လွယ်ကူစေရန် ထပ်ကိန်းပုံစံဖြင့် ရေးပါ။</p>\\[\\displaystyle f'=(x-1)^{-1}\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-1\\) ကို ရှေ့ချပါ။</p>\\[\\displaystyle f''=-1\\,(x-1)^{-2}\\]<p><strong>အဆင့် ၃။</strong> \\(-2\\) ကို ရှေ့ချပါ။</p>\\[\\displaystyle f'''=(-1)(-2)(x-1)^{-3}=2(x-1)^{-3}\\]<p><strong>အဆင့် ၄။</strong> \\(-3\\) ကို ရှေ့ချပါ။</p>\\[\\displaystyle f^{(4)}=2(-3)(x-1)^{-4}=-6(x-1)^{-4}\\]<p><strong>အဆင့် ၅။</strong> ပုံစံကို သတိပြုပါ— လက္ခဏာများသည် \\(n=1\\) တွင် \\(+\\) မှ စ၍ အလှည့်ကျ ပြောင်းသည်၊ ပမာဏများသည် \\(0!,1!,2!,3!\\) ဖြစ်သည်။ ထပ်ကိန်းသည် အမြဲ \\(-n\\) ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle 1\\\\\\displaystyle -1\\\\\\displaystyle 2\\\\\\displaystyle -6\\ =\\ (-1)^{n-1}(n-1)!\\end{gathered}\\]<p><strong>အဆင့် ၆။</strong> ယေဘုယျ ပုံသေနည်းကို ရေးပါ။ \\(n=3\\) ဖြင့် စစ်ပါ— \\(\\frac{(+1)(2)}{(x-1)^3}\\) ✓။</p>\\[\\displaystyle f^{(n)}(x)=\\frac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=(x-1)^{-1}\\)</li><li>\\(f''=-(x-1)^{-2}\\)</li><li>\\(f'''=2(x-1)^{-3}\\)</li><li>\\(f^{(4)}=-6(x-1)^{-4}\\)</li><li>\\(f^{(n)}=\\frac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\)</li></ul></div>"
+  },
+  "c1ec44f23e63": {
+    "en": "<p>\\(f'=(x-1)^{-1}\\), \\(f''=-(x-1)^{-2}\\), \\(f'''=2(x-1)^{-3}\\), \\(f^{(4)}=-6(x-1)^{-4}\\).</p><p>Signs alternate and the constants are \\(0!,1!,2!,3!,\\dots\\)</p><p class=\"ans\">\\(f^{(n)}(x)=\\dfrac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\)</p>",
+    "my": "<p>\\(f'=(x-1)^{-1}\\), \\(f''=-(x-1)^{-2}\\), \\(f'''=2(x-1)^{-3}\\), \\(f^{(4)}=-6(x-1)^{-4}\\).</p><p>လက္ခဏာများ အလှည့်ကျ ပြောင်းပြီး ကိန်းသေများသည် \\(0!,1!,2!,3!,\\dots\\) ဖြစ်သည်</p><p class=\"ans\">\\(f^{(n)}(x)=\\dfrac{(-1)^{n-1}(n-1)!}{(x-1)^n}\\)</p>"
+  },
+  "6119915d2cde": {
+    "en": "Find a pattern by computing several derivatives. Write in power form so the power rule is easy.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အများအပြား တွက်၍ ပုံစံကို ရှာပါ။ power rule (ထပ်ကိန်း စည်းမျဉ်း) လွယ်ကူစေရန် ထပ်ကိန်းပုံစံဖြင့် ရေးပါ။"
+  },
+  "3f62e99749e3": {
+    "en": "Power rule: bring down \\(-1\\).",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-1\\) ကို ရှေ့ချပါ။"
+  },
+  "dd7a905fdf7c": {
+    "en": "Bring down \\(-2\\).",
+    "my": "\\(-2\\) ကို ရှေ့ချပါ။"
+  },
+  "3ef77c2aa0a4": {
+    "en": "Bring down \\(-3\\).",
+    "my": "\\(-3\\) ကို ရှေ့ချပါ။"
+  },
+  "85cb6abf37a7": {
+    "en": "Spot the pattern: signs alternate starting with \\(+\\) at \\(n=1\\); sizes are \\(0!,1!,2!,3!\\). The exponent is always \\(-n\\).",
+    "my": "ပုံစံကို သတိပြုပါ— လက္ခဏာများသည် \\(n=1\\) တွင် \\(+\\) မှ စ၍ အလှည့်ကျ ပြောင်းသည်၊ ပမာဏများသည် \\(0!,1!,2!,3!\\) ဖြစ်သည်။ ထပ်ကိန်းသည် အမြဲ \\(-n\\) ဖြစ်သည်။"
+  },
+  "2c160bbea2c5": {
+    "en": "Write the general formula. Check with \\(n=3\\): \\(\\frac{(+1)(2)}{(x-1)^3}\\) ✓.",
+    "my": "ယေဘုယျ ပုံသေနည်းကို ရေးပါ။ \\(n=3\\) ဖြင့် စစ်ပါ— \\(\\frac{(+1)(2)}{(x-1)^3}\\) ✓။"
+  },
+  "8581cadc0ed9": {
+    "en": "<p>\\(\\frac{d}{dx}\\ln(x^2+1)=\\frac{2x}{x^2+1}\\), not \\(\\frac{1}{x^2+1}\\).</p>",
+    "my": "<p>\\(\\frac{d}{dx}\\ln(x^2+1)=\\frac{2x}{x^2+1}\\)၊ \\(\\frac{1}{x^2+1}\\) မဟုတ်ပါ။</p>"
+  },
+  "21123244398e": {
+    "en": "ln of a sum",
+    "my": "ပေါင်းလဒ်၏ ln"
+  },
+  "d8a5850487d4": {
+    "en": "<p>\\(\\ln(a+b)\\neq\\ln a+\\ln b\\). Log laws only split products, quotients and powers.</p>",
+    "my": "<p>\\(\\ln(a+b)\\neq\\ln a+\\ln b\\)။ log law များသည် မြှောက်လဒ်၊ စားလဒ်နှင့် ထပ်ကိန်းများကိုသာ ခွဲနိုင်သည်။</p>"
+  },
+  "b2459adbc2f8": {
+    "en": "Power rule on x^x",
+    "my": "x^x တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) သုံးခြင်း"
+  },
+  "a5a275f0c992": {
+    "en": "<p>\\((x^x)'\\neq x\\cdot x^{x-1}\\). Use logarithmic differentiation.</p>",
+    "my": "<p>\\((x^x)'\\neq x\\cdot x^{x-1}\\)။ logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation) ကို သုံးပါ။</p>"
+  },
+  "28aa62fd38f3": {
+    "en": "Missing ln b",
+    "my": "ln b ကို မေ့ခြင်း"
+  },
+  "6be8f89432f7": {
+    "en": "<p>\\((\\log_2 x)'=\\frac{1}{x\\ln 2}\\) and \\((2^x)'=2^x\\ln 2\\). Only base \\(e\\) has no extra factor.</p>",
+    "my": "<p>\\((\\log_2 x)'=\\frac{1}{x\\ln 2}\\) နှင့် \\((2^x)'=2^x\\ln 2\\)။ အခြေ \\(e\\) တစ်ခုတည်းတွင်သာ factor ပို မပါပါ။</p>"
+  }
+}

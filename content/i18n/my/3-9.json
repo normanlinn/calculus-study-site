@@ -1,0 +1,494 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "7604e58d0ca1": {
+    "en": "<p>Differentiate: \\(8x\\frac{dx}{dt}+18y\\frac{dy}{dt}=0\\).</p><p>(a) \\(16\\frac{dx}{dt}+18(1)\\left(\\frac13\\right)=0\\Rightarrow\\frac{dx}{dt}=-\\frac{6}{16}\\).</p><p>(b) \\(8(-2)(3)+18(1)\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=\\frac{48}{18}\\).</p><p class=\"ans\">(a) \\(-\\frac38\\) (b) \\(\\frac83\\)</p>",
+    "my": "<p>differentiate လုပ်ပါ— \\(8x\\frac{dx}{dt}+18y\\frac{dy}{dt}=0\\)။</p><p>(a) \\(16\\frac{dx}{dt}+18(1)\\left(\\frac13\\right)=0\\Rightarrow\\frac{dx}{dt}=-\\frac{6}{16}\\).</p><p>(b) \\(8(-2)(3)+18(1)\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=\\frac{48}{18}\\).</p><p class=\"ans\">(a) \\(-\\frac38\\) (b) \\(\\frac83\\)</p>"
+  },
+  "bf7c4abb9b25": {
+    "en": "Related Rates",
+    "my": "related rates (ဆက်စပ်နှုန်းများ)"
+  },
+  "b22e3c103f17": {
+    "en": "When several quantities change together, the chain rule links their rates.",
+    "my": "ပမာဏ အများအပြား အတူတကွ ပြောင်းလဲသည့်အခါ chain rule (ကွင်းဆက် စည်းမျဉ်း) က ၎င်းတို့၏ နှုန်းများကို ချိတ်ဆက်ပေးသည်။"
+  },
+  "49d19cdf1f45": {
+    "en": "<p>In a related-rates problem, several quantities change with time \\(t\\). You know how fast some are changing and want the rate of another. The idea: find an equation linking the quantities, then <strong>differentiate both sides with respect to \\(t\\)</strong>. Every variable picks up its own rate by the chain rule: \\(\\frac{d}{dt}(x^2)=2x\\,\\frac{dx}{dt}\\).</p>",
+    "my": "<p>related-rates ပုစ္ဆာတွင် ပမာဏ အများအပြားသည် အချိန် \\(t\\) နှင့်အတူ ပြောင်းလဲသည်။ အချို့ ဘယ်လောက်မြန်မြန် ပြောင်းနေသည်ကို သိပြီး အခြားတစ်ခု၏ နှုန်းကို လိုချင်သည်။ အယူအဆ— ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရှာပြီး <strong>ဘက်နှစ်ဖက်စလုံးကို \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ</strong>။ variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို ရရှိသည်— \\(\\frac{d}{dt}(x^2)=2x\\,\\frac{dx}{dt}\\)။</p>"
+  },
+  "ec42ee423331": {
+    "en": "The recipe",
+    "my": "နည်းလမ်း"
+  },
+  "55259936a0a6": {
+    "en": "<span class=\"tag\">Pythagoras</span>\\[x^2+y^2=z^2\\Rightarrow x\\dot x+y\\dot y=z\\dot z\\]<p class='note'>Ladders, planes, cars at right angles.</p>",
+    "my": "<span class=\"tag\">Pythagoras</span>\\[x^2+y^2=z^2\\Rightarrow x\\dot x+y\\dot y=z\\dot z\\]<p class='note'>လှေကားများ၊ လေယာဉ်များ၊ ထောင့်မှန်ကျ ကားများ။</p>"
+  },
+  "ed0dceb4dea8": {
+    "en": "<span class=\"tag\">Spheres & circles</span>\\[V=\\tfrac43\\pi r^3,\\ S=4\\pi r^2,\\ A=\\pi r^2\\]",
+    "my": "<span class=\"tag\">စက်လုံးနှင့် စက်ဝိုင်းများ</span>\\[V=\\tfrac43\\pi r^3,\\ S=4\\pi r^2,\\ A=\\pi r^2\\]"
+  },
+  "ee1aa7186d63": {
+    "en": "<span class=\"tag\">Cones</span>\\[V=\\tfrac13\\pi r^2h\\]<p class='note'>Use similar triangles to replace \\(r\\) with a multiple of \\(h\\) <em>before</em> differentiating.</p>",
+    "my": "<span class=\"tag\">ပုံးချွန်များ (cone)</span>\\[V=\\tfrac13\\pi r^2h\\]<p class='note'>differentiate မလုပ်<em>မီ</em> ဆင်တူ တြိဂံများကို သုံး၍ \\(r\\) ကို \\(h\\) ၏ ဆတိုးဖြင့် အစားထိုးပါ။</p>"
+  },
+  "01a5754d2da2": {
+    "en": "<span class=\"tag\">Similar triangles</span><p>Shadows and tanks: matching ratios like \\(\\frac{r}{h}=\\frac{2}{4}\\) or \\(\\frac{s-x}{2}=\\frac{s}{6}\\).</p>",
+    "my": "<span class=\"tag\">ဆင်တူ တြိဂံများ</span><p>အရိပ်များနှင့် ကန်များ— \\(\\frac{r}{h}=\\frac{2}{4}\\) သို့မဟုတ် \\(\\frac{s-x}{2}=\\frac{s}{6}\\) ကဲ့သို့ ကိုက်ညီသော အချိုးများ။</p>"
+  },
+  "c0216643ec8a": {
+    "en": "<div class=\"lab-head\"><h4>A sliding ladder</h4><span class=\"tag\">Lab · press Play or drag the slider</span></div>\n<canvas class=\"tall\" id=\"ld-cv\" aria-label=\"A 5 meter ladder sliding down a wall as its foot is pulled away\"></canvas>\n<div class=\"controls\">\n  <label for=\"ld-x\">foot distance x <input id=\"ld-x\" type=\"range\" min=\"0.3\" max=\"4.95\" step=\"0.01\" value=\"3\"></label>\n  <label for=\"ld-v\">pull speed dx/dt <input id=\"ld-v\" type=\"range\" min=\"0.2\" max=\"2\" step=\"0.1\" value=\"1\"></label>\n  <button type=\"button\" id=\"ld-play\">Play</button>\n</div>\n<div class=\"readout\">\n  <div>x (foot) and y (top)<b id=\"ld-xy\">–</b></div>\n  <div>x² + y² (always 25)<b id=\"ld-sum\">–</b></div>\n  <div>dy/dt = −(x / y)·dx/dt<b class=\"c-d\" id=\"ld-dy\">–</b></div>\n</div>\n<p class=\"note\">The foot moves at a steady speed, but the top does not. Near the floor (small y), x/y gets huge and the top falls faster and faster. That's why you differentiate first and plug in numbers last: the rate depends on where you are.</p>",
+    "my": "<div class=\"lab-head\"><h4>လျှောကျနေသော လှေကား</h4><span class=\"tag\">Lab · Play ကို နှိပ်ပါ သို့မဟုတ် slider ကို ဆွဲပါ</span></div>\n<canvas class=\"tall\" id=\"ld-cv\" aria-label=\"A 5 meter ladder sliding down a wall as its foot is pulled away\"></canvas>\n<div class=\"controls\">\n  <label for=\"ld-x\">အောက်ခြေ အကွာအဝေး x <input id=\"ld-x\" type=\"range\" min=\"0.3\" max=\"4.95\" step=\"0.01\" value=\"3\"></label> <label for=\"ld-v\">ဆွဲသည့် အမြန်နှုန်း dx/dt <input id=\"ld-v\" type=\"range\" min=\"0.2\" max=\"2\" step=\"0.1\" value=\"1\"></label> <button type=\"button\" id=\"ld-play\">Play</button>\n</div>\n<div class=\"readout\">\n  <div>x (အောက်ခြေ) နှင့် y (ထိပ်)<b id=\"ld-xy\">–</b></div>\n  <div>x² + y² (အမြဲ 25)<b id=\"ld-sum\">–</b></div>\n  <div>dy/dt = −(x / y)·dx/dt<b class=\"c-d\" id=\"ld-dy\">–</b></div>\n</div>\n<p class=\"note\">အောက်ခြေသည် အမြန်နှုန်း တည်ငြိမ်စွာ ရွေ့သော်လည်း ထိပ်က မဟုတ်ပါ။ ကြမ်းပြင်အနီး (y ငယ်) တွင် x/y သည် အလွန်ကြီးလာပြီး ထိပ်သည် ပိုပို မြန်မြန် ကျသည်။ ထို့ကြောင့် အရင် differentiate လုပ်ပြီး ကိန်းများကို နောက်ဆုံးမှ အစားသွင်းသည်— နှုန်းသည် သင် ရှိနေသည့်နေရာပေါ် မူတည်သည်။</p>"
+  },
+  "4c7fc934d4ef": {
+    "en": "Balloon (Stewart Example 1)",
+    "my": "ပူဖောင်း (Stewart Example 1)"
+  },
+  "15b7abef43fc": {
+    "en": "<p>Air is pumped into a spherical balloon at \\(100\\text{ cm}^3/\\text{s}\\). How fast is the radius increasing when the diameter is 50 cm?</p><ol class=\"steps\"><li>Given \\(\\frac{dV}{dt}=100\\). Want \\(\\frac{dr}{dt}\\) when \\(r=25\\).</li><li>\\(V=\\tfrac43\\pi r^3\\). Differentiate: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</li><li>Plug in: \\(100=4\\pi(25)^2\\frac{dr}{dt}\\Rightarrow\\frac{dr}{dt}=\\frac{100}{2500\\pi}=\\frac{1}{25\\pi}\\approx0.0127\\text{ cm/s}\\).</li></ol>",
+    "my": "<p>စက်လုံးပုံ ပူဖောင်းထဲသို့ လေကို \\(100\\text{ cm}^3/\\text{s}\\) နှုန်းဖြင့် ထိုးသွင်းသည်။ အချင်း 50 cm ဖြစ်သည့်အခါ အချင်းဝက် ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။</p><ol class=\"steps\"><li>\\(\\frac{dV}{dt}=100\\) ပေးထားသည်။ \\(r=25\\) ဖြစ်သည့်အခါ \\(\\frac{dr}{dt}\\) ကို လိုချင်သည်။</li><li>\\(V=\\tfrac43\\pi r^3\\)။ differentiate လုပ်ပါ— \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\)။</li><li>အစားသွင်းပါ— \\(100=4\\pi(25)^2\\frac{dr}{dt}\\Rightarrow\\frac{dr}{dt}=\\frac{100}{2500\\pi}=\\frac{1}{25\\pi}\\approx0.0127\\text{ cm/s}\\)။</li></ol>"
+  },
+  "467435c9e746": {
+    "en": "Ladder",
+    "my": "လှေကား"
+  },
+  "18a3cfa9a8f3": {
+    "en": "<p>A 5 m ladder leans on a wall. The foot slides away at 1 m/s. How fast is the top sliding down when the foot is 3 m from the wall?</p><ol class=\"steps\"><li>\\(x^2+y^2=25\\). Given \\(\\frac{dx}{dt}=1\\); want \\(\\frac{dy}{dt}\\) when \\(x=3\\).</li><li>Differentiate: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=-\\frac{x}{y}\\frac{dx}{dt}\\).</li><li>When \\(x=3\\), \\(y=\\sqrt{25-9}=4\\): \\(\\frac{dy}{dt}=-\\frac34(1)=-\\frac34\\text{ m/s}\\).</li><li>The top slides <strong>down</strong> at \\(0.75\\) m/s (negative = decreasing).</li></ol>",
+    "my": "<p>5 m လှေကားတစ်ခု နံရံကို မှီထားသည်။ အောက်ခြေသည် 1 m/s ဖြင့် နံရံမှ ဝေးရာသို့ လျှောသွားသည်။ အောက်ခြေသည် နံရံမှ 3 m အကွာတွင် ရှိသည့်အခါ ထိပ်သည် ဘယ်လောက် မြန်မြန် လျှောကျသနည်း။</p><ol class=\"steps\"><li>\\(x^2+y^2=25\\)။ \\(\\frac{dx}{dt}=1\\) ပေးထားသည်၊ \\(x=3\\) ဖြစ်သည့်အခါ \\(\\frac{dy}{dt}\\) ကို လိုချင်သည်။</li><li>differentiate လုပ်ပါ— \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=-\\frac{x}{y}\\frac{dx}{dt}\\)။</li><li>\\(x=3\\) ဖြစ်လျှင် \\(y=\\sqrt{25-9}=4\\)— \\(\\frac{dy}{dt}=-\\frac34(1)=-\\frac34\\text{ m/s}\\)။</li><li>ထိပ်သည် \\(0.75\\) m/s ဖြင့် <strong>အောက်သို့</strong> လျှောသည် (အနုတ် = လျော့နေ)။</li></ol>"
+  },
+  "22c45e2ce3b0": {
+    "en": "Cone tank (Stewart Example 3)",
+    "my": "ပုံးချွန် ကန် (Stewart Example 3)"
+  },
+  "af11dfd41fe2": {
+    "en": "<p>A tank is an inverted cone, radius 2 m at the top and 4 m tall. Water flows in at 2 m³/min. How fast is the water rising when it's 3 m deep?</p><ol class=\"steps\"><li>Similar triangles: \\(\\frac rh=\\frac24\\Rightarrow r=\\frac h2\\).</li><li>Volume in terms of \\(h\\) only: \\(V=\\frac13\\pi\\left(\\frac h2\\right)^2h=\\frac{\\pi h^3}{12}\\).</li><li>Differentiate: \\(\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\).</li><li>Plug in \\(h=3\\), \\(\\frac{dV}{dt}=2\\): \\(\\frac{dh}{dt}=\\frac{8}{9\\pi}\\approx0.28\\text{ m/min}\\).</li></ol>",
+    "my": "<p>ကန်တစ်ခုသည် ပြောင်းပြန် cone ပုံ ဖြစ်ပြီး ထိပ်တွင် အချင်းဝက် 2 m၊ အမြင့် 4 m ရှိသည်။ ရေသည် 2 m³/min ဖြင့် စီးဝင်သည်။ ရေနက် 3 m ဖြစ်သည့်အခါ ရေမျက်နှာပြင် ဘယ်လောက် မြန်မြန် တက်သနည်း။</p><ol class=\"steps\"><li>ဆင်တူ တြိဂံများ— \\(\\frac rh=\\frac24\\Rightarrow r=\\frac h2\\)။</li><li>\\(h\\) တစ်ခုတည်းဖြင့် ထုထည်— \\(V=\\frac13\\pi\\left(\\frac h2\\right)^2h=\\frac{\\pi h^3}{12}\\)။</li><li>differentiate လုပ်ပါ— \\(\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\)။</li><li>\\(h=3\\)၊ \\(\\frac{dV}{dt}=2\\) ကို အစားသွင်းပါ— \\(\\frac{dh}{dt}=\\frac{8}{9\\pi}\\approx0.28\\text{ m/min}\\)။</li></ol>"
+  },
+  "05fc01caaa50": {
+    "en": "(a) \\(V\\) is the volume of a cube with edge \\(x\\). Find \\(\\frac{dV}{dt}\\) in terms of \\(\\frac{dx}{dt}\\). (b) If the edge grows at 4 cm/s, how fast is the volume growing when the edge is 15 cm?",
+    "my": "(a) \\(V\\) သည် အနား \\(x\\) ရှိသော ကုဗ၏ ထုထည် ဖြစ်သည်။ \\(\\frac{dV}{dt}\\) ကို \\(\\frac{dx}{dt}\\) ဖြင့် ရှာပါ။ (b) အနားသည် 4 cm/s ဖြင့် ကြီးလာလျှင် အနား 15 cm ဖြစ်သည့်အခါ ထုထည် ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "94a41ed857de": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Step 1 of every related-rates problem: write the equation that connects the quantities. Cube volume = edge cubed.</p>\\[\\displaystyle V=x^3\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. Power rule on \\(x^3\\), then multiply by \\(\\frac{dx}{dt}\\) because \\(x\\) depends on \\(t\\). This is part (a).</p>\\[\\displaystyle \\frac{dV}{dt}=3x^2\\frac{dx}{dt}\\]<p><strong>Step 3.</strong> List what is known at the moment in question.</p>\\[\\begin{gathered}\\displaystyle x=15\\\\\\displaystyle \\frac{dx}{dt}=4\\end{gathered}\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\frac{dV}{dt}=3(15)^2(4)=3\\cdot225\\cdot4\\]<p><strong>Step 5.</strong> Units: volume per time.</p>\\[\\displaystyle \\frac{dV}{dt}=2700\\ \\text{cm}^3/\\text{s}\\]<p><strong>What you found:</strong></p><ul><li>\\(V=x^3\\)</li><li>\\(x=15\\)</li><li>\\(dx/dt=4\\)</li><li>\\(dV/dt=2700\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> related-rates ပုစ္ဆာတိုင်း၏ အဆင့် ၁— ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရေးပါ။ ကုဗ ထုထည် = အနား သုံးထပ်။</p>\\[\\displaystyle V=x^3\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(x^3\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ ထို့နောက် \\(x\\) သည် \\(t\\) ပေါ် မူတည်သဖြင့် \\(\\frac{dx}{dt}\\) ဖြင့် မြှောက်ပါ။ ဤသည်မှာ အပိုင်း (a) ဖြစ်သည်။</p>\\[\\displaystyle \\frac{dV}{dt}=3x^2\\frac{dx}{dt}\\]<p><strong>အဆင့် ၃။</strong> မေးထားသော အချိန်တွင် သိရှိသည်များကို စာရင်းပြုပါ။</p>\\[\\begin{gathered}\\displaystyle x=15\\\\\\displaystyle \\frac{dx}{dt}=4\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\frac{dV}{dt}=3(15)^2(4)=3\\cdot225\\cdot4\\]<p><strong>အဆင့် ၅။</strong> ယူနစ်— အချိန်တစ်ခုလျှင် ထုထည်။</p>\\[\\displaystyle \\frac{dV}{dt}=2700\\ \\text{cm}^3/\\text{s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(V=x^3\\)</li><li>\\(x=15\\)</li><li>\\(dx/dt=4\\)</li><li>\\(dV/dt=2700\\)</li></ul></div>"
+  },
+  "a1af8e5c4576": {
+    "en": "Step 1 of every related-rates problem: write the equation that connects the quantities. Cube volume = edge cubed.",
+    "my": "related-rates ပုစ္ဆာတိုင်း၏ အဆင့် ၁— ပမာဏများကို ချိတ်ဆက်သော ညီမျှခြင်းကို ရေးပါ။ ကုဗ ထုထည် = အနား သုံးထပ်။"
+  },
+  "2e93cabb6176": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. Power rule on \\(x^3\\), then multiply by \\(\\frac{dx}{dt}\\) because \\(x\\) depends on \\(t\\). This is part (a).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(x^3\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ ထို့နောက် \\(x\\) သည် \\(t\\) ပေါ် မူတည်သဖြင့် \\(\\frac{dx}{dt}\\) ဖြင့် မြှောက်ပါ။ ဤသည်မှာ အပိုင်း (a) ဖြစ်သည်။"
+  },
+  "b215461f96d3": {
+    "en": "List what is known at the moment in question.",
+    "my": "မေးထားသော အချိန်တွင် သိရှိသည်များကို စာရင်းပြုပါ။"
+  },
+  "66600e04f3c0": {
+    "en": "Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.",
+    "my": "ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။"
+  },
+  "80829ab66bf8": {
+    "en": "Units: volume per time.",
+    "my": "ယူနစ်— အချိန်တစ်ခုလျှင် ထုထည်။"
+  },
+  "a86490a45132": {
+    "en": "Each side of a square grows at 6 cm/s. How fast is the area growing when the area is 16 cm²?",
+    "my": "စတုရန်းတစ်ခု၏ အနားတစ်ခုစီသည် 6 cm/s ဖြင့် ကြီးလာသည်။ ဧရိယာ 16 cm² ဖြစ်သည့်အခါ ဧရိယာ ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "d74bf3b76de5": {
+    "en": "<p>Convert the area into a side length first.</p>",
+    "my": "<p>ဧရိယာကို အနားအလျားအဖြစ် အရင် ပြောင်းပါ။</p>"
+  },
+  "bc4460c3bac8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Equation linking area and side.</p>\\[\\displaystyle A=s^2\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle \\frac{dA}{dt}=2s\\frac{ds}{dt}\\]<p><strong>Step 3.</strong> The problem gives the area, but the formula needs the side. Convert first.</p>\\[\\displaystyle A=16\\Rightarrow s=4\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\frac{dA}{dt}=2(4)(6)=48\\ \\text{cm}^2/\\text{s}\\]<p><strong>What you found:</strong></p><ul><li>\\(A=s^2\\)</li><li>\\(s=4\\)</li><li>\\(ds/dt=6\\)</li><li>\\(dA/dt=48\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဧရိယာနှင့် အနားကို ချိတ်ဆက်သော ညီမျှခြင်း။</p>\\[\\displaystyle A=s^2\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle \\frac{dA}{dt}=2s\\frac{ds}{dt}\\]<p><strong>အဆင့် ၃။</strong> ပုစ္ဆာက ဧရိယာကို ပေးသော်လည်း ပုံသေနည်းသည် အနားကို လိုသည်။ အရင် ပြောင်းပါ။</p>\\[\\displaystyle A=16\\Rightarrow s=4\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\frac{dA}{dt}=2(4)(6)=48\\ \\text{cm}^2/\\text{s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(A=s^2\\)</li><li>\\(s=4\\)</li><li>\\(ds/dt=6\\)</li><li>\\(dA/dt=48\\)</li></ul></div>"
+  },
+  "982274f89db7": {
+    "en": "<p>\\(A=s^2\\Rightarrow\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p><p>Area 16 means \\(s=4\\): \\(2(4)(6)=48\\).</p><p class=\"ans\">\\(48\\text{ cm}^2/\\text{s}\\)</p>",
+    "my": "<p>\\(A=s^2\\Rightarrow\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p><p>ဧရိယာ 16 ဆိုသည်မှာ \\(s=4\\)— \\(2(4)(6)=48\\)။</p><p class=\"ans\">\\(48\\text{ cm}^2/\\text{s}\\)</p>"
+  },
+  "12b6ca1a5390": {
+    "en": "Equation linking area and side.",
+    "my": "ဧရိယာနှင့် အနားကို ချိတ်ဆက်သော ညီမျှခြင်း။"
+  },
+  "695b142394b0": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။"
+  },
+  "c53f49b3ceb3": {
+    "en": "The problem gives the area, but the formula needs the side. Convert first.",
+    "my": "ပုစ္ဆာက ဧရိယာကို ပေးသော်လည်း ပုံသေနည်းသည် အနားကို လိုသည်။ အရင် ပြောင်းပါ။"
+  },
+  "472dc3718906": {
+    "en": "A ball's radius grows at 2 cm/min. How fast is its surface area growing when \\(r=8\\) cm?",
+    "my": "ဘောလုံးတစ်လုံး၏ အချင်းဝက်သည် 2 cm/min ဖြင့် ကြီးလာသည်။ \\(r=8\\) cm ဖြစ်သည့်အခါ ၎င်း၏ မျက်နှာပြင် ဧရိယာ ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "fc930c055afa": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Surface area of a sphere.</p>\\[\\displaystyle S=4\\pi r^2\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(4\\pi\\) is a constant multiplier.</p>\\[\\displaystyle \\frac{dS}{dt}=8\\pi r\\frac{dr}{dt}\\]<p><strong>Step 3.</strong> Known values at this moment.</p>\\[\\begin{gathered}\\displaystyle r=8\\\\\\displaystyle \\frac{dr}{dt}=2\\end{gathered}\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\frac{dS}{dt}=8\\pi(8)(2)=128\\pi\\approx402\\ \\text{cm}^2/\\text{min}\\]<p><strong>What you found:</strong></p><ul><li>\\(S=4\\pi r^2\\)</li><li>\\(r=8\\)</li><li>\\(dr/dt=2\\)</li><li>\\(dS/dt=128\\pi\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> စက်လုံး၏ မျက်နှာပြင် ဧရိယာ။</p>\\[\\displaystyle S=4\\pi r^2\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(4\\pi\\) သည် ကိန်းသေ မြှောက်ကိန်း ဖြစ်သည်။</p>\\[\\displaystyle \\frac{dS}{dt}=8\\pi r\\frac{dr}{dt}\\]<p><strong>အဆင့် ၃။</strong> ဤအချိန်တွင် သိရှိသော တန်ဖိုးများ။</p>\\[\\begin{gathered}\\displaystyle r=8\\\\\\displaystyle \\frac{dr}{dt}=2\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\frac{dS}{dt}=8\\pi(8)(2)=128\\pi\\approx402\\ \\text{cm}^2/\\text{min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(S=4\\pi r^2\\)</li><li>\\(r=8\\)</li><li>\\(dr/dt=2\\)</li><li>\\(dS/dt=128\\pi\\)</li></ul></div>"
+  },
+  "79cecf6caba0": {
+    "en": "Surface area of a sphere.",
+    "my": "စက်လုံး၏ မျက်နှာပြင် ဧရိယာ။"
+  },
+  "4c0ca10b223c": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(4\\pi\\) is a constant multiplier.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(4\\pi\\) သည် ကိန်းသေ မြှောက်ကိန်း ဖြစ်သည်။"
+  },
+  "1158feb3073e": {
+    "en": "Known values at this moment.",
+    "my": "ဤအချိန်တွင် သိရှိသော တန်ဖိုးများ။"
+  },
+  "54222676efcc": {
+    "en": "A cylindrical tank of radius 5 m fills at 3 m³/min. How fast is the water height rising?",
+    "my": "အချင်းဝက် 5 m ရှိသော ဆလင်ဒါပုံ ကန်တစ်ခုသည် 3 m³/min ဖြင့် ပြည့်လာသည်။ ရေအမြင့် ဘယ်လောက် မြန်မြန် တက်သနည်း။"
+  },
+  "fa7c75235dd5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Cylinder volume.</p>\\[\\displaystyle V=\\pi r^2h\\]<p><strong>Step 2.</strong> The radius of the tank is <b>fixed</b> at 5, so substitute it before differentiating. That is allowed because \\(r\\) never changes. Only things that vary must stay as variables.</p>\\[\\displaystyle V=25\\pi h\\]<p><strong>Step 3.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle \\frac{dV}{dt}=25\\pi\\frac{dh}{dt}\\]<p><strong>Step 4.</strong> Fill rate \\(\\frac{dV}{dt}=3\\).</p>\\[\\displaystyle 3=25\\pi\\frac{dh}{dt}\\]<p><strong>Step 5.</strong> Solve.</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{3}{25\\pi}\\approx0.038\\ \\text{m/min}\\]<p><strong>What you found:</strong></p><ul><li>\\(V=25\\pi h\\)</li><li>\\(dV/dt=3\\)</li><li>\\(dh/dt=\\frac3{25\\pi}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဆလင်ဒါ ထုထည်။</p>\\[\\displaystyle V=\\pi r^2h\\]<p><strong>အဆင့် ၂။</strong> ကန်၏ အချင်းဝက်သည် 5 တွင် <b>ပုံသေ</b> ဖြစ်သဖြင့် differentiate မလုပ်မီ အစားသွင်းပါ။ \\(r\\) ဘယ်တော့မှ မပြောင်းသဖြင့် ခွင့်ပြုသည်။ ပြောင်းလဲသော အရာများသာ variable အဖြစ် ကျန်ရမည်။</p>\\[\\displaystyle V=25\\pi h\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle \\frac{dV}{dt}=25\\pi\\frac{dh}{dt}\\]<p><strong>အဆင့် ၄။</strong> ပြည့်နှုန်း \\(\\frac{dV}{dt}=3\\)။</p>\\[\\displaystyle 3=25\\pi\\frac{dh}{dt}\\]<p><strong>အဆင့် ၅။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{3}{25\\pi}\\approx0.038\\ \\text{m/min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(V=25\\pi h\\)</li><li>\\(dV/dt=3\\)</li><li>\\(dh/dt=\\frac3{25\\pi}\\)</li></ul></div>"
+  },
+  "6c7247aa8736": {
+    "en": "<p>\\(V=\\pi r^2h=25\\pi h\\) (radius fixed).</p><p>\\(\\frac{dV}{dt}=25\\pi\\frac{dh}{dt}\\Rightarrow3=25\\pi\\frac{dh}{dt}\\).</p><p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{3}{25\\pi}\\approx0.038\\text{ m/min}\\)</p>",
+    "my": "<p>\\(V=\\pi r^2h=25\\pi h\\) (အချင်းဝက် ပုံသေ)။</p><p>\\(\\frac{dV}{dt}=25\\pi\\frac{dh}{dt}\\Rightarrow3=25\\pi\\frac{dh}{dt}\\).</p><p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{3}{25\\pi}\\approx0.038\\text{ m/min}\\)</p>"
+  },
+  "3c72459bf949": {
+    "en": "Cylinder volume.",
+    "my": "ဆလင်ဒါ ထုထည်။"
+  },
+  "a135ad70ba58": {
+    "en": "The radius of the tank is <b>fixed</b> at 5, so substitute it before differentiating. That is allowed because \\(r\\) never changes. Only things that vary must stay as variables.",
+    "my": "ကန်၏ အချင်းဝက်သည် 5 တွင် <b>ပုံသေ</b> ဖြစ်သဖြင့် differentiate မလုပ်မီ အစားသွင်းပါ။ \\(r\\) ဘယ်တော့မှ မပြောင်းသဖြင့် ခွင့်ပြုသည်။ ပြောင်းလဲသော အရာများသာ variable အဖြစ် ကျန်ရမည်။"
+  },
+  "6c740613361b": {
+    "en": "Fill rate \\(\\frac{dV}{dt}=3\\).",
+    "my": "ပြည့်နှုန်း \\(\\frac{dV}{dt}=3\\)။"
+  },
+  "8bdfb7da370c": {
+    "en": "Solve.",
+    "my": "ဖြေရှင်းပါ။"
+  },
+  "eec859eb2426": {
+    "en": "\\(4x^2+9y^2=25\\), with \\(x,y\\) functions of \\(t\\). (a) If \\(\\frac{dy}{dt}=\\frac13\\), find \\(\\frac{dx}{dt}\\) at \\((2,1)\\). (b) If \\(\\frac{dx}{dt}=3\\), find \\(\\frac{dy}{dt}\\) at \\((-2,1)\\).",
+    "my": "\\(4x^2+9y^2=25\\)၊ \\(x,y\\) သည် \\(t\\) ၏ function (ဖန်ရှင်) များ ဖြစ်သည်။ (a) \\(\\frac{dy}{dt}=\\frac13\\) ဖြစ်လျှင် \\((2,1)\\) တွင် \\(\\frac{dx}{dt}\\) ကို ရှာပါ။ (b) \\(\\frac{dx}{dt}=3\\) ဖြစ်လျှင် \\((-2,1)\\) တွင် \\(\\frac{dy}{dt}\\) ကို ရှာပါ။"
+  },
+  "349bcd61360d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Both \\(x\\) and \\(y\\) are functions of \\(t\\).</p>\\[\\displaystyle 4x^2+9y^2=25\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The constant 25 differentiates to 0.</p>\\[\\displaystyle 8x\\frac{dx}{dt}+18y\\frac{dy}{dt}=0\\]<p><strong>Step 3.</strong> Part (a): at \\((2,1)\\) with \\(\\frac{dy}{dt}=\\frac13\\).</p>\\[\\displaystyle (a)\\ \\ 8(2)\\frac{dx}{dt}+18(1)\\Big(\\frac13\\Big)=0\\]<p><strong>Step 4.</strong> Solve.</p>\\[\\displaystyle 16\\frac{dx}{dt}+6=0\\Rightarrow\\frac{dx}{dt}=-\\frac38\\]<p><strong>Step 5.</strong> Part (b): at \\((-2,1)\\) with \\(\\frac{dx}{dt}=3\\).</p>\\[\\displaystyle (b)\\ \\ 8(-2)(3)+18(1)\\frac{dy}{dt}=0\\]<p><strong>Step 6.</strong> Solve and reduce.</p>\\[\\displaystyle -48+18\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=\\frac{48}{18}=\\frac83\\]<p><strong>What you found:</strong></p><ul><li>\\((a)\\ dx/dt=-\\tfrac38\\)</li><li>\\((b)\\ dy/dt=\\tfrac83\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x\\) နှင့် \\(y\\) နှစ်ခုစလုံးသည် \\(t\\) ၏ function (ဖန်ရှင်) များ ဖြစ်သည်။</p>\\[\\displaystyle 4x^2+9y^2=25\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ ကိန်းသေ 25 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။</p>\\[\\displaystyle 8x\\frac{dx}{dt}+18y\\frac{dy}{dt}=0\\]<p><strong>အဆင့် ၃။</strong> အပိုင်း (a)— \\(\\frac{dy}{dt}=\\frac13\\) ဖြင့် \\((2,1)\\) တွင်။</p>\\[\\displaystyle (a)\\ \\ 8(2)\\frac{dx}{dt}+18(1)\\Big(\\frac13\\Big)=0\\]<p><strong>အဆင့် ၄။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle 16\\frac{dx}{dt}+6=0\\Rightarrow\\frac{dx}{dt}=-\\frac38\\]<p><strong>အဆင့် ၅။</strong> အပိုင်း (b)— \\(\\frac{dx}{dt}=3\\) ဖြင့် \\((-2,1)\\) တွင်။</p>\\[\\displaystyle (b)\\ \\ 8(-2)(3)+18(1)\\frac{dy}{dt}=0\\]<p><strong>အဆင့် ၆။</strong> ဖြေရှင်းပြီး ချုံ့ပါ။</p>\\[\\displaystyle -48+18\\frac{dy}{dt}=0\\Rightarrow\\frac{dy}{dt}=\\frac{48}{18}=\\frac83\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((a)\\ dx/dt=-\\tfrac38\\)</li><li>\\((b)\\ dy/dt=\\tfrac83\\)</li></ul></div>"
+  },
+  "0b776c7f2d1d": {
+    "en": "Both \\(x\\) and \\(y\\) are functions of \\(t\\).",
+    "my": "\\(x\\) နှင့် \\(y\\) နှစ်ခုစလုံးသည် \\(t\\) ၏ function (ဖန်ရှင်) များ ဖြစ်သည်။"
+  },
+  "3515e6734563": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The constant 25 differentiates to 0.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ ကိန်းသေ 25 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။"
+  },
+  "d42306ddb8d3": {
+    "en": "Part (a): at \\((2,1)\\) with \\(\\frac{dy}{dt}=\\frac13\\).",
+    "my": "အပိုင်း (a)— \\(\\frac{dy}{dt}=\\frac13\\) ဖြင့် \\((2,1)\\) တွင်။"
+  },
+  "ac9732311f5f": {
+    "en": "Part (b): at \\((-2,1)\\) with \\(\\frac{dx}{dt}=3\\).",
+    "my": "အပိုင်း (b)— \\(\\frac{dx}{dt}=3\\) ဖြင့် \\((-2,1)\\) တွင်။"
+  },
+  "d92d88d97360": {
+    "en": "Solve and reduce.",
+    "my": "ဖြေရှင်းပြီး ချုံ့ပါ။"
+  },
+  "d9541b124e2a": {
+    "en": "A plane at altitude 2 km flies at 800 km/h and passes directly over a radar station. How fast is its distance from the station growing when that distance is 3 km?",
+    "my": "အမြင့် 2 km တွင် ရှိသော လေယာဉ်တစ်စင်းသည် 800 km/h ဖြင့် ပျံပြီး radar စခန်းတစ်ခု၏ တည့်တည့်အပေါ်မှ ဖြတ်သွားသည်။ စခန်းမှ အကွာအဝေး 3 km ဖြစ်သည့်အခါ ထိုအကွာအဝေး ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "26b0a26ae54d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Draw it: a right triangle with vertical leg 2 (altitude, constant), horizontal leg \\(x\\) (ground distance, changing), hypotenuse \\(s\\) (distance to station). Pythagoras.</p>\\[\\displaystyle x^2+2^2=s^2\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The \\(2^2\\) is a constant, derivative 0.</p>\\[\\displaystyle 2x\\frac{dx}{dt}=2s\\frac{ds}{dt}\\]<p><strong>Step 3.</strong> Solve for the rate we want.</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac{x}{s}\\frac{dx}{dt}\\]<p><strong>Step 4.</strong> We need \\(x\\) at the moment \\(s=3\\): use the original equation (not the differentiated one).</p>\\[\\displaystyle s=3\\Rightarrow x=\\sqrt{9-4}=\\sqrt5\\]<p><strong>Step 5.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac{\\sqrt5}{3}(800)=\\frac{800\\sqrt5}{3}\\approx596\\ \\text{km/h}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dot x=800\\)</li><li>\\(s=3\\)</li><li>\\(x=\\sqrt5\\)</li><li>\\(ds/dt=\\frac{800\\sqrt5}3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဆွဲကြည့်ပါ— ဒေါင်လိုက်ဘက် 2 (အမြင့်၊ ကိန်းသေ)၊ ရေပြင်ညီဘက် \\(x\\) (မြေပြင် အကွာအဝေး၊ ပြောင်းလဲ)၊ hypotenuse \\(s\\) (စခန်းသို့ အကွာအဝေး) ရှိသော ထောင့်မှန် တြိဂံ။ Pythagoras။</p>\\[\\displaystyle x^2+2^2=s^2\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(2^2\\) သည် ကိန်းသေ ဖြစ်၍ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0။</p>\\[\\displaystyle 2x\\frac{dx}{dt}=2s\\frac{ds}{dt}\\]<p><strong>အဆင့် ၃။</strong> လိုချင်သော နှုန်းအတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac{x}{s}\\frac{dx}{dt}\\]<p><strong>အဆင့် ၄။</strong> \\(s=3\\) ဖြစ်သည့် အချိန်တွင် \\(x\\) လိုသည်— မူလ ညီမျှခြင်းကို သုံးပါ (differentiate လုပ်ထားသည်ကို မဟုတ်)။</p>\\[\\displaystyle s=3\\Rightarrow x=\\sqrt{9-4}=\\sqrt5\\]<p><strong>အဆင့် ၅။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac{\\sqrt5}{3}(800)=\\frac{800\\sqrt5}{3}\\approx596\\ \\text{km/h}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dot x=800\\)</li><li>\\(s=3\\)</li><li>\\(x=\\sqrt5\\)</li><li>\\(ds/dt=\\frac{800\\sqrt5}3\\)</li></ul></div>"
+  },
+  "fb516c3e99be": {
+    "en": "<p>Horizontal distance \\(x\\), straight-line distance \\(s\\): \\(x^2+2^2=s^2\\).</p><p>\\(2x\\dot x=2s\\dot s\\Rightarrow\\dot s=\\frac{x}{s}\\dot x\\).</p><p>When \\(s=3\\): \\(x=\\sqrt{9-4}=\\sqrt5\\). \\(\\dot s=\\frac{\\sqrt5}{3}(800)\\).</p><p class=\"ans\">\\(\\frac{800\\sqrt5}{3}\\approx596\\text{ km/h}\\)</p>",
+    "my": "<p>ရေပြင်ညီ အကွာအဝေး \\(x\\)၊ မျဉ်းဖြောင့် အကွာအဝေး \\(s\\)— \\(x^2+2^2=s^2\\)။</p><p>\\(2x\\dot x=2s\\dot s\\Rightarrow\\dot s=\\frac{x}{s}\\dot x\\).</p><p>\\(s=3\\) ဖြစ်လျှင်— \\(x=\\sqrt{9-4}=\\sqrt5\\)။ \\(\\dot s=\\frac{\\sqrt5}{3}(800)\\)။</p><p class=\"ans\">\\(\\frac{800\\sqrt5}{3}\\approx596\\text{ km/h}\\)</p>"
+  },
+  "4c0823667197": {
+    "en": "Draw it: a right triangle with vertical leg 2 (altitude, constant), horizontal leg \\(x\\) (ground distance, changing), hypotenuse \\(s\\) (distance to station). Pythagoras.",
+    "my": "ဆွဲကြည့်ပါ— ဒေါင်လိုက်ဘက် 2 (အမြင့်၊ ကိန်းသေ)၊ ရေပြင်ညီဘက် \\(x\\) (မြေပြင် အကွာအဝေး၊ ပြောင်းလဲ)၊ hypotenuse \\(s\\) (စခန်းသို့ အကွာအဝေး) ရှိသော ထောင့်မှန် တြိဂံ။ Pythagoras။"
+  },
+  "e595e5d9fec8": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The \\(2^2\\) is a constant, derivative 0.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(2^2\\) သည် ကိန်းသေ ဖြစ်၍ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0။"
+  },
+  "fbfe5572d049": {
+    "en": "Solve for the rate we want.",
+    "my": "လိုချင်သော နှုန်းအတွက် ဖြေရှင်းပါ။"
+  },
+  "a887ff4c410a": {
+    "en": "We need \\(x\\) at the moment \\(s=3\\): use the original equation (not the differentiated one).",
+    "my": "\\(s=3\\) ဖြစ်သည့် အချိန်တွင် \\(x\\) လိုသည်— မူလ ညီမျှခြင်းကို သုံးပါ (differentiate လုပ်ထားသည်ကို မဟုတ်)။"
+  },
+  "a2a7696b5437": {
+    "en": "A street light is on a 6 m pole. A 2 m tall man walks away at 1.5 m/s. How fast is the tip of his shadow moving when he is 10 m from the pole?",
+    "my": "လမ်းမီးတစ်ခုသည် 6 m တိုင်ပေါ်တွင် ရှိသည်။ အရပ် 2 m ရှိသော လူတစ်ယောက်သည် 1.5 m/s ဖြင့် ဝေးရာသို့ လမ်းလျှောက်သည်။ တိုင်မှ 10 m အကွာတွင် ရှိသည့်အခါ ၎င်း၏ အရိပ်ထိပ်သည် ဘယ်လောက် မြန်မြန် ရွေ့သနည်း။"
+  },
+  "4ee3ca7ecc3a": {
+    "en": "<p>Draw the big triangle (pole) and the small one (man). They share the angle at the shadow tip.</p>",
+    "my": "<p>တြိဂံကြီး (တိုင်) နှင့် တြိဂံငယ် (လူ) ကို ဆွဲပါ။ ၎င်းတို့သည် အရိပ်ထိပ်ရှိ ထောင့်ကို မျှဝေသည်။</p>"
+  },
+  "11afbe0412b5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Draw it: pole (height 6) at 0, man (height 2) at \\(x\\), shadow tip at \\(s\\). The big triangle (pole to tip) and small triangle (man to tip) are similar, so height/base ratios match. The man's shadow length is \\(s-x\\).</p>\\[\\displaystyle \\frac{s}{6}=\\frac{s-x}{2}\\]<p><strong>Step 2.</strong> Cross-multiply and solve for \\(s\\). Now \\(s\\) depends only on \\(x\\).</p>\\[\\displaystyle 2s=6s-6x\\Rightarrow s=\\tfrac32x\\]<p><strong>Step 3.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac32\\frac{dx}{dt}\\]<p><strong>Step 4.</strong> Plug in his walking speed. The answer has no \\(x\\) in it, so the “10 m” was extra information.</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac32(1.5)=2.25\\ \\text{m/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(s=\\tfrac32x\\)</li><li>\\(ds/dt=2.25\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဆွဲကြည့်ပါ— တိုင် (အမြင့် 6) သည် 0 တွင်၊ လူ (အမြင့် 2) သည် \\(x\\) တွင်၊ အရိပ်ထိပ်သည် \\(s\\) တွင်။ တြိဂံကြီး (တိုင်မှ ထိပ်) နှင့် တြိဂံငယ် (လူမှ ထိပ်) သည် ဆင်တူ ဖြစ်သဖြင့် အမြင့်/အခြေ အချိုးများ ကိုက်ညီသည်။ လူ၏ အရိပ် အလျားသည် \\(s-x\\) ဖြစ်သည်။</p>\\[\\displaystyle \\frac{s}{6}=\\frac{s-x}{2}\\]<p><strong>အဆင့် ၂။</strong> ကန့်လန့်ဖြတ် မြှောက်ပြီး \\(s\\) ကို ဖြေရှင်းပါ။ ယခု \\(s\\) သည် \\(x\\) ပေါ်တွင်သာ မူတည်သည်။</p>\\[\\displaystyle 2s=6s-6x\\Rightarrow s=\\tfrac32x\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac32\\frac{dx}{dt}\\]<p><strong>အဆင့် ၄။</strong> ၎င်း၏ လမ်းလျှောက်နှုန်းကို အစားသွင်းပါ။ အဖြေတွင် \\(x\\) မပါသဖြင့် “10 m” သည် အပို အချက်အလက် ဖြစ်သည်။</p>\\[\\displaystyle \\frac{ds}{dt}=\\frac32(1.5)=2.25\\ \\text{m/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(s=\\tfrac32x\\)</li><li>\\(ds/dt=2.25\\)</li></ul></div>"
+  },
+  "d8f8f92c6165": {
+    "en": "<p>Man at distance \\(x\\), shadow tip at \\(s\\). Similar triangles: \\(\\frac{s}{6}=\\frac{s-x}{2}\\Rightarrow 2s=6s-6x\\Rightarrow s=\\frac32x\\).</p><p>\\(\\frac{ds}{dt}=\\frac32\\frac{dx}{dt}=\\frac32(1.5)\\).</p><p class=\"ans\">\\(2.25\\text{ m/s}\\) (the same at every distance, so the “10 m” isn't needed)</p>",
+    "my": "<p>လူသည် အကွာအဝေး \\(x\\) တွင်၊ အရိပ်ထိပ်သည် \\(s\\) တွင်။ ဆင်တူ တြိဂံများ— \\(\\frac{s}{6}=\\frac{s-x}{2}\\Rightarrow 2s=6s-6x\\Rightarrow s=\\frac32x\\)။</p><p>\\(\\frac{ds}{dt}=\\frac32\\frac{dx}{dt}=\\frac32(1.5)\\).</p><p class=\"ans\">\\(2.25\\text{ m/s}\\) (အကွာအဝေးတိုင်းတွင် အတူတူ ဖြစ်သဖြင့် “10 m” မလိုပါ)</p>"
+  },
+  "748e5df18c89": {
+    "en": "Draw it: pole (height 6) at 0, man (height 2) at \\(x\\), shadow tip at \\(s\\). The big triangle (pole to tip) and small triangle (man to tip) are similar, so height/base ratios match. The man's shadow length is \\(s-x\\).",
+    "my": "ဆွဲကြည့်ပါ— တိုင် (အမြင့် 6) သည် 0 တွင်၊ လူ (အမြင့် 2) သည် \\(x\\) တွင်၊ အရိပ်ထိပ်သည် \\(s\\) တွင်။ တြိဂံကြီး (တိုင်မှ ထိပ်) နှင့် တြိဂံငယ် (လူမှ ထိပ်) သည် ဆင်တူ ဖြစ်သဖြင့် အမြင့်/အခြေ အချိုးများ ကိုက်ညီသည်။ လူ၏ အရိပ် အလျားသည် \\(s-x\\) ဖြစ်သည်။"
+  },
+  "7de6fa5ec527": {
+    "en": "Cross-multiply and solve for \\(s\\). Now \\(s\\) depends only on \\(x\\).",
+    "my": "ကန့်လန့်ဖြတ် မြှောက်ပြီး \\(s\\) ကို ဖြေရှင်းပါ။ ယခု \\(s\\) သည် \\(x\\) ပေါ်တွင်သာ မူတည်သည်။"
+  },
+  "5950e1d05570": {
+    "en": "Plug in his walking speed. The answer has no \\(x\\) in it, so the “10 m” was extra information.",
+    "my": "၎င်း၏ လမ်းလျှောက်နှုန်းကို အစားသွင်းပါ။ အဖြေတွင် \\(x\\) မပါသဖြင့် “10 m” သည် အပို အချက်အလက် ဖြစ်သည်။"
+  },
+  "65a978077c53": {
+    "en": "Two cars leave the same point. One drives south at 30 km/h, the other west at 72 km/h. How fast is the distance between them growing 2 hours later?",
+    "my": "ကားနှစ်စီးသည် နေရာတစ်ခုတည်းမှ ထွက်သည်။ တစ်စီးသည် တောင်ဘက်သို့ 30 km/h ဖြင့်၊ အခြားတစ်စီးသည် အနောက်ဘက်သို့ 72 km/h ဖြင့် မောင်းသည်။ ၂ နာရီအကြာတွင် ၎င်းတို့ကြား အကွာအဝေး ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "c3abb6391431": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> West and south are perpendicular, so the distance \\(z\\) between the cars is the hypotenuse. \\(x\\) = west car's distance, \\(y\\) = south car's.</p>\\[\\displaystyle z^2=x^2+y^2\\]<p><strong>Step 2.</strong> Positions after 2 hours: distance = speed × time.</p>\\[\\begin{gathered}\\displaystyle x=72(2)=144\\\\\\displaystyle y=30(2)=60\\end{gathered}\\]<p><strong>Step 3.</strong> Find \\(z\\) at that moment from the original equation.</p>\\[\\displaystyle z=\\sqrt{144^2+60^2}=156\\]<p><strong>Step 4.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle 2z\\frac{dz}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}\\]<p><strong>Step 5.</strong> Cancel the 2s, divide by \\(z\\), plug in.</p>\\[\\displaystyle \\frac{dz}{dt}=\\frac{144(72)+60(30)}{156}=\\frac{12168}{156}\\]<p><strong>Step 6.</strong> Arithmetic.</p>\\[\\displaystyle \\frac{dz}{dt}=78\\ \\text{km/h}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dot x=72\\)</li><li>\\(\\dot y=30\\)</li><li>\\(x=144\\)</li><li>\\(y=60\\)</li><li>\\(z=156\\)</li><li>\\(dz/dt=78\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အနောက်နှင့် တောင် သည် ထောင့်မတ် ဖြစ်သဖြင့် ကားများကြား အကွာအဝေး \\(z\\) သည် hypotenuse ဖြစ်သည်။ \\(x\\) = အနောက်ကား၏ အကွာအဝေး၊ \\(y\\) = တောင်ကား၏ အကွာအဝေး။</p>\\[\\displaystyle z^2=x^2+y^2\\]<p><strong>အဆင့် ၂။</strong> ၂ နာရီအကြာ တည်နေရာများ— အကွာအဝေး = အမြန်နှုန်း × အချိန်။</p>\\[\\begin{gathered}\\displaystyle x=72(2)=144\\\\\\displaystyle y=30(2)=60\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> ထိုအချိန်တွင် \\(z\\) ကို မူလ ညီမျှခြင်းမှ ရှာပါ။</p>\\[\\displaystyle z=\\sqrt{144^2+60^2}=156\\]<p><strong>အဆင့် ၄။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle 2z\\frac{dz}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}\\]<p><strong>အဆင့် ၅။</strong> 2 များကို ချေ၍ \\(z\\) ဖြင့် စားပြီး အစားသွင်းပါ။</p>\\[\\displaystyle \\frac{dz}{dt}=\\frac{144(72)+60(30)}{156}=\\frac{12168}{156}\\]<p><strong>အဆင့် ၆။</strong> ဂဏန်းတွက်ချက်ခြင်း။</p>\\[\\displaystyle \\frac{dz}{dt}=78\\ \\text{km/h}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dot x=72\\)</li><li>\\(\\dot y=30\\)</li><li>\\(x=144\\)</li><li>\\(y=60\\)</li><li>\\(z=156\\)</li><li>\\(dz/dt=78\\)</li></ul></div>"
+  },
+  "b47778821350": {
+    "en": "<p>After 2 h: \\(x=144\\), \\(y=60\\), \\(z=\\sqrt{144^2+60^2}=156\\).</p><p>\\(z\\dot z=x\\dot x+y\\dot y\\Rightarrow\\dot z=\\frac{144(72)+60(30)}{156}=\\frac{12168}{156}\\).</p><p class=\"ans\">\\(78\\text{ km/h}\\)</p>",
+    "my": "<p>၂ နာရီအကြာ— \\(x=144\\)၊ \\(y=60\\)၊ \\(z=\\sqrt{144^2+60^2}=156\\)။</p><p>\\(z\\dot z=x\\dot x+y\\dot y\\Rightarrow\\dot z=\\frac{144(72)+60(30)}{156}=\\frac{12168}{156}\\).</p><p class=\"ans\">\\(78\\text{ km/h}\\)</p>"
+  },
+  "cd64e2dca9a4": {
+    "en": "West and south are perpendicular, so the distance \\(z\\) between the cars is the hypotenuse. \\(x\\) = west car's distance, \\(y\\) = south car's.",
+    "my": "အနောက်နှင့် တောင် သည် ထောင့်မတ် ဖြစ်သဖြင့် ကားများကြား အကွာအဝေး \\(z\\) သည် hypotenuse ဖြစ်သည်။ \\(x\\) = အနောက်ကား၏ အကွာအဝေး၊ \\(y\\) = တောင်ကား၏ အကွာအဝေး။"
+  },
+  "93de36add306": {
+    "en": "Positions after 2 hours: distance = speed × time.",
+    "my": "၂ နာရီအကြာ တည်နေရာများ— အကွာအဝေး = အမြန်နှုန်း × အချိန်။"
+  },
+  "0e5aba5540c5": {
+    "en": "Find \\(z\\) at that moment from the original equation.",
+    "my": "ထိုအချိန်တွင် \\(z\\) ကို မူလ ညီမျှခြင်းမှ ရှာပါ။"
+  },
+  "ce9a309115c5": {
+    "en": "Cancel the 2s, divide by \\(z\\), plug in.",
+    "my": "2 များကို ချေ၍ \\(z\\) ဖြင့် စားပြီး အစားသွင်းပါ။"
+  },
+  "7902499d14a9": {
+    "en": "Arithmetic.",
+    "my": "ဂဏန်းတွက်ချက်ခြင်း။"
+  },
+  "cffddb4fce6c": {
+    "en": "A triangle's altitude grows at 1 cm/min and its area at 2 cm²/min. How fast is the base changing when the altitude is 10 cm and the area is 100 cm²?",
+    "my": "တြိဂံတစ်ခု၏ အမြင့်သည် 1 cm/min ဖြင့်၊ ဧရိယာသည် 2 cm²/min ဖြင့် ကြီးလာသည်။ အမြင့် 10 cm နှင့် ဧရိယာ 100 cm² ဖြစ်သည့်အခါ အခြေ ဘယ်လောက် မြန်မြန် ပြောင်းလဲသနည်း။"
+  },
+  "909c2cb224c8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Triangle area. Both \\(b\\) and \\(h\\) change, so both stay as variables.</p>\\[\\displaystyle A=\\tfrac12bh\\]<p><strong>Step 2.</strong> We will need \\(b\\) at this moment; get it from the area formula.</p>\\[\\displaystyle b=\\frac{2A}{h}=\\frac{2(100)}{10}=20\\]<p><strong>Step 3.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(b\\cdot h\\) is a <b>product</b> of two changing things, so use the product rule.</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac12\\Big(\\frac{db}{dt}h+b\\frac{dh}{dt}\\Big)\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle 2=\\frac12\\Big(10\\frac{db}{dt}+20\\cdot1\\Big)\\]<p><strong>Step 5.</strong> Multiply by 2, then solve. Negative means the base is <b>shrinking</b>.</p>\\[\\displaystyle 4=10\\frac{db}{dt}+20\\Rightarrow\\frac{db}{dt}=-1.6\\]<p><strong>What you found:</strong></p><ul><li>\\(b=20\\)</li><li>\\(h=10\\)</li><li>\\(dh/dt=1\\)</li><li>\\(dA/dt=2\\)</li><li>\\(db/dt=-1.6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> တြိဂံ ဧရိယာ။ \\(b\\) နှင့် \\(h\\) နှစ်ခုစလုံး ပြောင်းလဲသဖြင့် နှစ်ခုစလုံး variable အဖြစ် ကျန်သည်။</p>\\[\\displaystyle A=\\tfrac12bh\\]<p><strong>အဆင့် ၂။</strong> ဤအချိန်တွင် \\(b\\) လိုမည်၊ ဧရိယာ ပုံသေနည်းမှ ရယူပါ။</p>\\[\\displaystyle b=\\frac{2A}{h}=\\frac{2(100)}{10}=20\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(b\\cdot h\\) သည် ပြောင်းလဲသော အရာ နှစ်ခု၏ <b>မြှောက်လဒ်</b> ဖြစ်သဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) ကို သုံးပါ။</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac12\\Big(\\frac{db}{dt}h+b\\frac{dh}{dt}\\Big)\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle 2=\\frac12\\Big(10\\frac{db}{dt}+20\\cdot1\\Big)\\]<p><strong>အဆင့် ၅။</strong> 2 ဖြင့် မြှောက်ပြီး ဖြေရှင်းပါ။ အနုတ် ဆိုသည်မှာ အခြေ <b>ကျုံ့နေ</b>ခြင်း ဖြစ်သည်။</p>\\[\\displaystyle 4=10\\frac{db}{dt}+20\\Rightarrow\\frac{db}{dt}=-1.6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(b=20\\)</li><li>\\(h=10\\)</li><li>\\(dh/dt=1\\)</li><li>\\(dA/dt=2\\)</li><li>\\(db/dt=-1.6\\)</li></ul></div>"
+  },
+  "e0275adea0b4": {
+    "en": "<p>\\(A=\\frac12bh\\). At that moment \\(b=\\frac{2A}{h}=20\\).</p><p>Product rule: \\(\\frac{dA}{dt}=\\frac12\\left(\\frac{db}{dt}h+b\\frac{dh}{dt}\\right)\\Rightarrow2=\\frac12\\left(10\\frac{db}{dt}+20\\right)\\).</p><p>\\(4=10\\frac{db}{dt}+20\\Rightarrow\\frac{db}{dt}=-1.6\\).</p><p class=\"ans\">\\(-1.6\\text{ cm/min}\\) (the base is shrinking)</p>",
+    "my": "<p>\\(A=\\frac12bh\\)။ ထိုအချိန်တွင် \\(b=\\frac{2A}{h}=20\\)။</p><p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(\\frac{dA}{dt}=\\frac12\\left(\\frac{db}{dt}h+b\\frac{dh}{dt}\\right)\\Rightarrow2=\\frac12\\left(10\\frac{db}{dt}+20\\right)\\)။</p><p>\\(4=10\\frac{db}{dt}+20\\Rightarrow\\frac{db}{dt}=-1.6\\).</p><p class=\"ans\">\\(-1.6\\text{ cm/min}\\) (အခြေ ကျုံ့နေသည်)</p>"
+  },
+  "4b48ee4ff9f7": {
+    "en": "Triangle area. Both \\(b\\) and \\(h\\) change, so both stay as variables.",
+    "my": "တြိဂံ ဧရိယာ။ \\(b\\) နှင့် \\(h\\) နှစ်ခုစလုံး ပြောင်းလဲသဖြင့် နှစ်ခုစလုံး variable အဖြစ် ကျန်သည်။"
+  },
+  "7f0ff2bdebb7": {
+    "en": "We will need \\(b\\) at this moment; get it from the area formula.",
+    "my": "ဤအချိန်တွင် \\(b\\) လိုမည်၊ ဧရိယာ ပုံသေနည်းမှ ရယူပါ။"
+  },
+  "b989cc1b57f8": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(b\\cdot h\\) is a <b>product</b> of two changing things, so use the product rule.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(b\\cdot h\\) သည် ပြောင်းလဲသော အရာ နှစ်ခု၏ <b>မြှောက်လဒ်</b> ဖြစ်သဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) ကို သုံးပါ။"
+  },
+  "029df04308fa": {
+    "en": "Multiply by 2, then solve. Negative means the base is <b>shrinking</b>.",
+    "my": "2 ဖြင့် မြှောက်ပြီး ဖြေရှင်းပါ။ အနုတ် ဆိုသည်မှာ အခြေ <b>ကျုံ့နေ</b>ခြင်း ဖြစ်သည်။"
+  },
+  "3c6a2b27ae75": {
+    "en": "Using \\(d=4.9t^2\\): a woman drops a stone off a cliff, then drops a second one exactly 1 s later. One second after that, how fast is the distance between the stones changing?",
+    "my": "\\(d=4.9t^2\\) ကို သုံး၍— အမျိုးသမီးတစ်ဦးသည် ချောက်ကမ်းပါးမှ ကျောက်ခဲတစ်လုံးကို ချပြီး ၁ စက္ကန့် အကြာတွင် ဒုတိယတစ်လုံးကို ချသည်။ ထို့နောက် တစ်စက္ကန့်အကြာတွင် ကျောက်ခဲများကြား အကွာအဝေး ဘယ်လောက် မြန်မြန် ပြောင်းလဲသနည်း။"
+  },
+  "3bc9e14058b6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Stone 1 has fallen for \\(t\\) seconds; stone 2 started 1 s later, so it has fallen for \\(t-1\\) seconds.</p>\\[\\begin{gathered}\\displaystyle d_1=4.9t^2\\\\\\displaystyle d_2=4.9(t-1)^2\\end{gathered}\\]<p><strong>Step 2.</strong> The gap between them is the difference.</p>\\[\\displaystyle D=d_1-d_2=4.9t^2-4.9(t-1)^2\\]<p><strong>Step 3.</strong> Differentiate; chain rule on \\((t-1)^2\\) gives \\(2(t-1)\\cdot1\\).</p>\\[\\displaystyle \\frac{dD}{dt}=9.8t-9.8(t-1)\\]<p><strong>Step 4.</strong> The \\(t\\)s cancel: the gap grows at a constant 9.8 m/s at every moment, including the one asked about.</p>\\[\\displaystyle \\frac{dD}{dt}=9.8\\ \\text{m/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(D=4.9t^2-4.9(t-1)^2\\)</li><li>\\(dD/dt=9.8\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ကျောက်ခဲ ၁ သည် \\(t\\) စက္ကန့် ကျခဲ့သည်၊ ကျောက်ခဲ ၂ သည် ၁ စက္ကန့် နောက်ကျ စခဲ့သဖြင့် \\(t-1\\) စက္ကန့် ကျခဲ့သည်။</p>\\[\\begin{gathered}\\displaystyle d_1=4.9t^2\\\\\\displaystyle d_2=4.9(t-1)^2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> ၎င်းတို့ကြား ကွာဟချက်သည် ခြားနားချက် ဖြစ်သည်။</p>\\[\\displaystyle D=d_1-d_2=4.9t^2-4.9(t-1)^2\\]<p><strong>အဆင့် ၃။</strong> differentiate လုပ်ပါ၊ \\((t-1)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(2(t-1)\\cdot1\\) ကို ပေးသည်။</p>\\[\\displaystyle \\frac{dD}{dt}=9.8t-9.8(t-1)\\]<p><strong>အဆင့် ၄။</strong> \\(t\\) များ ချေပျက်သည်— ကွာဟချက်သည် မေးထားသော အချိန်အပါအဝင် အချိန်တိုင်းတွင် ကိန်းသေ 9.8 m/s ဖြင့် ကြီးလာသည်။</p>\\[\\displaystyle \\frac{dD}{dt}=9.8\\ \\text{m/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(D=4.9t^2-4.9(t-1)^2\\)</li><li>\\(dD/dt=9.8\\)</li></ul></div>"
+  },
+  "5338a5498a9e": {
+    "en": "<p>First stone has fallen \\(4.9t^2\\), second \\(4.9(t-1)^2\\). Gap \\(D=4.9t^2-4.9(t-1)^2\\).</p><p>\\(\\frac{dD}{dt}=9.8t-9.8(t-1)=9.8\\).</p><p class=\"ans\">\\(9.8\\text{ m/s}\\), constant at every moment</p>",
+    "my": "<p>ပထမ ကျောက်ခဲ \\(4.9t^2\\) ကျခဲ့သည်၊ ဒုတိယ \\(4.9(t-1)^2\\)။ ကွာဟချက် \\(D=4.9t^2-4.9(t-1)^2\\)။</p><p>\\(\\frac{dD}{dt}=9.8t-9.8(t-1)=9.8\\).</p><p class=\"ans\">\\(9.8\\text{ m/s}\\)၊ အချိန်တိုင်းတွင် ကိန်းသေ</p>"
+  },
+  "0f000a03d298": {
+    "en": "Stone 1 has fallen for \\(t\\) seconds; stone 2 started 1 s later, so it has fallen for \\(t-1\\) seconds.",
+    "my": "ကျောက်ခဲ ၁ သည် \\(t\\) စက္ကန့် ကျခဲ့သည်၊ ကျောက်ခဲ ၂ သည် ၁ စက္ကန့် နောက်ကျ စခဲ့သဖြင့် \\(t-1\\) စက္ကန့် ကျခဲ့သည်။"
+  },
+  "d87decb2ae53": {
+    "en": "The gap between them is the difference.",
+    "my": "၎င်းတို့ကြား ကွာဟချက်သည် ခြားနားချက် ဖြစ်သည်။"
+  },
+  "be97fac92317": {
+    "en": "Differentiate; chain rule on \\((t-1)^2\\) gives \\(2(t-1)\\cdot1\\).",
+    "my": "differentiate လုပ်ပါ၊ \\((t-1)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(2(t-1)\\cdot1\\) ကို ပေးသည်။"
+  },
+  "441805fe66a8": {
+    "en": "The \\(t\\)s cancel: the gap grows at a constant 9.8 m/s at every moment, including the one asked about.",
+    "my": "\\(t\\) များ ချေပျက်သည်— ကွာဟချက်သည် မေးထားသော အချိန်အပါအဝင် အချိန်တိုင်းတွင် ကိန်းသေ 9.8 m/s ဖြင့် ကြီးလာသည်။"
+  },
+  "1712441690e4": {
+    "en": "An inverted cone (height 6 m, top diameter 4 m) leaks 10,000 cm³/min while water is pumped in at a constant rate. The level rises 20 cm/min when the water is 2 m deep. Find the pumping rate.",
+    "my": "ပြောင်းပြန် cone တစ်ခု (အမြင့် 6 m၊ ထိပ်အချင်း 4 m) မှ 10,000 cm³/min ယိုစိမ့်နေစဉ် ရေကို ကိန်းသေနှုန်းဖြင့် စုပ်ထည့်သည်။ ရေနက် 2 m ဖြစ်သည့်အခါ ရေမျက်နှာပြင်သည် 20 cm/min ဖြင့် တက်သည်။ စုပ်ထည့်နှုန်းကို ရှာပါ။"
+  },
+  "b5d9ab9a3994": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Work in cm (the leak is in cm³). Similar triangles: the water cone has the same shape as the tank, radius 200 to height 600. This removes \\(r\\), leaving one variable.</p>\\[\\displaystyle \\frac rh=\\frac{200}{600}\\Rightarrow r=\\frac h3\\]<p><strong>Step 2.</strong> Cone volume, with \\(r\\) replaced.</p>\\[\\displaystyle V=\\frac13\\pi r^2h=\\frac13\\pi\\frac{h^2}9h=\\frac{\\pi h^3}{27}\\]<p><strong>Step 3.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(\\frac{3}{27}=\\frac19\\).</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0. \\(h=200\\) cm, \\(\\frac{dh}{dt}=20\\).</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi(200)^2}{9}(20)\\approx279{,}253\\]<p><strong>Step 5.</strong> The net change in volume is pumped in minus leaked out. \\(C\\) is the pumping rate.</p>\\[\\displaystyle \\frac{dV}{dt}=C-10{,}000\\]<p><strong>Step 6.</strong> Solve for \\(C\\).</p>\\[\\displaystyle C\\approx289{,}253\\ \\text{cm}^3/\\text{min}\\]<p><strong>What you found:</strong></p><ul><li>\\(r=h/3\\)</li><li>\\(V=\\frac{\\pi h^3}{27}\\)</li><li>\\(dV/dt=\\approx279{,}253\\)</li><li>\\(C=\\approx289{,}253\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> cm ဖြင့် တွက်ပါ (ယိုစိမ့်မှုသည် cm³ ဖြင့်)။ ဆင်တူ တြိဂံများ— ရေ cone သည် ကန်နှင့် ပုံသဏ္ဌာန်တူပြီး အချင်းဝက် 200 နှင့် အမြင့် 600 အချိုးရှိသည်။ ၎င်းက \\(r\\) ကို ဖယ်ရှားပြီး variable တစ်ခုသာ ကျန်စေသည်။</p>\\[\\displaystyle \\frac rh=\\frac{200}{600}\\Rightarrow r=\\frac h3\\]<p><strong>အဆင့် ၂။</strong> \\(r\\) ကို အစားထိုးထားသော cone ထုထည်။</p>\\[\\displaystyle V=\\frac13\\pi r^2h=\\frac13\\pi\\frac{h^2}9h=\\frac{\\pi h^3}{27}\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(\\frac{3}{27}=\\frac19\\)။</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။ \\(h=200\\) cm၊ \\(\\frac{dh}{dt}=20\\)။</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi(200)^2}{9}(20)\\approx279{,}253\\]<p><strong>အဆင့် ၅။</strong> ထုထည်၏ အသားတင် ပြောင်းလဲမှုသည် စုပ်ထည့်သည် နုတ် ယိုထွက်သည် ဖြစ်သည်။ \\(C\\) သည် စုပ်ထည့်နှုန်း ဖြစ်သည်။</p>\\[\\displaystyle \\frac{dV}{dt}=C-10{,}000\\]<p><strong>အဆင့် ၆။</strong> \\(C\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle C\\approx289{,}253\\ \\text{cm}^3/\\text{min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(r=h/3\\)</li><li>\\(V=\\frac{\\pi h^3}{27}\\)</li><li>\\(dV/dt=\\approx279{,}253\\)</li><li>\\(C=\\approx289{,}253\\)</li></ul></div>"
+  },
+  "869a5fb7a718": {
+    "en": "<p>Work in cm: \\(\\frac rh=\\frac{200}{600}\\Rightarrow r=\\frac h3\\), so \\(V=\\frac13\\pi\\frac{h^2}{9}h=\\frac{\\pi h^3}{27}\\).</p><p>\\(\\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}=\\frac{\\pi(200)^2}{9}(20)\\approx279{,}253\\text{ cm}^3/\\text{min}\\).</p><p>Net rate = pumped in − leaking out: \\(C-10{,}000=279{,}253\\).</p><p class=\"ans\">\\(C\\approx289{,}253\\text{ cm}^3/\\text{min}\\)</p>",
+    "my": "<p>cm ဖြင့် တွက်ပါ— \\(\\frac rh=\\frac{200}{600}\\Rightarrow r=\\frac h3\\)၊ ထို့ကြောင့် \\(V=\\frac13\\pi\\frac{h^2}{9}h=\\frac{\\pi h^3}{27}\\)။</p><p>\\(\\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\frac{dh}{dt}=\\frac{\\pi(200)^2}{9}(20)\\approx279{,}253\\text{ cm}^3/\\text{min}\\).</p><p>အသားတင်နှုန်း = စုပ်ထည့် − ယိုထွက်— \\(C-10{,}000=279{,}253\\)။</p><p class=\"ans\">\\(C\\approx289{,}253\\text{ cm}^3/\\text{min}\\)</p>"
+  },
+  "07c9fc3439a1": {
+    "en": "Work in cm (the leak is in cm³). Similar triangles: the water cone has the same shape as the tank, radius 200 to height 600. This removes \\(r\\), leaving one variable.",
+    "my": "cm ဖြင့် တွက်ပါ (ယိုစိမ့်မှုသည် cm³ ဖြင့်)။ ဆင်တူ တြိဂံများ— ရေ cone သည် ကန်နှင့် ပုံသဏ္ဌာန်တူပြီး အချင်းဝက် 200 နှင့် အမြင့် 600 အချိုးရှိသည်။ ၎င်းက \\(r\\) ကို ဖယ်ရှားပြီး variable တစ်ခုသာ ကျန်စေသည်။"
+  },
+  "76d7eed305bd": {
+    "en": "Cone volume, with \\(r\\) replaced.",
+    "my": "\\(r\\) ကို အစားထိုးထားသော cone ထုထည်။"
+  },
+  "2423b731d08f": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. \\(\\frac{3}{27}=\\frac19\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ \\(\\frac{3}{27}=\\frac19\\)။"
+  },
+  "faeb65a44e25": {
+    "en": "Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0. \\(h=200\\) cm, \\(\\frac{dh}{dt}=20\\).",
+    "my": "ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။ \\(h=200\\) cm၊ \\(\\frac{dh}{dt}=20\\)။"
+  },
+  "1a4eb8c73f22": {
+    "en": "The net change in volume is pumped in minus leaked out. \\(C\\) is the pumping rate.",
+    "my": "ထုထည်၏ အသားတင် ပြောင်းလဲမှုသည် စုပ်ထည့်သည် နုတ် ယိုထွက်သည် ဖြစ်သည်။ \\(C\\) သည် စုပ်ထည့်နှုန်း ဖြစ်သည်။"
+  },
+  "9c0aae61448d": {
+    "en": "Solve for \\(C\\).",
+    "my": "\\(C\\) အတွက် ဖြေရှင်းပါ။"
+  },
+  "6807ad999617": {
+    "en": "Gravel falls onto a conical pile at 3 m³/min. The base diameter always equals the height. How fast is the height growing when the pile is 3 m high?",
+    "my": "ကျောက်စရစ်များသည် cone ပုံ ပုံပေါ်သို့ 3 m³/min ဖြင့် ကျသည်။ အခြေ အချင်းသည် အမြင့်နှင့် အမြဲ ညီသည်။ ပုံ အမြင့် 3 m ဖြစ်သည့်အခါ အမြင့် ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "a356ea448655": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Diameter equals height, so the radius is half the height. Use this to eliminate \\(r\\).</p>\\[\\displaystyle d=h\\Rightarrow r=\\frac h2\\]<p><strong>Step 2.</strong> Cone volume in terms of \\(h\\) only.</p>\\[\\displaystyle V=\\frac13\\pi\\Big(\\frac h2\\Big)^2h=\\frac{\\pi h^3}{12}\\]<p><strong>Step 3.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\]<p><strong>Step 4.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0. \\(h=3\\), \\(\\frac{dV}{dt}=3\\).</p>\\[\\displaystyle 3=\\frac{\\pi(9)}{4}\\frac{dh}{dt}\\]<p><strong>Step 5.</strong> Solve.</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{4}{3\\pi}\\approx0.42\\ \\text{m/min}\\]<p><strong>What you found:</strong></p><ul><li>\\(r=h/2\\)</li><li>\\(V=\\frac{\\pi h^3}{12}\\)</li><li>\\(dh/dt=\\frac4{3\\pi}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အချင်း နှင့် အမြင့် ညီသဖြင့် အချင်းဝက်သည် အမြင့်၏ တစ်ဝက် ဖြစ်သည်။ \\(r\\) ကို ဖယ်ရှားရန် ၎င်းကို သုံးပါ။</p>\\[\\displaystyle d=h\\Rightarrow r=\\frac h2\\]<p><strong>အဆင့် ၂။</strong> \\(h\\) တစ်ခုတည်းဖြင့် cone ထုထည်။</p>\\[\\displaystyle V=\\frac13\\pi\\Big(\\frac h2\\Big)^2h=\\frac{\\pi h^3}{12}\\]<p><strong>အဆင့် ၃။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle \\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\]<p><strong>အဆင့် ၄။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။ \\(h=3\\)၊ \\(\\frac{dV}{dt}=3\\)။</p>\\[\\displaystyle 3=\\frac{\\pi(9)}{4}\\frac{dh}{dt}\\]<p><strong>အဆင့် ၅။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle \\frac{dh}{dt}=\\frac{4}{3\\pi}\\approx0.42\\ \\text{m/min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(r=h/2\\)</li><li>\\(V=\\frac{\\pi h^3}{12}\\)</li><li>\\(dh/dt=\\frac4{3\\pi}\\)</li></ul></div>"
+  },
+  "c87ece0348be": {
+    "en": "<p>Diameter = \\(h\\), so \\(r=\\frac h2\\) and \\(V=\\frac13\\pi\\frac{h^2}{4}h=\\frac{\\pi h^3}{12}\\).</p><p>\\(\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\Rightarrow3=\\frac{9\\pi}{4}\\frac{dh}{dt}\\).</p><p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{4}{3\\pi}\\approx0.42\\text{ m/min}\\)</p>",
+    "my": "<p>အချင်း = \\(h\\)၊ ထို့ကြောင့် \\(r=\\frac h2\\) နှင့် \\(V=\\frac13\\pi\\frac{h^2}{4}h=\\frac{\\pi h^3}{12}\\)။</p><p>\\(\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}\\Rightarrow3=\\frac{9\\pi}{4}\\frac{dh}{dt}\\).</p><p class=\"ans\">\\(\\frac{dh}{dt}=\\frac{4}{3\\pi}\\approx0.42\\text{ m/min}\\)</p>"
+  },
+  "638392050308": {
+    "en": "Diameter equals height, so the radius is half the height. Use this to eliminate \\(r\\).",
+    "my": "အချင်း နှင့် အမြင့် ညီသဖြင့် အချင်းဝက်သည် အမြင့်၏ တစ်ဝက် ဖြစ်သည်။ \\(r\\) ကို ဖယ်ရှားရန် ၎င်းကို သုံးပါ။"
+  },
+  "ef56ce9af00b": {
+    "en": "Cone volume in terms of \\(h\\) only.",
+    "my": "\\(h\\) တစ်ခုတည်းဖြင့် cone ထုထည်။"
+  },
+  "277fbd46e9a9": {
+    "en": "Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0. \\(h=3\\), \\(\\frac{dV}{dt}=3\\).",
+    "my": "ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။ \\(h=3\\)၊ \\(\\frac{dV}{dt}=3\\)။"
+  },
+  "24d97a03175e": {
+    "en": "The sides of an equilateral triangle grow at 10 cm/min. How fast is the area growing when the sides are 30 cm?",
+    "my": "တြိဂံ နံတူ တစ်ခု၏ အနားများသည် 10 cm/min ဖြင့် ကြီးလာသည်။ အနား 30 cm ဖြစ်သည့်အခါ ဧရိယာ ဘယ်လောက် မြန်မြန် ကြီးလာသနည်း။"
+  },
+  "bc0c59e673a3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Area of an equilateral triangle with side \\(s\\) (memorize it, or derive: base \\(s\\), height \\(\\frac{\\sqrt3}2s\\)).</p>\\[\\displaystyle A=\\frac{\\sqrt3}{4}s^2\\]<p><strong>Step 2.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on.</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac{\\sqrt3}{2}s\\frac{ds}{dt}\\]<p><strong>Step 3.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac{\\sqrt3}{2}(30)(10)=150\\sqrt3\\approx259.8\\]<p><strong>What you found:</strong></p><ul><li>\\(dA/dt=150\\sqrt3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အနား \\(s\\) ရှိသော တြိဂံ နံတူ၏ ဧရိယာ (အလွတ်ကျက်ပါ၊ သို့မဟုတ် ဆင့်ပွားပါ— အခြေ \\(s\\)၊ အမြင့် \\(\\frac{\\sqrt3}2s\\))။</p>\\[\\displaystyle A=\\frac{\\sqrt3}{4}s^2\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac{\\sqrt3}{2}s\\frac{ds}{dt}\\]<p><strong>အဆင့် ၃။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\frac{dA}{dt}=\\frac{\\sqrt3}{2}(30)(10)=150\\sqrt3\\approx259.8\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dA/dt=150\\sqrt3\\)</li></ul></div>"
+  },
+  "8941db9979a1": {
+    "en": "Area of an equilateral triangle with side \\(s\\) (memorize it, or derive: base \\(s\\), height \\(\\frac{\\sqrt3}2s\\)).",
+    "my": "အနား \\(s\\) ရှိသော တြိဂံ နံတူ၏ ဧရိယာ (အလွတ်ကျက်ပါ၊ သို့မဟုတ် ဆင့်ပွားပါ— အခြေ \\(s\\)၊ အမြင့် \\(\\frac{\\sqrt3}2s\\))။"
+  },
+  "fb339a39ef0e": {
+    "en": "A car drives north at 20 m/s. A drone flies east at 6 m/s, 25 m up, and passes directly over the car. How fast is the distance between them changing 5 s later?",
+    "my": "ကားတစ်စီးသည် မြောက်ဘက်သို့ 20 m/s ဖြင့် မောင်းသည်။ drone တစ်စင်းသည် 25 m အမြင့်တွင် အရှေ့ဘက်သို့ 6 m/s ဖြင့် ပျံပြီး ကား၏ တည့်တည့်အပေါ်မှ ဖြတ်သွားသည်။ ၅ စက္ကန့်အကြာတွင် ၎င်းတို့ကြား အကွာအဝေး ဘယ်လောက် မြန်မြန် ပြောင်းလဲသနည်း။"
+  },
+  "b2cbfc4ac9ca": {
+    "en": "<p>Three directions at right angles: \\(D^2=x^2+y^2+z^2\\), and the height \\(z=25\\) stays fixed.</p>",
+    "my": "<p>ထောင့်မတ်ကျသော ဦးတည်ရာ သုံးခု— \\(D^2=x^2+y^2+z^2\\)၊ အမြင့် \\(z=25\\) သည် ပုံသေ ဖြစ်သည်။</p>"
+  },
+  "e1d69b232225": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> 3D distance: drone east \\(x\\), car north \\(y\\), height 25 (constant). It is Pythagoras with three perpendicular directions.</p>\\[\\displaystyle D^2=x^2+y^2+25^2\\]<p><strong>Step 2.</strong> Positions after 5 s.</p>\\[\\begin{gathered}\\displaystyle x=6(5)=30\\\\\\displaystyle y=20(5)=100\\end{gathered}\\]<p><strong>Step 3.</strong> Distance at that moment.</p>\\[\\displaystyle D=\\sqrt{900+10000+625}=\\sqrt{11525}\\approx107.35\\]<p><strong>Step 4.</strong> Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The 25 is constant, derivative 0.</p>\\[\\displaystyle 2D\\dot D=2x\\dot x+2y\\dot y\\]<p><strong>Step 5.</strong> Only now plug in the numbers for this instant. Golden rule of related rates: <b>differentiate first, substitute second</b>. Plugging in too early turns variables into constants and their rates become 0.</p>\\[\\displaystyle \\dot D=\\frac{30(6)+100(20)}{107.35}=\\frac{2180}{107.35}\\approx20.3\\ \\text{m/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dot x=6\\)</li><li>\\(\\dot y=20\\)</li><li>\\(x=30\\)</li><li>\\(y=100\\)</li><li>\\(D=107.35\\)</li><li>\\(dD/dt=\\approx20.3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 3D အကွာအဝေး— drone အရှေ့ \\(x\\)၊ ကား မြောက် \\(y\\)၊ အမြင့် 25 (ကိန်းသေ)။ ထောင့်မတ် ဦးတည်ရာ သုံးခုဖြင့် Pythagoras ဖြစ်သည်။</p>\\[\\displaystyle D^2=x^2+y^2+25^2\\]<p><strong>အဆင့် ၂။</strong> ၅ စက္ကန့်အကြာ တည်နေရာများ။</p>\\[\\begin{gathered}\\displaystyle x=6(5)=30\\\\\\displaystyle y=20(5)=100\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> ထိုအချိန်တွင် အကွာအဝေး။</p>\\[\\displaystyle D=\\sqrt{900+10000+625}=\\sqrt{11525}\\approx107.35\\]<p><strong>အဆင့် ၄။</strong> ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ 25 သည် ကိန်းသေ ဖြစ်၍ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0။</p>\\[\\displaystyle 2D\\dot D=2x\\dot x+2y\\dot y\\]<p><strong>အဆင့် ၅။</strong> ယခုမှသာ ဤအချိန်အတွက် ကိန်းများကို အစားသွင်းပါ။ related rates (ဆက်စပ်နှုန်းများ) ၏ ရွှေစည်းမျဉ်း— <b>အရင် differentiate လုပ်၊ ပြီးမှ အစားသွင်း</b>။ စောစော အစားသွင်းလျှင် variable များသည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်းတို့၏ နှုန်းများ 0 ဖြစ်သွားသည်။</p>\\[\\displaystyle \\dot D=\\frac{30(6)+100(20)}{107.35}=\\frac{2180}{107.35}\\approx20.3\\ \\text{m/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dot x=6\\)</li><li>\\(\\dot y=20\\)</li><li>\\(x=30\\)</li><li>\\(y=100\\)</li><li>\\(D=107.35\\)</li><li>\\(dD/dt=\\approx20.3\\)</li></ul></div>"
+  },
+  "df572f54a4be": {
+    "en": "<p>After 5 s: car 100 m north, drone 30 m east and 25 m up. \\(D^2=x^2+y^2+25^2\\).</p><p>\\(D=\\sqrt{30^2+100^2+25^2}=\\sqrt{11525}\\approx107.35\\).</p><p>\\(D\\dot D=x\\dot x+y\\dot y\\Rightarrow\\dot D=\\frac{30(6)+100(20)}{107.35}\\).</p><p class=\"ans\">\\(\\approx20.3\\text{ m/s}\\)</p>",
+    "my": "<p>၅ စက္ကန့်အကြာ— ကား မြောက်ဘက် 100 m၊ drone အရှေ့ဘက် 30 m နှင့် အပေါ် 25 m။ \\(D^2=x^2+y^2+25^2\\)။</p><p>\\(D=\\sqrt{30^2+100^2+25^2}=\\sqrt{11525}\\approx107.35\\).</p><p>\\(D\\dot D=x\\dot x+y\\dot y\\Rightarrow\\dot D=\\frac{30(6)+100(20)}{107.35}\\).</p><p class=\"ans\">\\(\\approx20.3\\text{ m/s}\\)</p>"
+  },
+  "8478273ef6ce": {
+    "en": "3D distance: drone east \\(x\\), car north \\(y\\), height 25 (constant). It is Pythagoras with three perpendicular directions.",
+    "my": "3D အကွာအဝေး— drone အရှေ့ \\(x\\)၊ ကား မြောက် \\(y\\)၊ အမြင့် 25 (ကိန်းသေ)။ ထောင့်မတ် ဦးတည်ရာ သုံးခုဖြင့် Pythagoras ဖြစ်သည်။"
+  },
+  "cb5e467f5e15": {
+    "en": "Positions after 5 s.",
+    "my": "၅ စက္ကန့်အကြာ တည်နေရာများ။"
+  },
+  "8ae28d06cf03": {
+    "en": "Distance at that moment.",
+    "my": "ထိုအချိန်တွင် အကွာအဝေး။"
+  },
+  "581e95663867": {
+    "en": "Differentiate both sides with respect to <b>time</b> \\(t\\). Every variable that changes gets its own rate attached by the chain rule: \\(x\\to\\frac{dx}{dt}\\), and so on. The 25 is constant, derivative 0.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို <b>အချိန်</b> \\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ ပြောင်းလဲသော variable တိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) အရ မိမိ၏ နှုန်းကို တွဲပါလာသည်— \\(x\\to\\frac{dx}{dt}\\) စသည်။ 25 သည် ကိန်းသေ ဖြစ်၍ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0။"
+  },
+  "9a32d89cbdc3": {
+    "en": "Plugging in too early",
+    "my": "စောစော အစားသွင်းခြင်း"
+  },
+  "886a736a70c2": {
+    "en": "<p>Substitute the instant's values only <em>after</em> differentiating. Otherwise changing quantities turn into constants.</p>",
+    "my": "<p>ထိုအချိန်၏ တန်ဖိုးများကို differentiate လုပ်<em>ပြီးမှ</em> အစားသွင်းပါ။ မဟုတ်လျှင် ပြောင်းလဲသော ပမာဏများသည် ကိန်းသေ ဖြစ်သွားသည်။</p>"
+  },
+  "24017d2f969f": {
+    "en": "Wrong sign",
+    "my": "လက္ခဏာ မှားခြင်း"
+  },
+  "76d0f97085d2": {
+    "en": "<p>“Decreasing at 3 cm/s” means a rate of \\(-3\\). A negative answer means that quantity is shrinking.</p>",
+    "my": "<p>“3 cm/s ဖြင့် လျော့နေသည်” ဆိုသည်မှာ နှုန်း \\(-3\\) ဖြစ်သည်။ အနုတ် အဖြေ ဆိုသည်မှာ ထိုပမာဏ ကျုံ့နေခြင်း ဖြစ်သည်။</p>"
+  },
+  "d12491ed95f5": {
+    "en": "Cone with two variables",
+    "my": "variable နှစ်ခုပါသော cone"
+  },
+  "80289893ad95": {
+    "en": "<p>Use similar triangles to write \\(V\\) in terms of \\(h\\) alone before differentiating.</p>",
+    "my": "<p>differentiate မလုပ်မီ ဆင်တူ တြိဂံများကို သုံး၍ \\(V\\) ကို \\(h\\) တစ်ခုတည်းဖြင့် ရေးပါ။</p>"
+  },
+  "88b6285cde30": {
+    "en": "Missing units",
+    "my": "ယူနစ် ပျောက်ခြင်း"
+  },
+  "69616e4970dd": {
+    "en": "<p>Rates have units like m/s or cm³/min. Include them in your answer.</p>",
+    "my": "<p>နှုန်းများတွင် m/s သို့မဟုတ် cm³/min ကဲ့သို့ ယူနစ်များ ရှိသည်။ အဖြေတွင် ထည့်ပါ။</p>"
+  },
+  "e472b8239173": {
+    "en": "<ol class=\"steps\"><li><strong>Draw and label</strong> a picture at a general time \\(t\\). Use letters for anything that changes. Only fixed numbers get numbers.</li><li><strong>Write what you know and what you want</strong> as rates: e.g. given \\(\\frac{dx}{dt}=1\\), find \\(\\frac{dy}{dt}\\) when \\(x=3\\).</li><li><strong>Find an equation</strong> relating the quantities: Pythagoras, similar triangles, area or volume formulas, trig.</li><li><strong>Differentiate with respect to \\(t\\)</strong> (implicitly).</li><li><strong>Now plug in</strong> the numbers for that instant and solve for the unknown rate.</li><li><strong>Answer with units</strong>. A negative rate means that quantity is decreasing.</li></ol><p class=\"callout\">The #1 mistake: plugging in the numbers <em>before</em> differentiating. If you set \\(x=3\\) first, \\(x\\) becomes a constant and its rate disappears.</p>",
+    "my": "<ol class=\"steps\"><li>ယေဘုယျ အချိန် \\(t\\) တွင် ပုံကို <strong>ဆွဲ၍ အမှတ်အသား ပြုပါ</strong>။ ပြောင်းလဲသည့် အရာအားလုံးအတွက် စာလုံးများ သုံးပါ။ ပုံသေ တန်ဖိုးများကိုသာ ကိန်းဂဏန်း ထည့်ပါ။</li><li><strong>သိသည့်အရာနှင့် လိုချင်သည့်အရာကို ရေးပါ</strong>— နှုန်းများအဖြစ်၊ ဥပမာ \\(\\frac{dx}{dt}=1\\) ပေးထားလျှင် \\(x=3\\) ဖြစ်သည့်အခါ \\(\\frac{dy}{dt}\\) ကို ရှာပါ။</li><li>ပမာဏများကို ဆက်စပ်သော <strong>ညီမျှခြင်းကို ရှာပါ</strong>— Pythagoras၊ ဆင်တူ တြိဂံများ၊ ဧရိယာ သို့မဟုတ် ထုထည် ပုံသေနည်းများ၊ trig။</li><li><strong>\\(t\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ</strong> (implicit နည်းဖြင့်)။</li><li><strong>ယခုမှ အစားသွင်းပါ</strong>— ထိုအချိန်အတွက် ကိန်းများကို ထည့်ပြီး မသိသော နှုန်းကို ဖြေရှင်းပါ။</li><li><strong>ယူနစ်ဖြင့် ဖြေပါ</strong>။ အနုတ် နှုန်း ဆိုသည်မှာ ထိုပမာဏ လျော့နေခြင်း ဖြစ်သည်။</li></ol><p class=\"callout\">နံပါတ် ၁ အမှား— differentiate မလုပ်<em>မီ</em> ကိန်းများကို အစားသွင်းခြင်း။ \\(x=3\\) ကို အရင် ထားလိုက်လျှင် \\(x\\) သည် ကိန်းသေ ဖြစ်သွားပြီး ၎င်း၏ နှုန်း ပျောက်သွားသည်။</p>"
+  }
+}

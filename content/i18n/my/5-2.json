@@ -1,0 +1,18 @@
+{
+  "c54b7dcf1950": {
+    "en": "<span class=\"tag\">Definition</span>\\[\\int_a^b f(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^n f(x_i)\\,\\Delta x\\]",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်</span>\\[\\int_a^b f(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^n f(x_i)\\,\\Delta x\\]"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "d91fc684d735": {
+    "en": "<p>\\(\\int_2^5f=10-3=7\\). \\(\\int_5^2 2f=-2\\cdot7=-14\\).</p><p class=\"ans\">\\(7\\) and \\(-14\\)</p>",
+    "my": "<p>\\(\\int_2^5f=10-3=7\\). \\(\\int_5^2 2f=-2\\cdot7=-14\\).</p><p class=\"ans\">\\(7\\) နှင့် \\(-14\\)</p>"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  }
+}

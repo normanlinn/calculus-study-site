@@ -1,0 +1,478 @@
+{
+  "507d601575dc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle v=x'=8\\cos t\\\\\\displaystyle a=v'=-8\\sin t\\end{gathered}\\]<p><strong>Step 2.</strong> \\(\\sin\\tfrac{2\\pi}3=\\tfrac{\\sqrt3}2\\).</p>\\[\\displaystyle x(\\tfrac{2\\pi}3)=8\\cdot\\tfrac{\\sqrt3}2=4\\sqrt3\\]<p><strong>Step 3.</strong> \\(\\cos\\tfrac{2\\pi}3=-\\tfrac12\\).</p>\\[\\displaystyle v(\\tfrac{2\\pi}3)=8(-\\tfrac12)=-4\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle a(\\tfrac{2\\pi}3)=-4\\sqrt3\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle v<0\\Rightarrow\\text{moving left}\\]<p><strong>What you found:</strong></p><ul><li>\\(x=4\\sqrt3\\text{ cm}\\)</li><li>\\(v=-4\\text{ cm/s}\\)</li><li>\\(a=-4\\sqrt3\\text{ cm/s}^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle v=x'=8\\cos t\\\\\\displaystyle a=v'=-8\\sin t\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(\\sin\\tfrac{2\\pi}3=\\tfrac{\\sqrt3}2\\).</p>\\[\\displaystyle x(\\tfrac{2\\pi}3)=8\\cdot\\tfrac{\\sqrt3}2=4\\sqrt3\\]<p><strong>အဆင့် ၃။</strong> \\(\\cos\\tfrac{2\\pi}3=-\\tfrac12\\).</p>\\[\\displaystyle v(\\tfrac{2\\pi}3)=8(-\\tfrac12)=-4\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle a(\\tfrac{2\\pi}3)=-4\\sqrt3\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle v<0\\Rightarrow\\text{moving left}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=4\\sqrt3\\text{ cm}\\)</li><li>\\(v=-4\\text{ cm/s}\\)</li><li>\\(a=-4\\sqrt3\\text{ cm/s}^2\\)</li></ul></div>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "6aa1e94d6a8b": {
+    "en": "Find \\(\\displaystyle\\lim_{t\\to0}\\frac{\\tan6t}{\\sin2t}\\).",
+    "my": "\\(\\displaystyle\\lim_{t\\to0}\\frac{\\tan6t}{\\sin2t}\\) ကို ရှာပါ။"
+  },
+  "a79bbd2232c5": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\) ကို ရှာပါ။"
+  },
+  "9ce5d2d16f81": {
+    "en": "Find \\(\\dfrac{d^{99}}{dx^{99}}\\sin x\\).",
+    "my": "\\(\\dfrac{d^{99}}{dx^{99}}\\sin x\\) ကို ရှာပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "04deeb834f87": {
+    "en": "Derivatives of Trigonometric Functions",
+    "my": "trigonometric function (ဖန်ရှင်) များ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "75722ef38ebe": {
+    "en": "Six formulas, two limits, and a cycle of four.",
+    "my": "ပုံသေနည်း ခြောက်ခု၊ limit (ကန့်သတ်တန်ဖိုး) နှစ်ခုနှင့် လေးခုပတ်လည် စက်ဝန်း။"
+  },
+  "10d946b8b3e1": {
+    "en": "<span class=\"tag\">sin and cos</span>\\[(\\sin x)'=\\cos x\\]\\[(\\cos x)'=-\\sin x\\]",
+    "my": "<span class=\"tag\">sin နှင့် cos</span>\\[(\\sin x)'=\\cos x\\]\\[(\\cos x)'=-\\sin x\\]"
+  },
+  "f1d96b017251": {
+    "en": "<span class=\"tag\">tan and cot</span>\\[(\\tan x)'=\\sec^2x\\]\\[(\\cot x)'=-\\csc^2x\\]",
+    "my": "<span class=\"tag\">tan နှင့် cot</span>\\[(\\tan x)'=\\sec^2x\\]\\[(\\cot x)'=-\\csc^2x\\]"
+  },
+  "9253844c297c": {
+    "en": "<span class=\"tag\">sec and csc</span>\\[(\\sec x)'=\\sec x\\tan x\\]\\[(\\csc x)'=-\\csc x\\cot x\\]",
+    "my": "<span class=\"tag\">sec နှင့် csc</span>\\[(\\sec x)'=\\sec x\\tan x\\]\\[(\\csc x)'=-\\csc x\\cot x\\]"
+  },
+  "43092768e2b3": {
+    "en": "<span class=\"tag\">Memory trick</span><p>Every “co-” function (cos, cot, csc) gets a <strong>minus sign</strong>. tan ↔ sec² and cot ↔ csc² pair up; sec and csc reproduce themselves.</p>",
+    "my": "<span class=\"tag\">မှတ်ဉာဏ် နည်းလမ်း</span><p>“co-” function (ဖန်ရှင်) တိုင်း (cos၊ cot၊ csc) တွင် <strong>အနုတ်လက္ခဏာ</strong> ပါသည်။ tan ↔ sec² နှင့် cot ↔ csc² တွဲသည်၊ sec နှင့် csc သည် မိမိကိုယ်ကို ပြန်ထုတ်သည်။</p>"
+  },
+  "41c606ba6270": {
+    "en": "<p class=\"callout\">Trouble remembering these six? See <a href=\"/memory-tricks/\">Memory tricks</a>: learn 3, get the other 3 with the “co” rule, then drill them with flashcards.</p>",
+    "my": "<p class=\"callout\">ဤခြောက်ခုကို မှတ်ရ ခက်နေသလား။ <a href=\"/memory-tricks/\">Memory tricks</a> ကို ကြည့်ပါ— ၃ ခု မှတ်ပါ၊ ကျန် ၃ ခုကို “co” စည်းမျဉ်းဖြင့် ရယူပါ၊ ထို့နောက် flashcard များဖြင့် လေ့ကျင့်ပါ။</p>"
+  },
+  "389bc4ff000b": {
+    "en": "<div class=\"lab-head\"><h4>The slope of sin x is cos x</h4><span class=\"tag\">Lab 5a · drag on the graph</span></div>\n<canvas aria-label=\"Graph of sin x with a tangent line\" class=\"short\" id=\"sin-top\"></canvas>\n<canvas aria-label=\"Slopes of sin x traced, compared with cos x\" class=\"short\" id=\"sin-bot\"></canvas>\n<div class=\"controls\">\n<label for=\"sin-x\">x <input id=\"sin-x\" max=\"6.28\" min=\"-6.28\" step=\"0.01\" type=\"range\" value=\"-5\"/></label>\n<label for=\"sin-cos\"><input id=\"sin-cos\" type=\"checkbox\"/> overlay cos x</label>\n<button id=\"sin-anim\" type=\"button\">Sweep</button>\n</div>\n<div class=\"readout\">\n<div>x (radians)<b id=\"sin-xv\">–</b></div>\n<div>slope of sin at x<b class=\"c-d\" id=\"sin-m\">–</b></div>\n<div>cos x<b id=\"sin-c\">–</b></div>\n</div>",
+    "my": "<div class=\"lab-head\"><h4>sin x ၏ slope (လျှောစောက်) သည် cos x ဖြစ်သည်</h4><span class=\"tag\">Lab 5a · ဂရပ်ပေါ်တွင် ဆွဲပါ</span></div>\n<canvas aria-label=\"Graph of sin x with a tangent line\" class=\"short\" id=\"sin-top\"></canvas>\n<canvas aria-label=\"Slopes of sin x traced, compared with cos x\" class=\"short\" id=\"sin-bot\"></canvas>\n<div class=\"controls\">\n<label for=\"sin-x\">x <input id=\"sin-x\" max=\"6.28\" min=\"-6.28\" step=\"0.01\" type=\"range\" value=\"-5\"/></label> <label for=\"sin-cos\"><input id=\"sin-cos\" type=\"checkbox\"/> cos x ကို ထပ်ပြပါ</label> <button id=\"sin-anim\" type=\"button\">ဖြတ်ပြပါ</button>\n</div>\n<div class=\"readout\">\n<div>x (radian (ရေဒီယန်))<b id=\"sin-xv\">–</b></div>\n<div>x တွင် sin ၏ slope (လျှောစောက်)<b class=\"c-d\" id=\"sin-m\">–</b></div>\n<div>cos x<b id=\"sin-c\">–</b></div>\n</div>"
+  },
+  "8884b06388b8": {
+    "en": "Proving the trig derivatives",
+    "my": "trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များကို သက်သေပြခြင်း"
+  },
+  "d14bbcf0e732": {
+    "en": "<p>Quizzes often ask you to <strong>show</strong> a formula, like \\(\\frac{d}{dx}\\cot x=-\\csc^2x\\). Every one of these proofs uses the same four moves:</p><ol class=\"steps\"><li><strong>Rewrite</strong> the function using only \\(\\sin\\) and \\(\\cos\\): \\(\\cot x=\\frac{\\cos x}{\\sin x}\\), \\(\\sec x=\\frac1{\\cos x}\\), \\(\\csc x=\\frac1{\\sin x}\\), \\(\\tan x=\\frac{\\sin x}{\\cos x}\\).</li><li><strong>Quotient rule</strong> (low d-high minus high d-low, over low squared).</li><li><strong>Simplify the top</strong> with \\(\\sin^2x+\\cos^2x=1\\).</li><li><strong>Rewrite back</strong> into the target form, splitting a fraction if needed: \\(\\frac{\\sin x}{\\cos^2x}=\\frac1{\\cos x}\\cdot\\frac{\\sin x}{\\cos x}\\).</li></ol><p class=\"callout\">Write it as a chain of equals signs starting from \\(\\frac{d}{dx}(\\dots)\\) and ending at the formula. Never start from the answer and work backward.</p>",
+    "my": "<p>quiz များတွင် \\(\\frac{d}{dx}\\cot x=-\\csc^2x\\) ကဲ့သို့ ပုံသေနည်းကို <strong>ပြခိုင်း</strong>တတ်သည်။ ဤသက်သေပြချက်တိုင်းသည် အဆင့် လေးခု တူတူ သုံးသည်—</p><ol class=\"steps\"><li>function (ဖန်ရှင်) ကို \\(\\sin\\) နှင့် \\(\\cos\\) သာ သုံး၍ <strong>ပြန်ရေးပါ</strong>— \\(\\cot x=\\frac{\\cos x}{\\sin x}\\)၊ \\(\\sec x=\\frac1{\\cos x}\\)၊ \\(\\csc x=\\frac1{\\sin x}\\)၊ \\(\\tan x=\\frac{\\sin x}{\\cos x}\\)။</li><li><strong>quotient rule (စားလဒ် စည်းမျဉ်း)</strong> (အောက် d-အပေါ် နုတ် အပေါ် d-အောက်၊ အောက်နှစ်ထပ်ဖြင့် စား)။</li><li>\\(\\sin^2x+\\cos^2x=1\\) ဖြင့် <strong>အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ</strong>။</li><li>လိုအပ်လျှင် အပိုင်းကိန်းကို ခွဲ၍ ပစ်မှတ်ပုံစံသို့ <strong>ပြန်ရေးပါ</strong>— \\(\\frac{\\sin x}{\\cos^2x}=\\frac1{\\cos x}\\cdot\\frac{\\sin x}{\\cos x}\\)။</li></ol><p class=\"callout\">\\(\\frac{d}{dx}(\\dots)\\) မှ စ၍ ပုံသေနည်းဖြင့် ဆုံးသော ညီမျှခြင်း သင်္ကေတ ကွင်းဆက်အဖြစ် ရေးပါ။ အဖြေမှ စ၍ နောက်ပြန် ဘယ်တော့မှ မတွက်ပါနှင့်။</p>"
+  },
+  "33ae8f4cf6c6": {
+    "en": "Prove (cot x)′ = −csc²x (§3.3 #25)",
+    "my": "(cot x)′ = −csc²x ကို သက်သေပြပါ (§3.3 #25)"
+  },
+  "db94c0e08d47": {
+    "en": "<ol class=\"steps\"><li><strong>Rewrite:</strong> \\(\\dfrac{d}{dx}\\cot x=\\dfrac{d}{dx}\\left(\\dfrac{\\cos x}{\\sin x}\\right)\\).</li><li><strong>Quotient rule:</strong> high \\(=\\cos x\\), d-high \\(=-\\sin x\\); low \\(=\\sin x\\), d-low \\(=\\cos x\\).<br>\\(=\\dfrac{\\sin x\\cdot(-\\sin x)-\\cos x\\cdot\\cos x}{\\sin^2x}\\)</li><li><strong>Simplify the top:</strong> \\(=\\dfrac{-\\sin^2x-\\cos^2x}{\\sin^2x}=\\dfrac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}=\\dfrac{-1}{\\sin^2x}\\).</li><li><strong>Rewrite:</strong> \\(\\dfrac{1}{\\sin x}=\\csc x\\), so \\(\\dfrac{-1}{\\sin^2x}=-\\csc^2x\\). ✓</li></ol><p class='ans'>\\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\)</p>",
+    "my": "<ol class=\"steps\"><li><strong>ပြန်ရေးပါ—</strong> \\(\\dfrac{d}{dx}\\cot x=\\dfrac{d}{dx}\\left(\\dfrac{\\cos x}{\\sin x}\\right)\\)။</li><li><strong>quotient rule (စားလဒ် စည်းမျဉ်း)—</strong> အပေါ် \\(=\\cos x\\)၊ d-အပေါ် \\(=-\\sin x\\)၊ အောက် \\(=\\sin x\\)၊ d-အောက် \\(=\\cos x\\)။<br>\\(=\\dfrac{\\sin x\\cdot(-\\sin x)-\\cos x\\cdot\\cos x}{\\sin^2x}\\)</li><li><strong>အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ—</strong> \\(=\\dfrac{-\\sin^2x-\\cos^2x}{\\sin^2x}=\\dfrac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}=\\dfrac{-1}{\\sin^2x}\\)။</li><li><strong>ပြန်ရေးပါ—</strong> \\(\\dfrac{1}{\\sin x}=\\csc x\\)၊ ထို့ကြောင့် \\(\\dfrac{-1}{\\sin^2x}=-\\csc^2x\\)။ ✓</li></ol><p class='ans'>\\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\)</p>"
+  },
+  "96e165f9d70d": {
+    "en": "Prove (sec x)′ = sec x tan x (§3.3 #24)",
+    "my": "(sec x)′ = sec x tan x ကို သက်သေပြပါ (§3.3 #24)"
+  },
+  "5810c395ee63": {
+    "en": "<ol class=\"steps\"><li>\\(\\dfrac{d}{dx}\\sec x=\\dfrac{d}{dx}\\left(\\dfrac{1}{\\cos x}\\right)=\\dfrac{\\cos x\\cdot0-1\\cdot(-\\sin x)}{\\cos^2x}=\\dfrac{\\sin x}{\\cos^2x}\\)</li><li><strong>Split:</strong> \\(\\dfrac{\\sin x}{\\cos^2x}=\\dfrac{1}{\\cos x}\\cdot\\dfrac{\\sin x}{\\cos x}=\\sec x\\tan x\\). ✓</li></ol>",
+    "my": "<ol class=\"steps\"><li>\\(\\dfrac{d}{dx}\\sec x=\\dfrac{d}{dx}\\left(\\dfrac{1}{\\cos x}\\right)=\\dfrac{\\cos x\\cdot0-1\\cdot(-\\sin x)}{\\cos^2x}=\\dfrac{\\sin x}{\\cos^2x}\\)</li><li><strong>ခွဲပါ—</strong> \\(\\dfrac{\\sin x}{\\cos^2x}=\\dfrac{1}{\\cos x}\\cdot\\dfrac{\\sin x}{\\cos x}=\\sec x\\tan x\\)။ ✓</li></ol>"
+  },
+  "e60682120c10": {
+    "en": "Proof practice",
+    "my": "သက်သေပြ လေ့ကျင့်ခန်း"
+  },
+  "3c771716bb50": {
+    "en": "Show that \\(\\dfrac{d}{dx}\\csc x=-\\csc x\\cot x\\).",
+    "my": "\\(\\dfrac{d}{dx}\\csc x=-\\csc x\\cot x\\) ကို ပြပါ။"
+  },
+  "158b26ff336c": {
+    "en": "<p>Write \\(\\csc x=\\frac{1}{\\sin x}\\) and use the quotient rule; the derivative of the constant 1 is 0.</p>",
+    "my": "<p>\\(\\csc x=\\frac{1}{\\sin x}\\) ဟု ရေး၍ quotient rule (စားလဒ် စည်းမျဉ်း) သုံးပါ၊ ကိန်းသေ 1 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။</p>"
+  },
+  "f0261bb09ed2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write it as a quotient.</p>\\[\\displaystyle \\csc x=\\frac{1}{\\sin x}\\]<p><strong>Step 2.</strong> Quotient rule; the derivative of 1 is 0.</p>\\[\\displaystyle \\frac{d}{dx}\\frac1{\\sin x}=\\frac{\\sin x\\cdot0-1\\cdot\\cos x}{\\sin^2x}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =\\frac{-\\cos x}{\\sin^2x}\\]<p><strong>Step 4.</strong> Split into two fractions.</p>\\[\\displaystyle =-\\frac{1}{\\sin x}\\cdot\\frac{\\cos x}{\\sin x}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle =-\\csc x\\cot x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\((\\csc x)'=-\\csc x\\cot x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient အဖြစ် ရေးပါ။</p>\\[\\displaystyle \\csc x=\\frac{1}{\\sin x}\\]<p><strong>အဆင့် ၂။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ၊ 1 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0။</p>\\[\\displaystyle \\frac{d}{dx}\\frac1{\\sin x}=\\frac{\\sin x\\cdot0-1\\cdot\\cos x}{\\sin^2x}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle =\\frac{-\\cos x}{\\sin^2x}\\]<p><strong>အဆင့် ၄။</strong> အပိုင်းကိန်း နှစ်ခုအဖြစ် ခွဲပါ။</p>\\[\\displaystyle =-\\frac{1}{\\sin x}\\cdot\\frac{\\cos x}{\\sin x}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle =-\\csc x\\cot x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((\\csc x)'=-\\csc x\\cot x\\)</li></ul></div>"
+  },
+  "99f78e41fad9": {
+    "en": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac1{\\sin x}\\right)=\\dfrac{\\sin x\\cdot0-1\\cdot\\cos x}{\\sin^2x}=\\dfrac{-\\cos x}{\\sin^2x}\\).</p><p>Split: \\(-\\dfrac{1}{\\sin x}\\cdot\\dfrac{\\cos x}{\\sin x}=-\\csc x\\cot x\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\csc x=-\\csc x\\cot x\\) ✓</p>",
+    "my": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac1{\\sin x}\\right)=\\dfrac{\\sin x\\cdot0-1\\cdot\\cos x}{\\sin^2x}=\\dfrac{-\\cos x}{\\sin^2x}\\).</p><p>ခွဲပါ— \\(-\\dfrac{1}{\\sin x}\\cdot\\dfrac{\\cos x}{\\sin x}=-\\csc x\\cot x\\)။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\csc x=-\\csc x\\cot x\\) ✓</p>"
+  },
+  "d83268b5a4c6": {
+    "en": "Write it as a quotient.",
+    "my": "quotient အဖြစ် ရေးပါ။"
+  },
+  "a81d83ef0ecb": {
+    "en": "Quotient rule; the derivative of 1 is 0.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ၊ 1 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0။"
+  },
+  "002c6f3cf142": {
+    "en": "Split into two fractions.",
+    "my": "အပိုင်းကိန်း နှစ်ခုအဖြစ် ခွဲပါ။"
+  },
+  "0b5f9c3e1848": {
+    "en": "Show that \\(\\dfrac{d}{dx}\\sec x=\\sec x\\tan x\\).",
+    "my": "\\(\\dfrac{d}{dx}\\sec x=\\sec x\\tan x\\) ကို ပြပါ။"
+  },
+  "b8807e8ba050": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\sec x=\\frac{1}{\\cos x}\\]<p><strong>Step 2.</strong> Quotient rule.</p>\\[\\displaystyle \\frac{d}{dx}\\frac1{\\cos x}=\\frac{0-1\\cdot(-\\sin x)}{\\cos^2x}\\]<p><strong>Step 3.</strong> Split.</p>\\[\\displaystyle =\\frac{\\sin x}{\\cos^2x}=\\frac{1}{\\cos x}\\cdot\\frac{\\sin x}{\\cos x}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle =\\sec x\\tan x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\((\\sec x)'=\\sec x\\tan x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\sec x=\\frac{1}{\\cos x}\\]<p><strong>အဆင့် ၂။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\frac{d}{dx}\\frac1{\\cos x}=\\frac{0-1\\cdot(-\\sin x)}{\\cos^2x}\\]<p><strong>အဆင့် ၃။</strong> ခွဲပါ။</p>\\[\\displaystyle =\\frac{\\sin x}{\\cos^2x}=\\frac{1}{\\cos x}\\cdot\\frac{\\sin x}{\\cos x}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle =\\sec x\\tan x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((\\sec x)'=\\sec x\\tan x\\)</li></ul></div>"
+  },
+  "0a3d6d559126": {
+    "en": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac1{\\cos x}\\right)=\\dfrac{0-1\\cdot(-\\sin x)}{\\cos^2x}=\\dfrac{\\sin x}{\\cos^2x}\\).</p><p>Split: \\(\\dfrac{1}{\\cos x}\\cdot\\dfrac{\\sin x}{\\cos x}=\\sec x\\tan x\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\sec x=\\sec x\\tan x\\) ✓</p>",
+    "my": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac1{\\cos x}\\right)=\\dfrac{0-1\\cdot(-\\sin x)}{\\cos^2x}=\\dfrac{\\sin x}{\\cos^2x}\\).</p><p>ခွဲပါ— \\(\\dfrac{1}{\\cos x}\\cdot\\dfrac{\\sin x}{\\cos x}=\\sec x\\tan x\\)။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\sec x=\\sec x\\tan x\\) ✓</p>"
+  },
+  "5c9649808463": {
+    "en": "Quotient rule.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "4cf6b9574e20": {
+    "en": "Split.",
+    "my": "ခွဲပါ။"
+  },
+  "734f479ba9fe": {
+    "en": "Show that \\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\).",
+    "my": "\\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\) ကို ပြပါ။"
+  },
+  "05c380886556": {
+    "en": "<p>\\(\\cot x=\\frac{\\cos x}{\\sin x}\\). After the quotient rule, factor out a minus and use \\(\\sin^2x+\\cos^2x=1\\).</p>",
+    "my": "<p>\\(\\cot x=\\frac{\\cos x}{\\sin x}\\)။ quotient rule (စားလဒ် စည်းမျဉ်း) ပြီးနောက် အနုတ်ကို factor ထုတ်၍ \\(\\sin^2x+\\cos^2x=1\\) ကို သုံးပါ။</p>"
+  },
+  "bb0f9e571728": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\cot x=\\frac{\\cos x}{\\sin x}\\]<p><strong>Step 2.</strong> Quotient rule. Low d-high first: \\(\\sin x\\cdot(-\\sin x)\\).</p>\\[\\displaystyle \\frac{\\sin x(-\\sin x)-\\cos x\\cos x}{\\sin^2x}\\]<p><strong>Step 3.</strong> Factor out the minus.</p>\\[\\displaystyle =\\frac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}\\]<p><strong>Step 4.</strong> Pythagorean identity.</p>\\[\\displaystyle =\\frac{-1}{\\sin^2x}=-\\csc^2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\((\\cot x)'=-\\csc^2x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\cot x=\\frac{\\cos x}{\\sin x}\\]<p><strong>အဆင့် ၂။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။ အောက် d-အပေါ် အရင်— \\(\\sin x\\cdot(-\\sin x)\\)။</p>\\[\\displaystyle \\frac{\\sin x(-\\sin x)-\\cos x\\cos x}{\\sin^2x}\\]<p><strong>အဆင့် ၃။</strong> အနုတ်ကို factor ထုတ်ပါ။</p>\\[\\displaystyle =\\frac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}\\]<p><strong>အဆင့် ၄။</strong> Pythagorean identity။</p>\\[\\displaystyle =\\frac{-1}{\\sin^2x}=-\\csc^2x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((\\cot x)'=-\\csc^2x\\)</li></ul></div>"
+  },
+  "357841690c76": {
+    "en": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac{\\cos x}{\\sin x}\\right)=\\dfrac{\\sin x(-\\sin x)-\\cos x\\cos x}{\\sin^2x}\\).</p><p>Top: \\(-(\\sin^2x+\\cos^2x)=-1\\). So it equals \\(\\dfrac{-1}{\\sin^2x}=-\\csc^2x\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\) ✓</p>",
+    "my": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac{\\cos x}{\\sin x}\\right)=\\dfrac{\\sin x(-\\sin x)-\\cos x\\cos x}{\\sin^2x}\\).</p><p>အပေါ်— \\(-(\\sin^2x+\\cos^2x)=-1\\)။ ထို့ကြောင့် \\(\\dfrac{-1}{\\sin^2x}=-\\csc^2x\\) နှင့် ညီသည်။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\cot x=-\\csc^2x\\) ✓</p>"
+  },
+  "28b8547658ef": {
+    "en": "Quotient rule. Low d-high first: \\(\\sin x\\cdot(-\\sin x)\\).",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။ အောက် d-အပေါ် အရင်— \\(\\sin x\\cdot(-\\sin x)\\)။"
+  },
+  "eccba9c5d72b": {
+    "en": "Factor out the minus.",
+    "my": "အနုတ်ကို factor ထုတ်ပါ။"
+  },
+  "3a36152dfed6": {
+    "en": "Pythagorean identity.",
+    "my": "Pythagorean identity။"
+  },
+  "8a6d57f5edf0": {
+    "en": "Show that \\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\).",
+    "my": "\\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\) ကို ပြပါ။"
+  },
+  "6ad19357bf5a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\tan x=\\frac{\\sin x}{\\cos x}\\]<p><strong>Step 2.</strong> Quotient rule.</p>\\[\\displaystyle \\frac{\\cos x\\cos x-\\sin x(-\\sin x)}{\\cos^2x}\\]<p><strong>Step 3.</strong> Pythagorean identity.</p>\\[\\displaystyle =\\frac{\\cos^2x+\\sin^2x}{\\cos^2x}=\\frac{1}{\\cos^2x}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle =\\sec^2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\((\\tan x)'=\\sec^2x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\tan x=\\frac{\\sin x}{\\cos x}\\]<p><strong>အဆင့် ၂။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\frac{\\cos x\\cos x-\\sin x(-\\sin x)}{\\cos^2x}\\]<p><strong>အဆင့် ၃။</strong> Pythagorean identity။</p>\\[\\displaystyle =\\frac{\\cos^2x+\\sin^2x}{\\cos^2x}=\\frac{1}{\\cos^2x}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle =\\sec^2x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((\\tan x)'=\\sec^2x\\)</li></ul></div>"
+  },
+  "4523879a9cf4": {
+    "en": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac{\\sin x}{\\cos x}\\right)=\\dfrac{\\cos x\\cos x-\\sin x(-\\sin x)}{\\cos^2x}=\\dfrac{\\cos^2x+\\sin^2x}{\\cos^2x}\\).</p><p>Top \\(=1\\): \\(\\dfrac{1}{\\cos^2x}=\\sec^2x\\).</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\) ✓</p>",
+    "my": "<p>\\(\\dfrac{d}{dx}\\left(\\dfrac{\\sin x}{\\cos x}\\right)=\\dfrac{\\cos x\\cos x-\\sin x(-\\sin x)}{\\cos^2x}=\\dfrac{\\cos^2x+\\sin^2x}{\\cos^2x}\\).</p><p>အပေါ် \\(=1\\)— \\(\\dfrac{1}{\\cos^2x}=\\sec^2x\\)။</p><p class=\"ans\">\\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\) ✓</p>"
+  },
+  "e3015a324850": {
+    "en": "Prove, using the definition of a derivative, that if \\(f(x)=\\cos x\\) then \\(f'(x)=-\\sin x\\).",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၏ အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=\\cos x\\) ဖြစ်လျှင် \\(f'(x)=-\\sin x\\) ဖြစ်ကြောင်း သက်သေပြပါ။"
+  },
+  "5ac8aeab824c": {
+    "en": "<p>Expand \\(\\cos(x+h)\\) with the addition formula, then group the terms with \\(\\cos x\\) and with \\(\\sin x\\).</p>",
+    "my": "<p>\\(\\cos(x+h)\\) ကို ပေါင်းခြင်း ပုံသေနည်းဖြင့် ဖြန့်ပြီး \\(\\cos x\\) ပါသော term များနှင့် \\(\\sin x\\) ပါသော term များကို အုပ်စုဖွဲ့ပါ။</p>"
+  },
+  "075994d5d227": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The definition.</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}{h}\\]<p><strong>Step 2.</strong> Addition formula.</p>\\[\\displaystyle \\cos(x+h)=\\cos x\\cos h-\\sin x\\sin h\\]<p><strong>Step 3.</strong> Group the \\(\\cos x\\) terms and the \\(\\sin x\\) terms.</p>\\[\\displaystyle =\\lim\\Big[\\cos x\\frac{\\cos h-1}{h}-\\sin x\\frac{\\sin h}{h}\\Big]\\]<p><strong>Step 4.</strong> The two special limits.</p>\\[\\begin{gathered}\\displaystyle \\frac{\\cos h-1}{h}\\to0\\\\\\displaystyle \\frac{\\sin h}{h}\\to1\\end{gathered}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle =\\cos x\\cdot0-\\sin x\\cdot1=-\\sin x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\((\\cos x)'=-\\sin x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်။</p>\\[\\displaystyle f'(x)=\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}{h}\\]<p><strong>အဆင့် ၂။</strong> ပေါင်းခြင်း ပုံသေနည်း။</p>\\[\\displaystyle \\cos(x+h)=\\cos x\\cos h-\\sin x\\sin h\\]<p><strong>အဆင့် ၃။</strong> \\(\\cos x\\) term များနှင့် \\(\\sin x\\) term များကို အုပ်စုဖွဲ့ပါ။</p>\\[\\displaystyle =\\lim\\Big[\\cos x\\frac{\\cos h-1}{h}-\\sin x\\frac{\\sin h}{h}\\Big]\\]<p><strong>အဆင့် ၄။</strong> အထူး limit (ကန့်သတ်တန်ဖိုး) နှစ်ခု။</p>\\[\\begin{gathered}\\displaystyle \\frac{\\cos h-1}{h}\\to0\\\\\\displaystyle \\frac{\\sin h}{h}\\to1\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle =\\cos x\\cdot0-\\sin x\\cdot1=-\\sin x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((\\cos x)'=-\\sin x\\)</li></ul></div>"
+  },
+  "5478bc054061": {
+    "en": "<p>\\(f'(x)=\\displaystyle\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}{h}\\).</p><p>Addition formula: \\(\\cos(x+h)=\\cos x\\cos h-\\sin x\\sin h\\).</p><p>Regroup: \\(\\displaystyle\\lim_{h\\to0}\\left[\\cos x\\cdot\\frac{\\cos h-1}{h}-\\sin x\\cdot\\frac{\\sin h}{h}\\right]\\).</p><p>Use the special limits \\(\\frac{\\cos h-1}{h}\\to0\\) and \\(\\frac{\\sin h}{h}\\to1\\): \\(\\cos x\\cdot0-\\sin x\\cdot1\\).</p><p class=\"ans\">\\(f'(x)=-\\sin x\\) ✓</p>",
+    "my": "<p>\\(f'(x)=\\displaystyle\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}{h}\\).</p><p>ပေါင်းခြင်း ပုံသေနည်း— \\(\\cos(x+h)=\\cos x\\cos h-\\sin x\\sin h\\)။</p><p>ပြန်အုပ်စုဖွဲ့ပါ— \\(\\displaystyle\\lim_{h\\to0}\\left[\\cos x\\cdot\\frac{\\cos h-1}{h}-\\sin x\\cdot\\frac{\\sin h}{h}\\right]\\)။</p><p>အထူး limit (ကန့်သတ်တန်ဖိုး) \\(\\frac{\\cos h-1}{h}\\to0\\) နှင့် \\(\\frac{\\sin h}{h}\\to1\\) ကို သုံးပါ— \\(\\cos x\\cdot0-\\sin x\\cdot1\\)။</p><p class=\"ans\">\\(f'(x)=-\\sin x\\) ✓</p>"
+  },
+  "6f308cc92c4f": {
+    "en": "The definition.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်။"
+  },
+  "3d66e68f455d": {
+    "en": "Addition formula.",
+    "my": "ပေါင်းခြင်း ပုံသေနည်း။"
+  },
+  "5e1b6ae4d531": {
+    "en": "Group the \\(\\cos x\\) terms and the \\(\\sin x\\) terms.",
+    "my": "\\(\\cos x\\) term များနှင့် \\(\\sin x\\) term များကို အုပ်စုဖွဲ့ပါ။"
+  },
+  "58aabdeb9136": {
+    "en": "The two special limits.",
+    "my": "အထူး limit (ကန့်သတ်တန်ဖိုး) နှစ်ခု။"
+  },
+  "1d9b4252586b": {
+    "en": "Differentiate \\(f(x)=\\dfrac{\\tan x-1}{\\sec x}\\) two ways and show the answers agree.",
+    "my": "\\(f(x)=\\dfrac{\\tan x-1}{\\sec x}\\) ကို နည်းနှစ်မျိုးဖြင့် differentiate လုပ်ပြီး အဖြေ တူကြောင်း ပြပါ။"
+  },
+  "5ad426114857": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Way 1: simplify first (multiply top and bottom by \\(\\cos x\\)).</p>\\[\\displaystyle f=\\frac{\\frac{\\sin x}{\\cos x}-1}{\\frac1{\\cos x}}=\\sin x-\\cos x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'=\\cos x+\\sin x\\]<p><strong>Step 3.</strong> Way 2: quotient rule.</p>\\[\\displaystyle f'=\\frac{\\sec x\\sec^2x-(\\tan x-1)\\sec x\\tan x}{\\sec^2x}\\]<p><strong>Step 4.</strong> Cancel one \\(\\sec x\\).</p>\\[\\displaystyle =\\frac{\\sec^2x-\\tan^2x+\\tan x}{\\sec x}\\]<p><strong>Step 5.</strong> \\(\\sec^2x-\\tan^2x=1\\). Same answer both ways.</p>\\[\\displaystyle =\\frac{1+\\tan x}{\\sec x}=\\cos x+\\sin x\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\cos x+\\sin x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နည်း ၁— အရင် ရိုးရှင်းအောင် လုပ်ပါ (အပေါ်နှင့် အောက်ကို \\(\\cos x\\) ဖြင့် မြှောက်ပါ)။</p>\\[\\displaystyle f=\\frac{\\frac{\\sin x}{\\cos x}-1}{\\frac1{\\cos x}}=\\sin x-\\cos x\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f'=\\cos x+\\sin x\\]<p><strong>အဆင့် ၃။</strong> နည်း ၂— quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=\\frac{\\sec x\\sec^2x-(\\tan x-1)\\sec x\\tan x}{\\sec^2x}\\]<p><strong>အဆင့် ၄။</strong> \\(\\sec x\\) တစ်ခုကို ချေပါ။</p>\\[\\displaystyle =\\frac{\\sec^2x-\\tan^2x+\\tan x}{\\sec x}\\]<p><strong>အဆင့် ၅။</strong> \\(\\sec^2x-\\tan^2x=1\\)။ နည်းနှစ်မျိုးစလုံး အဖြေ တူသည်။</p>\\[\\displaystyle =\\frac{1+\\tan x}{\\sec x}=\\cos x+\\sin x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\cos x+\\sin x\\)</li></ul></div>"
+  },
+  "f4689a04084c": {
+    "en": "<strong>Simplify first:</strong> \\(f=\\dfrac{\\frac{\\sin x}{\\cos x}-1}{\\frac1{\\cos x}}=\\sin x-\\cos x\\), so \\(f'=\\cos x+\\sin x\\).<strong>Quotient rule:</strong> \\(f'=\\dfrac{\\sec x\\cdot\\sec^2x-(\\tan x-1)\\sec x\\tan x}{\\sec^2x}=\\dfrac{\\sec^2x-\\tan^2x+\\tan x}{\\sec x}\\).<p>Use \\(\\sec^2x-\\tan^2x=1\\): \\(f'=\\dfrac{1+\\tan x}{\\sec x}=\\cos x+\\sin x\\). Same answer.</p><p class=\"ans\">\\(f'(x)=\\cos x+\\sin x\\) both ways ✓</p>",
+    "my": "<strong>အရင် ရိုးရှင်းအောင် လုပ်ပါ—</strong> \\(f=\\dfrac{\\frac{\\sin x}{\\cos x}-1}{\\frac1{\\cos x}}=\\sin x-\\cos x\\)၊ ထို့ကြောင့် \\(f'=\\cos x+\\sin x\\)။<strong>quotient rule (စားလဒ် စည်းမျဉ်း)—</strong> \\(f'=\\dfrac{\\sec x\\cdot\\sec^2x-(\\tan x-1)\\sec x\\tan x}{\\sec^2x}=\\dfrac{\\sec^2x-\\tan^2x+\\tan x}{\\sec x}\\)။<p>\\(\\sec^2x-\\tan^2x=1\\) ကို သုံးပါ— \\(f'=\\dfrac{1+\\tan x}{\\sec x}=\\cos x+\\sin x\\)။ အဖြေ တူသည်။</p><p class=\"ans\">နည်းနှစ်မျိုးစလုံး \\(f'(x)=\\cos x+\\sin x\\) ✓</p>"
+  },
+  "bd0ecd8db518": {
+    "en": "Way 1: simplify first (multiply top and bottom by \\(\\cos x\\)).",
+    "my": "နည်း ၁— အရင် ရိုးရှင်းအောင် လုပ်ပါ (အပေါ်နှင့် အောက်ကို \\(\\cos x\\) ဖြင့် မြှောက်ပါ)။"
+  },
+  "e41cd99d12e5": {
+    "en": "Way 2: quotient rule.",
+    "my": "နည်း ၂— quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "eabacf5f30ae": {
+    "en": "Cancel one \\(\\sec x\\).",
+    "my": "\\(\\sec x\\) တစ်ခုကို ချေပါ။"
+  },
+  "36c3d976bf40": {
+    "en": "\\(\\sec^2x-\\tan^2x=1\\). Same answer both ways.",
+    "my": "\\(\\sec^2x-\\tan^2x=1\\)။ နည်းနှစ်မျိုးစလုံး အဖြေ တူသည်။"
+  },
+  "51d69d1618e6": {
+    "en": "Starting from the answer",
+    "my": "အဖြေမှ စတင်ခြင်း"
+  },
+  "1fa76379b16b": {
+    "en": "<p>A proof starts at \\(\\frac{d}{dx}\\cot x\\) and ends at \\(-\\csc^2x\\). Don't write \\(-\\csc^2x=\\dots\\) and work backward.</p>",
+    "my": "<p>သက်သေပြချက်သည် \\(\\frac{d}{dx}\\cot x\\) မှ စ၍ \\(-\\csc^2x\\) တွင် ဆုံးသည်။ \\(-\\csc^2x=\\dots\\) ကို ရေးပြီး နောက်ပြန် မတွက်ပါနှင့်။</p>"
+  },
+  "be3288803bc7": {
+    "en": "Losing the minus",
+    "my": "အနုတ်ကို ပျောက်စေခြင်း"
+  },
+  "9aff480286bd": {
+    "en": "<p>In the cot proof both terms are negative: \\(-\\sin^2x-\\cos^2x=-(\\sin^2x+\\cos^2x)\\).</p>",
+    "my": "<p>cot သက်သေပြချက်တွင် term နှစ်ခုစလုံး အနုတ် ဖြစ်သည်— \\(-\\sin^2x-\\cos^2x=-(\\sin^2x+\\cos^2x)\\)။</p>"
+  },
+  "b2f75a86bf1c": {
+    "en": "Derivative of 1",
+    "my": "1 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)"
+  },
+  "6991be3026a9": {
+    "en": "<p>In \\(\\frac{1}{\\cos x}\\), d-high is \\(0\\), not 1.</p>",
+    "my": "<p>\\(\\frac{1}{\\cos x}\\) တွင် d-အပေါ်သည် \\(0\\) ဖြစ်သည်၊ 1 မဟုတ်ပါ။</p>"
+  },
+  "6c076967c6f4": {
+    "en": "The two special limits",
+    "my": "အထူး limit (ကန့်သတ်တန်ဖိုး) နှစ်ခု"
+  },
+  "faea81b02574": {
+    "en": "<span class=\"tag\">Limit 1</span>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]<p class=\"note\">θ must be in radians. The argument of sin must match the denominator.</p>",
+    "my": "<span class=\"tag\">limit (ကန့်သတ်တန်ဖိုး) ၁</span>\\[\\lim_{\\theta\\to0}\\frac{\\sin\\theta}{\\theta}=1\\]<p class=\"note\">θ သည် radian (ရေဒီယန်) ဖြစ်ရမည်။ sin ၏ argument သည် ပိုင်းခြေနှင့် ကိုက်ညီရမည်။</p>"
+  },
+  "0a0e3864a051": {
+    "en": "<span class=\"tag\">Limit 2</span>\\[\\lim_{\\theta\\to0}\\frac{\\cos\\theta-1}{\\theta}=0\\]",
+    "my": "<span class=\"tag\">limit (ကန့်သတ်တန်ဖိုး) ၂</span>\\[\\lim_{\\theta\\to0}\\frac{\\cos\\theta-1}{\\theta}=0\\]"
+  },
+  "b0029f41e12a": {
+    "en": "<div class=\"lab-head\"><h4>Why sin θ / θ → 1</h4><span class=\"tag\">Lab 5b · shrink the angle</span></div>\n<canvas aria-label=\"Unit circle comparing arc length theta with sin theta\" class=\"square\"></canvas>\n<div class=\"controls\">\n<label for=\"circ-t\">θ <input id=\"circ-t\" max=\"1.5\" min=\"0.02\" step=\"0.005\" type=\"range\" value=\"1.1\"/></label>\n</div>\n<div class=\"readout\">\n<div class=\"c-f\">arc length θ<b id=\"circ-a\">–</b></div>\n<div class=\"c-d\">vertical side sin θ<b id=\"circ-s\">–</b></div>\n<div class=\"c-t\">sin θ / θ<b id=\"circ-r\">–</b></div>\n</div>\n<p class=\"note\">On a unit circle the arc has length θ and the pink segment has length sin θ. As θ shrinks, the arc straightens out and the two lengths become equal, so their ratio → 1.</p>",
+    "my": "<div class=\"lab-head\"><h4>sin θ / θ → 1 ဘာကြောင့် ဖြစ်သနည်း</h4><span class=\"tag\">Lab 5b · ထောင့်ကို ကျုံ့ပါ</span></div>\n<canvas aria-label=\"Unit circle comparing arc length theta with sin theta\" class=\"square\"></canvas>\n<div class=\"controls\">\n<label for=\"circ-t\">θ <input id=\"circ-t\" max=\"1.5\" min=\"0.02\" step=\"0.005\" type=\"range\" value=\"1.1\"/></label>\n</div>\n<div class=\"readout\">\n<div class=\"c-f\">မျဉ်းကွေး အလျား θ<b id=\"circ-a\">–</b></div>\n<div class=\"c-d\">ဒေါင်လိုက်ဘက် sin θ<b id=\"circ-s\">–</b></div>\n<div class=\"c-t\">sin θ / θ<b id=\"circ-r\">–</b></div>\n</div>\n<p class=\"note\">unit circle (ယူနစ် စက်ဝိုင်း) ပေါ်တွင် မျဉ်းကွေးအလျားသည် θ ဖြစ်ပြီး ပန်းရောင်အပိုင်း၏ အလျားသည် sin θ ဖြစ်သည်။ θ ကျုံ့လာသည်နှင့်အမျှ မျဉ်းကွေးသည် ဖြောင့်လာပြီး အလျားနှစ်ခု တူညီလာသဖြင့် ၎င်းတို့၏ အချိုး → 1။</p>"
+  },
+  "18b299fdbe95": {
+    "en": "<p><strong>Using the limit:</strong> make the denominator match the angle. Multiply and divide by what you need:</p>\n    \\[\\lim_{x\\to0}\\frac{\\sin 7x}{4x}=\\frac74\\lim_{x\\to0}\\frac{\\sin7x}{7x}=\\frac74\\cdot1=\\frac74\\]\n    <p><strong>Higher derivatives of sin cycle every 4:</strong> \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\). To find \\(\\frac{d^{n}}{dx^{n}}\\sin x\\), divide \\(n\\) by 4 and use the remainder.</p>",
+    "my": "<p><strong>limit (ကန့်သတ်တန်ဖိုး) ကို သုံးခြင်း—</strong> ပိုင်းခြေကို ထောင့်နှင့် ကိုက်ညီအောင် လုပ်ပါ။ လိုအပ်သည်ဖြင့် မြှောက်ပြီး စားပါ—</p>\n    \\[\\lim_{x\\to0}\\frac{\\sin 7x}{4x}=\\frac74\\lim_{x\\to0}\\frac{\\sin7x}{7x}=\\frac74\\cdot1=\\frac74\\]\n    <p><strong>sin ၏ အဆင့်မြင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များသည် လေးခုတစ်ပတ် ပြန်လည်သည်—</strong> \\(\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\)။ \\(\\frac{d^{n}}{dx^{n}}\\sin x\\) ကို ရှာရန် \\(n\\) ကို 4 ဖြင့် စားပြီး အကြွင်းကို သုံးပါ။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "4a08eb135272": {
+    "en": "Example · simplify after the quotient rule",
+    "my": "ဥပမာ · quotient rule (စားလဒ် စည်းမျဉ်း) ပြီးနောက် ရိုးရှင်းအောင် လုပ်ခြင်း"
+  },
+  "bd9b83ad08a5": {
+    "en": "<p>Differentiate \\(f(\\theta)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}\\). <span class=\"mono\">§3.3 #13</span></p>\n<ol class=\"steps\">\n<li>\\(f'=\\dfrac{(1+\\cos\\theta)\\cos\\theta-\\sin\\theta(-\\sin\\theta)}{(1+\\cos\\theta)^2}=\\dfrac{\\cos\\theta+\\cos^2\\theta+\\sin^2\\theta}{(1+\\cos\\theta)^2}\\)</li>\n<li><span class=\"why\">Use \\(\\sin^2+\\cos^2=1\\).</span> Numerator \\(=\\cos\\theta+1\\).</li>\n<li>\\(f'(\\theta)=\\dfrac{1+\\cos\\theta}{(1+\\cos\\theta)^2}=\\dfrac{1}{1+\\cos\\theta}\\)</li>\n</ol>",
+    "my": "<p>\\(f(\\theta)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}\\) ကို differentiate လုပ်ပါ။ <span class=\"mono\">§3.3 #13</span></p>\n<ol class=\"steps\">\n<li>\\(f'=\\dfrac{(1+\\cos\\theta)\\cos\\theta-\\sin\\theta(-\\sin\\theta)}{(1+\\cos\\theta)^2}=\\dfrac{\\cos\\theta+\\cos^2\\theta+\\sin^2\\theta}{(1+\\cos\\theta)^2}\\)</li>\n<li><span class=\"why\">\\(\\sin^2+\\cos^2=1\\) ကို သုံးပါ။</span> numerator (ပိုင်းဝေ) \\(=\\cos\\theta+1\\)။</li>\n<li>\\(f'(\\theta)=\\dfrac{1+\\cos\\theta}{(1+\\cos\\theta)^2}=\\dfrac{1}{1+\\cos\\theta}\\)</li>\n</ol>"
+  },
+  "dfcc4684af27": {
+    "en": "Example · the 4-cycle",
+    "my": "ဥပမာ · လေးခုပတ်လည် စက်ဝန်း"
+  },
+  "16b305394b89": {
+    "en": "<p>Find \\(\\dfrac{d^{27}}{dx^{27}}\\cos x\\).</p>\n<ol class=\"steps\">\n<li>cos cycle: \\(\\cos\\to-\\sin\\to-\\cos\\to\\sin\\to\\cos\\) (period 4).</li>\n<li>\\(27=4\\cdot6+3\\), so it equals the 3rd derivative.</li>\n<li>Answer: \\(\\sin x\\).</li>\n</ol>",
+    "my": "<p>\\(\\dfrac{d^{27}}{dx^{27}}\\cos x\\) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>cos စက်ဝန်း— \\(\\cos\\to-\\sin\\to-\\cos\\to\\sin\\to\\cos\\) (period 4)။</li>\n<li>\\(27=4\\cdot6+3\\)၊ ထို့ကြောင့် တတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် ညီသည်။</li>\n<li>အဖြေ— \\(\\sin x\\)။</li>\n</ol>"
+  },
+  "706a1b054ad8": {
+    "en": "Differentiate \\(f(x)=3\\sin x-2\\cos x\\).",
+    "my": "\\(f(x)=3\\sin x-2\\cos x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "304ec7fb09cc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle (3\\sin x)'=3\\cos x\\]<p><strong>Step 2.</strong> Two minus signs cancel.</p>\\[\\displaystyle (-2\\cos x)'=-2(-\\sin x)=2\\sin x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f'(x)=3\\cos x+2\\sin x\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=3\\cos x+2\\sin x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle (3\\sin x)'=3\\cos x\\]<p><strong>အဆင့် ၂။</strong> အနုတ်လက္ခဏာ နှစ်ခု ချေပျက်သည်။</p>\\[\\displaystyle (-2\\cos x)'=-2(-\\sin x)=2\\sin x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f'(x)=3\\cos x+2\\sin x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=3\\cos x+2\\sin x\\)</li></ul></div>"
+  },
+  "cf0765335bd2": {
+    "en": "<p class=\"ans\">\\(f'(x)=3\\cos x+2\\sin x\\)</p><p class=\"why\">The minus from \\(-2\\) and the minus from \\((\\cos x)'=-\\sin x\\) cancel.</p>",
+    "my": "<p class=\"ans\">\\(f'(x)=3\\cos x+2\\sin x\\)</p><p class=\"why\">\\(-2\\) မှ အနုတ်နှင့် \\((\\cos x)'=-\\sin x\\) မှ အနုတ် ချေပျက်သည်။</p>"
+  },
+  "dd5f002fcfc4": {
+    "en": "Two minus signs cancel.",
+    "my": "အနုတ်လက္ခဏာ နှစ်ခု ချေပျက်သည်။"
+  },
+  "83789204e798": {
+    "en": "Differentiate \\(h(\\theta)=\\theta^2\\sin\\theta\\).",
+    "my": "\\(h(\\theta)=\\theta^2\\sin\\theta\\) ကို differentiate လုပ်ပါ။"
+  },
+  "b52a966ad04d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle h'=(\\theta^2)'\\sin\\theta+\\theta^2(\\sin\\theta)'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle h'(\\theta)=2\\theta\\sin\\theta+\\theta^2\\cos\\theta\\]<p><strong>What you found:</strong></p><ul><li>\\(h'=2\\theta\\sin\\theta+\\theta^2\\cos\\theta\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle h'=(\\theta^2)'\\sin\\theta+\\theta^2(\\sin\\theta)'\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle h'(\\theta)=2\\theta\\sin\\theta+\\theta^2\\cos\\theta\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(h'=2\\theta\\sin\\theta+\\theta^2\\cos\\theta\\)</li></ul></div>"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "1618aa50a329": {
+    "en": "Differentiate \\(y=\\sec\\theta\\tan\\theta\\).",
+    "my": "\\(y=\\sec\\theta\\tan\\theta\\) ကို differentiate လုပ်ပါ။"
+  },
+  "fae47d11a7fb": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle y'=(\\sec\\theta)'\\tan\\theta+\\sec\\theta(\\tan\\theta)'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\sec\\theta\\tan\\theta\\cdot\\tan\\theta+\\sec\\theta\\cdot\\sec^2\\theta\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =\\sec\\theta\\tan^2\\theta+\\sec^3\\theta\\]<p><strong>Step 4.</strong> Factor.</p>\\[\\displaystyle =\\sec\\theta(\\sec^2\\theta+\\tan^2\\theta)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\sec\\theta(\\sec^2\\theta+\\tan^2\\theta)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=(\\sec\\theta)'\\tan\\theta+\\sec\\theta(\\tan\\theta)'\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =\\sec\\theta\\tan\\theta\\cdot\\tan\\theta+\\sec\\theta\\cdot\\sec^2\\theta\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle =\\sec\\theta\\tan^2\\theta+\\sec^3\\theta\\]<p><strong>အဆင့် ၄။</strong> factor ခွဲပါ။</p>\\[\\displaystyle =\\sec\\theta(\\sec^2\\theta+\\tan^2\\theta)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\sec\\theta(\\sec^2\\theta+\\tan^2\\theta)\\)</li></ul></div>"
+  },
+  "9908303814d7": {
+    "en": "Factor.",
+    "my": "factor ခွဲပါ။"
+  },
+  "311ae389bd09": {
+    "en": "Differentiate \\(y=\\dfrac{\\cos x}{1-\\sin x}\\).",
+    "my": "\\(y=\\dfrac{\\cos x}{1-\\sin x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "2e62e7b7782a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule.</p>\\[\\displaystyle y'=\\frac{(1-\\sin x)(-\\sin x)-\\cos x(-\\cos x)}{(1-\\sin x)^2}\\]<p><strong>Step 2.</strong> Multiply out.</p>\\[\\displaystyle =\\frac{-\\sin x+\\sin^2x+\\cos^2x}{(1-\\sin x)^2}\\]<p><strong>Step 3.</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{1-\\sin x}{(1-\\sin x)^2}\\]<p><strong>Step 4.</strong> Cancel one factor.</p>\\[\\displaystyle y'=\\frac{1}{1-\\sin x}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{1}{1-\\sin x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=\\frac{(1-\\sin x)(-\\sin x)-\\cos x(-\\cos x)}{(1-\\sin x)^2}\\]<p><strong>အဆင့် ၂။</strong> မြှောက်ဖြန့်ပါ။</p>\\[\\displaystyle =\\frac{-\\sin x+\\sin^2x+\\cos^2x}{(1-\\sin x)^2}\\]<p><strong>အဆင့် ၃။</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{1-\\sin x}{(1-\\sin x)^2}\\]<p><strong>အဆင့် ၄။</strong> factor တစ်ခုကို ချေပါ။</p>\\[\\displaystyle y'=\\frac{1}{1-\\sin x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{1}{1-\\sin x}\\)</li></ul></div>"
+  },
+  "62e47ead6b8a": {
+    "en": "Multiply out.",
+    "my": "မြှောက်ဖြန့်ပါ။"
+  },
+  "0b9ce9ace7a4": {
+    "en": "Cancel one factor.",
+    "my": "factor တစ်ခုကို ချေပါ။"
+  },
+  "c23cd5e80239": {
+    "en": "Find the tangent line to \\(y=\\sin x+\\cos x\\) at \\((0,1)\\).",
+    "my": "\\((0,1)\\) တွင် \\(y=\\sin x+\\cos x\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "596078319d8c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle y'=\\cos x-\\sin x\\]<p><strong>Step 2.</strong> Slope at \\((0,1)\\).</p>\\[\\displaystyle y'(0)=1-0=1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y-1=1(x-0)\\Rightarrow y=x+1\\]<p><strong>What you found:</strong></p><ul><li>\\(m=1\\)</li><li>\\(\\text{line}:\\ y=x+1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle y'=\\cos x-\\sin x\\]<p><strong>အဆင့် ၂။</strong> \\((0,1)\\) တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle y'(0)=1-0=1\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y-1=1(x-0)\\Rightarrow y=x+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=1\\)</li><li>\\(\\text{line}:\\ y=x+1\\)</li></ul></div>"
+  },
+  "29f11b07a0a6": {
+    "en": "<p>\\(y'=\\cos x-\\sin x\\); at 0: \\(1\\).</p><p class=\"ans\">\\(y=x+1\\)</p>",
+    "my": "<p>\\(y'=\\cos x-\\sin x\\)၊ 0 တွင်— \\(1\\)။</p><p class=\"ans\">\\(y=x+1\\)</p>"
+  },
+  "c432d1aaebb2": {
+    "en": "Slope at \\((0,1)\\).",
+    "my": "\\((0,1)\\) တွင် slope (လျှောစောက်) ။"
+  },
+  "32d0759d9271": {
+    "en": "For what \\(x\\) does \\(f(x)=x+2\\sin x\\) have a horizontal tangent?",
+    "my": "\\(x\\) မည်သည့်တန်ဖိုးများတွင် \\(f(x)=x+2\\sin x\\) ၌ ရေပြင်ညီ tangent (ထိမျဉ်း) ရှိသနည်း။"
+  },
+  "a4b68fe517bc": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f'(x)=1+2\\cos x\\]<p><strong>Step 2.</strong> Horizontal tangent means slope 0.</p>\\[\\displaystyle 1+2\\cos x=0\\Rightarrow\\cos x=-\\tfrac12\\]<p><strong>Step 3.</strong> Unit circle: \\(\\cos=-\\tfrac12\\) in Quadrants II and III.</p>\\[\\begin{gathered}\\displaystyle x=\\tfrac{2\\pi}{3}\\\\\\displaystyle \\tfrac{4\\pi}{3}\\end{gathered}\\]<p><strong>Step 4.</strong> Add any whole number of full turns.</p>\\[\\displaystyle x=\\tfrac{2\\pi}3+2n\\pi\\ \\text{or}\\ \\tfrac{4\\pi}3+2n\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(x=\\tfrac{2\\pi}3+2n\\pi,\\ \\tfrac{4\\pi}3+2n\\pi\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f'(x)=1+2\\cos x\\]<p><strong>အဆင့် ၂။</strong> ရေပြင်ညီ tangent (ထိမျဉ်း) ဆိုသည်မှာ slope (လျှောစောက်) 0 ဖြစ်သည်။</p>\\[\\displaystyle 1+2\\cos x=0\\Rightarrow\\cos x=-\\tfrac12\\]<p><strong>အဆင့် ၃။</strong> unit circle (ယူနစ် စက်ဝိုင်း)— Quadrant II နှင့် III တွင် \\(\\cos=-\\tfrac12\\)။</p>\\[\\begin{gathered}\\displaystyle x=\\tfrac{2\\pi}{3}\\\\\\displaystyle \\tfrac{4\\pi}{3}\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> အပြည့်လည်ခြင်း မည်မျှမဆို ပေါင်းထည့်ပါ။</p>\\[\\displaystyle x=\\tfrac{2\\pi}3+2n\\pi\\ \\text{or}\\ \\tfrac{4\\pi}3+2n\\pi\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=\\tfrac{2\\pi}3+2n\\pi,\\ \\tfrac{4\\pi}3+2n\\pi\\)</li></ul></div>"
+  },
+  "53f723514e1d": {
+    "en": "<p>\\(f'(x)=1+2\\cos x=0\\Rightarrow\\cos x=-\\tfrac12\\).</p><p class=\"ans\">\\(x=\\dfrac{2\\pi}{3}+2n\\pi\\) or \\(x=\\dfrac{4\\pi}{3}+2n\\pi\\), \\(n\\) any integer.</p>",
+    "my": "<p>\\(f'(x)=1+2\\cos x=0\\Rightarrow\\cos x=-\\tfrac12\\).</p><p class=\"ans\">\\(x=\\dfrac{2\\pi}{3}+2n\\pi\\) သို့မဟုတ် \\(x=\\dfrac{4\\pi}{3}+2n\\pi\\)၊ \\(n\\) မည်သည့် integer မဆို။</p>"
+  },
+  "7de52bf1af46": {
+    "en": "Horizontal tangent means slope 0.",
+    "my": "ရေပြင်ညီ tangent (ထိမျဉ်း) ဆိုသည်မှာ slope (လျှောစောက်) 0 ဖြစ်သည်။"
+  },
+  "79f92640967f": {
+    "en": "Unit circle: \\(\\cos=-\\tfrac12\\) in Quadrants II and III.",
+    "my": "unit circle (ယူနစ် စက်ဝိုင်း)— Quadrant II နှင့် III တွင် \\(\\cos=-\\tfrac12\\)။"
+  },
+  "5a09faeaed7d": {
+    "en": "Add any whole number of full turns.",
+    "my": "အပြည့်လည်ခြင်း မည်မျှမဆို ပေါင်းထည့်ပါ။"
+  },
+  "5cac4643d774": {
+    "en": "A mass on a spring has position \\(x(t)=8\\sin t\\) cm. Find velocity and acceleration, and the state at \\(t=2\\pi/3\\). Which way is it moving?",
+    "my": "spring ပေါ်ရှိ အလေးတစ်ခု၏ တည်နေရာသည် \\(x(t)=8\\sin t\\) cm ဖြစ်သည်။ velocity (အလျင်) နှင့် acceleration (အရှိန်) ကို ရှာပြီး \\(t=2\\pi/3\\) တွင် အခြေအနေကို ရှာပါ။ ဘယ်ဘက်သို့ ရွေ့နေသနည်း။"
+  },
+  "65b8446c3806": {
+    "en": "<p>\\(v=8\\cos t\\), \\(a=-8\\sin t\\).</p><p>At \\(t=\\frac{2\\pi}3\\): \\(x=8\\cdot\\frac{\\sqrt3}2=4\\sqrt3\\), \\(v=8(-\\tfrac12)=-4\\), \\(a=-4\\sqrt3\\).</p><p class=\"ans\">\\(x=4\\sqrt3\\) cm, \\(v=-4\\) cm/s, \\(a=-4\\sqrt3\\) cm/s². Moving left (v &lt; 0).</p>",
+    "my": "<p>\\(v=8\\cos t\\), \\(a=-8\\sin t\\).</p><p>\\(t=\\frac{2\\pi}3\\) တွင်— \\(x=8\\cdot\\frac{\\sqrt3}2=4\\sqrt3\\)၊ \\(v=8(-\\tfrac12)=-4\\)၊ \\(a=-4\\sqrt3\\)။</p><p class=\"ans\">\\(x=4\\sqrt3\\) cm၊ \\(v=-4\\) cm/s၊ \\(a=-4\\sqrt3\\) cm/s²။ ဘယ်ဘက်သို့ ရွေ့နေသည် (v &lt; 0)။</p>"
+  },
+  "e4d66570da0a": {
+    "en": "<p>\\(\\tan6t=\\dfrac{\\sin6t}{\\cos6t}\\). Then build \\(\\frac{\\sin6t}{6t}\\) and \\(\\frac{2t}{\\sin2t}\\).</p>",
+    "my": "<p>\\(\\tan6t=\\dfrac{\\sin6t}{\\cos6t}\\)။ ထို့နောက် \\(\\frac{\\sin6t}{6t}\\) နှင့် \\(\\frac{2t}{\\sin2t}\\) ကို တည်ဆောက်ပါ။</p>"
+  },
+  "aea6c59c4a2e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write tan as sin over cos.</p>\\[\\displaystyle \\frac{\\tan6t}{\\sin2t}=\\frac{\\sin6t}{\\cos6t\\,\\sin2t}\\]<p><strong>Step 2.</strong> Build the \\(\\frac{\\sin u}{u}\\) pieces.</p>\\[\\displaystyle =\\frac{\\sin6t}{6t}\\cdot\\frac{2t}{\\sin2t}\\cdot\\frac{6t}{2t}\\cdot\\frac{1}{\\cos6t}\\]<p><strong>Step 3.</strong> \\(\\frac{\\sin u}{u}\\to1\\) and \\(\\cos0=1\\).</p>\\[\\displaystyle \\to1\\cdot1\\cdot3\\cdot1=3\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim=3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> tan ကို sin ÷ cos အဖြစ် ရေးပါ။</p>\\[\\displaystyle \\frac{\\tan6t}{\\sin2t}=\\frac{\\sin6t}{\\cos6t\\,\\sin2t}\\]<p><strong>အဆင့် ၂။</strong> \\(\\frac{\\sin u}{u}\\) အပိုင်းများကို တည်ဆောက်ပါ။</p>\\[\\displaystyle =\\frac{\\sin6t}{6t}\\cdot\\frac{2t}{\\sin2t}\\cdot\\frac{6t}{2t}\\cdot\\frac{1}{\\cos6t}\\]<p><strong>အဆင့် ၃။</strong> \\(\\frac{\\sin u}{u}\\to1\\) နှင့် \\(\\cos0=1\\)။</p>\\[\\displaystyle \\to1\\cdot1\\cdot3\\cdot1=3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim=3\\)</li></ul></div>"
+  },
+  "0df701227e38": {
+    "en": "Write tan as sin over cos.",
+    "my": "tan ကို sin ÷ cos အဖြစ် ရေးပါ။"
+  },
+  "8f94cfb687f5": {
+    "en": "Build the \\(\\frac{\\sin u}{u}\\) pieces.",
+    "my": "\\(\\frac{\\sin u}{u}\\) အပိုင်းများကို တည်ဆောက်ပါ။"
+  },
+  "bccbdce104bd": {
+    "en": "\\(\\frac{\\sin u}{u}\\to1\\) and \\(\\cos0=1\\).",
+    "my": "\\(\\frac{\\sin u}{u}\\to1\\) နှင့် \\(\\cos0=1\\)။"
+  },
+  "c7a9dcfca91b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Factor \\(x\\) out of the bottom.</p>\\[\\displaystyle \\frac{\\sin3x}{x(5x^2-4)}\\]<p><strong>Step 2.</strong> Multiply and divide by 3.</p>\\[\\displaystyle =3\\cdot\\frac{\\sin3x}{3x}\\cdot\\frac{1}{5x^2-4}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\to3\\cdot1\\cdot\\big(-\\tfrac14\\big)=-\\tfrac34\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim=-3/4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အောက်ပိုင်းမှ \\(x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle \\frac{\\sin3x}{x(5x^2-4)}\\]<p><strong>အဆင့် ၂။</strong> 3 ဖြင့် မြှောက်ပြီး စားပါ။</p>\\[\\displaystyle =3\\cdot\\frac{\\sin3x}{3x}\\cdot\\frac{1}{5x^2-4}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\to3\\cdot1\\cdot\\big(-\\tfrac14\\big)=-\\tfrac34\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim=-3/4\\)</li></ul></div>"
+  },
+  "796fa572851f": {
+    "en": "Factor \\(x\\) out of the bottom.",
+    "my": "အောက်ပိုင်းမှ \\(x\\) ကို factor ထုတ်ပါ။"
+  },
+  "edc2c69ff13a": {
+    "en": "Multiply and divide by 3.",
+    "my": "3 ဖြင့် မြှောက်ပြီး စားပါ။"
+  },
+  "90da7cce5f6e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The derivatives repeat every 4.</p>\\[\\displaystyle \\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\]<p><strong>Step 2.</strong> Remainder 3.</p>\\[\\displaystyle 99=4\\cdot24+3\\]<p><strong>Step 3.</strong> Same as the 3rd derivative.</p>\\[\\displaystyle \\frac{d^{99}}{dx^{99}}\\sin x=-\\cos x\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{answer}:\\ -\\cos x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များသည် လေးခုတစ်ကြိမ် ထပ်သည်။</p>\\[\\displaystyle \\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin\\]<p><strong>အဆင့် ၂။</strong> အကြွင်း 3။</p>\\[\\displaystyle 99=4\\cdot24+3\\]<p><strong>အဆင့် ၃။</strong> တတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် အတူတူ။</p>\\[\\displaystyle \\frac{d^{99}}{dx^{99}}\\sin x=-\\cos x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{answer}:\\ -\\cos x\\)</li></ul></div>"
+  },
+  "8291fabd585e": {
+    "en": "<p>\\(99=4\\cdot24+3\\) → same as the 3rd derivative of sin.</p><p class=\"ans\">\\(-\\cos x\\)</p>",
+    "my": "<p>\\(99=4\\cdot24+3\\) → sin ၏ တတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် အတူတူ။</p><p class=\"ans\">\\(-\\cos x\\)</p>"
+  },
+  "934dcb44ec11": {
+    "en": "The derivatives repeat every 4.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များသည် လေးခုတစ်ကြိမ် ထပ်သည်။"
+  },
+  "4ca9169d0ad8": {
+    "en": "Remainder 3.",
+    "my": "အကြွင်း 3။"
+  },
+  "40f83110ad1d": {
+    "en": "Same as the 3rd derivative.",
+    "my": "တတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် အတူတူ။"
+  },
+  "3871138e4d96": {
+    "en": "Degrees",
+    "my": "ဒီဂရီ"
+  },
+  "a39207ea62fd": {
+    "en": "<p>All these formulas need radians. In degrees, \\((\\sin x)'=\\frac{\\pi}{180}\\cos x\\).</p>",
+    "my": "<p>ဤပုံသေနည်း အားလုံးသည် radian (ရေဒီယန်) လိုသည်။ ဒီဂရီဖြင့်ဆိုလျှင် \\((\\sin x)'=\\frac{\\pi}{180}\\cos x\\)။</p>"
+  },
+  "1bb4965f6eaa": {
+    "en": "sin 7x / 4x → 7/4, not 1",
+    "my": "sin 7x / 4x → 7/4၊ 1 မဟုတ်"
+  },
+  "3173bfd4fcf5": {
+    "en": "<p>The limit is 1 only when the angle and the denominator are identical.</p>",
+    "my": "<p>ထောင့်နှင့် ပိုင်းခြေ တစ်ထပ်တည်း ဖြစ်မှသာ limit (ကန့်သတ်တန်ဖိုး) သည် 1 ဖြစ်သည်။</p>"
+  },
+  "c3eeb39d2c23": {
+    "en": "Missing minus signs",
+    "my": "ပျောက်နေသော အနုတ်လက္ခဏာများ"
+  },
+  "363efa8b9b20": {
+    "en": "<p>cos, cot, csc all give negatives. Say “co- means minus” as you write.</p>",
+    "my": "<p>cos၊ cot၊ csc အားလုံး အနုတ် ပေးသည်။ ရေးနေစဉ် “co- ဆိုလျှင် အနုတ်” ဟု ပြောပါ။</p>"
+  }
+}

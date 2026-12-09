@@ -1,0 +1,326 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "a8c0e231a39b": {
+    "en": "\\(\\frac{2}{1.555556}=1.285714\\) and \\(1.555556^2=2.419753\\).",
+    "my": "\\(\\frac{2}{1.555556}=1.285714\\) နှင့် \\(1.555556^2=2.419753\\)။"
+  },
+  "7eb7b0ae50cd": {
+    "en": "Solve for \\(x\\).",
+    "my": "\\(x\\) အတွက် ဖြေရှင်းပါ။"
+  },
+  "53eaa4886e76": {
+    "en": "Simplify: \\(x_n-\\frac{x_n}{2}+\\frac{2}{2x_n}\\).",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ— \\(x_n-\\frac{x_n}{2}+\\frac{2}{2x_n}\\)။"
+  },
+  "de9df53d263b": {
+    "en": "Newton's Method",
+    "my": "Newton's Method"
+  },
+  "f0046fb8f649": {
+    "en": "Find a root by sliding down tangent lines: one formula, repeated.",
+    "my": "tangent line (ထိမျဉ်း) များတစ်လျှောက် လျှောဆင်း၍ root ကို ရှာပါ— ပုံသေနည်း တစ်ခု၊ ထပ်ခါထပ်ခါ။"
+  },
+  "317735efb2e9": {
+    "en": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>",
+    "my": "<p class=\"callout\"><strong>Ch. 4–5 စာမေးပွဲနှင့် နောက်ဆုံးစာမေးပွဲတွင် ပါသည်။</strong> ၎င်း ဘယ်နေရာတွင် ကိုက်ညီသည်ကို <a href=\"/midterm-3/\">Midterm 3 အစီအစဉ်</a>တွင် ကြည့်ပါ။</p>"
+  },
+  "74570f18e697": {
+    "en": "<p>Start with a guess \\(x_1\\). Draw the tangent line at \\((x_1,f(x_1))\\), see where it hits the x-axis, and call that \\(x_2\\). Repeat. Each new guess is usually much closer to the root.</p>",
+    "my": "<p>ခန့်မှန်းချက် \\(x_1\\) ဖြင့် စပါ။ \\((x_1,f(x_1))\\) တွင် tangent line (ထိမျဉ်း) ကို ဆွဲ၍ x-ဝင်ရိုးကို ထိသည့်နေရာကို ကြည့်ပြီး ၎င်းကို \\(x_2\\) ဟု ခေါ်ပါ။ ထပ်လုပ်ပါ။ ခန့်မှန်းချက် အသစ်တိုင်းသည် များသောအားဖြင့် root နှင့် အများကြီး ပိုနီးသည်။</p>"
+  },
+  "03818aea01dd": {
+    "en": "<span class=\"tag\">Newton's formula</span>\\[x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p class=\"note\">Where it comes from: the tangent line \\(y=f(x_n)+f'(x_n)(x-x_n)\\) set to \\(y=0\\).</p>",
+    "my": "<span class=\"tag\">Newton ၏ ပုံသေနည်း</span>\\[x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\]<p class=\"note\">ဘယ်ကလာသနည်း— tangent line (ထိမျဉ်း) \\(y=f(x_n)+f'(x_n)(x-x_n)\\) ကို \\(y=0\\) ထားခြင်း။</p>"
+  },
+  "51af9e86c503": {
+    "en": "<span class=\"tag\">Solving an equation</span><p>Move everything to one side first: “solve \\(\\cos x=x\\)” becomes \\(f(x)=\\cos x-x=0\\).</p>",
+    "my": "<span class=\"tag\">ညီမျှခြင်းကို ဖြေရှင်းခြင်း</span><p>အားလုံးကို တစ်ဖက်သို့ အရင် ရွှေ့ပါ— “\\(\\cos x=x\\) ကို ဖြေရှင်းပါ” သည် \\(f(x)=\\cos x-x=0\\) ဖြစ်လာသည်။</p>"
+  },
+  "aa98023769d7": {
+    "en": "<span class=\"tag\">Approximating a root like \\(\\sqrt[3]{30}\\)</span><p>Turn it into an equation: \\(x^3=30\\Rightarrow f(x)=x^3-30\\).</p>",
+    "my": "<span class=\"tag\">\\(\\sqrt[3]{30}\\) ကဲ့သို့ root ကို ခန့်မှန်းခြင်း</span><p>ညီမျှခြင်းအဖြစ် ပြောင်းပါ— \\(x^3=30\\Rightarrow f(x)=x^3-30\\)။</p>"
+  },
+  "af13e6bc86ae": {
+    "en": "<span class=\"tag\">When it fails</span><p>If \\(f'(x_n)=0\\) the tangent is flat and never hits the axis. A bad first guess can also jump to a different root or wander off.</p>",
+    "my": "<span class=\"tag\">မအောင်မြင်သည့်အခါ</span><p>\\(f'(x_n)=0\\) ဖြစ်လျှင် tangent (ထိမျဉ်း) သည် ပြားပြီး ဝင်ရိုးကို ဘယ်တော့မှ မထိပါ။ ညံ့သော ပထမ ခန့်မှန်းချက်က အခြား root သို့ ခုန်သွားခြင်း သို့မဟုတ် လမ်းလွဲသွားခြင်း ဖြစ်နိုင်သည်။</p>"
+  },
+  "6c53c3fa7f32": {
+    "en": "<span class=\"tag\">Calculator</span><p>Use radians for trig, and keep at least 6 decimals between steps. Round only the final answer.</p>",
+    "my": "<span class=\"tag\">calculator</span><p>trig အတွက် radian (ရေဒီယန်) ကို သုံး၍ အဆင့်များကြား ဒသမ အနည်းဆုံး ၆ နေရာ ထားပါ။ နောက်ဆုံး အဖြေကိုသာ ဖြတ်ပါ။</p>"
+  },
+  "16e1f35cf39d": {
+    "en": "See two iterations of \\(x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\) on \\(f(x)=x^2-2\\) starting at \\(x_1=2\\), converging rapidly toward \\(\\sqrt{2}\\).",
+    "my": "\\(x_1=2\\) မှ စ၍ \\(f(x)=x^2-2\\) ပေါ်တွင် \\(x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\) ၏ iteration နှစ်ကြိမ်ကို ကြည့်ပါ၊ \\(\\sqrt{2}\\) ဘက်သို့ လျင်မြန်စွာ ချဉ်းကပ်သည်။"
+  },
+  "b2eecb91f5cf": {
+    "en": "Use Newton's method with \\(x_1=1\\) to find \\(x_3\\) for the equation \\(x^3+2x-4=0\\).",
+    "my": "ညီမျှခြင်း \\(x^3+2x-4=0\\) အတွက် \\(x_3\\) ကို ရှာရန် \\(x_1=1\\) ဖြင့် Newton's method ကို သုံးပါ။"
+  },
+  "3a0ebb1ccc9a": {
+    "en": "<p>\\(f'(x)=3x^2+2\\). Do two steps.</p>",
+    "my": "<p>\\(f'(x)=3x^2+2\\)။ အဆင့် နှစ်ဆင့် လုပ်ပါ။</p>"
+  },
+  "eb2e56f94dca": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write both down first.</p>\\[\\begin{gathered}\\displaystyle f(x)=x^3+2x-4\\\\\\displaystyle f'(x)=3x^2+2\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle f(1)=-1\\\\\\displaystyle f'(1)=5\\end{gathered}\\]<p><strong>Step 3.</strong> Minus a negative moves right.</p>\\[\\displaystyle x_2=1-\\frac{-1}{5}=1.2\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f(1.2)=1.728+2.4-4=0.128\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle f'(1.2)=3(1.44)+2=6.32\\]<p><strong>Step 6.</strong></p>\\[\\displaystyle x_3=1.2-\\frac{0.128}{6.32}\\approx1.179747\\]<p><strong>What you found:</strong></p><ul><li>\\(x_1=1\\)</li><li>\\(x_2=1.2\\)</li><li>\\(x_3=1.1797\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ခုစလုံးကို အရင် ရေးချပါ။</p>\\[\\begin{gathered}\\displaystyle f(x)=x^3+2x-4\\\\\\displaystyle f'(x)=3x^2+2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\begin{gathered}\\displaystyle f(1)=-1\\\\\\displaystyle f'(1)=5\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အနုတ်ကို နုတ်လျှင် ညာဘက်သို့ ရွေ့သည်။</p>\\[\\displaystyle x_2=1-\\frac{-1}{5}=1.2\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle f(1.2)=1.728+2.4-4=0.128\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle f'(1.2)=3(1.44)+2=6.32\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\displaystyle x_3=1.2-\\frac{0.128}{6.32}\\approx1.179747\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_1=1\\)</li><li>\\(x_2=1.2\\)</li><li>\\(x_3=1.1797\\)</li></ul></div>"
+  },
+  "78742480314e": {
+    "en": "<p>\\(x_2=1-\\frac{-1}{5}=1.2\\). \\(f(1.2)=0.128\\), \\(f'(1.2)=6.32\\), so \\(x_3=1.2-\\frac{0.128}{6.32}\\approx1.1797\\).</p><p class=\"ans\">\\(x_3\\approx1.1797\\)</p>",
+    "my": "<p>\\(x_2=1-\\frac{-1}{5}=1.2\\)။ \\(f(1.2)=0.128\\)၊ \\(f'(1.2)=6.32\\)၊ ထို့ကြောင့် \\(x_3=1.2-\\frac{0.128}{6.32}\\approx1.1797\\)။</p><p class=\"ans\">\\(x_3\\approx1.1797\\)</p>"
+  },
+  "0508a463ee96": {
+    "en": "Write both down first.",
+    "my": "နှစ်ခုစလုံးကို အရင် ရေးချပါ။"
+  },
+  "08486f636b76": {
+    "en": "Minus a negative moves right.",
+    "my": "အနုတ်ကို နုတ်လျှင် ညာဘက်သို့ ရွေ့သည်။"
+  },
+  "ecc9b9fa378d": {
+    "en": "Use Newton's method to approximate \\(\\sqrt2\\), starting from \\(x_1=1\\). Find \\(x_4\\).",
+    "my": "\\(x_1=1\\) မှ စ၍ \\(\\sqrt2\\) ကို ခန့်မှန်းရန် Newton's method ကို သုံးပါ။ \\(x_4\\) ကို ရှာပါ။"
+  },
+  "db15694a24d3": {
+    "en": "<p>\\(f(x)=x^2-2\\), \\(f'(x)=2x\\). The formula simplifies to \\(x_{n+1}=\\frac{x_n}{2}+\\frac{1}{x_n}\\).</p>",
+    "my": "<p>\\(f(x)=x^2-2\\)၊ \\(f'(x)=2x\\)။ ပုံသေနည်းသည် \\(x_{n+1}=\\frac{x_n}{2}+\\frac{1}{x_n}\\) အဖြစ် ရိုးရှင်းသွားသည်။</p>"
+  },
+  "80dbe6bf6629": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\sqrt2\\) is the positive root of \\(x^2=2\\).</p>\\[\\displaystyle f(x)=x^2-2\\]<p><strong>Step 2.</strong> Newton's formula.</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{x_n^2-2}{2x_n}\\]<p><strong>Step 3.</strong> Simplify: \\(x_n-\\frac{x_n}{2}+\\frac{2}{2x_n}\\).</p>\\[\\displaystyle =\\frac{x_n}{2}+\\frac1{x_n}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle x_2=\\tfrac12+1=1.5\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle x_3=0.75+0.666667=1.416667\\]<p><strong>Step 6.</strong> Already correct to 5 decimals.</p>\\[\\displaystyle x_4=0.708333+0.705882=1.414216\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=1.5\\)</li><li>\\(x_3=1.416667\\)</li><li>\\(x_4=1.414216\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\sqrt2\\) သည် \\(x^2=2\\) ၏ အပေါင်း root ဖြစ်သည်။</p>\\[\\displaystyle f(x)=x^2-2\\]<p><strong>အဆင့် ၂။</strong> Newton ၏ ပုံသေနည်း။</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{x_n^2-2}{2x_n}\\]<p><strong>အဆင့် ၃။</strong> ရိုးရှင်းအောင် လုပ်ပါ— \\(x_n-\\frac{x_n}{2}+\\frac{2}{2x_n}\\)။</p>\\[\\displaystyle =\\frac{x_n}{2}+\\frac1{x_n}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle x_2=\\tfrac12+1=1.5\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle x_3=0.75+0.666667=1.416667\\]<p><strong>အဆင့် ၆။</strong> ဒသမ ၅ နေရာအထိ မှန်ပြီးသား။</p>\\[\\displaystyle x_4=0.708333+0.705882=1.414216\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_2=1.5\\)</li><li>\\(x_3=1.416667\\)</li><li>\\(x_4=1.414216\\)</li></ul></div>"
+  },
+  "5454aa2345c1": {
+    "en": "<p>\\(x_2=1.5\\), \\(x_3=1.416667\\), \\(x_4=1.414216\\). The true value is \\(1.414214\\).</p><p class=\"ans\">\\(x_4\\approx1.414216\\)</p>",
+    "my": "<p>\\(x_2=1.5\\)၊ \\(x_3=1.416667\\)၊ \\(x_4=1.414216\\)။ အမှန် တန်ဖိုးမှာ \\(1.414214\\) ဖြစ်သည်။</p><p class=\"ans\">\\(x_4\\approx1.414216\\)</p>"
+  },
+  "c7da27cd7239": {
+    "en": "\\(\\sqrt2\\) is the positive root of \\(x^2=2\\).",
+    "my": "\\(\\sqrt2\\) သည် \\(x^2=2\\) ၏ အပေါင်း root ဖြစ်သည်။"
+  },
+  "14a13a90b380": {
+    "en": "Newton's formula.",
+    "my": "Newton ၏ ပုံသေနည်း။"
+  },
+  "9eb88fd3ac8f": {
+    "en": "Already correct to 5 decimals.",
+    "my": "ဒသမ ၅ နေရာအထိ မှန်ပြီးသား။"
+  },
+  "5953a4008ea2": {
+    "en": "Use Newton's method with \\(x_1=3\\) to approximate \\(\\sqrt[3]{30}\\) (find \\(x_3\\)).",
+    "my": "\\(\\sqrt[3]{30}\\) ကို ခန့်မှန်းရန် (\\(x_3\\) ကို ရှာရန်) \\(x_1=3\\) ဖြင့် Newton's method ကို သုံးပါ။"
+  },
+  "9c6b3305ec76": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle f(x)=x^3-30\\\\\\displaystyle f'(x)=3x^2\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle f(3)=-3\\\\\\displaystyle f'(3)=27\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x_2=3+\\tfrac{3}{27}=3.111111\\]<p><strong>Step 4.</strong> Keep the decimals.</p>\\[\\begin{gathered}\\displaystyle f(x_2)\\approx0.112483\\\\\\displaystyle f'(x_2)\\approx29.037\\end{gathered}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle x_3=3.111111-\\tfrac{0.112483}{29.037}\\]<p><strong>Step 6.</strong></p>\\[\\displaystyle x_3\\approx3.107237\\]<p><strong>What you found:</strong></p><ul><li>\\(x_1=3\\)</li><li>\\(x_2=3.111111\\)</li><li>\\(x_3=3.10724\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle f(x)=x^3-30\\\\\\displaystyle f'(x)=3x^2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\begin{gathered}\\displaystyle f(3)=-3\\\\\\displaystyle f'(3)=27\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle x_2=3+\\tfrac{3}{27}=3.111111\\]<p><strong>အဆင့် ၄။</strong> ဒသမများကို ထားပါ။</p>\\[\\begin{gathered}\\displaystyle f(x_2)\\approx0.112483\\\\\\displaystyle f'(x_2)\\approx29.037\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle x_3=3.111111-\\tfrac{0.112483}{29.037}\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\displaystyle x_3\\approx3.107237\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_1=3\\)</li><li>\\(x_2=3.111111\\)</li><li>\\(x_3=3.10724\\)</li></ul></div>"
+  },
+  "d6243a03dfc5": {
+    "en": "<p>\\(x_2=3-\\frac{-3}{27}=3.111111\\). \\(f(x_2)\\approx0.112483\\), \\(f'(x_2)\\approx29.037037\\), so \\(x_3\\approx3.107237\\). The true value is \\(3.107233\\).</p><p class=\"ans\">\\(x_3\\approx3.10724\\)</p>",
+    "my": "<p>\\(x_2=3-\\frac{-3}{27}=3.111111\\)။ \\(f(x_2)\\approx0.112483\\)၊ \\(f'(x_2)\\approx29.037037\\)၊ ထို့ကြောင့် \\(x_3\\approx3.107237\\)။ အမှန် တန်ဖိုးမှာ \\(3.107233\\) ဖြစ်သည်။</p><p class=\"ans\">\\(x_3\\approx3.10724\\)</p>"
+  },
+  "136e022d39f1": {
+    "en": "Keep the decimals.",
+    "my": "ဒသမများကို ထားပါ။"
+  },
+  "a7b835dc210a": {
+    "en": "Use Newton's method to find the root of \\(\\cos x=x\\), starting from \\(x_1=1\\). Find \\(x_3\\).",
+    "my": "\\(x_1=1\\) မှ စ၍ \\(\\cos x=x\\) ၏ root ကို ရှာရန် Newton's method ကို သုံးပါ။ \\(x_3\\) ကို ရှာပါ။"
+  },
+  "8339537591ee": {
+    "en": "<p>\\(f(x)=\\cos x-x\\), \\(f'(x)=-\\sin x-1\\). Use radians.</p>",
+    "my": "<p>\\(f(x)=\\cos x-x\\)၊ \\(f'(x)=-\\sin x-1\\)။ radian (ရေဒီယန်) ကို သုံးပါ။</p>"
+  },
+  "b7b373cdb80a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Move everything to one side.</p>\\[\\displaystyle f(x)=\\cos x-x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'(x)=-\\sin x-1\\]<p><strong>Step 3.</strong> Radians!</p>\\[\\displaystyle f(1)=0.540302-1=-0.459698\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f'(1)=-0.841471-1=-1.841471\\]<p><strong>Step 5.</strong> Negative over negative is positive, so you subtract.</p>\\[\\displaystyle x_2=1-\\frac{-0.459698}{-1.841471}=0.750364\\]<p><strong>Step 6.</strong></p>\\[\\begin{gathered}\\displaystyle f(x_2)\\approx-0.018923\\\\\\displaystyle f'(x_2)\\approx-1.681905\\end{gathered}\\]<p><strong>Step 7.</strong></p>\\[\\displaystyle x_3\\approx0.750364-0.011251=0.739113\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=0.750364\\)</li><li>\\(x_3=0.7391\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အားလုံးကို တစ်ဖက်သို့ ရွှေ့ပါ။</p>\\[\\displaystyle f(x)=\\cos x-x\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f'(x)=-\\sin x-1\\]<p><strong>အဆင့် ၃။</strong> radian (ရေဒီယန်)!</p>\\[\\displaystyle f(1)=0.540302-1=-0.459698\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle f'(1)=-0.841471-1=-1.841471\\]<p><strong>အဆင့် ၅။</strong> အနုတ် ÷ အနုတ် သည် အပေါင်း ဖြစ်သဖြင့် နုတ်ရသည်။</p>\\[\\displaystyle x_2=1-\\frac{-0.459698}{-1.841471}=0.750364\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\begin{gathered}\\displaystyle f(x_2)\\approx-0.018923\\\\\\displaystyle f'(x_2)\\approx-1.681905\\end{gathered}\\]<p><strong>အဆင့် ၇။</strong></p>\\[\\displaystyle x_3\\approx0.750364-0.011251=0.739113\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_2=0.750364\\)</li><li>\\(x_3=0.7391\\)</li></ul></div>"
+  },
+  "3d37ab94a754": {
+    "en": "<p>\\(x_2=1-\\frac{-0.459698}{-1.841471}=0.750364\\). \\(f(x_2)\\approx-0.018923\\), \\(f'(x_2)\\approx-1.681905\\), so \\(x_3\\approx0.739113\\). The root is \\(0.739085\\).</p><p class=\"ans\">\\(x_3\\approx0.7391\\)</p>",
+    "my": "<p>\\(x_2=1-\\frac{-0.459698}{-1.841471}=0.750364\\)။ \\(f(x_2)\\approx-0.018923\\)၊ \\(f'(x_2)\\approx-1.681905\\)၊ ထို့ကြောင့် \\(x_3\\approx0.739113\\)။ root သည် \\(0.739085\\) ဖြစ်သည်။</p><p class=\"ans\">\\(x_3\\approx0.7391\\)</p>"
+  },
+  "07d16d8538f6": {
+    "en": "Move everything to one side.",
+    "my": "အားလုံးကို တစ်ဖက်သို့ ရွှေ့ပါ။"
+  },
+  "ce3552e0e4f4": {
+    "en": "Radians!",
+    "my": "radian (ရေဒီယန်)!"
+  },
+  "4dcf85bbbade": {
+    "en": "Negative over negative is positive, so you subtract.",
+    "my": "အနုတ် ÷ အနုတ် သည် အပေါင်း ဖြစ်သဖြင့် နုတ်ရသည်။"
+  },
+  "b172fc658f28": {
+    "en": "Explain why Newton's method fails for \\(f(x)=x^3-3x+6\\) if you start at \\(x_1=1\\).",
+    "my": "\\(x_1=1\\) မှ စလျှင် \\(f(x)=x^3-3x+6\\) အတွက် Newton's method ဘာကြောင့် မအောင်မြင်သည်ကို ရှင်းပြပါ။"
+  },
+  "1cc4667f6bdd": {
+    "en": "<p>Compute \\(f'(1)\\).</p>",
+    "my": "<p>\\(f'(1)\\) ကို တွက်ပါ။</p>"
+  },
+  "fec8bfaa2a55": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f'(x)=3x^2-3\\]<p><strong>Step 2.</strong> The formula would divide by zero.</p>\\[\\displaystyle f'(1)=0\\]<p><strong>Step 3.</strong> A flat line never crosses the x-axis, so there's no next guess. Pick a different \\(x_1\\).</p>\\[\\displaystyle \\text{horizontal tangent}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(x_1)=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f'(x)=3x^2-3\\]<p><strong>အဆင့် ၂။</strong> ပုံသေနည်းသည် သုညဖြင့် စားရမည်။</p>\\[\\displaystyle f'(1)=0\\]<p><strong>အဆင့် ၃။</strong> ပြားသော မျဉ်းသည် x-ဝင်ရိုးကို ဘယ်တော့မှ မဖြတ်သဖြင့် နောက်ထပ် ခန့်မှန်းချက် မရှိပါ။ အခြား \\(x_1\\) ကို ရွေးပါ။</p>\\[\\displaystyle \\text{horizontal tangent}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(x_1)=0\\)</li></ul></div>"
+  },
+  "e6154052765c": {
+    "en": "<p>\\(f'(x)=3x^2-3\\), so \\(f'(1)=0\\). The tangent line at \\(x=1\\) is horizontal and never meets the x-axis, so \\(x_2\\) would mean dividing by zero.</p><p class=\"ans\">\\(f'(1)=0\\): the tangent is horizontal, so \\(x_2\\) is undefined</p>",
+    "my": "<p>\\(f'(x)=3x^2-3\\)၊ ထို့ကြောင့် \\(f'(1)=0\\)။ \\(x=1\\) ရှိ tangent line (ထိမျဉ်း) သည် ရေပြင်ညီ ဖြစ်ပြီး x-ဝင်ရိုးနှင့် ဘယ်တော့မှ မဆုံသဖြင့် \\(x_2\\) သည် သုညဖြင့် စားခြင်း ဖြစ်မည်။</p><p class=\"ans\">\\(f'(1)=0\\)— tangent (ထိမျဉ်း) သည် ရေပြင်ညီ ဖြစ်သဖြင့် \\(x_2\\) မသတ်မှတ်နိုင်ပါ</p>"
+  },
+  "53fe4f2df4f4": {
+    "en": "The formula would divide by zero.",
+    "my": "ပုံသေနည်းသည် သုညဖြင့် စားရမည်။"
+  },
+  "dfd287350a56": {
+    "en": "A flat line never crosses the x-axis, so there's no next guess. Pick a different \\(x_1\\).",
+    "my": "ပြားသော မျဉ်းသည် x-ဝင်ရိုးကို ဘယ်တော့မှ မဖြတ်သဖြင့် နောက်ထပ် ခန့်မှန်းချက် မရှိပါ။ အခြား \\(x_1\\) ကို ရွေးပါ။"
+  },
+  "864f3920426f": {
+    "en": "The tangent line to \\(y=f(x)\\) at \\((2,5)\\) is \\(y=9-2x\\). Newton's method starts at \\(x_1=2\\). Find \\(x_2\\).",
+    "my": "\\((2,5)\\) တွင် \\(y=f(x)\\) ၏ tangent line (ထိမျဉ်း) သည် \\(y=9-2x\\) ဖြစ်သည်။ Newton's method သည် \\(x_1=2\\) မှ စသည်။ \\(x_2\\) ကို ရှာပါ။"
+  },
+  "3c7795cc2666": {
+    "en": "<p>Newton's \\(x_2\\) is simply where the tangent line at \\(x_1\\) crosses the x-axis. Set \\(y=0\\).</p>",
+    "my": "<p>Newton ၏ \\(x_2\\) သည် \\(x_1\\) ရှိ tangent line (ထိမျဉ်း) က x-ဝင်ရိုးကို ဖြတ်သည့်နေရာ သာ ဖြစ်သည်။ \\(y=0\\) ထားပါ။</p>"
+  },
+  "aecdfcb10a85": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Newton's method follows the tangent line at \\(x_1\\) down to the x-axis. You're given that line, so use it directly.</p>\\[\\displaystyle y=9-2x\\]<p><strong>Step 2.</strong> \\(x_2\\) is the x-intercept of the tangent: set \\(y=0\\).</p>\\[\\displaystyle 0=9-2x\\]<p><strong>Step 3.</strong> Solve for \\(x\\).</p>\\[\\displaystyle x_2=\\tfrac92=4.5\\]<p><strong>Step 4.</strong> Double check with the formula: \\(f(2)=5\\) and the slope \\(f'(2)=-2\\). Same answer.</p>\\[\\displaystyle x_2=2-\\frac{f(2)}{f'(2)}=2-\\frac{5}{-2}=4.5\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=4.5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Newton's method သည် \\(x_1\\) ရှိ tangent line (ထိမျဉ်း) အတိုင်း x-ဝင်ရိုးအထိ ဆင်းသည်။ ထိုမျဉ်းကို ပေးထားသဖြင့် တိုက်ရိုက် သုံးပါ။</p>\\[\\displaystyle y=9-2x\\]<p><strong>အဆင့် ၂။</strong> \\(x_2\\) သည် tangent (ထိမျဉ်း) ၏ x-intercept ဖြစ်သည်— \\(y=0\\) ထားပါ။</p>\\[\\displaystyle 0=9-2x\\]<p><strong>အဆင့် ၃။</strong> \\(x\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle x_2=\\tfrac92=4.5\\]<p><strong>အဆင့် ၄။</strong> ပုံသေနည်းဖြင့် ထပ်စစ်ပါ— \\(f(2)=5\\) နှင့် slope (လျှောစောက်) \\(f'(2)=-2\\)။ အဖြေ တူသည်။</p>\\[\\displaystyle x_2=2-\\frac{f(2)}{f'(2)}=2-\\frac{5}{-2}=4.5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_2=4.5\\)</li></ul></div>"
+  },
+  "11c0239a9ff3": {
+    "en": "<p>The tangent at \\(x_1\\) is \\(y=9-2x\\). Setting \\(y=0\\) gives \\(x=4.5\\). Check: \\(f(2)=5\\), \\(f'(2)=-2\\), so \\(x_2=2-\\frac{5}{-2}=4.5\\).</p><p class=\"ans\">\\(x_2=4.5\\)</p>",
+    "my": "<p>\\(x_1\\) ရှိ tangent (ထိမျဉ်း) သည် \\(y=9-2x\\) ဖြစ်သည်။ \\(y=0\\) ထားလျှင် \\(x=4.5\\) ရသည်။ စစ်ပါ— \\(f(2)=5\\)၊ \\(f'(2)=-2\\)၊ ထို့ကြောင့် \\(x_2=2-\\frac{5}{-2}=4.5\\)။</p><p class=\"ans\">\\(x_2=4.5\\)</p>"
+  },
+  "71dcd67676fd": {
+    "en": "Newton's method follows the tangent line at \\(x_1\\) down to the x-axis. You're given that line, so use it directly.",
+    "my": "Newton's method သည် \\(x_1\\) ရှိ tangent line (ထိမျဉ်း) အတိုင်း x-ဝင်ရိုးအထိ ဆင်းသည်။ ထိုမျဉ်းကို ပေးထားသဖြင့် တိုက်ရိုက် သုံးပါ။"
+  },
+  "98b113f5b84d": {
+    "en": "\\(x_2\\) is the x-intercept of the tangent: set \\(y=0\\).",
+    "my": "\\(x_2\\) သည် tangent (ထိမျဉ်း) ၏ x-intercept ဖြစ်သည်— \\(y=0\\) ထားပါ။"
+  },
+  "f7f6df8b1b12": {
+    "en": "Double check with the formula: \\(f(2)=5\\) and the slope \\(f'(2)=-2\\). Same answer.",
+    "my": "ပုံသေနည်းဖြင့် ထပ်စစ်ပါ— \\(f(2)=5\\) နှင့် slope (လျှောစောက်) \\(f'(2)=-2\\)။ အဖြေ တူသည်။"
+  },
+  "3728e8a1f8ae": {
+    "en": "Use Newton's method with \\(x_1=-1\\) to find \\(x_2\\) for \\(x^3+x+3=0\\).",
+    "my": "\\(x^3+x+3=0\\) အတွက် \\(x_2\\) ကို ရှာရန် \\(x_1=-1\\) ဖြင့် Newton's method ကို သုံးပါ။"
+  },
+  "4f9963989aaf": {
+    "en": "<p>\\(f'(x)=3x^2+1\\). One step: \\(x_2=x_1-\\frac{f(x_1)}{f'(x_1)}\\).</p>",
+    "my": "<p>\\(f'(x)=3x^2+1\\)။ အဆင့် တစ်ဆင့်— \\(x_2=x_1-\\frac{f(x_1)}{f'(x_1)}\\)။</p>"
+  },
+  "b6189eff0e72": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write both down first.</p>\\[\\displaystyle f(x)=x^3+x+3,\\ \\ f'(x)=3x^2+1\\]<p><strong>Step 2.</strong> Careful with signs: \\((-1)^3=-1\\).</p>\\[\\displaystyle f(-1)=-1-1+3=1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f'(-1)=3(1)+1=4\\]<p><strong>Step 4.</strong> Plug into the formula.</p>\\[\\displaystyle x_2=-1-\\frac{1}{4}=-1.25\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2=-1.25\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ခုစလုံးကို အရင် ရေးချပါ။</p>\\[\\displaystyle f(x)=x^3+x+3,\\ \\ f'(x)=3x^2+1\\]<p><strong>အဆင့် ၂။</strong> လက္ခဏာများကို သတိထားပါ— \\((-1)^3=-1\\)။</p>\\[\\displaystyle f(-1)=-1-1+3=1\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f'(-1)=3(1)+1=4\\]<p><strong>အဆင့် ၄။</strong> ပုံသေနည်းထဲ အစားသွင်းပါ။</p>\\[\\displaystyle x_2=-1-\\frac{1}{4}=-1.25\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_2=-1.25\\)</li></ul></div>"
+  },
+  "e4b3c2f308c6": {
+    "en": "<p>\\(f(-1)=1\\), \\(f'(-1)=4\\), so \\(x_2=-1-\\frac14=-1.25\\).</p><p class=\"ans\">\\(x_2=-1.25\\)</p>",
+    "my": "<p>\\(f(-1)=1\\)၊ \\(f'(-1)=4\\)၊ ထို့ကြောင့် \\(x_2=-1-\\frac14=-1.25\\)။</p><p class=\"ans\">\\(x_2=-1.25\\)</p>"
+  },
+  "958ef48700a7": {
+    "en": "Careful with signs: \\((-1)^3=-1\\).",
+    "my": "လက္ခဏာများကို သတိထားပါ— \\((-1)^3=-1\\)။"
+  },
+  "dfdd6dbe5971": {
+    "en": "Plug into the formula.",
+    "my": "ပုံသေနည်းထဲ အစားသွင်းပါ။"
+  },
+  "64f5f8319dae": {
+    "en": "Use Newton's method with \\(x_1=2\\) to find \\(x_3\\) for \\(\\dfrac{2}{x}-x^2+1=0\\).",
+    "my": "\\(\\dfrac{2}{x}-x^2+1=0\\) အတွက် \\(x_3\\) ကို ရှာရန် \\(x_1=2\\) ဖြင့် Newton's method ကို သုံးပါ။"
+  },
+  "bcfbce0e342b": {
+    "en": "<p>\\(f'(x)=-\\frac{2}{x^2}-2x\\). Do two steps and keep 6 decimals between them.</p>",
+    "my": "<p>\\(f'(x)=-\\frac{2}{x^2}-2x\\)။ အဆင့် နှစ်ဆင့် လုပ်၍ ၎င်းတို့ကြား ဒသမ ၆ နေရာ ထားပါ။</p>"
+  },
+  "8a4ca71740ce": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\frac2x=2x^{-1}\\), so its derivative is \\(-2x^{-2}\\).</p>\\[\\displaystyle f(x)=\\frac2x-x^2+1,\\ \\ f'(x)=-\\frac{2}{x^2}-2x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(2)=1-4+1=-2\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f'(2)=-\\tfrac12-4=-4.5\\]<p><strong>Step 4.</strong> Negative over negative is positive, so you subtract.</p>\\[\\displaystyle x_2=2-\\frac{-2}{-4.5}=2-0.444444=1.555556\\]<p><strong>Step 5.</strong> \\(\\frac{2}{1.555556}=1.285714\\) and \\(1.555556^2=2.419753\\).</p>\\[\\displaystyle f(1.555556)\\approx-0.134039\\]<p><strong>Step 6.</strong></p>\\[\\displaystyle f'(1.555556)\\approx-3.937642\\]<p><strong>Step 7.</strong></p>\\[\\displaystyle x_3=1.555556-\\frac{-0.134039}{-3.937642}\\approx1.521515\\]<p><strong>What you found:</strong></p><ul><li>\\(x_2\\approx1.5556\\)</li><li>\\(x_3\\approx1.5215\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\frac2x=2x^{-1}\\)၊ ထို့ကြောင့် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-2x^{-2}\\) ဖြစ်သည်။</p>\\[\\displaystyle f(x)=\\frac2x-x^2+1,\\ \\ f'(x)=-\\frac{2}{x^2}-2x\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(2)=1-4+1=-2\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f'(2)=-\\tfrac12-4=-4.5\\]<p><strong>အဆင့် ၄။</strong> အနုတ် ÷ အနုတ် သည် အပေါင်း ဖြစ်သဖြင့် နုတ်ရသည်။</p>\\[\\displaystyle x_2=2-\\frac{-2}{-4.5}=2-0.444444=1.555556\\]<p><strong>အဆင့် ၅။</strong> \\(\\frac{2}{1.555556}=1.285714\\) နှင့် \\(1.555556^2=2.419753\\)။</p>\\[\\displaystyle f(1.555556)\\approx-0.134039\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\displaystyle f'(1.555556)\\approx-3.937642\\]<p><strong>အဆင့် ၇။</strong></p>\\[\\displaystyle x_3=1.555556-\\frac{-0.134039}{-3.937642}\\approx1.521515\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_2\\approx1.5556\\)</li><li>\\(x_3\\approx1.5215\\)</li></ul></div>"
+  },
+  "572319999520": {
+    "en": "<p>\\(x_2=2-\\frac{-2}{-4.5}=\\frac{14}{9}\\approx1.555556\\). Then \\(f(x_2)\\approx-0.134039\\) and \\(f'(x_2)\\approx-3.937642\\), so \\(x_3\\approx1.555556-0.034041=1.521515\\).</p><p class=\"ans\">\\(x_3\\approx1.5215\\)</p>",
+    "my": "<p>\\(x_2=2-\\frac{-2}{-4.5}=\\frac{14}{9}\\approx1.555556\\)။ ထို့နောက် \\(f(x_2)\\approx-0.134039\\) နှင့် \\(f'(x_2)\\approx-3.937642\\)၊ ထို့ကြောင့် \\(x_3\\approx1.555556-0.034041=1.521515\\)။</p><p class=\"ans\">\\(x_3\\approx1.5215\\)</p>"
+  },
+  "33d9dde1feaf": {
+    "en": "\\(\\frac2x=2x^{-1}\\), so its derivative is \\(-2x^{-2}\\).",
+    "my": "\\(\\frac2x=2x^{-1}\\)၊ ထို့ကြောင့် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-2x^{-2}\\) ဖြစ်သည်။"
+  },
+  "5b66794b8e46": {
+    "en": "Show that Newton's method for \\(f(x)=\\dfrac1x-a\\) gives \\(x_{n+1}=2x_n-ax_n^2\\). (This computes \\(\\frac1a\\) without dividing.)",
+    "my": "\\(f(x)=\\dfrac1x-a\\) အတွက် Newton's method က \\(x_{n+1}=2x_n-ax_n^2\\) ကို ပေးကြောင်း ပြပါ။ (၎င်းသည် မစားဘဲ \\(\\frac1a\\) ကို တွက်သည်။)"
+  },
+  "69193dc2138b": {
+    "en": "<p>\\(f'(x)=-\\frac1{x^2}\\). Dividing by \\(-\\frac1{x^2}\\) is the same as multiplying by \\(-x^2\\).</p>",
+    "my": "<p>\\(f'(x)=-\\frac1{x^2}\\)။ \\(-\\frac1{x^2}\\) ဖြင့် စားခြင်းသည် \\(-x^2\\) ဖြင့် မြှောက်ခြင်းနှင့် အတူတူ ဖြစ်သည်။</p>"
+  },
+  "99d8d91a4c94": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The root of \\(f\\) is \\(x=\\frac1a\\).</p>\\[\\displaystyle f(x)=\\frac1x-a,\\ \\ f'(x)=-\\frac{1}{x^2}\\]<p><strong>Step 2.</strong> Newton's formula.</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{\\frac1{x_n}-a}{-\\frac{1}{x_n^2}}\\]<p><strong>Step 3.</strong> Dividing by \\(-\\frac1{x_n^2}\\) = multiplying by \\(-x_n^2\\); minus times minus is plus.</p>\\[\\displaystyle =x_n+x_n^2\\Big(\\frac1{x_n}-a\\Big)\\]<p><strong>Step 4.</strong> Distribute.</p>\\[\\displaystyle =x_n+x_n-ax_n^2=2x_n-ax_n^2\\]<p><strong>What you found:</strong></p><ul><li>\\(x_{n+1}=2x_n-ax_n^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(f\\) ၏ root သည် \\(x=\\frac1a\\) ဖြစ်သည်။</p>\\[\\displaystyle f(x)=\\frac1x-a,\\ \\ f'(x)=-\\frac{1}{x^2}\\]<p><strong>အဆင့် ၂။</strong> Newton ၏ ပုံသေနည်း။</p>\\[\\displaystyle x_{n+1}=x_n-\\frac{\\frac1{x_n}-a}{-\\frac{1}{x_n^2}}\\]<p><strong>အဆင့် ၃။</strong> \\(-\\frac1{x_n^2}\\) ဖြင့် စားခြင်း = \\(-x_n^2\\) ဖြင့် မြှောက်ခြင်း၊ အနုတ် × အနုတ် = အပေါင်း။</p>\\[\\displaystyle =x_n+x_n^2\\Big(\\frac1{x_n}-a\\Big)\\]<p><strong>အဆင့် ၄။</strong> ဖြန့်ပါ။</p>\\[\\displaystyle =x_n+x_n-ax_n^2=2x_n-ax_n^2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_{n+1}=2x_n-ax_n^2\\)</li></ul></div>"
+  },
+  "cb717d6e2f71": {
+    "en": "The root of \\(f\\) is \\(x=\\frac1a\\).",
+    "my": "\\(f\\) ၏ root သည် \\(x=\\frac1a\\) ဖြစ်သည်။"
+  },
+  "dd0497221833": {
+    "en": "Dividing by \\(-\\frac1{x_n^2}\\) = multiplying by \\(-x_n^2\\); minus times minus is plus.",
+    "my": "\\(-\\frac1{x_n^2}\\) ဖြင့် စားခြင်း = \\(-x_n^2\\) ဖြင့် မြှောက်ခြင်း၊ အနုတ် × အနုတ် = အပေါင်း။"
+  },
+  "11746810c5ff": {
+    "en": "Distribute.",
+    "my": "ဖြန့်ပါ။"
+  },
+  "8478eec95a92": {
+    "en": "Explain why Newton's method fails for \\(f(x)=\\sqrt[3]{x}\\) with any starting guess \\(x_1\\ne0\\).",
+    "my": "မည်သည့် စတင် ခန့်မှန်းချက် \\(x_1\\ne0\\) ဖြင့်မဆို \\(f(x)=\\sqrt[3]{x}\\) အတွက် Newton's method ဘာကြောင့် မအောင်မြင်သည်ကို ရှင်းပြပါ။"
+  },
+  "0ef7e1ccb1a3": {
+    "en": "<p>Simplify \\(x_{n+1}\\) in terms of \\(x_n\\). What happens to the size of \\(x_n\\)?</p>",
+    "my": "<p>\\(x_{n+1}\\) ကို \\(x_n\\) ဖြင့် ရိုးရှင်းအောင် လုပ်ပါ။ \\(x_n\\) ၏ အရွယ်အစား ဘာဖြစ်သနည်း။</p>"
+  },
+  "6252054ba6ca": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The only root is \\(x=0\\).</p>\\[\\displaystyle f(x)=x^{1/3},\\ \\ f'(x)=\\tfrac13x^{-2/3}\\]<p><strong>Step 2.</strong> Subtract exponents: \\(\\frac13-(-\\frac23)=1\\).</p>\\[\\displaystyle \\frac{f(x_n)}{f'(x_n)}=\\frac{x_n^{1/3}}{\\frac13x_n^{-2/3}}=3x_n\\]<p><strong>Step 3.</strong> Each step doubles the distance from 0 and flips sides.</p>\\[\\displaystyle x_{n+1}=x_n-3x_n=-2x_n\\]<p><strong>Step 4.</strong> The guesses run away from the root instead of closing in.</p>\\[\\displaystyle x_1=1\\to-2\\to4\\to-8\\to\\cdots\\]<p><strong>What you found:</strong></p><ul><li>\\(x_{n+1}=-2x_n\\)</li><li>\\(|x_n|\\to\\infty\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> တစ်ခုတည်းသော root မှာ \\(x=0\\) ဖြစ်သည်။</p>\\[\\displaystyle f(x)=x^{1/3},\\ \\ f'(x)=\\tfrac13x^{-2/3}\\]<p><strong>အဆင့် ၂။</strong> ထပ်ကိန်းများ နုတ်ပါ— \\(\\frac13-(-\\frac23)=1\\)။</p>\\[\\displaystyle \\frac{f(x_n)}{f'(x_n)}=\\frac{x_n^{1/3}}{\\frac13x_n^{-2/3}}=3x_n\\]<p><strong>အဆင့် ၃။</strong> အဆင့်တိုင်းသည် 0 မှ အကွာအဝေးကို နှစ်ဆ ဖြစ်စေပြီး ဘက်ပြောင်းသည်။</p>\\[\\displaystyle x_{n+1}=x_n-3x_n=-2x_n\\]<p><strong>အဆင့် ၄။</strong> ခန့်မှန်းချက်များသည် root ဆီသို့ ချဉ်းကပ်မည့်အစား ဝေးရာသို့ ပြေးသည်။</p>\\[\\displaystyle x_1=1\\to-2\\to4\\to-8\\to\\cdots\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_{n+1}=-2x_n\\)</li><li>\\(|x_n|\\to\\infty\\)</li></ul></div>"
+  },
+  "934fe39f32ab": {
+    "en": "<p>\\(\\frac{f(x)}{f'(x)}=\\frac{x^{1/3}}{\\frac13x^{-2/3}}=3x\\), so \\(x_{n+1}=x_n-3x_n=-2x_n\\). Every step is twice as far from 0 on the other side (e.g. \\(1,-2,4,-8,\\dots\\)), so it never converges.</p><p class=\"ans\">\\(x_{n+1}=-2x_n\\): the guesses double in size and alternate sides, so they diverge</p>",
+    "my": "<p>\\(\\frac{f(x)}{f'(x)}=\\frac{x^{1/3}}{\\frac13x^{-2/3}}=3x\\)၊ ထို့ကြောင့် \\(x_{n+1}=x_n-3x_n=-2x_n\\)။ အဆင့်တိုင်းသည် အခြားဘက်တွင် 0 မှ နှစ်ဆ ဝေးသည် (ဥပမာ \\(1,-2,4,-8,\\dots\\))၊ ထို့ကြောင့် ဘယ်တော့မှ မချဉ်းကပ်ပါ။</p><p class=\"ans\">\\(x_{n+1}=-2x_n\\)— ခန့်မှန်းချက်များ အရွယ် နှစ်ဆ ဖြစ်ပြီး ဘက် အလှည့်ကျ ပြောင်းသဖြင့် ကွဲထွက်သွားသည်</p>"
+  },
+  "6cf004525300": {
+    "en": "The only root is \\(x=0\\).",
+    "my": "တစ်ခုတည်းသော root မှာ \\(x=0\\) ဖြစ်သည်။"
+  },
+  "911121421dbe": {
+    "en": "Subtract exponents: \\(\\frac13-(-\\frac23)=1\\).",
+    "my": "ထပ်ကိန်းများ နုတ်ပါ— \\(\\frac13-(-\\frac23)=1\\)။"
+  },
+  "323a7627a969": {
+    "en": "Each step doubles the distance from 0 and flips sides.",
+    "my": "အဆင့်တိုင်းသည် 0 မှ အကွာအဝေးကို နှစ်ဆ ဖြစ်စေပြီး ဘက်ပြောင်းသည်။"
+  },
+  "7b1892de0d32": {
+    "en": "The guesses run away from the root instead of closing in.",
+    "my": "ခန့်မှန်းချက်များသည် root ဆီသို့ ချဉ်းကပ်မည့်အစား ဝေးရာသို့ ပြေးသည်။"
+  },
+  "efb54c10aa0e": {
+    "en": "Plus instead of minus",
+    "my": "အနုတ် အစား အပေါင်း"
+  },
+  "ca8a53054450": {
+    "en": "<p>It's \\(x_n\\) <strong>minus</strong> \\(\\frac{f}{f'}\\). Watch the double negatives.</p>",
+    "my": "<p>၎င်းသည် \\(x_n\\) <strong>နုတ်</strong> \\(\\frac{f}{f'}\\) ဖြစ်သည်။ အနုတ် နှစ်ထပ်များကို သတိထားပါ။</p>"
+  },
+  "19a82ab166f8": {
+    "en": "Degrees mode",
+    "my": "ဒီဂရီ mode"
+  },
+  "d6ab95479528": {
+    "en": "<p>Trig in degrees gives completely wrong numbers. Switch the calculator to radians.</p>",
+    "my": "<p>ဒီဂရီဖြင့် trig သည် လုံးဝ မှားသော ကိန်းများ ပေးသည်။ calculator ကို radian (ရေဒီယန်) သို့ ပြောင်းပါ။</p>"
+  }
+}

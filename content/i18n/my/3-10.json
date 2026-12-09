@@ -1,0 +1,426 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "73957b098434": {
+    "en": "Slope at \\(a\\).",
+    "my": "\\(a\\) တွင် slope (လျှောစောက်) ။"
+  },
+  "fd9c7b6540b3": {
+    "en": "Expand: \\(16x+32-9\\).",
+    "my": "ဖြန့်ပါ— \\(16x+32-9\\)။"
+  },
+  "7dac784dde16": {
+    "en": "Power rule on \\(x^{1/3}\\).",
+    "my": "\\(x^{1/3}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "7f1def3c030b": {
+    "en": "<p>\\(dy=y'\\,dx\\) with \\(y'=5e^{5x}\\).</p><p class=\"ans\">\\(dy=5e^{5x}\\,dx\\)</p>",
+    "my": "<p>\\(y'=5e^{5x}\\) ဖြင့် \\(dy=y'\\,dx\\)။</p><p class=\"ans\">\\(dy=5e^{5x}\\,dx\\)</p>"
+  },
+  "13933fa67781": {
+    "en": "\\((\\ln u)'=\\frac{u'}{u}\\) with \\(u=\\sin\\theta\\).",
+    "my": "\\(u=\\sin\\theta\\) ဖြင့် \\((\\ln u)'=\\frac{u'}{u}\\)။"
+  },
+  "3871138e4d96": {
+    "en": "Degrees",
+    "my": "ဒီဂရီ"
+  },
+  "b7389b8fc7e4": {
+    "en": "Linear Approximations and Differentials",
+    "my": "linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) များနှင့် differential များ"
+  },
+  "d187a2e73607": {
+    "en": "Use the tangent line to estimate values and measurement errors.",
+    "my": "တန်ဖိုးများနှင့် တိုင်းတာမှု အမှားများကို ခန့်မှန်းရန် tangent line (ထိမျဉ်း) ကို သုံးပါ။"
+  },
+  "8709bbd8e190": {
+    "en": "<p>Zoom in on a smooth curve and it looks like its tangent line. So near \\(x=a\\) we can use the tangent line, which is easy to compute, in place of the function, which may be hard to compute.</p>",
+    "my": "<p>ချောမွေ့သော မျဉ်းကွေးကို ချဲ့ကြည့်လျှင် ၎င်း၏ tangent line (ထိမျဉ်း) နှင့် တူသည်။ ထို့ကြောင့် \\(x=a\\) အနီးတွင် တွက်ရ ခက်နိုင်သော function (ဖန်ရှင်) အစား တွက်ရလွယ်သော tangent line ကို သုံးနိုင်သည်။</p>"
+  },
+  "77d3c8414bff": {
+    "en": "<span class=\"tag\">Linearization</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p class='note'>It's the tangent line at \\(a\\), written as a function.</p>",
+    "my": "<span class=\"tag\">linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်)</span>\\[L(x)=f(a)+f'(a)(x-a)\\]<p class='note'>၎င်းသည် \\(a\\) ရှိ tangent line (ထိမျဉ်း) ကို function (ဖန်ရှင်) အဖြစ် ရေးထားခြင်း ဖြစ်သည်။</p>"
+  },
+  "c74673a7ddc4": {
+    "en": "<span class=\"tag\">Linear approximation</span>\\[f(x)\\approx f(a)+f'(a)(x-a)\\]<p class='note'>for \\(x\\) near \\(a\\)</p>",
+    "my": "<span class=\"tag\">linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်)</span>\\[f(x)\\approx f(a)+f'(a)(x-a)\\]<p class='note'>\\(a\\) အနီးရှိ \\(x\\) အတွက်</p>"
+  },
+  "c7592e26faba": {
+    "en": "<span class=\"tag\">Differentials</span>\\[dy=f'(x)\\,dx\\]<p class='note'>\\(dx=\\Delta x\\) is the change in \\(x\\). \\(dy\\) is the change along the tangent; \\(\\Delta y=f(x+dx)-f(x)\\) is the real change. \\(dy\\approx\\Delta y\\).</p>",
+    "my": "<span class=\"tag\">differential များ</span>\\[dy=f'(x)\\,dx\\]<p class='note'>\\(dx=\\Delta x\\) သည် \\(x\\) ၏ ပြောင်းလဲမှု ဖြစ်သည်။ \\(dy\\) သည် tangent (ထိမျဉ်း) တစ်လျှောက် ပြောင်းလဲမှု ဖြစ်ပြီး \\(\\Delta y=f(x+dx)-f(x)\\) သည် အမှန်တကယ် ပြောင်းလဲမှု ဖြစ်သည်။ \\(dy\\approx\\Delta y\\)။</p>"
+  },
+  "616b0cd65e3c": {
+    "en": "<span class=\"tag\">Errors</span><p>Max error \\(\\approx dV\\). Relative error \\(=\\frac{dV}{V}\\). Percentage error \\(=100\\%\\times\\frac{dV}{V}\\).</p>",
+    "my": "<span class=\"tag\">အမှားများ</span><p>အမြင့်ဆုံး အမှား \\(\\approx dV\\)။ နှိုင်းရ အမှား \\(=\\frac{dV}{V}\\)။ ရာခိုင်နှုန်း အမှား \\(=100\\%\\times\\frac{dV}{V}\\)။</p>"
+  },
+  "61aa30b5b528": {
+    "en": "<div class=\"lab-head\"><h4>The tangent line as an approximation</h4><span class=\"tag\">Lab · move x away from a</span></div>\n<canvas class=\"tall\" id=\"lin-cv\" aria-label=\"A curve, its tangent line at a, and the gap between them at x\"></canvas>\n<div class=\"controls\">\n  <label for=\"lin-fn\">function\n    <select id=\"lin-fn\">\n      <option value=\"sqrt\">√x at a = 4</option>\n      <option value=\"exp\">eˣ at a = 0</option>\n      <option value=\"ln\">ln x at a = 1</option>\n      <option value=\"sin\">sin x at a = 0</option>\n      <option value=\"cbrt\">∛x at a = 8</option>\n    </select>\n  </label>\n  <label for=\"lin-dx\">dx = x − a <input id=\"lin-dx\" type=\"range\" min=\"-2\" max=\"2\" step=\"0.01\" value=\"1\"></label>\n</div>\n<div class=\"readout\">\n  <div>f(x), the true value<b class=\"c-f\" id=\"lin-f\">–</b></div>\n  <div>L(x), the tangent line<b class=\"c-t\" id=\"lin-L\">–</b></div>\n  <div>error f(x) − L(x)<b class=\"c-d\" id=\"lin-e\">–</b></div>\n  <div>Δy (curve) vs dy (tangent)<b id=\"lin-dy\">–</b></div>\n</div>\n<p class=\"note\">Near a, the tangent line hugs the curve, so L(x) is a great estimate. Move x farther away and the gap grows. On the graph, dy is the rise along the tangent and Δy is the real rise along the curve.</p>",
+    "my": "<div class=\"lab-head\"><h4>ခန့်မှန်းချက်အဖြစ် tangent line (ထိမျဉ်း)</h4><span class=\"tag\">Lab · x ကို a မှ ဝေးရာသို့ ရွှေ့ပါ</span></div>\n<canvas class=\"tall\" id=\"lin-cv\" aria-label=\"A curve, its tangent line at a, and the gap between them at x\"></canvas>\n<div class=\"controls\">\n  <label for=\"lin-fn\">function (ဖန်ရှင်) <select id=\"lin-fn\"> <option value=\"sqrt\">a = 4 တွင် √x</option> <option value=\"exp\">a = 0 တွင် eˣ</option> <option value=\"ln\">a = 1 တွင် ln x</option> <option value=\"sin\">a = 0 တွင် sin x</option> <option value=\"cbrt\">a = 8 တွင် ∛x</option> </select> </label> <label for=\"lin-dx\">dx = x − a <input id=\"lin-dx\" type=\"range\" min=\"-2\" max=\"2\" step=\"0.01\" value=\"1\"></label>\n</div>\n<div class=\"readout\">\n  <div>f(x)၊ အမှန် တန်ဖိုး<b class=\"c-f\" id=\"lin-f\">–</b></div>\n  <div>L(x)၊ tangent line (ထိမျဉ်း)<b class=\"c-t\" id=\"lin-L\">–</b></div>\n  <div>အမှား f(x) − L(x)<b class=\"c-d\" id=\"lin-e\">–</b></div>\n  <div>Δy (မျဉ်းကွေး) နှင့် dy (tangent (ထိမျဉ်း))<b id=\"lin-dy\">–</b></div>\n</div>\n<p class=\"note\">a အနီးတွင် tangent line (ထိမျဉ်း) သည် မျဉ်းကွေးကို ကပ်နေသဖြင့် L(x) သည် ကောင်းမွန်သော ခန့်မှန်းချက် ဖြစ်သည်။ x ကို ပိုဝေးဝေး ရွှေ့လျှင် ကွာဟချက် ကြီးလာသည်။ ဂရပ်ပေါ်တွင် dy သည် tangent တစ်လျှောက် တက်မှု ဖြစ်ပြီး Δy သည် မျဉ်းကွေးတစ်လျှောက် အမှန်တကယ် တက်မှု ဖြစ်သည်။</p>"
+  },
+  "d0043fe1d022": {
+    "en": "Handy approximations near 0",
+    "my": "0 အနီးရှိ အသုံးဝင်သော ခန့်မှန်းချက်များ"
+  },
+  "340b639ff759": {
+    "en": "<div class=\"compare\"><table><thead><tr><th></th><th>Approximation</th><th>Why</th></tr></thead><tbody>\n<tr><th>\\(\\sin x\\)</th><td>\\(\\approx x\\)</td><td>\\(\\sin0=0\\), \\(\\cos0=1\\)</td></tr>\n<tr><th>\\(e^x\\)</th><td>\\(\\approx1+x\\)</td><td>\\(e^0=1\\), slope 1</td></tr>\n<tr><th>\\(\\ln(1+x)\\)</th><td>\\(\\approx x\\)</td><td>\\(\\ln1=0\\), slope 1</td></tr>\n<tr><th>\\(\\sqrt{1+x}\\)</th><td>\\(\\approx1+\\frac x2\\)</td><td>slope \\(\\frac{1}{2\\sqrt1}=\\frac12\\)</td></tr>\n<tr><th>\\((1+x)^k\\)</th><td>\\(\\approx1+kx\\)</td><td>slope \\(k\\)</td></tr>\n</tbody></table></div>",
+    "my": "<div class=\"compare\"><table><thead><tr><th></th><th>ခန့်မှန်းချက်</th><th>ဘာကြောင့်</th></tr></thead><tbody>\n<tr><th>\\(\\sin x\\)</th><td>\\(\\approx x\\)</td><td>\\(\\sin0=0\\), \\(\\cos0=1\\)</td></tr>\n<tr><th>\\(e^x\\)</th><td>\\(\\approx1+x\\)</td><td>\\(e^0=1\\)၊ slope (လျှောစောက်) 1</td></tr>\n<tr><th>\\(\\ln(1+x)\\)</th><td>\\(\\approx x\\)</td><td>\\(\\ln1=0\\)၊ slope (လျှောစောက်) 1</td></tr>\n<tr><th>\\(\\sqrt{1+x}\\)</th><td>\\(\\approx1+\\frac x2\\)</td><td>slope (လျှောစောက်) \\(\\frac{1}{2\\sqrt1}=\\frac12\\)</td></tr>\n<tr><th>\\((1+x)^k\\)</th><td>\\(\\approx1+kx\\)</td><td>slope (လျှောစောက်) \\(k\\)</td></tr>\n</tbody></table></div>"
+  },
+  "f342d49d3a69": {
+    "en": "Linearize, then estimate (Stewart Example 1)",
+    "my": "linearize လုပ်ပြီး ခန့်မှန်းပါ (Stewart Example 1)"
+  },
+  "fa569b63ef48": {
+    "en": "<p>Find \\(L(x)\\) for \\(f(x)=\\sqrt{x+3}\\) at \\(a=1\\), and use it to estimate \\(\\sqrt{3.98}\\) and \\(\\sqrt{4.05}\\).</p><ol class=\"steps\"><li>\\(f(1)=2\\). \\(f'(x)=\\frac{1}{2\\sqrt{x+3}}\\Rightarrow f'(1)=\\frac14\\).</li><li>\\(L(x)=2+\\frac14(x-1)=\\frac74+\\frac x4\\).</li><li>\\(\\sqrt{3.98}=f(0.98)\\approx L(0.98)=1.995\\). \\(\\sqrt{4.05}=f(1.05)\\approx L(1.05)=2.0125\\).</li><li><span class='why'>Pick \\(a\\) so that \\(f(a)\\) is easy (here \\(\\sqrt4=2\\)) and close to the number you want.</span></li></ol>",
+    "my": "<p>\\(a=1\\) တွင် \\(f(x)=\\sqrt{x+3}\\) အတွက် \\(L(x)\\) ကို ရှာပြီး \\(\\sqrt{3.98}\\) နှင့် \\(\\sqrt{4.05}\\) ကို ခန့်မှန်းရန် သုံးပါ။</p><ol class=\"steps\"><li>\\(f(1)=2\\). \\(f'(x)=\\frac{1}{2\\sqrt{x+3}}\\Rightarrow f'(1)=\\frac14\\).</li><li>\\(L(x)=2+\\frac14(x-1)=\\frac74+\\frac x4\\).</li><li>\\(\\sqrt{3.98}=f(0.98)\\approx L(0.98)=1.995\\). \\(\\sqrt{4.05}=f(1.05)\\approx L(1.05)=2.0125\\).</li><li><span class='why'>\\(f(a)\\) လွယ်ကူပြီး (ဤနေရာတွင် \\(\\sqrt4=2\\)) လိုချင်သော ကိန်းနှင့် နီးသော \\(a\\) ကို ရွေးပါ။</span></li></ol>"
+  },
+  "a6ef06ac8b49": {
+    "en": "Error with differentials (Stewart Example 4)",
+    "my": "differential များဖြင့် အမှား (Stewart Example 4)"
+  },
+  "e2dbd8c120de": {
+    "en": "<p>A sphere's radius is measured as 21 cm, with a possible error of 0.05 cm. Estimate the maximum error in the volume.</p><ol class=\"steps\"><li>\\(V=\\frac43\\pi r^3\\Rightarrow dV=4\\pi r^2\\,dr\\).</li><li>\\(dV=4\\pi(21)^2(0.05)\\approx277\\text{ cm}^3\\).</li><li>Relative error: \\(\\frac{dV}{V}=\\frac{4\\pi r^2dr}{\\frac43\\pi r^3}=3\\frac{dr}{r}=3\\cdot\\frac{0.05}{21}\\approx0.0071\\), about \\(0.7\\%\\).</li></ol>",
+    "my": "<p>စက်လုံးတစ်ခု၏ အချင်းဝက်ကို 21 cm ဟု တိုင်းထားပြီး ဖြစ်နိုင်ခြေ အမှား 0.05 cm ရှိသည်။ ထုထည်ရှိ အမြင့်ဆုံး အမှားကို ခန့်မှန်းပါ။</p><ol class=\"steps\"><li>\\(V=\\frac43\\pi r^3\\Rightarrow dV=4\\pi r^2\\,dr\\).</li><li>\\(dV=4\\pi(21)^2(0.05)\\approx277\\text{ cm}^3\\).</li><li>နှိုင်းရ အမှား— \\(\\frac{dV}{V}=\\frac{4\\pi r^2dr}{\\frac43\\pi r^3}=3\\frac{dr}{r}=3\\cdot\\frac{0.05}{21}\\approx0.0071\\)၊ ခန့်မှန်း \\(0.7\\%\\)။</li></ol>"
+  },
+  "cc7c0c5318b3": {
+    "en": "Find the linearization of \\(f(x)=x^3-x^2+3\\) at \\(a=-2\\).",
+    "my": "\\(a=-2\\) တွင် \\(f(x)=x^3-x^2+3\\) ၏ linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို ရှာပါ။"
+  },
+  "2dc55f8e6a74": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Ingredient 1: the height at \\(a=-2\\). Careful with signs: \\((-2)^3=-8\\), \\((-2)^2=4\\).</p>\\[\\displaystyle f(-2)=-8-4+3=-9\\]<p><strong>Step 2.</strong> Ingredient 2: the derivative.</p>\\[\\displaystyle f'(x)=3x^2-2x\\]<p><strong>Step 3.</strong> Slope at \\(a\\).</p>\\[\\displaystyle f'(-2)=12+4=16\\]<p><strong>Step 4.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=-9+16(x+2)\\]<p><strong>Step 5.</strong> Expand: \\(16x+32-9\\).</p>\\[\\displaystyle L(x)=16x+23\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=-9\\)</li><li>\\(f'(a)=16\\)</li><li>\\(L(x)=16x+23\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ပါဝင်ပစ္စည်း ၁— \\(a=-2\\) ရှိ အမြင့်။ လက္ခဏာများကို သတိထားပါ— \\((-2)^3=-8\\)၊ \\((-2)^2=4\\)။</p>\\[\\displaystyle f(-2)=-8-4+3=-9\\]<p><strong>အဆင့် ၂။</strong> ပါဝင်ပစ္စည်း ၂— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle f'(x)=3x^2-2x\\]<p><strong>အဆင့် ၃။</strong> \\(a\\) တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle f'(-2)=12+4=16\\]<p><strong>အဆင့် ၄။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=-9+16(x+2)\\]<p><strong>အဆင့် ၅။</strong> ဖြန့်ပါ— \\(16x+32-9\\)။</p>\\[\\displaystyle L(x)=16x+23\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=-9\\)</li><li>\\(f'(a)=16\\)</li><li>\\(L(x)=16x+23\\)</li></ul></div>"
+  },
+  "058d41b2a343": {
+    "en": "Ingredient 1: the height at \\(a=-2\\). Careful with signs: \\((-2)^3=-8\\), \\((-2)^2=4\\).",
+    "my": "ပါဝင်ပစ္စည်း ၁— \\(a=-2\\) ရှိ အမြင့်။ လက္ခဏာများကို သတိထားပါ— \\((-2)^3=-8\\)၊ \\((-2)^2=4\\)။"
+  },
+  "348c004cc7cd": {
+    "en": "Ingredient 2: the derivative.",
+    "my": "ပါဝင်ပစ္စည်း ၂— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "f26023062c04": {
+    "en": "Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).",
+    "my": "linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။"
+  },
+  "1384331b4c5c": {
+    "en": "Find the linearization of \\(f(x)=\\sqrt[3]{x}\\) at \\(a=8\\).",
+    "my": "\\(a=8\\) တွင် \\(f(x)=\\sqrt[3]{x}\\) ၏ linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို ရှာပါ။"
+  },
+  "96ae843d8203": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Height at \\(a=8\\).</p>\\[\\displaystyle f(8)=\\sqrt[3]8=2\\]<p><strong>Step 2.</strong> Power rule on \\(x^{1/3}\\).</p>\\[\\displaystyle f'(x)=\\tfrac13x^{-2/3}\\]<p><strong>Step 3.</strong> \\(8^{2/3}=(\\sqrt[3]8)^2=4\\). Take the root first, then square.</p>\\[\\displaystyle f'(8)=\\frac13\\cdot\\frac{1}{8^{2/3}}=\\frac13\\cdot\\frac14=\\frac1{12}\\]<p><strong>Step 4.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=2+\\frac1{12}(x-8)\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=2\\)</li><li>\\(f'(a)=\\frac1{12}\\)</li><li>\\(L(x)=2+\\frac1{12}(x-8)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(a=8\\) တွင် အမြင့်။</p>\\[\\displaystyle f(8)=\\sqrt[3]8=2\\]<p><strong>အဆင့် ၂။</strong> \\(x^{1/3}\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle f'(x)=\\tfrac13x^{-2/3}\\]<p><strong>အဆင့် ၃။</strong> \\(8^{2/3}=(\\sqrt[3]8)^2=4\\)။ root ကို အရင် ယူပြီးမှ နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle f'(8)=\\frac13\\cdot\\frac{1}{8^{2/3}}=\\frac13\\cdot\\frac14=\\frac1{12}\\]<p><strong>အဆင့် ၄။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=2+\\frac1{12}(x-8)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=2\\)</li><li>\\(f'(a)=\\frac1{12}\\)</li><li>\\(L(x)=2+\\frac1{12}(x-8)\\)</li></ul></div>"
+  },
+  "901d23dce923": {
+    "en": "Height at \\(a=8\\).",
+    "my": "\\(a=8\\) တွင် အမြင့်။"
+  },
+  "b73c4a9421ee": {
+    "en": "\\(8^{2/3}=(\\sqrt[3]8)^2=4\\). Take the root first, then square.",
+    "my": "\\(8^{2/3}=(\\sqrt[3]8)^2=4\\)။ root ကို အရင် ယူပြီးမှ နှစ်ထပ်တင်ပါ။"
+  },
+  "0375ea81fc3e": {
+    "en": "Find the linear approximation of \\(f(x)=\\sqrt{1-x}\\) at \\(a=0\\) and use it to approximate \\(\\sqrt{0.9}\\) and \\(\\sqrt{0.99}\\).",
+    "my": "\\(a=0\\) တွင် \\(f(x)=\\sqrt{1-x}\\) ၏ linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို ရှာပြီး \\(\\sqrt{0.9}\\) နှင့် \\(\\sqrt{0.99}\\) ကို ခန့်မှန်းရန် သုံးပါ။"
+  },
+  "1115386b6d90": {
+    "en": "<p>Which \\(x\\) makes \\(\\sqrt{1-x}=\\sqrt{0.9}\\)?</p>",
+    "my": "<p>မည်သည့် \\(x\\) က \\(\\sqrt{1-x}=\\sqrt{0.9}\\) ကို ဖြစ်စေသနည်း။</p>"
+  },
+  "ce9f55a48463": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Height at \\(a=0\\).</p>\\[\\displaystyle f(0)=\\sqrt1=1\\]<p><strong>Step 2.</strong> Chain rule: \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\) with \\(u'=-1\\).</p>\\[\\displaystyle f'(x)=\\frac{-1}{2\\sqrt{1-x}}\\]<p><strong>Step 3.</strong> Slope at 0.</p>\\[\\displaystyle f'(0)=-\\frac12\\]<p><strong>Step 4.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=1-\\frac x2\\]<p><strong>Step 5.</strong> Match: \\(\\sqrt{1-x}=\\sqrt{0.9}\\) means \\(x=0.1\\). Plug into \\(L\\), not \\(f\\).</p>\\[\\displaystyle \\sqrt{0.9}=f(0.1)\\approx1-0.05=0.95\\]<p><strong>Step 6.</strong> Same idea, \\(x=0.01\\). Closer to \\(a\\) means a more accurate estimate.</p>\\[\\displaystyle \\sqrt{0.99}=f(0.01)\\approx1-0.005=0.995\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=1\\)</li><li>\\(f'(a)=-\\frac12\\)</li><li>\\(L(x)=1-\\frac x2\\)</li><li>\\(\\sqrt{0.9}=0.95\\)</li><li>\\(\\sqrt{0.99}=0.995\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(a=0\\) တွင် အမြင့်။</p>\\[\\displaystyle f(0)=\\sqrt1=1\\]<p><strong>အဆင့် ၂။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(u'=-1\\) ဖြင့် \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\)။</p>\\[\\displaystyle f'(x)=\\frac{-1}{2\\sqrt{1-x}}\\]<p><strong>အဆင့် ၃။</strong> 0 တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle f'(0)=-\\frac12\\]<p><strong>အဆင့် ၄။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=1-\\frac x2\\]<p><strong>အဆင့် ၅။</strong> တိုက်ဆိုင်ပါ— \\(\\sqrt{1-x}=\\sqrt{0.9}\\) ဆိုသည်မှာ \\(x=0.1\\) ဖြစ်သည်။ \\(f\\) ထဲ မဟုတ်ဘဲ \\(L\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle \\sqrt{0.9}=f(0.1)\\approx1-0.05=0.95\\]<p><strong>အဆင့် ၆။</strong> အယူအဆ တူသည်၊ \\(x=0.01\\)။ \\(a\\) နှင့် ပိုနီးလေ ခန့်မှန်းချက် ပိုတိကျလေ ဖြစ်သည်။</p>\\[\\displaystyle \\sqrt{0.99}=f(0.01)\\approx1-0.005=0.995\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=1\\)</li><li>\\(f'(a)=-\\frac12\\)</li><li>\\(L(x)=1-\\frac x2\\)</li><li>\\(\\sqrt{0.9}=0.95\\)</li><li>\\(\\sqrt{0.99}=0.995\\)</li></ul></div>"
+  },
+  "4ccb82d7f190": {
+    "en": "<p>\\(f(0)=1\\). \\(f'(x)=-\\frac{1}{2\\sqrt{1-x}}\\Rightarrow f'(0)=-\\frac12\\). So \\(L(x)=1-\\frac x2\\).</p><p>\\(\\sqrt{0.9}=f(0.1)\\approx1-0.05\\). \\(\\sqrt{0.99}=f(0.01)\\approx1-0.005\\).</p><p class=\"ans\">\\(L(x)=1-\\frac x2\\); \\(\\sqrt{0.9}\\approx0.95\\), \\(\\sqrt{0.99}\\approx0.995\\)</p>",
+    "my": "<p>\\(f(0)=1\\)။ \\(f'(x)=-\\frac{1}{2\\sqrt{1-x}}\\Rightarrow f'(0)=-\\frac12\\)။ ထို့ကြောင့် \\(L(x)=1-\\frac x2\\)။</p><p>\\(\\sqrt{0.9}=f(0.1)\\approx1-0.05\\). \\(\\sqrt{0.99}=f(0.01)\\approx1-0.005\\).</p><p class=\"ans\">\\(L(x)=1-\\frac x2\\); \\(\\sqrt{0.9}\\approx0.95\\), \\(\\sqrt{0.99}\\approx0.995\\)</p>"
+  },
+  "d0286944a2d4": {
+    "en": "Height at \\(a=0\\).",
+    "my": "\\(a=0\\) တွင် အမြင့်။"
+  },
+  "8eb93e84f6e2": {
+    "en": "Chain rule: \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\) with \\(u'=-1\\).",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(u'=-1\\) ဖြင့် \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\)။"
+  },
+  "826e06e1a459": {
+    "en": "Slope at 0.",
+    "my": "0 တွင် slope (လျှောစောက်) ။"
+  },
+  "dfa91cfdfe58": {
+    "en": "Match: \\(\\sqrt{1-x}=\\sqrt{0.9}\\) means \\(x=0.1\\). Plug into \\(L\\), not \\(f\\).",
+    "my": "တိုက်ဆိုင်ပါ— \\(\\sqrt{1-x}=\\sqrt{0.9}\\) ဆိုသည်မှာ \\(x=0.1\\) ဖြစ်သည်။ \\(f\\) ထဲ မဟုတ်ဘဲ \\(L\\) ထဲ အစားသွင်းပါ။"
+  },
+  "16453f00a1c8": {
+    "en": "Same idea, \\(x=0.01\\). Closer to \\(a\\) means a more accurate estimate.",
+    "my": "အယူအဆ တူသည်၊ \\(x=0.01\\)။ \\(a\\) နှင့် ပိုနီးလေ ခန့်မှန်းချက် ပိုတိကျလေ ဖြစ်သည်။"
+  },
+  "21953c187df4": {
+    "en": "Verify \\(\\tan^{-1}x\\approx x\\) at \\(a=0\\). For which \\(x\\) is it accurate to within 0.1?",
+    "my": "\\(a=0\\) တွင် \\(\\tan^{-1}x\\approx x\\) ကို စစ်ဆေးပါ။ \\(x\\) မည်သည့်တန်ဖိုးများအတွက် 0.1 အတွင်း တိကျသနည်း။"
+  },
+  "4130e53ba7d4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Height at 0.</p>\\[\\displaystyle f(0)=\\tan^{-1}0=0\\]<p><strong>Step 2.</strong> Slope at 0.</p>\\[\\displaystyle f'(0)=\\frac1{1+0}=1\\]<p><strong>Step 3.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\). So \\(\\tan^{-1}x\\approx x\\) near 0, as claimed.</p>\\[\\displaystyle L(x)=0+1(x-0)=x\\ \\ \\checkmark\\]<p><strong>Step 4.</strong> “Accurate within 0.1” means the gap between the line and the curve is less than 0.1.</p>\\[\\displaystyle |x-\\tan^{-1}x|<0.1\\]<p><strong>Step 5.</strong> Can't solve by algebra; graph \\(y=x-\\tan^{-1}x\\) and \\(y=\\pm0.1\\) and read off the crossings, about \\(x\\approx\\pm0.73\\).</p>\\[\\displaystyle -0.73<x<0.73\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=0\\)</li><li>\\(f'(a)=1\\)</li><li>\\(\\text{range}:\\ |x|<0.73\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 0 တွင် အမြင့်။</p>\\[\\displaystyle f(0)=\\tan^{-1}0=0\\]<p><strong>အဆင့် ၂။</strong> 0 တွင် slope (လျှောစောက်) ။</p>\\[\\displaystyle f'(0)=\\frac1{1+0}=1\\]<p><strong>အဆင့် ၃။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။ ထို့ကြောင့် ဆိုထားသည့်အတိုင်း 0 အနီးတွင် \\(\\tan^{-1}x\\approx x\\)။</p>\\[\\displaystyle L(x)=0+1(x-0)=x\\ \\ \\checkmark\\]<p><strong>အဆင့် ၄။</strong> “0.1 အတွင်း တိကျ” ဆိုသည်မှာ မျဉ်းနှင့် မျဉ်းကွေးကြား ကွာဟချက် 0.1 ထက် နည်းခြင်း ဖြစ်သည်။</p>\\[\\displaystyle |x-\\tan^{-1}x|<0.1\\]<p><strong>အဆင့် ၅။</strong> algebra ဖြင့် မဖြေရှင်းနိုင်ပါ၊ \\(y=x-\\tan^{-1}x\\) နှင့် \\(y=\\pm0.1\\) ကို ဂရပ်ဆွဲ၍ ဖြတ်သည့်နေရာများကို ဖတ်ပါ၊ ခန့်မှန်း \\(x\\approx\\pm0.73\\)။</p>\\[\\displaystyle -0.73<x<0.73\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=0\\)</li><li>\\(f'(a)=1\\)</li><li>\\(\\text{range}:\\ |x|<0.73\\)</li></ul></div>"
+  },
+  "efaf79826c4c": {
+    "en": "<p>\\(f(0)=0\\), \\(f'(x)=\\frac1{1+x^2}\\Rightarrow f'(0)=1\\). So \\(L(x)=x\\). ✓</p><p>We need \\(|x-\\tan^{-1}x|<0.1\\). Graphing (or solving numerically) gives about \\(|x|<0.73\\).</p><p class=\"ans\">Accurate to within 0.1 for about \\(-0.73<x<0.73\\)</p>",
+    "my": "<p>\\(f(0)=0\\)၊ \\(f'(x)=\\frac1{1+x^2}\\Rightarrow f'(0)=1\\)။ ထို့ကြောင့် \\(L(x)=x\\)။ ✓</p><p>\\(|x-\\tan^{-1}x|<0.1\\) လိုသည်။ ဂရပ်ဆွဲခြင်း (သို့မဟုတ် ကိန်းဂဏန်းဖြင့် ဖြေရှင်းခြင်း) က ခန့်မှန်း \\(|x|<0.73\\) ကို ပေးသည်။</p><p class=\"ans\">ခန့်မှန်း \\(-0.73<x<0.73\\) အတွက် 0.1 အတွင်း တိကျသည်</p>"
+  },
+  "0712dc1ff32d": {
+    "en": "Height at 0.",
+    "my": "0 တွင် အမြင့်။"
+  },
+  "ad2e7955ebe1": {
+    "en": "Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\). So \\(\\tan^{-1}x\\approx x\\) near 0, as claimed.",
+    "my": "linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။ ထို့ကြောင့် ဆိုထားသည့်အတိုင်း 0 အနီးတွင် \\(\\tan^{-1}x\\approx x\\)။"
+  },
+  "027a39fc5bd8": {
+    "en": "“Accurate within 0.1” means the gap between the line and the curve is less than 0.1.",
+    "my": "“0.1 အတွင်း တိကျ” ဆိုသည်မှာ မျဉ်းနှင့် မျဉ်းကွေးကြား ကွာဟချက် 0.1 ထက် နည်းခြင်း ဖြစ်သည်။"
+  },
+  "9471aaa7eeba": {
+    "en": "Can't solve by algebra; graph \\(y=x-\\tan^{-1}x\\) and \\(y=\\pm0.1\\) and read off the crossings, about \\(x\\approx\\pm0.73\\).",
+    "my": "algebra ဖြင့် မဖြေရှင်းနိုင်ပါ၊ \\(y=x-\\tan^{-1}x\\) နှင့် \\(y=\\pm0.1\\) ကို ဂရပ်ဆွဲ၍ ဖြတ်သည့်နေရာများကို ဖတ်ပါ၊ ခန့်မှန်း \\(x\\approx\\pm0.73\\)။"
+  },
+  "412b74ba9228": {
+    "en": "Find the differential of \\(y=e^{5x}\\).",
+    "my": "\\(y=e^{5x}\\) ၏ differential ကို ရှာပါ။"
+  },
+  "4030063d1488": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Chain rule on \\(e^{5x}\\).</p>\\[\\displaystyle y'=5e^{5x}\\]<p><strong>Step 2.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\).</p>\\[\\displaystyle dy=5e^{5x}\\,dx\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=5e^{5x}\\)</li><li>\\(dy=5e^{5x}dx\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(e^{5x}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=5e^{5x}\\]<p><strong>အဆင့် ၂။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=5e^{5x}\\,dx\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=5e^{5x}\\)</li><li>\\(dy=5e^{5x}dx\\)</li></ul></div>"
+  },
+  "732978c2039c": {
+    "en": "Chain rule on \\(e^{5x}\\).",
+    "my": "\\(e^{5x}\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "4e824c46d2a4": {
+    "en": "Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\).",
+    "my": "differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။"
+  },
+  "ea5f4243662b": {
+    "en": "Find the differential of \\(y=\\dfrac{1+2u}{1+3u}\\).",
+    "my": "\\(y=\\dfrac{1+2u}{1+3u}\\) ၏ differential ကို ရှာပါ။"
+  },
+  "1cb81a5c5ff3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule: (bottom·top′ − top·bottom′)/bottom². Top′ = 2, bottom′ = 3.</p>\\[\\displaystyle y'=\\frac{2(1+3u)-(1+2u)(3)}{(1+3u)^2}\\]<p><strong>Step 2.</strong> Expand the numerator; the \\(u\\) terms cancel.</p>\\[\\displaystyle =\\frac{2+6u-3-6u}{(1+3u)^2}=\\frac{-1}{(1+3u)^2}\\]<p><strong>Step 3.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). Here the variable is \\(u\\), so attach \\(du\\).</p>\\[\\displaystyle dy=-\\frac{du}{(1+3u)^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{-1}{(1+3u)^2}\\)</li><li>\\(dy=-\\frac{du}{(1+3u)^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။ အပေါ်′ = 2၊ အောက်′ = 3။</p>\\[\\displaystyle y'=\\frac{2(1+3u)-(1+2u)(3)}{(1+3u)^2}\\]<p><strong>အဆင့် ၂။</strong> numerator (ပိုင်းဝေ) ကို ဖြန့်ပါ၊ \\(u\\) term များ ချေပျက်သည်။</p>\\[\\displaystyle =\\frac{2+6u-3-6u}{(1+3u)^2}=\\frac{-1}{(1+3u)^2}\\]<p><strong>အဆင့် ၃။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ ဤနေရာတွင် variable သည် \\(u\\) ဖြစ်သဖြင့် \\(du\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=-\\frac{du}{(1+3u)^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{-1}{(1+3u)^2}\\)</li><li>\\(dy=-\\frac{du}{(1+3u)^2}\\)</li></ul></div>"
+  },
+  "3f9a96fd98b0": {
+    "en": "<p>Quotient rule: \\(y'=\\frac{2(1+3u)-3(1+2u)}{(1+3u)^2}=\\frac{-1}{(1+3u)^2}\\).</p><p class=\"ans\">\\(dy=-\\dfrac{du}{(1+3u)^2}\\)</p>",
+    "my": "<p>quotient rule (စားလဒ် စည်းမျဉ်း)— \\(y'=\\frac{2(1+3u)-3(1+2u)}{(1+3u)^2}=\\frac{-1}{(1+3u)^2}\\)။</p><p class=\"ans\">\\(dy=-\\dfrac{du}{(1+3u)^2}\\)</p>"
+  },
+  "f484d1c857ee": {
+    "en": "Quotient rule: (bottom·top′ − top·bottom′)/bottom². Top′ = 2, bottom′ = 3.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။ အပေါ်′ = 2၊ အောက်′ = 3။"
+  },
+  "ca8a0f9a42b3": {
+    "en": "Expand the numerator; the \\(u\\) terms cancel.",
+    "my": "numerator (ပိုင်းဝေ) ကို ဖြန့်ပါ၊ \\(u\\) term များ ချေပျက်သည်။"
+  },
+  "e7bc161044d3": {
+    "en": "Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). Here the variable is \\(u\\), so attach \\(du\\).",
+    "my": "differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ ဤနေရာတွင် variable သည် \\(u\\) ဖြစ်သဖြင့် \\(du\\) ကို တွဲပါ။"
+  },
+  "3a345e5df63f": {
+    "en": "Find the differential of \\(y=\\ln(\\sin\\theta)\\).",
+    "my": "\\(y=\\ln(\\sin\\theta)\\) ၏ differential ကို ရှာပါ။"
+  },
+  "6516a3a992d9": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\((\\ln u)'=\\frac{u'}{u}\\) with \\(u=\\sin\\theta\\).</p>\\[\\displaystyle y'=\\frac{\\cos\\theta}{\\sin\\theta}=\\cot\\theta\\]<p><strong>Step 2.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\).</p>\\[\\displaystyle dy=\\cot\\theta\\,d\\theta\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\cot\\theta\\)</li><li>\\(dy=\\cot\\theta\\,d\\theta\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(u=\\sin\\theta\\) ဖြင့် \\((\\ln u)'=\\frac{u'}{u}\\)။</p>\\[\\displaystyle y'=\\frac{\\cos\\theta}{\\sin\\theta}=\\cot\\theta\\]<p><strong>အဆင့် ၂။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=\\cot\\theta\\,d\\theta\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\cot\\theta\\)</li><li>\\(dy=\\cot\\theta\\,d\\theta\\)</li></ul></div>"
+  },
+  "a6ba57aca261": {
+    "en": "(a) Find \\(dy\\) for \\(y=e^{x/10}\\). (b) Evaluate it at \\(x=0\\), \\(dx=0.1\\).",
+    "my": "(a) \\(y=e^{x/10}\\) အတွက် \\(dy\\) ကို ရှာပါ။ (b) \\(x=0\\)၊ \\(dx=0.1\\) တွင် တွက်ပါ။"
+  },
+  "91737d677b92": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Chain rule: inside \\(\\frac{x}{10}\\) has derivative \\(\\frac1{10}\\).</p>\\[\\displaystyle y'=\\frac1{10}e^{x/10}\\]<p><strong>Step 2.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). This is part (a).</p>\\[\\displaystyle dy=\\frac1{10}e^{x/10}\\,dx\\]<p><strong>Step 3.</strong> Part (b): plug in \\(x=0\\), \\(dx=0.1\\).</p>\\[\\displaystyle dy=\\frac1{10}e^{0}(0.1)=0.01\\]<p><strong>What you found:</strong></p><ul><li>\\(dy=0.01\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— အတွင်း \\(\\frac{x}{10}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\frac1{10}\\)။</p>\\[\\displaystyle y'=\\frac1{10}e^{x/10}\\]<p><strong>အဆင့် ၂။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ ဤသည်မှာ အပိုင်း (a) ဖြစ်သည်။</p>\\[\\displaystyle dy=\\frac1{10}e^{x/10}\\,dx\\]<p><strong>အဆင့် ၃။</strong> အပိုင်း (b)— \\(x=0\\)၊ \\(dx=0.1\\) ကို အစားသွင်းပါ။</p>\\[\\displaystyle dy=\\frac1{10}e^{0}(0.1)=0.01\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dy=0.01\\)</li></ul></div>"
+  },
+  "3aca77d69c9b": {
+    "en": "Chain rule: inside \\(\\frac{x}{10}\\) has derivative \\(\\frac1{10}\\).",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)— အတွင်း \\(\\frac{x}{10}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(\\frac1{10}\\)။"
+  },
+  "c3923add6442": {
+    "en": "Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). This is part (a).",
+    "my": "differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ ဤသည်မှာ အပိုင်း (a) ဖြစ်သည်။"
+  },
+  "9af40543fe26": {
+    "en": "Part (b): plug in \\(x=0\\), \\(dx=0.1\\).",
+    "my": "အပိုင်း (b)— \\(x=0\\)၊ \\(dx=0.1\\) ကို အစားသွင်းပါ။"
+  },
+  "732fe87ae666": {
+    "en": "(a) Find \\(dy\\) for \\(y=\\sqrt{3+x^2}\\). (b) Evaluate at \\(x=1\\), \\(dx=-0.1\\).",
+    "my": "(a) \\(y=\\sqrt{3+x^2}\\) အတွက် \\(dy\\) ကို ရှာပါ။ (b) \\(x=1\\)၊ \\(dx=-0.1\\) တွင် တွက်ပါ။"
+  },
+  "6166b546c0f0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\), \\(u'=2x\\).</p>\\[\\displaystyle y'=\\frac{2x}{2\\sqrt{3+x^2}}=\\frac{x}{\\sqrt{3+x^2}}\\]<p><strong>Step 2.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). Part (a).</p>\\[\\displaystyle dy=\\frac{x}{\\sqrt{3+x^2}}\\,dx\\]<p><strong>Step 3.</strong> Part (b): \\(x=1\\), \\(dx=-0.1\\).</p>\\[\\displaystyle dy=\\frac{1}{\\sqrt4}(-0.1)=\\frac12(-0.1)=-0.05\\]<p><strong>What you found:</strong></p><ul><li>\\(dy=-0.05\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\), \\(u'=2x\\).</p>\\[\\displaystyle y'=\\frac{2x}{2\\sqrt{3+x^2}}=\\frac{x}{\\sqrt{3+x^2}}\\]<p><strong>အဆင့် ၂။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ အပိုင်း (a)။</p>\\[\\displaystyle dy=\\frac{x}{\\sqrt{3+x^2}}\\,dx\\]<p><strong>အဆင့် ၃။</strong> အပိုင်း (b)— \\(x=1\\)၊ \\(dx=-0.1\\)။</p>\\[\\displaystyle dy=\\frac{1}{\\sqrt4}(-0.1)=\\frac12(-0.1)=-0.05\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(dy=-0.05\\)</li></ul></div>"
+  },
+  "5cd859196adb": {
+    "en": "Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\). Part (a).",
+    "my": "differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။ အပိုင်း (a)။"
+  },
+  "1d99164a88cd": {
+    "en": "Part (b): \\(x=1\\), \\(dx=-0.1\\).",
+    "my": "အပိုင်း (b)— \\(x=1\\)၊ \\(dx=-0.1\\)။"
+  },
+  "5ec2257abec6": {
+    "en": "Compute \\(\\Delta y\\) and \\(dy\\) for \\(y=x^2-4x\\), \\(x=3\\), \\(\\Delta x=0.5\\).",
+    "my": "\\(y=x^2-4x\\)၊ \\(x=3\\)၊ \\(\\Delta x=0.5\\) အတွက် \\(\\Delta y\\) နှင့် \\(dy\\) ကို တွက်ပါ။"
+  },
+  "da3012497c36": {
+    "en": "Two different things: \\(\\Delta y\\) is the <b>actual</b> change in the function. \\(dy\\) is the change predicted by the tangent line.",
+    "my": "မတူသော အရာ နှစ်ခု— \\(\\Delta y\\) သည် function (ဖန်ရှင်) ၏ <b>အမှန်တကယ်</b> ပြောင်းလဲမှု ဖြစ်သည်။ \\(dy\\) သည် tangent line (ထိမျဉ်း) က ခန့်မှန်းသော ပြောင်းလဲမှု ဖြစ်သည်။"
+  },
+  "2c8587d1a98d": {
+    "en": "Evaluate both.",
+    "my": "နှစ်ခုစလုံးကို တွက်ပါ။"
+  },
+  "0a655a7dc956": {
+    "en": "Subtract.",
+    "my": "နုတ်ပါ။"
+  },
+  "cefb24294392": {
+    "en": "Compute \\(\\Delta y\\) and \\(dy\\) for \\(y=\\sqrt{x-2}\\), \\(x=3\\), \\(\\Delta x=0.8\\).",
+    "my": "\\(y=\\sqrt{x-2}\\)၊ \\(x=3\\)၊ \\(\\Delta x=0.8\\) အတွက် \\(\\Delta y\\) နှင့် \\(dy\\) ကို တွက်ပါ။"
+  },
+  "2d34a7bdcb03": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Two different things: \\(\\Delta y\\) is the <b>actual</b> change in the function. \\(dy\\) is the change predicted by the tangent line.</p>\\[\\displaystyle \\Delta y=f(3.5)-f(3)\\]<p><strong>Step 2.</strong> Evaluate both.</p>\\[\\begin{gathered}\\displaystyle f(3.5)=12.25-14=-1.75\\\\\\displaystyle f(3)=9-12=-3\\end{gathered}\\]<p><strong>Step 3.</strong> Subtract.</p>\\[\\displaystyle \\Delta y=-1.75-(-3)=1.25\\]<p><strong>Step 4.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\).</p>\\[\\displaystyle dy=f'(x)\\,dx=(2x-4)\\,dx\\]<p><strong>Step 5.</strong> \\(x=3\\), \\(dx=\\Delta x=0.5\\). The tangent underestimates here because the parabola curves upward.</p>\\[\\displaystyle dy=(6-4)(0.5)=1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\Delta y=1.25\\)</li><li>\\(dy=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မတူသော အရာ နှစ်ခု— \\(\\Delta y\\) သည် function (ဖန်ရှင်) ၏ <b>အမှန်တကယ်</b> ပြောင်းလဲမှု ဖြစ်သည်။ \\(dy\\) သည် tangent line (ထိမျဉ်း) က ခန့်မှန်းသော ပြောင်းလဲမှု ဖြစ်သည်။</p>\\[\\displaystyle \\Delta y=f(3.5)-f(3)\\]<p><strong>အဆင့် ၂။</strong> နှစ်ခုစလုံးကို တွက်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(3.5)=12.25-14=-1.75\\\\\\displaystyle f(3)=9-12=-3\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> နုတ်ပါ။</p>\\[\\displaystyle \\Delta y=-1.75-(-3)=1.25\\]<p><strong>အဆင့် ၄။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=f'(x)\\,dx=(2x-4)\\,dx\\]<p><strong>အဆင့် ၅။</strong> \\(x=3\\)၊ \\(dx=\\Delta x=0.5\\)။ parabola သည် အပေါ်သို့ ကွေးသဖြင့် ဤနေရာတွင် tangent (ထိမျဉ်း) က လျော့၍ ခန့်မှန်းသည်။</p>\\[\\displaystyle dy=(6-4)(0.5)=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\Delta y=1.25\\)</li><li>\\(dy=1\\)</li></ul></div>"
+  },
+  "7071e8291f93": {
+    "en": "\\(x=3\\), \\(dx=\\Delta x=0.5\\). The tangent underestimates here because the parabola curves upward.",
+    "my": "\\(x=3\\)၊ \\(dx=\\Delta x=0.5\\)။ parabola သည် အပေါ်သို့ ကွေးသဖြင့် ဤနေရာတွင် tangent (ထိမျဉ်း) က လျော့၍ ခန့်မှန်းသည်။"
+  },
+  "69e167d24caf": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Actual change: new value minus old value.</p>\\[\\displaystyle \\Delta y=\\sqrt{3.8-2}-\\sqrt{3-2}=\\sqrt{1.8}-1\\]<p><strong>Step 2.</strong> Calculator for \\(\\sqrt{1.8}\\).</p>\\[\\displaystyle \\Delta y\\approx1.342-1=0.342\\]<p><strong>Step 3.</strong> Differential: \\(dy=f'(x)\\,dx\\). It is the derivative with the \\(dx\\) “multiplied across”. Find \\(y'\\), then attach \\(dx\\).</p>\\[\\displaystyle dy=\\frac{1}{2\\sqrt{x-2}}\\,dx\\]<p><strong>Step 4.</strong> Plug in \\(x=3\\), \\(dx=0.8\\). The square root bends down, so the tangent overestimates.</p>\\[\\displaystyle dy=\\frac{1}{2(1)}(0.8)=0.4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\Delta y=0.342\\)</li><li>\\(dy=0.4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အမှန် ပြောင်းလဲမှု— တန်ဖိုးအသစ် နုတ် တန်ဖိုးအဟောင်း။</p>\\[\\displaystyle \\Delta y=\\sqrt{3.8-2}-\\sqrt{3-2}=\\sqrt{1.8}-1\\]<p><strong>အဆင့် ၂။</strong> \\(\\sqrt{1.8}\\) အတွက် calculator။</p>\\[\\displaystyle \\Delta y\\approx1.342-1=0.342\\]<p><strong>အဆင့် ၃။</strong> differential— \\(dy=f'(x)\\,dx\\)။ ၎င်းသည် \\(dx\\) ကို “ဖြတ်မြှောက်ထားသော” derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။ \\(y'\\) ကို ရှာပြီး \\(dx\\) ကို တွဲပါ။</p>\\[\\displaystyle dy=\\frac{1}{2\\sqrt{x-2}}\\,dx\\]<p><strong>အဆင့် ၄။</strong> \\(x=3\\)၊ \\(dx=0.8\\) ကို အစားသွင်းပါ။ square root သည် အောက်သို့ ကွေးသဖြင့် tangent (ထိမျဉ်း) က ပို၍ ခန့်မှန်းသည်။</p>\\[\\displaystyle dy=\\frac{1}{2(1)}(0.8)=0.4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\Delta y=0.342\\)</li><li>\\(dy=0.4\\)</li></ul></div>"
+  },
+  "c5993688f4b4": {
+    "en": "Actual change: new value minus old value.",
+    "my": "အမှန် ပြောင်းလဲမှု— တန်ဖိုးအသစ် နုတ် တန်ဖိုးအဟောင်း။"
+  },
+  "a70fdb5c361a": {
+    "en": "Calculator for \\(\\sqrt{1.8}\\).",
+    "my": "\\(\\sqrt{1.8}\\) အတွက် calculator။"
+  },
+  "2af8fca897ff": {
+    "en": "Plug in \\(x=3\\), \\(dx=0.8\\). The square root bends down, so the tangent overestimates.",
+    "my": "\\(x=3\\)၊ \\(dx=0.8\\) ကို အစားသွင်းပါ။ square root သည် အောက်သို့ ကွေးသဖြင့် tangent (ထိမျဉ်း) က ပို၍ ခန့်မှန်းသည်။"
+  },
+  "49948b3abe8f": {
+    "en": "Use a linear approximation to estimate \\((1.999)^4\\).",
+    "my": "\\((1.999)^4\\) ကို ခန့်မှန်းရန် linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို သုံးပါ။"
+  },
+  "f0ccaca3f739": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. 1.999 is very close to 2, and \\(2^4\\) is easy.</p>\\[\\begin{gathered}\\displaystyle f(x)=x^4\\\\\\displaystyle a=2\\end{gathered}\\]<p><strong>Step 2.</strong> Gather the height and slope at \\(a\\).</p>\\[\\begin{gathered}\\displaystyle f(2)=16\\\\\\displaystyle f'(x)=4x^3\\Rightarrow f'(2)=32\\end{gathered}\\]<p><strong>Step 3.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=16+32(x-2)\\]<p><strong>Step 4.</strong> \\(x-a=-0.001\\).</p>\\[\\displaystyle L(1.999)=16+32(-0.001)=15.968\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=16\\)</li><li>\\(f'(a)=32\\)</li><li>\\((1.999)^4=\\approx15.968\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ 1.999 သည် 2 နှင့် အလွန်နီးပြီး \\(2^4\\) လွယ်ကူသည်။</p>\\[\\begin{gathered}\\displaystyle f(x)=x^4\\\\\\displaystyle a=2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(a\\) တွင် အမြင့်နှင့် slope (လျှောစောက်) ကို စုပါ။</p>\\[\\begin{gathered}\\displaystyle f(2)=16\\\\\\displaystyle f'(x)=4x^3\\Rightarrow f'(2)=32\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=16+32(x-2)\\]<p><strong>အဆင့် ၄။</strong> \\(x-a=-0.001\\).</p>\\[\\displaystyle L(1.999)=16+32(-0.001)=15.968\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=16\\)</li><li>\\(f'(a)=32\\)</li><li>\\((1.999)^4=\\approx15.968\\)</li></ul></div>"
+  },
+  "5ff8a9465529": {
+    "en": "Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. 1.999 is very close to 2, and \\(2^4\\) is easy.",
+    "my": "function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ 1.999 သည် 2 နှင့် အလွန်နီးပြီး \\(2^4\\) လွယ်ကူသည်။"
+  },
+  "10be1ce795b6": {
+    "en": "Gather the height and slope at \\(a\\).",
+    "my": "\\(a\\) တွင် အမြင့်နှင့် slope (လျှောစောက်) ကို စုပါ။"
+  },
+  "2a47ef1e4e6f": {
+    "en": "Use a linear approximation to estimate \\(\\sqrt[3]{1001}\\).",
+    "my": "\\(\\sqrt[3]{1001}\\) ကို ခန့်မှန်းရန် linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို သုံးပါ။"
+  },
+  "741267018aac": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(\\sqrt[3]{1000}=10\\).</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sqrt[3]x\\\\\\displaystyle a=1000\\end{gathered}\\]<p><strong>Step 2.</strong> \\(1000^{2/3}=10^2=100\\).</p>\\[\\displaystyle f'(x)=\\frac{1}{3x^{2/3}}\\Rightarrow f'(1000)=\\frac1{3\\cdot100}=\\frac1{300}\\]<p><strong>Step 3.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(1001)=10+\\frac1{300}(1)\\]<p><strong>Step 4.</strong> \\(\\frac1{300}\\approx0.0033\\).</p>\\[\\displaystyle \\sqrt[3]{1001}\\approx10.0033\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=10\\)</li><li>\\(f'(a)=\\frac1{300}\\)</li><li>\\(\\sqrt[3]{1001}=\\approx10.0033\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(\\sqrt[3]{1000}=10\\)။</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sqrt[3]x\\\\\\displaystyle a=1000\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(1000^{2/3}=10^2=100\\).</p>\\[\\displaystyle f'(x)=\\frac{1}{3x^{2/3}}\\Rightarrow f'(1000)=\\frac1{3\\cdot100}=\\frac1{300}\\]<p><strong>အဆင့် ၃။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(1001)=10+\\frac1{300}(1)\\]<p><strong>အဆင့် ၄။</strong> \\(\\frac1{300}\\approx0.0033\\).</p>\\[\\displaystyle \\sqrt[3]{1001}\\approx10.0033\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=10\\)</li><li>\\(f'(a)=\\frac1{300}\\)</li><li>\\(\\sqrt[3]{1001}=\\approx10.0033\\)</li></ul></div>"
+  },
+  "810737164239": {
+    "en": "Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(\\sqrt[3]{1000}=10\\).",
+    "my": "function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(\\sqrt[3]{1000}=10\\)။"
+  },
+  "d6f3c21192a0": {
+    "en": "Use a linear approximation to estimate \\(e^{0.1}\\).",
+    "my": "\\(e^{0.1}\\) ကို ခန့်မှန်းရန် linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို သုံးပါ။"
+  },
+  "4becbd40040b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(e^0=1\\).</p>\\[\\begin{gathered}\\displaystyle f(x)=e^x\\\\\\displaystyle a=0\\end{gathered}\\]<p><strong>Step 2.</strong> \\(e^x\\) is its own derivative.</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f'(0)=e^0=1\\end{gathered}\\]<p><strong>Step 3.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=1+x\\]<p><strong>Step 4.</strong> True value 1.10517…, very close.</p>\\[\\displaystyle e^{0.1}\\approx1.1\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=1\\)</li><li>\\(f'(a)=1\\)</li><li>\\(e^{0.1}=\\approx1.1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(e^0=1\\)။</p>\\[\\begin{gathered}\\displaystyle f(x)=e^x\\\\\\displaystyle a=0\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f'(0)=e^0=1\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=1+x\\]<p><strong>အဆင့် ၄။</strong> အမှန် တန်ဖိုး 1.10517…၊ အလွန်နီးသည်။</p>\\[\\displaystyle e^{0.1}\\approx1.1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=1\\)</li><li>\\(f'(a)=1\\)</li><li>\\(e^{0.1}=\\approx1.1\\)</li></ul></div>"
+  },
+  "295870c042cb": {
+    "en": "<p>\\(f(x)=e^x\\) at \\(a=0\\): \\(L(x)=1+x\\).</p><p class=\"ans\">\\(e^{0.1}\\approx1.1\\) (the true value is 1.10517…)</p>",
+    "my": "<p>\\(a=0\\) တွင် \\(f(x)=e^x\\)— \\(L(x)=1+x\\)။</p><p class=\"ans\">\\(e^{0.1}\\approx1.1\\) (အမှန် တန်ဖိုးမှာ 1.10517…)</p>"
+  },
+  "bee640bdc181": {
+    "en": "Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(e^0=1\\).",
+    "my": "function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(e^0=1\\)။"
+  },
+  "856331a84a23": {
+    "en": "\\(e^x\\) is its own derivative.",
+    "my": "\\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။"
+  },
+  "90acc7d1d922": {
+    "en": "True value 1.10517…, very close.",
+    "my": "အမှန် တန်ဖိုး 1.10517…၊ အလွန်နီးသည်။"
+  },
+  "0ff697aa43c7": {
+    "en": "Explain why \\(\\ln1.04\\approx0.04\\).",
+    "my": "\\(\\ln1.04\\approx0.04\\) ဖြစ်ရခြင်း အကြောင်းကို ရှင်းပြပါ။"
+  },
+  "c7fb25dae670": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(\\ln1=0\\).</p>\\[\\begin{gathered}\\displaystyle f(x)=\\ln x\\\\\\displaystyle a=1\\end{gathered}\\]<p><strong>Step 2.</strong> Height and slope.</p>\\[\\begin{gathered}\\displaystyle f(1)=0\\\\\\displaystyle f'(1)=\\frac11=1\\end{gathered}\\]<p><strong>Step 3.</strong> Linearization formula: \\(L(x)=f(a)+f'(a)(x-a)\\). It is just the tangent line at \\(x=a\\): start at height \\(f(a)\\), move with slope \\(f'(a)\\).</p>\\[\\displaystyle L(x)=0+1(x-1)=x-1\\]<p><strong>Step 4.</strong> That is the explanation: near 1, \\(\\ln x\\) is almost the line \\(x-1\\).</p>\\[\\displaystyle \\ln1.04\\approx L(1.04)=0.04\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=0\\)</li><li>\\(f'(a)=1\\)</li><li>\\(\\ln1.04=\\approx0.04\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(\\ln1=0\\)။</p>\\[\\begin{gathered}\\displaystyle f(x)=\\ln x\\\\\\displaystyle a=1\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> အမြင့်နှင့် slope (လျှောစောက်) ။</p>\\[\\begin{gathered}\\displaystyle f(1)=0\\\\\\displaystyle f'(1)=\\frac11=1\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ပုံသေနည်း— \\(L(x)=f(a)+f'(a)(x-a)\\)။ ၎င်းသည် \\(x=a\\) ရှိ tangent line (ထိမျဉ်း) သာ ဖြစ်သည်— အမြင့် \\(f(a)\\) မှ စ၍ slope (လျှောစောက်) \\(f'(a)\\) ဖြင့် ရွေ့သည်။</p>\\[\\displaystyle L(x)=0+1(x-1)=x-1\\]<p><strong>အဆင့် ၄။</strong> ဤသည်မှာ ရှင်းလင်းချက် ဖြစ်သည်— 1 အနီးတွင် \\(\\ln x\\) သည် မျဉ်း \\(x-1\\) နှင့် အလွန်နီးစပ်သည်။</p>\\[\\displaystyle \\ln1.04\\approx L(1.04)=0.04\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=0\\)</li><li>\\(f'(a)=1\\)</li><li>\\(\\ln1.04=\\approx0.04\\)</li></ul></div>"
+  },
+  "dd6f0fac6583": {
+    "en": "<p>Linearize \\(f(x)=\\ln x\\) at \\(a=1\\): \\(f(1)=0\\), \\(f'(1)=1\\), so \\(L(x)=x-1\\).</p><p>\\(\\ln1.04\\approx L(1.04)=0.04\\).</p><p class=\"ans\">Because near \\(x=1\\), \\(\\ln x\\approx x-1\\)</p>",
+    "my": "<p>\\(a=1\\) တွင် \\(f(x)=\\ln x\\) ကို linearize လုပ်ပါ— \\(f(1)=0\\)၊ \\(f'(1)=1\\)၊ ထို့ကြောင့် \\(L(x)=x-1\\)။</p><p>\\(\\ln1.04\\approx L(1.04)=0.04\\).</p><p class=\"ans\">\\(x=1\\) အနီးတွင် \\(\\ln x\\approx x-1\\) ဖြစ်သောကြောင့်</p>"
+  },
+  "8463e46ed83e": {
+    "en": "Pick a function \\(f\\) and a nearby “nice” point \\(a\\) where you know the exact value. \\(\\ln1=0\\).",
+    "my": "function (ဖန်ရှင်) \\(f\\) နှင့် အတိအကျ တန်ဖိုး သိသော အနီးရှိ “လွယ်ကူသော” အမှတ် \\(a\\) ကို ရွေးပါ။ \\(\\ln1=0\\)။"
+  },
+  "155888dadea3": {
+    "en": "Height and slope.",
+    "my": "အမြင့်နှင့် slope (လျှောစောက်) ။"
+  },
+  "7174826e09b7": {
+    "en": "That is the explanation: near 1, \\(\\ln x\\) is almost the line \\(x-1\\).",
+    "my": "ဤသည်မှာ ရှင်းလင်းချက် ဖြစ်သည်— 1 အနီးတွင် \\(\\ln x\\) သည် မျဉ်း \\(x-1\\) နှင့် အလွန်နီးစပ်သည်။"
+  },
+  "e4f5f269cc46": {
+    "en": "Using x instead of a",
+    "my": "a အစား x ကို သုံးခြင်း"
+  },
+  "328aa77acd2b": {
+    "en": "<p>In \\(L(x)=f(a)+f'(a)(x-a)\\), evaluate \\(f\\) and \\(f'\\) at \\(a\\), the easy point.</p>",
+    "my": "<p>\\(L(x)=f(a)+f'(a)(x-a)\\) တွင် \\(f\\) နှင့် \\(f'\\) ကို လွယ်ကူသော အမှတ် \\(a\\) တွင် တွက်ပါ။</p>"
+  },
+  "84bf31482801": {
+    "en": "Δy vs dy",
+    "my": "Δy နှင့် dy"
+  },
+  "24b99aa1d769": {
+    "en": "<p>\\(\\Delta y\\) is the exact change \\(f(x+\\Delta x)-f(x)\\). \\(dy=f'(x)dx\\) is the tangent-line estimate.</p>",
+    "my": "<p>\\(\\Delta y\\) သည် အတိအကျ ပြောင်းလဲမှု \\(f(x+\\Delta x)-f(x)\\) ဖြစ်သည်။ \\(dy=f'(x)dx\\) သည် tangent line (ထိမျဉ်း) ခန့်မှန်းချက် ဖြစ်သည်။</p>"
+  },
+  "0e98fd061480": {
+    "en": "<p>For trig, convert to radians first: \\(1^\\circ=\\frac{\\pi}{180}\\) rad.</p>",
+    "my": "<p>trig အတွက် radian (ရေဒီယန်) သို့ အရင် ပြောင်းပါ— \\(1^\\circ=\\frac{\\pi}{180}\\) rad။</p>"
+  },
+  "0868252f3e37": {
+    "en": "Relative vs absolute error",
+    "my": "နှိုင်းရ အမှား နှင့် ပကတိ အမှား"
+  },
+  "fbf3874d2b70": {
+    "en": "<p>Absolute: \\(dV\\). Relative: \\(dV/V\\). Percentage: relative × 100%.</p>",
+    "my": "<p>ပကတိ— \\(dV\\)။ နှိုင်းရ— \\(dV/V\\)။ ရာခိုင်နှုန်း— နှိုင်းရ × 100%။</p>"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "ac8689afafc3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(x)=\\cos x-x\\ \\text{continuous}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(0)=1>0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f(\\tfrac\\pi2)=0-\\tfrac\\pi2<0\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\text{IVT}\\Rightarrow f(c)=0,\\ \\cos c=c\\]<p><strong>What you found:</strong></p><ul><li>\\(f(0)>0>f(\\tfrac\\pi2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f(x)=\\cos x-x\\ \\text{continuous}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(0)=1>0\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f(\\tfrac\\pi2)=0-\\tfrac\\pi2<0\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle \\text{IVT}\\Rightarrow f(c)=0,\\ \\cos c=c\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(0)>0>f(\\tfrac\\pi2)\\)</li></ul></div>"
+  },
+  "f2b714e3604a": {
+    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
+    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "66c3da8b8c6c": {
+    "en": "Factor and cancel.",
+    "my": "factor ခွဲ၍ ချေပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "a71619ffe3ca": {
+    "en": "Continuity",
+    "my": "continuity (ပြတ်တောက်မှုမရှိခြင်း)"
+  },
+  "7749bc837ff9": {
+    "en": "The three-part test, types of discontinuity, making a piecewise function continuous, and the Intermediate Value Theorem.",
+    "my": "အပိုင်းသုံးပိုင်း စစ်ဆေးမှု၊ discontinuity (ပြတ်တောက်မှု) အမျိုးအစားများ၊ piecewise function (ဖန်ရှင်) ကို continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်အောင် လုပ်ခြင်းနှင့် Intermediate Value Theorem (အလယ်တန်ဖိုး သီအိုရီ) ။"
+  },
+  "d59444083eb3": {
+    "en": "<span class=\"tag\">Continuous at a</span><p>Three checks: (1) \\(f(a)\\) is defined, (2) \\(\\lim_{x\\to a}f(x)\\) exists, (3) they are equal.</p>",
+    "my": "<span class=\"tag\">a တွင် continuous (ပြတ်တောက်မှုမရှိသော)</span><p>စစ်ချက် သုံးခု— (၁) \\(f(a)\\) သတ်မှတ်ထားသည်၊ (၂) \\(\\lim_{x\\to a}f(x)\\) ရှိသည်၊ (၃) ၎င်းတို့ ညီသည်။</p>"
+  },
+  "3ed41407de83": {
+    "en": "<span class=\"tag\">Types</span><p><strong>Removable</strong>: a hole (limit exists). <strong>Jump</strong>: one-sided limits differ. <strong>Infinite</strong>: a vertical asymptote.</p>",
+    "my": "<span class=\"tag\">အမျိုးအစားများ</span><p><strong>Removable (ဖယ်ရှားနိုင်)</strong>— အပေါက် (limit (ကန့်သတ်တန်ဖိုး) ရှိသည်)။ <strong>Jump (ခုန်)</strong>— one-sided limit (တစ်ဖက်သတ် ကန့်သတ်တန်ဖိုး) များ မတူ။ <strong>Infinite (အဆုံးမရှိ)</strong>— ဒေါင်လိုက် asymptote (ချဉ်းကပ်မျဉ်း) ။</p>"
+  },
+  "b92752079489": {
+    "en": "<span class=\"tag\">Piecewise</span><p>Set the left piece and the right piece equal at the break point, then solve for the constant.</p>",
+    "my": "<span class=\"tag\">piecewise</span><p>ချိုးသည့်အမှတ်တွင် ဘယ်အပိုင်းနှင့် ညာအပိုင်းကို ညီအောင် ထားပြီး ကိန်းသေကို ရှာပါ။</p>"
+  },
+  "46c9358dba18": {
+    "en": "<span class=\"tag\">Intermediate Value Theorem</span><p>If \\(f\\) is continuous on \\([a,b]\\) and \\(N\\) is between \\(f(a)\\) and \\(f(b)\\), then \\(f(c)=N\\) for some \\(c\\) in \\((a,b)\\). Root version: a sign change ⇒ a root.</p>",
+    "my": "<span class=\"tag\">Intermediate Value Theorem (အလယ်တန်ဖိုး သီအိုရီ)</span><p>\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\(N\\) သည် \\(f(a)\\) နှင့် \\(f(b)\\) ကြားတွင် ရှိလျှင် \\((a,b)\\) ထဲရှိ \\(c\\) တစ်ခုအတွက် \\(f(c)=N\\) ဖြစ်သည်။ root ပုံစံ— လက္ခဏာ ပြောင်းခြင်း ⇒ root တစ်ခု။</p>"
+  },
+  "3be302d347b6": {
+    "en": "Where is \\(f(x)=\\dfrac{x^2-4}{x-2}\\) discontinuous, and what type is it?",
+    "my": "\\(f(x)=\\dfrac{x^2-4}{x-2}\\) သည် ဘယ်နေရာတွင် discontinuous ဖြစ်ပြီး ဘယ်အမျိုးအစား ဖြစ်သနည်း။"
+  },
+  "e43e24ce1fb7": {
+    "en": "<p>Where is the bottom zero? Does that factor cancel?</p>",
+    "my": "<p>အောက်ကိန်း ဘယ်နေရာတွင် သုည ဖြစ်သနည်း။ ထို factor ချေပျက်သလား။</p>"
+  },
+  "1d8886ee2aa8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(f(2)\\) is undefined: check 1 fails.</p>\\[\\displaystyle x-2=0\\Rightarrow x=2\\]<p><strong>Step 2.</strong> The factor cancels.</p>\\[\\displaystyle \\frac{(x-2)(x+2)}{x-2}=x+2\\ (x\\ne2)\\]<p><strong>Step 3.</strong> The limit exists.</p>\\[\\displaystyle \\lim_{x\\to2}f(x)=4\\]<p><strong>Step 4.</strong> A hole at \\((2,4)\\).</p>\\[\\displaystyle \\text{removable at }x=2\\]<p><strong>What you found:</strong></p><ul><li>\\(x=2,\\ \\text{removable (hole at }(2,4))\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(f(2)\\) မသတ်မှတ်ထားပါ— စစ်ချက် ၁ ကျရှုံးသည်။</p>\\[\\displaystyle x-2=0\\Rightarrow x=2\\]<p><strong>အဆင့် ၂။</strong> factor ချေပျက်သည်။</p>\\[\\displaystyle \\frac{(x-2)(x+2)}{x-2}=x+2\\ (x\\ne2)\\]<p><strong>အဆင့် ၃။</strong> limit (ကန့်သတ်တန်ဖိုး) ရှိသည်။</p>\\[\\displaystyle \\lim_{x\\to2}f(x)=4\\]<p><strong>အဆင့် ၄။</strong> \\((2,4)\\) တွင် အပေါက်။</p>\\[\\displaystyle \\text{removable at }x=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=2,\\ \\text{removable (hole at }(2,4))\\)</li></ul></div>"
+  },
+  "6f9eeaf3cc8a": {
+    "en": "<p>Undefined at 2, but the limit is 4: removable discontinuity (hole at \\((2,4)\\)).</p><p class=\"ans\">Removable at \\(x=2\\)</p>",
+    "my": "<p>2 တွင် မသတ်မှတ်ထားသော်လည်း limit (ကန့်သတ်တန်ဖိုး) သည် 4— removable discontinuity (ပြတ်တောက်မှု) (\\((2,4)\\) တွင် အပေါက်)။</p><p class=\"ans\">\\(x=2\\) တွင် removable</p>"
+  },
+  "4e1120c965e5": {
+    "en": "\\(f(2)\\) is undefined: check 1 fails.",
+    "my": "\\(f(2)\\) မသတ်မှတ်ထားပါ— စစ်ချက် ၁ ကျရှုံးသည်။"
+  },
+  "2910c67a0182": {
+    "en": "The factor cancels.",
+    "my": "factor ချေပျက်သည်။"
+  },
+  "a354d489880f": {
+    "en": "The limit exists.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) ရှိသည်။"
+  },
+  "cce05321e095": {
+    "en": "A hole at \\((2,4)\\).",
+    "my": "\\((2,4)\\) တွင် အပေါက်။"
+  },
+  "8eba4d8a98e0": {
+    "en": "Find \\(c\\) so that \\(f(x)=\\begin{cases}cx^2+2x,&x<2\\\\x^3-cx,&x\\ge2\\end{cases}\\) is continuous everywhere.",
+    "my": "\\(f(x)=\\begin{cases}cx^2+2x,&x<2\\\\x^3-cx,&x\\ge2\\end{cases}\\) သည် နေရာတိုင်းတွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်စေရန် \\(c\\) ကို ရှာပါ။"
+  },
+  "563a4665fc70": {
+    "en": "<p>Both pieces must give the same value at \\(x=2\\).</p>",
+    "my": "<p>အပိုင်းနှစ်ခုစလုံးသည် \\(x=2\\) တွင် တန်ဖိုး တူရမည်။</p>"
+  },
+  "b83eb5ad79b5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Left piece at 2.</p>\\[\\displaystyle \\lim_{x\\to2^-}=4c+4\\]<p><strong>Step 2.</strong> Right piece at 2.</p>\\[\\displaystyle \\lim_{x\\to2^+}=f(2)=8-2c\\]<p><strong>Step 3.</strong> Continuity: set them equal.</p>\\[\\displaystyle 4c+4=8-2c\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle 6c=4\\Rightarrow c=\\tfrac23\\]<p><strong>What you found:</strong></p><ul><li>\\(c=\\tfrac23\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 2 တွင် ဘယ်အပိုင်း။</p>\\[\\displaystyle \\lim_{x\\to2^-}=4c+4\\]<p><strong>အဆင့် ၂။</strong> 2 တွင် ညာအပိုင်း။</p>\\[\\displaystyle \\lim_{x\\to2^+}=f(2)=8-2c\\]<p><strong>အဆင့် ၃။</strong> continuity (ပြတ်တောက်မှုမရှိခြင်း)— ၎င်းတို့ကို ညီအောင် ထားပါ။</p>\\[\\displaystyle 4c+4=8-2c\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle 6c=4\\Rightarrow c=\\tfrac23\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(c=\\tfrac23\\)</li></ul></div>"
+  },
+  "d04eb025a3a3": {
+    "en": "Left piece at 2.",
+    "my": "2 တွင် ဘယ်အပိုင်း။"
+  },
+  "ab205ee070a5": {
+    "en": "Right piece at 2.",
+    "my": "2 တွင် ညာအပိုင်း။"
+  },
+  "c9c329431c78": {
+    "en": "Continuity: set them equal.",
+    "my": "continuity (ပြတ်တောက်မှုမရှိခြင်း)— ၎င်းတို့ကို ညီအောင် ထားပါ။"
+  },
+  "a54e53a002a7": {
+    "en": "Is \\(f(x)=\\begin{cases}\\dfrac{x^2-x}{x^2-1},&x\\ne1\\\\1,&x=1\\end{cases}\\) continuous at \\(x=1\\)?",
+    "my": "\\(f(x)=\\begin{cases}\\dfrac{x^2-x}{x^2-1},&x\\ne1\\\\1,&x=1\\end{cases}\\) သည် \\(x=1\\) တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်သလား။"
+  },
+  "5edd10508e26": {
+    "en": "<p>Run the three checks. Factor to find the limit.</p>",
+    "my": "<p>စစ်ချက် သုံးခုကို လုပ်ပါ။ limit (ကန့်သတ်တန်ဖိုး) ရှာရန် factor ခွဲပါ။</p>"
+  },
+  "b3d524994a98": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Check 1: defined.</p>\\[\\displaystyle f(1)=1\\]<p><strong>Step 2.</strong> Factor and cancel.</p>\\[\\displaystyle \\frac{x(x-1)}{(x-1)(x+1)}=\\frac{x}{x+1}\\]<p><strong>Step 3.</strong> Check 2: the limit exists.</p>\\[\\displaystyle \\lim_{x\\to1}f(x)=\\tfrac12\\]<p><strong>Step 4.</strong> Check 3 fails.</p>\\[\\displaystyle \\tfrac12\\ne1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{not continuous: }\\lim=\\tfrac12\\ne f(1)=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> စစ်ချက် ၁— သတ်မှတ်ထားသည်။</p>\\[\\displaystyle f(1)=1\\]<p><strong>အဆင့် ၂။</strong> factor ခွဲ၍ ချေပါ။</p>\\[\\displaystyle \\frac{x(x-1)}{(x-1)(x+1)}=\\frac{x}{x+1}\\]<p><strong>အဆင့် ၃။</strong> စစ်ချက် ၂— limit (ကန့်သတ်တန်ဖိုး) ရှိသည်။</p>\\[\\displaystyle \\lim_{x\\to1}f(x)=\\tfrac12\\]<p><strong>အဆင့် ၄။</strong> စစ်ချက် ၃ ကျရှုံးသည်။</p>\\[\\displaystyle \\tfrac12\\ne1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{not continuous: }\\lim=\\tfrac12\\ne f(1)=1\\)</li></ul></div>"
+  },
+  "518f5e43198f": {
+    "en": "<p>The limit is \\(\\frac12\\) but \\(f(1)=1\\): not continuous (removable).</p><p class=\"ans\">No</p>",
+    "my": "<p>limit (ကန့်သတ်တန်ဖိုး) သည် \\(\\frac12\\) ဖြစ်သော်လည်း \\(f(1)=1\\)— continuous (ပြတ်တောက်မှုမရှိသော) မဟုတ် (removable)။</p><p class=\"ans\">မဟုတ်ပါ</p>"
+  },
+  "0715d57b7f77": {
+    "en": "Check 1: defined.",
+    "my": "စစ်ချက် ၁— သတ်မှတ်ထားသည်။"
+  },
+  "ef179483bfc6": {
+    "en": "Check 2: the limit exists.",
+    "my": "စစ်ချက် ၂— limit (ကန့်သတ်တန်ဖိုး) ရှိသည်။"
+  },
+  "856603535b9b": {
+    "en": "Check 3 fails.",
+    "my": "စစ်ချက် ၃ ကျရှုံးသည်။"
+  },
+  "d5ed3d6c7766": {
+    "en": "Use the Intermediate Value Theorem to show \\(x^3+x-1=0\\) has a root in \\((0,1)\\).",
+    "my": "Intermediate Value Theorem (အလယ်တန်ဖိုး သီအိုရီ) ကို သုံး၍ \\(x^3+x-1=0\\) တွင် \\((0,1)\\) ထဲ၌ root ရှိကြောင်း ပြပါ။"
+  },
+  "a7d1473b857a": {
+    "en": "<p>Check the sign of \\(f\\) at each end, and say why \\(f\\) is continuous.</p>",
+    "my": "<p>အစွန်းတစ်ဖက်စီတွင် \\(f\\) ၏ လက္ခဏာကို စစ်ပြီး \\(f\\) သည် ဘာကြောင့် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်သည်ကို ပြောပါ။</p>"
+  },
+  "f27a4ba2b3f8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Always state continuity: it's a hypothesis.</p>\\[\\displaystyle \\begin{gathered}f(x)=x^3+x-1\\text{ is a polynomial}\\\\\\Rightarrow\\text{continuous on }[0,1]\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(0)=-1<0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f(1)=1>0\\]<p><strong>Step 4.</strong> IVT.</p>\\[\\displaystyle \\begin{gathered}0\\text{ is between }f(0)\\text{ and }f(1)\\\\\\Rightarrow f(c)=0\\text{ for some }c\\in(0,1)\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(0)<0<f(1)\\Rightarrow\\text{root in }(0,1)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> continuity (ပြတ်တောက်မှုမရှိခြင်း) ကို အမြဲ ဖော်ပြပါ— ၎င်းသည် ကြိုတင်လိုအပ်ချက် ဖြစ်သည်။</p>\\[\\displaystyle \\begin{gathered}f(x)=x^3+x-1\\text{ is a polynomial}\\\\\\Rightarrow\\text{continuous on }[0,1]\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(0)=-1<0\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f(1)=1>0\\]<p><strong>အဆင့် ၄။</strong> IVT။</p>\\[\\displaystyle \\begin{gathered}0\\text{ is between }f(0)\\text{ and }f(1)\\\\\\Rightarrow f(c)=0\\text{ for some }c\\in(0,1)\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(0)<0<f(1)\\Rightarrow\\text{root in }(0,1)\\)</li></ul></div>"
+  },
+  "9652714fdc42": {
+    "en": "<p>\\(f\\) is continuous, \\(f(0)=-1<0<1=f(1)\\), so by the IVT there is \\(c\\in(0,1)\\) with \\(f(c)=0\\).</p><p class=\"ans\">Shown by the IVT</p>",
+    "my": "<p>\\(f\\) သည် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\(f(0)=-1<0<1=f(1)\\) ဖြစ်၍ IVT အရ \\(f(c)=0\\) ဖြစ်စေသော \\(c\\in(0,1)\\) ရှိသည်။</p><p class=\"ans\">IVT ဖြင့် ပြပြီး</p>"
+  },
+  "bff3cb9787e5": {
+    "en": "Always state continuity: it's a hypothesis.",
+    "my": "continuity (ပြတ်တောက်မှုမရှိခြင်း) ကို အမြဲ ဖော်ပြပါ— ၎င်းသည် ကြိုတင်လိုအပ်ချက် ဖြစ်သည်။"
+  },
+  "d31a253807cf": {
+    "en": "IVT.",
+    "my": "IVT။"
+  },
+  "17e85224181c": {
+    "en": "Show that \\(\\cos x=x\\) has a solution in \\((0,\\frac\\pi2)\\).",
+    "my": "\\(\\cos x=x\\) တွင် \\((0,\\frac\\pi2)\\) ထဲ၌ အဖြေ ရှိကြောင်း ပြပါ။"
+  },
+  "ec7ea7355ad5": {
+    "en": "<p>Move everything to one side: \\(f(x)=\\cos x-x\\).</p>",
+    "my": "<p>အားလုံးကို တစ်ဖက်သို့ ရွှေ့ပါ— \\(f(x)=\\cos x-x\\)။</p>"
+  },
+  "e9766a9e1248": {
+    "en": "<p>\\(f(x)=\\cos x-x\\) is continuous with \\(f(0)=1>0\\) and \\(f(\\frac\\pi2)=-\\frac\\pi2<0\\). By the IVT it has a zero, which solves \\(\\cos x=x\\).</p><p class=\"ans\">Shown by the IVT</p>",
+    "my": "<p>\\(f(x)=\\cos x-x\\) သည် \\(f(0)=1>0\\) နှင့် \\(f(\\frac\\pi2)=-\\frac\\pi2<0\\) ရှိသော continuous (ပြတ်တောက်မှုမရှိသော) function (ဖန်ရှင်) ဖြစ်သည်။ IVT အရ ၎င်းတွင် သုည တစ်ခု ရှိပြီး ၎င်းသည် \\(\\cos x=x\\) ကို ဖြေရှင်းသည်။</p><p class=\"ans\">IVT ဖြင့် ပြပြီး</p>"
+  },
+  "01b95cc197ad": {
+    "en": "Use continuity to evaluate \\(\\displaystyle\\lim_{x\\to\\pi}\\sin(x+\\sin x)\\).",
+    "my": "continuity (ပြတ်တောက်မှုမရှိခြင်း) ကို သုံး၍ \\(\\displaystyle\\lim_{x\\to\\pi}\\sin(x+\\sin x)\\) ကို တွက်ပါ။"
+  },
+  "8661edfc01b3": {
+    "en": "<p>Sine is continuous, so you can plug in.</p>",
+    "my": "<p>sine သည် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်၍ အစားသွင်းနိုင်သည်။</p>"
+  },
+  "67ab7f0dba9e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Compositions of continuous functions are continuous.</p>\\[\\displaystyle \\sin(\\pi+\\sin\\pi)\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\sin(\\pi+0)=\\sin\\pi=0\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> continuous (ပြတ်တောက်မှုမရှိသော) function (ဖန်ရှင်) များကို ပေါင်းစပ်ထားလျှင် (composition) continuous ဖြစ်သည်။</p>\\[\\displaystyle \\sin(\\pi+\\sin\\pi)\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =\\sin(\\pi+0)=\\sin\\pi=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(0\\)</li></ul></div>"
+  },
+  "dcfa90967ec8": {
+    "en": "Compositions of continuous functions are continuous.",
+    "my": "continuous (ပြတ်တောက်မှုမရှိသော) function (ဖန်ရှင်) များကို ပေါင်းစပ်ထားလျှင် (composition) continuous ဖြစ်သည်။"
+  },
+  "6fe674a55eb5": {
+    "en": "State continuity for the IVT",
+    "my": "IVT အတွက် continuity (ပြတ်တောက်မှုမရှိခြင်း) ကို ဖော်ပြပါ"
+  },
+  "7b60b0521078": {
+    "en": "<p>Graders look for “\\(f\\) is continuous on \\([a,b]\\)”. Without it the IVT argument is incomplete.</p>",
+    "my": "<p>စစ်ဆေးသူများသည် “\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်သည်” ကို ရှာသည်။ ၎င်းမပါလျှင် IVT ဆင်ခြေ မပြည့်စုံပါ။</p>"
+  },
+  "e2f48a94514b": {
+    "en": "Three checks, every time",
+    "my": "စစ်ချက် သုံးခု၊ အကြိမ်တိုင်း"
+  },
+  "2a94fcea1124": {
+    "en": "<p>“Continuous” needs all three: defined, limit exists, equal. Show each one.</p>",
+    "my": "<p>“continuous (ပြတ်တောက်မှုမရှိသော)” သည် သုံးခုစလုံး လိုသည်— သတ်မှတ်ထားသည်၊ limit (ကန့်သတ်တန်ဖိုး) ရှိသည်၊ ညီသည်။ တစ်ခုချင်းကို ပြပါ။</p>"
+  }
+}

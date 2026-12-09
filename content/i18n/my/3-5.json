@@ -1,0 +1,242 @@
+{
+  "f89f28f7b69a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle 2x+2yy'=0\\Rightarrow y'=-\\frac{x}{y}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'(3,4)=-\\frac34\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y-4=-\\tfrac34(x-3)\\]<p><strong>Step 4.</strong> \\(4+\\tfrac94=\\tfrac{25}4\\).</p>\\[\\displaystyle y=-\\tfrac34x+\\tfrac{25}{4}\\]<p><strong>What you found:</strong></p><ul><li>\\(m=-3/4\\)</li><li>\\(\\text{line}:\\ y=-\\tfrac34x+\\tfrac{25}4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle 2x+2yy'=0\\Rightarrow y'=-\\frac{x}{y}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle y'(3,4)=-\\frac34\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y-4=-\\tfrac34(x-3)\\]<p><strong>အဆင့် ၄။</strong> \\(4+\\tfrac94=\\tfrac{25}4\\).</p>\\[\\displaystyle y=-\\tfrac34x+\\tfrac{25}{4}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=-3/4\\)</li><li>\\(\\text{line}:\\ y=-\\tfrac34x+\\tfrac{25}4\\)</li></ul></div>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "bb7f0ef37c94": {
+    "en": "Implicit Differentiation",
+    "my": "implicit differentiation (သွယ်ဝိုက် differentiation)"
+  },
+  "b97eeb91f5bc": {
+    "en": "Finding slopes on curves you can't (or don't want to) solve for y.",
+    "my": "y အတွက် ဖြေရှင်း၍ မရသော (သို့မဟုတ် မဖြေရှင်းချင်သော) မျဉ်းကွေးများပေါ်တွင် slope (လျှောစောက်) ရှာခြင်း။"
+  },
+  "d26b8669703c": {
+    "en": "<p>A curve like \\(x^3+y^3=6xy\\) isn't a function \\(y=f(x)\\), but near most points it <em>looks</em> like one. So treat \\(y\\) as an unknown function of \\(x\\) and differentiate both sides with respect to \\(x\\).</p>\n<p class=\"callout\"><strong>The one rule:</strong> every time you differentiate something with \\(y\\) in it, the chain rule attaches a factor of \\(y'\\). So \\(\\frac{d}{dx}(y^3)=3y^2\\,y'\\), \\(\\frac{d}{dx}(\\sin y)=\\cos y\\,y'\\), and \\(\\frac{d}{dx}(xy)=y+x\\,y'\\) (product rule).</p>\n<p><strong>Recipe:</strong></p>\n<ol class=\"steps\">\n<li>Differentiate both sides with respect to \\(x\\). Attach \\(y'\\) to every \\(y\\)-term.</li>\n<li>Move all \\(y'\\) terms to one side, everything else to the other.</li>\n<li>Factor out \\(y'\\) and divide.</li>\n</ol>",
+    "my": "<p>\\(x^3+y^3=6xy\\) ကဲ့သို့ မျဉ်းကွေးသည် function (ဖန်ရှင်) \\(y=f(x)\\) မဟုတ်သော်လည်း အမှတ်အများစု၏ အနီးတွင် function တစ်ခုနှင့် <em>တူ</em>သည်။ ထို့ကြောင့် \\(y\\) ကို \\(x\\) ၏ မသိသော function အဖြစ် သဘောထား၍ ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။</p>\n<p class=\"callout\"><strong>စည်းမျဉ်း တစ်ခုတည်း—</strong> \\(y\\) ပါသော အရာကို differentiate လုပ်တိုင်း chain rule (ကွင်းဆက် စည်းမျဉ်း) က factor \\(y'\\) ကို တွဲပေးသည်။ ထို့ကြောင့် \\(\\frac{d}{dx}(y^3)=3y^2\\,y'\\)၊ \\(\\frac{d}{dx}(\\sin y)=\\cos y\\,y'\\) နှင့် \\(\\frac{d}{dx}(xy)=y+x\\,y'\\) (product rule (မြှောက်လဒ် စည်းမျဉ်း))။</p>\n<p><strong>နည်းလမ်း—</strong></p>\n<ol class=\"steps\">\n<li>ဘက်နှစ်ဖက်စလုံးကို \\(x\\) နှင့်ပတ်သက်၍ differentiate လုပ်ပါ။ \\(y\\)-term တိုင်းတွင် \\(y'\\) ကို တွဲပါ။</li>\n<li>\\(y'\\) term အားလုံးကို တစ်ဖက်သို့၊ ကျန်အားလုံးကို အခြားတစ်ဖက်သို့ ရွှေ့ပါ။</li>\n<li>\\(y'\\) ကို factor ထုတ်ပြီး စားပါ။</li>\n</ol>"
+  },
+  "3e43d89a4b69": {
+    "en": "<div class=\"lab-head\"><h4>Tangent lines on implicit curves</h4><span class=\"tag\">Lab 7 · drag the point along the curve</span></div>\n<div class=\"controls\">\n<label for=\"imp-c\">curve\n        <select id=\"imp-c\">\n<option value=\"circle\">circle x² + y² = 25</option>\n<option value=\"folium\">folium x³ + y³ = 6xy</option>\n<option value=\"ellipse\">ellipse x² − xy + y² = 3</option>\n<option value=\"kampyle\">kampyle y² = 5x⁴ − x²</option>\n<option value=\"wild\">sin(x + y) = y² cos x</option>\n</select>\n</label>\n</div>\n<canvas aria-label=\"Implicitly defined curve with draggable tangent line\" class=\"square\"></canvas>\n<div class=\"readout\">\n<div>point (x, y)<b class=\"c-f\" id=\"imp-p\">–</b></div>\n<div>dy/dx formula<b id=\"imp-f\" style=\"font-size:14px\">–</b></div>\n<div>slope here<b class=\"c-t\" id=\"imp-m\">–</b></div>\n</div>\n<p class=\"note\">When the denominator of dy/dx is 0, the tangent is vertical. When the numerator is 0, it is horizontal.</p>",
+    "my": "<div class=\"lab-head\"><h4>implicit မျဉ်းကွေးများပေါ်ရှိ tangent line (ထိမျဉ်း) များ</h4><span class=\"tag\">Lab 7 · မျဉ်းကွေးတစ်လျှောက် အမှတ်ကို ဆွဲပါ</span></div>\n<div class=\"controls\">\n<label for=\"imp-c\">မျဉ်းကွေး <select id=\"imp-c\"> <option value=\"circle\">စက်ဝိုင်း x² + y² = 25</option> <option value=\"folium\">folium x³ + y³ = 6xy</option> <option value=\"ellipse\">ellipse x² − xy + y² = 3</option> <option value=\"kampyle\">kampyle y² = 5x⁴ − x²</option> <option value=\"wild\">sin(x + y) = y² cos x</option> </select> </label>\n</div>\n<canvas aria-label=\"Implicitly defined curve with draggable tangent line\" class=\"square\"></canvas>\n<div class=\"readout\">\n<div>အမှတ် (x, y)<b class=\"c-f\" id=\"imp-p\">–</b></div>\n<div>dy/dx ပုံသေနည်း<b id=\"imp-f\" style=\"font-size:14px\">–</b></div>\n<div>ဤနေရာရှိ slope (လျှောစောက်)<b class=\"c-t\" id=\"imp-m\">–</b></div>\n</div>\n<p class=\"note\">dy/dx ၏ ပိုင်းခြေ 0 ဖြစ်လျှင် tangent (ထိမျဉ်း) သည် ဒေါင်လိုက် ဖြစ်သည်။ numerator (ပိုင်းဝေ) 0 ဖြစ်လျှင် ရေပြင်ညီ ဖြစ်သည်။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "fe1efa2f4b09": {
+    "en": "Example · folium of Descartes (Stewart Ex. 2)",
+    "my": "ဥပမာ · folium of Descartes (Stewart Ex. 2)"
+  },
+  "b50cf55d89fb": {
+    "en": "<p>Find \\(y'\\) for \\(x^3+y^3=6xy\\) and the tangent line at \\((3,3)\\).</p>\n<ol class=\"steps\">\n<li>Differentiate: \\(3x^2+3y^2y'=6y+6xy'\\). <span class=\"why\">Right side used the product rule on \\(6xy\\).</span></li>\n<li>Collect \\(y'\\): \\(3y^2y'-6xy'=6y-3x^2\\).</li>\n<li>Factor and divide (and cancel 3): \\(y'=\\dfrac{2y-x^2}{y^2-2x}\\).</li>\n<li>At \\((3,3)\\): \\(y'=\\dfrac{6-9}{9-6}=-1\\). Tangent: \\(y-3=-(x-3)\\Rightarrow x+y=6\\).</li>\n</ol>",
+    "my": "<p>\\(x^3+y^3=6xy\\) အတွက် \\(y'\\) ကို ရှာပြီး \\((3,3)\\) ရှိ tangent line (ထိမျဉ်း) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>differentiate လုပ်ပါ— \\(3x^2+3y^2y'=6y+6xy'\\)။ <span class=\"why\">ညာဘက်သည် \\(6xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) သုံးထားသည်။</span></li>\n<li>\\(y'\\) ကို စုပါ— \\(3y^2y'-6xy'=6y-3x^2\\)။</li>\n<li>factor ခွဲ၍ စားပါ (3 ကိုလည်း ချေပါ)— \\(y'=\\dfrac{2y-x^2}{y^2-2x}\\)။</li>\n<li>\\((3,3)\\) တွင်— \\(y'=\\dfrac{6-9}{9-6}=-1\\)။ tangent (ထိမျဉ်း)— \\(y-3=-(x-3)\\Rightarrow x+y=6\\)။</li>\n</ol>"
+  },
+  "cc3431fe2f56": {
+    "en": "Example · second derivative (§3.5 #39)",
+    "my": "ဥပမာ · ဒုတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (§3.5 #39)"
+  },
+  "5cff076e3c66": {
+    "en": "<p>Find \\(y''\\) for \\(x^2+4y^2=4\\).</p>\n<ol class=\"steps\">\n<li>\\(2x+8yy'=0\\Rightarrow y'=-\\dfrac{x}{4y}\\).</li>\n<li>Quotient rule on \\(y'\\), remembering \\(y\\) is a function: \\(y''=-\\dfrac{4y\\cdot1-x\\cdot4y'}{16y^2}\\).</li>\n<li>Substitute \\(y'=-\\frac{x}{4y}\\): \\(y''=-\\dfrac{4y+\\frac{x^2}{y}}{16y^2}=-\\dfrac{4y^2+x^2}{16y^3}\\).</li>\n<li><span class=\"why\">Use the original equation: \\(x^2+4y^2=4\\).</span> \\(y''=-\\dfrac{4}{16y^3}=-\\dfrac{1}{4y^3}\\).</li>\n</ol>",
+    "my": "<p>\\(x^2+4y^2=4\\) အတွက် \\(y''\\) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>\\(2x+8yy'=0\\Rightarrow y'=-\\dfrac{x}{4y}\\).</li>\n<li>\\(y\\) သည် function (ဖန်ရှင်) ဖြစ်ကြောင်း သတိရလျက် \\(y'\\) တွင် quotient rule (စားလဒ် စည်းမျဉ်း)— \\(y''=-\\dfrac{4y\\cdot1-x\\cdot4y'}{16y^2}\\)။</li>\n<li>\\(y'=-\\frac{x}{4y}\\) ကို အစားသွင်းပါ— \\(y''=-\\dfrac{4y+\\frac{x^2}{y}}{16y^2}=-\\dfrac{4y^2+x^2}{16y^3}\\)။</li>\n<li><span class=\"why\">မူလ ညီမျှခြင်းကို သုံးပါ— \\(x^2+4y^2=4\\)။</span> \\(y''=-\\dfrac{4}{16y^3}=-\\dfrac{1}{4y^3}\\)။</li>\n</ol>"
+  },
+  "681d1b6ba7fd": {
+    "en": "Find \\(y'\\) for \\(5x^2-y^3=7\\) implicitly.",
+    "my": "\\(5x^2-y^3=7\\) အတွက် \\(y'\\) ကို implicit နည်းဖြင့် ရှာပါ။"
+  },
+  "eade918c73eb": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differentiate both sides; \\(y^3\\) gives \\(3y^2y'\\).</p>\\[\\displaystyle 10x-3y^2y'=0\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle 3y^2y'=10x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=\\frac{10x}{3y^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{10x}{3y^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ၊ \\(y^3\\) က \\(3y^2y'\\) ကို ပေးသည်။</p>\\[\\displaystyle 10x-3y^2y'=0\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle 3y^2y'=10x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=\\frac{10x}{3y^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{10x}{3y^2}\\)</li></ul></div>"
+  },
+  "4b0637e9cfe2": {
+    "en": "Differentiate both sides; \\(y^3\\) gives \\(3y^2y'\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ၊ \\(y^3\\) က \\(3y^2y'\\) ကို ပေးသည်။"
+  },
+  "b209770884f1": {
+    "en": "Find \\(dy/dx\\) for \\(x^2-4xy+y^2=4\\).",
+    "my": "\\(x^2-4xy+y^2=4\\) အတွက် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "a13307ea441b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(4xy\\).</p>\\[\\displaystyle 2x-4(y+xy')+2yy'=0\\]<p><strong>Step 2.</strong> Distribute the \\(-4\\).</p>\\[\\displaystyle 2x-4y-4xy'+2yy'=0\\]<p><strong>Step 3.</strong> Collect the \\(y'\\) terms, factor.</p>\\[\\displaystyle y'(2y-4x)=4y-2x\\]<p><strong>Step 4.</strong> Divide, and cancel a 2.</p>\\[\\displaystyle y'=\\frac{2y-x}{y-2x}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2y-x}{y-2x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(4xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle 2x-4(y+xy')+2yy'=0\\]<p><strong>အဆင့် ၂။</strong> \\(-4\\) ကို ဖြန့်ပါ။</p>\\[\\displaystyle 2x-4y-4xy'+2yy'=0\\]<p><strong>အဆင့် ၃။</strong> \\(y'\\) term များကို စုပြီး factor ခွဲပါ။</p>\\[\\displaystyle y'(2y-4x)=4y-2x\\]<p><strong>အဆင့် ၄။</strong> စားပြီး 2 ကို ချေပါ။</p>\\[\\displaystyle y'=\\frac{2y-x}{y-2x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2y-x}{y-2x}\\)</li></ul></div>"
+  },
+  "10f2ee7fb591": {
+    "en": "Product rule on \\(4xy\\).",
+    "my": "\\(4xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "0f1a9279492e": {
+    "en": "Distribute the \\(-4\\).",
+    "my": "\\(-4\\) ကို ဖြန့်ပါ။"
+  },
+  "32b26e3dcda4": {
+    "en": "Collect the \\(y'\\) terms, factor.",
+    "my": "\\(y'\\) term များကို စုပြီး factor ခွဲပါ။"
+  },
+  "085b0bda98ab": {
+    "en": "Divide, and cancel a 2.",
+    "my": "စားပြီး 2 ကို ချေပါ။"
+  },
+  "52621822538a": {
+    "en": "Find \\(dy/dx\\) for \\(x^4+x^2y^2+y^3=5\\).",
+    "my": "\\(x^4+x^2y^2+y^3=5\\) အတွက် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "2305328c8567": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(x^2y^2\\); chain rule on \\(y^3\\).</p>\\[\\displaystyle 4x^3+(2xy^2+2x^2yy')+3y^2y'=0\\]<p><strong>Step 2.</strong> Collect and factor.</p>\\[\\displaystyle y'(2x^2y+3y^2)=-(4x^3+2xy^2)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=-\\frac{4x^3+2xy^2}{2x^2y+3y^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-\\frac{4x^3+2xy^2}{2x^2y+3y^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x^2y^2\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(y^3\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle 4x^3+(2xy^2+2x^2yy')+3y^2y'=0\\]<p><strong>အဆင့် ၂။</strong> စုပြီး factor ခွဲပါ။</p>\\[\\displaystyle y'(2x^2y+3y^2)=-(4x^3+2xy^2)\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=-\\frac{4x^3+2xy^2}{2x^2y+3y^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-\\frac{4x^3+2xy^2}{2x^2y+3y^2}\\)</li></ul></div>"
+  },
+  "a58ca547ccbd": {
+    "en": "Product rule on \\(x^2y^2\\); chain rule on \\(y^3\\).",
+    "my": "\\(x^2y^2\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(y^3\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "8c54f6bb5c13": {
+    "en": "Collect and factor.",
+    "my": "စုပြီး factor ခွဲပါ။"
+  },
+  "7241898267e2": {
+    "en": "Find \\(dy/dx\\) for \\(xe^y=x-y\\).",
+    "my": "\\(xe^y=x-y\\) အတွက် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "a84e5db42a87": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(xe^y\\); \\((e^y)'=e^yy'\\).</p>\\[\\displaystyle e^y+xe^yy'=1-y'\\]<p><strong>Step 2.</strong> Move all \\(y'\\) terms left.</p>\\[\\displaystyle y'(xe^y+1)=1-e^y\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=\\frac{1-e^y}{1+xe^y}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{1-e^y}{1+xe^y}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(xe^y\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((e^y)'=e^yy'\\)။</p>\\[\\displaystyle e^y+xe^yy'=1-y'\\]<p><strong>အဆင့် ၂။</strong> \\(y'\\) term အားလုံးကို ဘယ်ဘက်သို့ ရွှေ့ပါ။</p>\\[\\displaystyle y'(xe^y+1)=1-e^y\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=\\frac{1-e^y}{1+xe^y}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{1-e^y}{1+xe^y}\\)</li></ul></div>"
+  },
+  "b2cc88710e05": {
+    "en": "Product rule on \\(xe^y\\); \\((e^y)'=e^yy'\\).",
+    "my": "\\(xe^y\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((e^y)'=e^yy'\\)။"
+  },
+  "711e8b7c962d": {
+    "en": "Move all \\(y'\\) terms left.",
+    "my": "\\(y'\\) term အားလုံးကို ဘယ်ဘက်သို့ ရွှေ့ပါ။"
+  },
+  "1a2b4190f20e": {
+    "en": "Find \\(dy/dx\\) for \\(\\sin x+\\cos y=2x-3y\\).",
+    "my": "\\(\\sin x+\\cos y=2x-3y\\) အတွက် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "641052ada30e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\((\\cos y)'=-\\sin y\\cdot y'\\).</p>\\[\\displaystyle \\cos x-\\sin y\\,y'=2-3y'\\]<p><strong>Step 2.</strong> Collect the \\(y'\\) terms.</p>\\[\\displaystyle y'(3-\\sin y)=2-\\cos x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=\\frac{2-\\cos x}{3-\\sin y}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2-\\cos x}{3-\\sin y}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\((\\cos y)'=-\\sin y\\cdot y'\\).</p>\\[\\displaystyle \\cos x-\\sin y\\,y'=2-3y'\\]<p><strong>အဆင့် ၂။</strong> \\(y'\\) term များကို စုပါ။</p>\\[\\displaystyle y'(3-\\sin y)=2-\\cos x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=\\frac{2-\\cos x}{3-\\sin y}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2-\\cos x}{3-\\sin y}\\)</li></ul></div>"
+  },
+  "ee1765acd7f0": {
+    "en": "Collect the \\(y'\\) terms.",
+    "my": "\\(y'\\) term များကို စုပါ။"
+  },
+  "42fbf67ee9f2": {
+    "en": "Find \\(dy/dx\\) for \\(y\\cos x=x^2+y^2\\).",
+    "my": "\\(y\\cos x=x^2+y^2\\) အတွက် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "6cb69cbd1b0b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(y\\cos x\\).</p>\\[\\displaystyle y'\\cos x-y\\sin x=2x+2yy'\\]<p><strong>Step 2.</strong> Collect and factor.</p>\\[\\displaystyle y'(\\cos x-2y)=2x+y\\sin x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=\\frac{2x+y\\sin x}{\\cos x-2y}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{2x+y\\sin x}{\\cos x-2y}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(y\\cos x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'\\cos x-y\\sin x=2x+2yy'\\]<p><strong>အဆင့် ၂။</strong> စုပြီး factor ခွဲပါ။</p>\\[\\displaystyle y'(\\cos x-2y)=2x+y\\sin x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=\\frac{2x+y\\sin x}{\\cos x-2y}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{2x+y\\sin x}{\\cos x-2y}\\)</li></ul></div>"
+  },
+  "0e0987d22479": {
+    "en": "Product rule on \\(y\\cos x\\).",
+    "my": "\\(y\\cos x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "89037b9f3a02": {
+    "en": "If \\(f(x)+x^2[f(x)]^3=10\\) and \\(f(1)=2\\), find \\(f'(1)\\).",
+    "my": "\\(f(x)+x^2[f(x)]^3=10\\) နှင့် \\(f(1)=2\\) ဖြစ်လျှင် \\(f'(1)\\) ကို ရှာပါ။"
+  },
+  "685f23130af1": {
+    "en": "<p>Differentiate, then plug in \\(x=1\\), \\(f(1)=2\\) <em>before</em> solving. It's just a linear equation in \\(f'(1)\\).</p>",
+    "my": "<p>differentiate လုပ်ပြီး မဖြေရှင်း<em>မီ</em> \\(x=1\\)၊ \\(f(1)=2\\) ကို အစားသွင်းပါ။ ၎င်းသည် \\(f'(1)\\) ပါသော linear ညီမျှခြင်း တစ်ခုသာ ဖြစ်သည်။</p>"
+  },
+  "74ae6eae08a1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(x^2[f]^3\\), chain rule on \\([f]^3\\).</p>\\[\\displaystyle f'(x)+2x[f(x)]^3+3x^2[f(x)]^2f'(x)=0\\]<p><strong>Step 2.</strong> Plug in before solving.</p>\\[\\begin{gathered}\\displaystyle x=1\\\\\\displaystyle f(1)=2:\\ f'(1)+2(8)+3(4)f'(1)=0\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 13f'(1)=-16\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f'(1)=-\\frac{16}{13}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(1)=-16/13\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x^2[f]^3\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\([f]^3\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'(x)+2x[f(x)]^3+3x^2[f(x)]^2f'(x)=0\\]<p><strong>အဆင့် ၂။</strong> မဖြေရှင်းမီ အစားသွင်းပါ။</p>\\[\\begin{gathered}\\displaystyle x=1\\\\\\displaystyle f(1)=2:\\ f'(1)+2(8)+3(4)f'(1)=0\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle 13f'(1)=-16\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle f'(1)=-\\frac{16}{13}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(1)=-16/13\\)</li></ul></div>"
+  },
+  "1ef6cfbc3004": {
+    "en": "<p>\\(f'(x)+2x[f(x)]^3+3x^2[f(x)]^2f'(x)=0\\)</p><p>At \\(x=1\\): \\(f'(1)+2(8)+3(4)f'(1)=0\\Rightarrow13f'(1)=-16\\)</p><p class=\"ans\">\\(f'(1)=-\\dfrac{16}{13}\\)</p>",
+    "my": "<p>\\(f'(x)+2x[f(x)]^3+3x^2[f(x)]^2f'(x)=0\\)</p><p>\\(x=1\\) တွင်— \\(f'(1)+2(8)+3(4)f'(1)=0\\Rightarrow13f'(1)=-16\\)</p><p class=\"ans\">\\(f'(1)=-\\dfrac{16}{13}\\)</p>"
+  },
+  "0afe0d59e801": {
+    "en": "Product rule on \\(x^2[f]^3\\), chain rule on \\([f]^3\\).",
+    "my": "\\(x^2[f]^3\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\([f]^3\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "2935fff3fb0c": {
+    "en": "Plug in before solving.",
+    "my": "မဖြေရှင်းမီ အစားသွင်းပါ။"
+  },
+  "e7cbb1827630": {
+    "en": "Find the tangent line to the kampyle \\(y^2=5x^4-x^2\\) at \\((1,2)\\).",
+    "my": "\\((1,2)\\) တွင် kampyle \\(y^2=5x^4-x^2\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "eac2a84f795a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Differentiate both sides.</p>\\[\\displaystyle 2yy'=20x^3-2x\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'=\\frac{10x^3-x}{y}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'(1,2)=\\frac{10-1}{2}=\\frac92\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y-2=\\tfrac92(x-1)\\Rightarrow y=\\tfrac92x-\\tfrac52\\]<p><strong>What you found:</strong></p><ul><li>\\(m=9/2\\)</li><li>\\(\\text{line}:\\ y=\\tfrac92x-\\tfrac52\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ။</p>\\[\\displaystyle 2yy'=20x^3-2x\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle y'=\\frac{10x^3-x}{y}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'(1,2)=\\frac{10-1}{2}=\\frac92\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle y-2=\\tfrac92(x-1)\\Rightarrow y=\\tfrac92x-\\tfrac52\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=9/2\\)</li><li>\\(\\text{line}:\\ y=\\tfrac92x-\\tfrac52\\)</li></ul></div>"
+  },
+  "494efc06ba9a": {
+    "en": "<p>\\(2yy'=20x^3-2x\\Rightarrow y'=\\dfrac{10x^3-x}{y}\\); at \\((1,2)\\): \\(\\dfrac{9}{2}\\).</p><p class=\"ans\">\\(y=\\tfrac92x-\\tfrac52\\)</p>",
+    "my": "<p>\\(2yy'=20x^3-2x\\Rightarrow y'=\\dfrac{10x^3-x}{y}\\)၊ \\((1,2)\\) တွင်— \\(\\dfrac{9}{2}\\)။</p><p class=\"ans\">\\(y=\\tfrac92x-\\tfrac52\\)</p>"
+  },
+  "1abc9d80e4fd": {
+    "en": "Differentiate both sides.",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို differentiate လုပ်ပါ။"
+  },
+  "5b00cbe887bb": {
+    "en": "Find the tangent line to \\(x^2+y^2=25\\) at \\((3,4)\\).",
+    "my": "\\((3,4)\\) တွင် \\(x^2+y^2=25\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "a047328d2d44": {
+    "en": "Where does \\(x^2-xy+y^2=3\\) have horizontal tangents?",
+    "my": "\\(x^2-xy+y^2=3\\) တွင် ရေပြင်ညီ tangent (ထိမျဉ်း) များ ဘယ်နေရာတွင် ရှိသနည်း။"
+  },
+  "ebff4cf438d0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(xy\\).</p>\\[\\displaystyle 2x-(y+xy')+2yy'=0\\]<p><strong>Step 2.</strong> Collect and solve.</p>\\[\\displaystyle y'=\\frac{y-2x}{2y-x}\\]<p><strong>Step 3.</strong> Horizontal: the top is 0.</p>\\[\\displaystyle y'=0\\Rightarrow y=2x\\]<p><strong>Step 4.</strong> Substitute \\(y=2x\\) into the curve.</p>\\[\\displaystyle x^2-2x^2+4x^2=3\\Rightarrow x^2=1\\]<p><strong>Step 5.</strong> Check the bottom \\(2y-x=\\pm3\\ne0\\). ✓</p>\\[\\displaystyle (1,2)\\ \\text{and}\\ (-1,-2)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{points}:\\ (1,2),\\ (-1,-2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle 2x-(y+xy')+2yy'=0\\]<p><strong>အဆင့် ၂။</strong> စုပြီး ဖြေရှင်းပါ။</p>\\[\\displaystyle y'=\\frac{y-2x}{2y-x}\\]<p><strong>အဆင့် ၃။</strong> ရေပြင်ညီ— အပေါ်ပိုင်း 0 ဖြစ်သည်။</p>\\[\\displaystyle y'=0\\Rightarrow y=2x\\]<p><strong>အဆင့် ၄။</strong> \\(y=2x\\) ကို မျဉ်းကွေးထဲ အစားသွင်းပါ။</p>\\[\\displaystyle x^2-2x^2+4x^2=3\\Rightarrow x^2=1\\]<p><strong>အဆင့် ၅။</strong> အောက်ပိုင်း \\(2y-x=\\pm3\\ne0\\) ကို စစ်ပါ။ ✓</p>\\[\\displaystyle (1,2)\\ \\text{and}\\ (-1,-2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{points}:\\ (1,2),\\ (-1,-2)\\)</li></ul></div>"
+  },
+  "bb44d37228c2": {
+    "en": "<p>\\(2x-y-xy'+2yy'=0\\Rightarrow y'=\\dfrac{y-2x}{2y-x}\\).</p><p>Horizontal: numerator 0 → \\(y=2x\\). Substitute: \\(x^2-2x^2+4x^2=3\\Rightarrow x^2=1\\).</p><p class=\"ans\">\\((1,2)\\) and \\((-1,-2)\\). (Check the denominator \\(2y-x\\ne0\\) there: \\(3\\) and \\(-3\\). ✓)</p>",
+    "my": "<p>\\(2x-y-xy'+2yy'=0\\Rightarrow y'=\\dfrac{y-2x}{2y-x}\\).</p><p>ရေပြင်ညီ— numerator (ပိုင်းဝေ) 0 → \\(y=2x\\)။ အစားသွင်းပါ— \\(x^2-2x^2+4x^2=3\\Rightarrow x^2=1\\)။</p><p class=\"ans\">\\((1,2)\\) နှင့် \\((-1,-2)\\)။ (ထိုနေရာရှိ ပိုင်းခြေ \\(2y-x\\ne0\\) ကို စစ်ပါ— \\(3\\) နှင့် \\(-3\\)။ ✓)</p>"
+  },
+  "513399b982ec": {
+    "en": "Product rule on \\(xy\\).",
+    "my": "\\(xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "43064dbb1b7b": {
+    "en": "Collect and solve.",
+    "my": "စုပြီး ဖြေရှင်းပါ။"
+  },
+  "b15c5ce712ad": {
+    "en": "Horizontal: the top is 0.",
+    "my": "ရေပြင်ညီ— အပေါ်ပိုင်း 0 ဖြစ်သည်။"
+  },
+  "c638192072cc": {
+    "en": "Substitute \\(y=2x\\) into the curve.",
+    "my": "\\(y=2x\\) ကို မျဉ်းကွေးထဲ အစားသွင်းပါ။"
+  },
+  "6c0790c37191": {
+    "en": "Check the bottom \\(2y-x=\\pm3\\ne0\\). ✓",
+    "my": "အောက်ပိုင်း \\(2y-x=\\pm3\\ne0\\) ကို စစ်ပါ။ ✓"
+  },
+  "9547f2fd1548": {
+    "en": "Forgetting y′ on y-terms",
+    "my": "y-term များတွင် y′ ကို မေ့ခြင်း"
+  },
+  "89d054e2dc27": {
+    "en": "<p>\\(\\frac{d}{dx}y^2=2y\\,y'\\), not \\(2y\\). This is the #1 mistake.</p>",
+    "my": "<p>\\(\\frac{d}{dx}y^2=2y\\,y'\\)၊ \\(2y\\) မဟုတ်ပါ။ ဤသည်မှာ နံပါတ် ၁ အမှား ဖြစ်သည်။</p>"
+  },
+  "a80f1a6ea907": {
+    "en": "xy is a product",
+    "my": "xy သည် မြှောက်လဒ် ဖြစ်သည်"
+  },
+  "59367495893b": {
+    "en": "<p>\\(\\frac{d}{dx}(xy)=y+xy'\\). Don't write just \\(y'\\) or \\(1\\cdot y'\\).</p>",
+    "my": "<p>\\(\\frac{d}{dx}(xy)=y+xy'\\)။ \\(y'\\) သို့မဟုတ် \\(1\\cdot y'\\) သာ မရေးပါနှင့်။</p>"
+  },
+  "d5707dfb5b23": {
+    "en": "Constant on the right",
+    "my": "ညာဘက်ရှိ ကိန်းသေ"
+  },
+  "5a7431112ca5": {
+    "en": "<p>The derivative of the 25 in \\(x^2+y^2=25\\) is 0. Don't drop the whole right side when it has variables.</p>",
+    "my": "<p>\\(x^2+y^2=25\\) ရှိ 25 ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။ ညာဘက်တွင် variable များ ပါလျှင် တစ်ဖက်လုံးကို မဖြုတ်ပါနှင့်။</p>"
+  }
+}

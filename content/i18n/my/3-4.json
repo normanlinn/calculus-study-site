@@ -1,0 +1,278 @@
+{
+  "3769ce1761f6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle \\text{outside }\\sin u\\\\\\displaystyle \\text{inside }u=\\cos x\\end{gathered}\\]<p><strong>Step 2.</strong> \\((\\sin u)'=\\cos u\\); \\((\\cos x)'=-\\sin x\\).</p>\\[\\displaystyle y'=\\cos(\\cos x)\\cdot(-\\sin x)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=-\\sin x\\cos(\\cos x)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-\\sin x\\cos(\\cos x)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle \\text{outside }\\sin u\\\\\\displaystyle \\text{inside }u=\\cos x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\((\\sin u)'=\\cos u\\); \\((\\cos x)'=-\\sin x\\).</p>\\[\\displaystyle y'=\\cos(\\cos x)\\cdot(-\\sin x)\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=-\\sin x\\cos(\\cos x)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-\\sin x\\cos(\\cos x)\\)</li></ul></div>"
+  },
+  "99a5fcb8d268": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\).</p>\\[\\displaystyle y'=\\frac{3x^2}{2\\sqrt{1+x^3}}\\]<p><strong>Step 2.</strong> \\(\\sqrt{1+8}=3\\).</p>\\[\\displaystyle y'(2)=\\frac{12}{2\\cdot3}=2\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y-3=2(x-2)\\Rightarrow y=2x-1\\]<p><strong>What you found:</strong></p><ul><li>\\(m=2\\)</li><li>\\(\\text{line}:\\ y=2x-1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\).</p>\\[\\displaystyle y'=\\frac{3x^2}{2\\sqrt{1+x^3}}\\]<p><strong>အဆင့် ၂။</strong> \\(\\sqrt{1+8}=3\\).</p>\\[\\displaystyle y'(2)=\\frac{12}{2\\cdot3}=2\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y-3=2(x-2)\\Rightarrow y=2x-1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=2\\)</li><li>\\(\\text{line}:\\ y=2x-1\\)</li></ul></div>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "8aad42f9afba": {
+    "en": "The Chain Rule",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း)"
+  },
+  "8e2491f7853d": {
+    "en": "Derivatives of functions inside functions. Rates multiply.",
+    "my": "function (ဖန်ရှင်) အတွင်းရှိ function များ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ။ နှုန်းများ မြှောက်သည်။"
+  },
+  "60df94ab577f": {
+    "en": "<span class=\"tag\">Chain Rule</span>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]<p class=\"note\">Derivative of the outside (leave the inside alone) × derivative of the inside.</p>",
+    "my": "<span class=\"tag\">chain rule (ကွင်းဆက် စည်းမျဉ်း)</span>\\[\\big(f(g(x))\\big)'=f'(g(x))\\cdot g'(x)\\]<p class=\"note\">အပြင်ဘက်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (အတွင်းကို မထိပါနှင့်) × အတွင်းဘက်၏ derivative ။</p>"
+  },
+  "d2b87aaebb17": {
+    "en": "<span class=\"tag\">Leibniz form</span>\\[\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}\\]<p class=\"note\">If u changes 3× as fast as x, and y changes 2× as fast as u, y changes 6× as fast as x.</p>",
+    "my": "<span class=\"tag\">Leibniz ပုံစံ</span>\\[\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}\\]<p class=\"note\">u သည် x ထက် ၃ ဆ မြန်မြန် ပြောင်းပြီး y သည် u ထက် ၂ ဆ မြန်မြန် ပြောင်းလျှင် y သည် x ထက် ၆ ဆ မြန်မြန် ပြောင်းသည်။</p>"
+  },
+  "53663c0cab4a": {
+    "en": "<span class=\"tag\">Power + chain</span>\\[\\frac{d}{dx}[g(x)]^n=n[g(x)]^{n-1}g'(x)\\]",
+    "my": "<span class=\"tag\">power + chain</span>\\[\\frac{d}{dx}[g(x)]^n=n[g(x)]^{n-1}g'(x)\\]"
+  },
+  "06650a64e854": {
+    "en": "<span class=\"tag\">Exponential + chain</span>\\[\\frac{d}{dx}e^{g(x)}=e^{g(x)}g'(x)\\]\\[\\frac{d}{dx}a^x=a^x\\ln a\\]",
+    "my": "<span class=\"tag\">exponential + chain</span>\\[\\frac{d}{dx}e^{g(x)}=e^{g(x)}g'(x)\\]\\[\\frac{d}{dx}a^x=a^x\\ln a\\]"
+  },
+  "79821c2f22b4": {
+    "en": "<div class=\"lab-head\"><h4>A nudge travels down the chain</h4><span class=\"tag\">Lab 6 · y = sin(x²)</span></div>\n<canvas aria-label=\"Three number lines x, u equals x squared, y equals sin u, showing how a small change is magnified\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"ch-x\">x <input id=\"ch-x\" max=\"2.2\" min=\"0.2\" step=\"0.01\" type=\"range\" value=\"1.1\"/></label>\n<label for=\"ch-dx\">Δx <input id=\"ch-dx\" max=\"0.3\" min=\"0.005\" step=\"0.005\" type=\"range\" value=\"0.15\"/></label>\n</div>\n<div class=\"readout\">\n<div>Δu / Δx ≈ du/dx = 2x<b class=\"c-f\" id=\"ch-1\">–</b></div>\n<div>Δy / Δu ≈ dy/du = cos u<b class=\"c-d\" id=\"ch-2\">–</b></div>\n<div>product of the two<b class=\"c-t\" id=\"ch-3\">–</b></div>\n<div>exact dy/dx = 2x·cos(x²)<b id=\"ch-4\">–</b></div>\n</div>\n<p class=\"note\">The inner function u = x² stretches the nudge by a factor of 2x. The outer function y = sin u stretches it again by cos u. Total stretch = the product. That is the chain rule.</p>",
+    "my": "<div class=\"lab-head\"><h4>တွန်းအားလေးတစ်ခုသည် ကွင်းဆက်တစ်လျှောက် သွားသည်</h4><span class=\"tag\">Lab 6 · y = sin(x²)</span></div>\n<canvas aria-label=\"Three number lines x, u equals x squared, y equals sin u, showing how a small change is magnified\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"ch-x\">x <input id=\"ch-x\" max=\"2.2\" min=\"0.2\" step=\"0.01\" type=\"range\" value=\"1.1\"/></label>\n<label for=\"ch-dx\">Δx <input id=\"ch-dx\" max=\"0.3\" min=\"0.005\" step=\"0.005\" type=\"range\" value=\"0.15\"/></label>\n</div>\n<div class=\"readout\">\n<div>Δu / Δx ≈ du/dx = 2x<b class=\"c-f\" id=\"ch-1\">–</b></div>\n<div>Δy / Δu ≈ dy/du = cos u<b class=\"c-d\" id=\"ch-2\">–</b></div>\n<div>နှစ်ခု၏ မြှောက်လဒ်<b class=\"c-t\" id=\"ch-3\">–</b></div>\n<div>အတိအကျ dy/dx = 2x·cos(x²)<b id=\"ch-4\">–</b></div>\n</div>\n<p class=\"note\">အတွင်း function (ဖန်ရှင်) u = x² သည် တွန်းအားကို 2x ဆ ဆွဲဆန့်သည်။ အပြင် function y = sin u သည် cos u ဆ ထပ်ဆွဲဆန့်သည်။ စုစုပေါင်း ဆွဲဆန့်မှု = မြှောက်လဒ်။ ဤသည်မှာ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။</p>"
+  },
+  "c39ebb061576": {
+    "en": "How to spot inside vs. outside",
+    "my": "အတွင်းနှင့် အပြင်ကို ဘယ်လို ခွဲခြားမလဲ"
+  },
+  "401e3a3cd377": {
+    "en": "<p>Ask: <em>if I plugged in a number, what would I compute <strong>last</strong>?</em> That's the outer function.</p>\n<ul class=\"steps\">\n<li>\\(\\sqrt{x^3+1}\\): last step is the square root. Outer \\(\\sqrt u\\), inner \\(u=x^3+1\\).</li>\n<li>\\(\\sin^2x=(\\sin x)^2\\): last step is squaring. Outer \\(u^2\\), inner \\(\\sin x\\).</li>\n<li>\\(\\sin(x^2)\\): last step is sin. Outer \\(\\sin u\\), inner \\(x^2\\).</li>\n<li>Long chains peel like an onion: \\(\\big(f(g(h(x)))\\big)'=f'(g(h(x)))\\cdot g'(h(x))\\cdot h'(x)\\).</li>\n</ul>",
+    "my": "<p>မေးပါ— <em>ကိန်းတစ်ခု အစားသွင်းလျှင် <strong>နောက်ဆုံး</strong>တွင် ဘာကို တွက်မည်နည်း။</em> ထိုအရာသည် အပြင် function (ဖန်ရှင်) ဖြစ်သည်။</p>\n<ul class=\"steps\">\n<li>\\(\\sqrt{x^3+1}\\)— နောက်ဆုံးအဆင့်မှာ square root။ အပြင် \\(\\sqrt u\\)၊ အတွင်း \\(u=x^3+1\\)။</li>\n<li>\\(\\sin^2x=(\\sin x)^2\\)— နောက်ဆုံးအဆင့်မှာ နှစ်ထပ်တင်ခြင်း။ အပြင် \\(u^2\\)၊ အတွင်း \\(\\sin x\\)။</li>\n<li>\\(\\sin(x^2)\\)— နောက်ဆုံးအဆင့်မှာ sin။ အပြင် \\(\\sin u\\)၊ အတွင်း \\(x^2\\)။</li>\n<li>ရှည်သော ကွင်းဆက်များကို ကြက်သွန်နီလို အလွှာလိုက် ခွာပါ— \\(\\big(f(g(h(x)))\\big)'=f'(g(h(x)))\\cdot g'(h(x))\\cdot h'(x)\\)။</li>\n</ul>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "57667f764027": {
+    "en": "Example · three layers",
+    "my": "ဥပမာ · အလွှာ သုံးလွှာ"
+  },
+  "fb9a4837c42b": {
+    "en": "<p>Differentiate \\(y=e^{\\sec 3\\theta}\\).</p>\n<ol class=\"steps\">\n<li>Layers: \\(e^{(\\ )}\\) → \\(\\sec(\\ )\\) → \\(3\\theta\\).</li>\n<li>Peel: \\(e^{\\sec3\\theta}\\cdot\\sec3\\theta\\tan3\\theta\\cdot3\\).</li>\n<li>\\(y'=3e^{\\sec3\\theta}\\sec3\\theta\\tan3\\theta\\)</li>\n</ol>",
+    "my": "<p>\\(y=e^{\\sec 3\\theta}\\) ကို differentiate လုပ်ပါ။</p>\n<ol class=\"steps\">\n<li>အလွှာများ— \\(e^{(\\ )}\\) → \\(\\sec(\\ )\\) → \\(3\\theta\\)။</li>\n<li>ခွာပါ— \\(e^{\\sec3\\theta}\\cdot\\sec3\\theta\\tan3\\theta\\cdot3\\)။</li>\n<li>\\(y'=3e^{\\sec3\\theta}\\sec3\\theta\\tan3\\theta\\)</li>\n</ol>"
+  },
+  "9c587796cd98": {
+    "en": "Example · chain inside a product (§3.4 #21)",
+    "my": "ဥပမာ · product အတွင်းရှိ chain (§3.4 #21)"
+  },
+  "f590973039a1": {
+    "en": "<p>Differentiate \\(F(x)=(4x+5)^3(x^2-2x+5)^4\\).</p>\n<ol class=\"steps\">\n<li>Product Rule, and each factor needs the Chain Rule:<br/>\\(F'=3(4x+5)^2(4)\\cdot(x^2-2x+5)^4+(4x+5)^3\\cdot4(x^2-2x+5)^3(2x-2)\\)</li>\n<li><span class=\"why\">Factor out the lowest powers:</span> \\(4(4x+5)^2(x^2-2x+5)^3\\big[3(x^2-2x+5)+(4x+5)(2x-2)\\big]\\)</li>\n<li>Bracket: \\(3x^2-6x+15+8x^2+2x-10=11x^2-4x+5\\).</li>\n<li>\\(F'(x)=4(4x+5)^2(x^2-2x+5)^3(11x^2-4x+5)\\)</li>\n</ol>",
+    "my": "<p>\\(F(x)=(4x+5)^3(x^2-2x+5)^4\\) ကို differentiate လုပ်ပါ။</p>\n<ol class=\"steps\">\n<li>product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ factor တစ်ခုစီသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုအပ်သည်—<br/>\\(F'=3(4x+5)^2(4)\\cdot(x^2-2x+5)^4+(4x+5)^3\\cdot4(x^2-2x+5)^3(2x-2)\\)</li>\n<li><span class=\"why\">အနိမ့်ဆုံး ထပ်ကိန်းများကို factor ထုတ်ပါ—</span> \\(4(4x+5)^2(x^2-2x+5)^3\\big[3(x^2-2x+5)+(4x+5)(2x-2)\\big]\\)</li>\n<li>ကွင်း— \\(3x^2-6x+15+8x^2+2x-10=11x^2-4x+5\\)။</li>\n<li>\\(F'(x)=4(4x+5)^2(x^2-2x+5)^3(11x^2-4x+5)\\)</li>\n</ol>"
+  },
+  "cf8ecf567770": {
+    "en": "Write \\(y=(5-x^4)^3\\) as \\(f(g(x))\\) and find \\(dy/dx\\).",
+    "my": "\\(y=(5-x^4)^3\\) ကို \\(f(g(x))\\) အဖြစ် ရေး၍ \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "e6eafe524ae6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Inside and outside.</p>\\[\\begin{gathered}\\displaystyle g(x)=5-x^4\\\\\\displaystyle f(u)=u^3\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle g'(x)=-4x^3\\\\\\displaystyle f'(u)=3u^2\\end{gathered}\\]<p><strong>Step 3.</strong> Outside's derivative (inside unchanged) times the inside's derivative.</p>\\[\\displaystyle y'=3(5-x^4)^2\\cdot(-4x^3)\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y'=-12x^3(5-x^4)^2\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-12x^3(5-x^4)^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်းနှင့် အပြင်။</p>\\[\\begin{gathered}\\displaystyle g(x)=5-x^4\\\\\\displaystyle f(u)=u^3\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\begin{gathered}\\displaystyle g'(x)=-4x^3\\\\\\displaystyle f'(u)=3u^2\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (အတွင်း မပြောင်း) ကို အတွင်း၏ derivative ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle y'=3(5-x^4)^2\\cdot(-4x^3)\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle y'=-12x^3(5-x^4)^2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-12x^3(5-x^4)^2\\)</li></ul></div>"
+  },
+  "19b6fe6f4a78": {
+    "en": "<p>Inner \\(u=5-x^4\\), outer \\(y=u^3\\).</p><p class=\"ans\">\\(y'=3(5-x^4)^2(-4x^3)=-12x^3(5-x^4)^2\\)</p>",
+    "my": "<p>အတွင်း \\(u=5-x^4\\)၊ အပြင် \\(y=u^3\\)။</p><p class=\"ans\">\\(y'=3(5-x^4)^2(-4x^3)=-12x^3(5-x^4)^2\\)</p>"
+  },
+  "df715473d635": {
+    "en": "Inside and outside.",
+    "my": "အတွင်းနှင့် အပြင်။"
+  },
+  "39af3d476f91": {
+    "en": "Outside's derivative (inside unchanged) times the inside's derivative.",
+    "my": "အပြင်၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (အတွင်း မပြောင်း) ကို အတွင်း၏ derivative ဖြင့် မြှောက်ပါ။"
+  },
+  "18e88bce6432": {
+    "en": "Differentiate \\(y=\\sin(\\cos x)\\).",
+    "my": "\\(y=\\sin(\\cos x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "b93562424e2b": {
+    "en": "Differentiate \\(f(\\theta)=\\cos(\\theta^2)\\) and \\(g(\\theta)=\\cos^2\\theta\\). Why are they different?",
+    "my": "\\(f(\\theta)=\\cos(\\theta^2)\\) နှင့် \\(g(\\theta)=\\cos^2\\theta\\) ကို differentiate လုပ်ပါ။ ဘာကြောင့် မတူကြသနည်း။"
+  },
+  "493d01d33c1c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The square is <em>inside</em> the cos.</p>\\[\\displaystyle f=\\cos(\\theta^2):\\ \\text{outside cos, inside }\\theta^2\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'=-\\sin(\\theta^2)\\cdot2\\theta\\]<p><strong>Step 3.</strong> Here the square is on the <em>outside</em> and cos is inside.</p>\\[\\displaystyle g=\\cos^2\\theta=(\\cos\\theta)^2\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle g'=2\\cos\\theta\\cdot(-\\sin\\theta)\\]<p><strong>Step 5.</strong> Different layers, different answers.</p>\\[\\displaystyle =-2\\sin\\theta\\cos\\theta=-\\sin2\\theta\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=-2\\theta\\sin(\\theta^2)\\)</li><li>\\(g'=-\\sin2\\theta\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ထပ်သည် cos ၏ <em>အတွင်း</em>တွင် ရှိသည်။</p>\\[\\displaystyle f=\\cos(\\theta^2):\\ \\text{outside cos, inside }\\theta^2\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f'=-\\sin(\\theta^2)\\cdot2\\theta\\]<p><strong>အဆင့် ၃။</strong> ဤနေရာတွင် နှစ်ထပ်သည် <em>အပြင်</em>တွင် ရှိပြီး cos သည် အတွင်းတွင် ရှိသည်။</p>\\[\\displaystyle g=\\cos^2\\theta=(\\cos\\theta)^2\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle g'=2\\cos\\theta\\cdot(-\\sin\\theta)\\]<p><strong>အဆင့် ၅။</strong> အလွှာ မတူ၊ အဖြေ မတူ။</p>\\[\\displaystyle =-2\\sin\\theta\\cos\\theta=-\\sin2\\theta\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=-2\\theta\\sin(\\theta^2)\\)</li><li>\\(g'=-\\sin2\\theta\\)</li></ul></div>"
+  },
+  "24f8d2daf08c": {
+    "en": "<p>\\(\\cos(\\theta^2)\\): outer cos, inner \\(\\theta^2\\) → \\(-\\sin(\\theta^2)\\cdot2\\theta\\).</p><p>\\(\\cos^2\\theta=(\\cos\\theta)^2\\): outer square, inner cos → \\(2\\cos\\theta(-\\sin\\theta)\\).</p><p class=\"ans\">\\(f'=-2\\theta\\sin(\\theta^2)\\); \\(g'=-2\\sin\\theta\\cos\\theta=-\\sin2\\theta\\)</p>",
+    "my": "<p>\\(\\cos(\\theta^2)\\)— အပြင် cos၊ အတွင်း \\(\\theta^2\\) → \\(-\\sin(\\theta^2)\\cdot2\\theta\\)။</p><p>\\(\\cos^2\\theta=(\\cos\\theta)^2\\)— အပြင် နှစ်ထပ်၊ အတွင်း cos → \\(2\\cos\\theta(-\\sin\\theta)\\)။</p><p class=\"ans\">\\(f'=-2\\theta\\sin(\\theta^2)\\); \\(g'=-2\\sin\\theta\\cos\\theta=-\\sin2\\theta\\)</p>"
+  },
+  "a17ae76c19bb": {
+    "en": "The square is <em>inside</em> the cos.",
+    "my": "နှစ်ထပ်သည် cos ၏ <em>အတွင်း</em>တွင် ရှိသည်။"
+  },
+  "aeeafd6fb82e": {
+    "en": "Here the square is on the <em>outside</em> and cos is inside.",
+    "my": "ဤနေရာတွင် နှစ်ထပ်သည် <em>အပြင်</em>တွင် ရှိပြီး cos သည် အတွင်းတွင် ရှိသည်။"
+  },
+  "3052d2505f85": {
+    "en": "Different layers, different answers.",
+    "my": "အလွှာ မတူ၊ အဖြေ မတူ။"
+  },
+  "973ed8b75378": {
+    "en": "Differentiate \\(y=x^2e^{-3x}\\).",
+    "my": "\\(y=x^2e^{-3x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "f66fff85108c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Chain rule on the exponent.</p>\\[\\displaystyle (e^{-3x})'=-3e^{-3x}\\]<p><strong>Step 2.</strong> Product rule.</p>\\[\\displaystyle y'=2x\\,e^{-3x}+x^2(-3e^{-3x})\\]<p><strong>Step 3.</strong> Factor.</p>\\[\\displaystyle y'=xe^{-3x}(2-3x)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=xe^{-3x}(2-3x)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ထပ်ကိန်းတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle (e^{-3x})'=-3e^{-3x}\\]<p><strong>အဆင့် ၂။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=2x\\,e^{-3x}+x^2(-3e^{-3x})\\]<p><strong>အဆင့် ၃။</strong> factor ခွဲပါ။</p>\\[\\displaystyle y'=xe^{-3x}(2-3x)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=xe^{-3x}(2-3x)\\)</li></ul></div>"
+  },
+  "7957ddd68238": {
+    "en": "<p>Product rule, with \\((e^{-3x})'=-3e^{-3x}\\).</p><p class=\"ans\">\\(y'=2xe^{-3x}-3x^2e^{-3x}=xe^{-3x}(2-3x)\\)</p>",
+    "my": "<p>\\((e^{-3x})'=-3e^{-3x}\\) ဖြင့် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p><p class=\"ans\">\\(y'=2xe^{-3x}-3x^2e^{-3x}=xe^{-3x}(2-3x)\\)</p>"
+  },
+  "0b80253d9a21": {
+    "en": "Chain rule on the exponent.",
+    "my": "ထပ်ကိန်းတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "9908303814d7": {
+    "en": "Factor.",
+    "my": "factor ခွဲပါ။"
+  },
+  "7f907cc06104": {
+    "en": "Differentiate \\(f(t)=e^{at}\\sin bt\\).",
+    "my": "\\(f(t)=e^{at}\\sin bt\\) ကို differentiate လုပ်ပါ။"
+  },
+  "fc28198a706e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Chain rule on each factor.</p>\\[\\begin{gathered}\\displaystyle (e^{at})'=ae^{at}\\\\\\displaystyle (\\sin bt)'=b\\cos bt\\end{gathered}\\]<p><strong>Step 2.</strong> Product rule.</p>\\[\\displaystyle f'=ae^{at}\\sin bt+e^{at}\\cdot b\\cos bt\\]<p><strong>Step 3.</strong> Factor.</p>\\[\\displaystyle =e^{at}(a\\sin bt+b\\cos bt)\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=e^{at}(a\\sin bt+b\\cos bt)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> factor တစ်ခုစီတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\begin{gathered}\\displaystyle (e^{at})'=ae^{at}\\\\\\displaystyle (\\sin bt)'=b\\cos bt\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=ae^{at}\\sin bt+e^{at}\\cdot b\\cos bt\\]<p><strong>အဆင့် ၃။</strong> factor ခွဲပါ။</p>\\[\\displaystyle =e^{at}(a\\sin bt+b\\cos bt)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=e^{at}(a\\sin bt+b\\cos bt)\\)</li></ul></div>"
+  },
+  "eff06a8180ef": {
+    "en": "Chain rule on each factor.",
+    "my": "factor တစ်ခုစီတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "1a4f979e791a": {
+    "en": "Differentiate \\(y=\\sqrt{\\dfrac{x}{x+1}}\\).",
+    "my": "\\(y=\\sqrt{\\dfrac{x}{x+1}}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "7d205b80d607": {
+    "en": "<p>Outer \\(\\sqrt u\\), inner is a quotient: \\(\\left(\\frac{x}{x+1}\\right)'=\\frac{1}{(x+1)^2}\\).</p>",
+    "my": "<p>အပြင် \\(\\sqrt u\\)၊ အတွင်းသည် quotient— \\(\\left(\\frac{x}{x+1}\\right)'=\\frac{1}{(x+1)^2}\\)။</p>"
+  },
+  "205c22b63511": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outside: square root. Inside: a quotient.</p>\\[\\displaystyle y=\\Big(\\frac{x}{x+1}\\Big)^{1/2}\\]<p><strong>Step 2.</strong> Quotient rule on the inside.</p>\\[\\displaystyle \\Big(\\frac{x}{x+1}\\Big)'=\\frac{(x+1)-x}{(x+1)^2}=\\frac{1}{(x+1)^2}\\]<p><strong>Step 3.</strong> Chain rule.</p>\\[\\displaystyle y'=\\tfrac12\\Big(\\frac{x}{x+1}\\Big)^{-1/2}\\cdot\\frac{1}{(x+1)^2}\\]<p><strong>Step 4.</strong> A negative power flips the fraction.</p>\\[\\displaystyle =\\tfrac12\\cdot\\frac{\\sqrt{x+1}}{\\sqrt x}\\cdot\\frac1{(x+1)^2}\\]<p><strong>Step 5.</strong> \\(\\frac{(x+1)^{1/2}}{(x+1)^2}=\\frac{1}{(x+1)^{3/2}}\\).</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(x+1)^{3/2}}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\frac{1}{2\\sqrt x(x+1)^{3/2}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင်— square root။ အတွင်း— quotient။</p>\\[\\displaystyle y=\\Big(\\frac{x}{x+1}\\Big)^{1/2}\\]<p><strong>အဆင့် ၂။</strong> အတွင်းတွင် quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\Big(\\frac{x}{x+1}\\Big)'=\\frac{(x+1)-x}{(x+1)^2}=\\frac{1}{(x+1)^2}\\]<p><strong>အဆင့် ၃။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=\\tfrac12\\Big(\\frac{x}{x+1}\\Big)^{-1/2}\\cdot\\frac{1}{(x+1)^2}\\]<p><strong>အဆင့် ၄။</strong> အနုတ် ထပ်ကိန်းက အပိုင်းကိန်းကို ပြောင်းပြန် လှန်သည်။</p>\\[\\displaystyle =\\tfrac12\\cdot\\frac{\\sqrt{x+1}}{\\sqrt x}\\cdot\\frac1{(x+1)^2}\\]<p><strong>အဆင့် ၅။</strong> \\(\\frac{(x+1)^{1/2}}{(x+1)^2}=\\frac{1}{(x+1)^{3/2}}\\).</p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x\\,(x+1)^{3/2}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\frac{1}{2\\sqrt x(x+1)^{3/2}}\\)</li></ul></div>"
+  },
+  "6c30f10795bc": {
+    "en": "Outside: square root. Inside: a quotient.",
+    "my": "အပြင်— square root။ အတွင်း— quotient။"
+  },
+  "1bde5c76006a": {
+    "en": "Quotient rule on the inside.",
+    "my": "အတွင်းတွင် quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "4a996d9e72bf": {
+    "en": "Chain rule.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "0896907546a8": {
+    "en": "A negative power flips the fraction.",
+    "my": "အနုတ် ထပ်ကိန်းက အပိုင်းကိန်းကို ပြောင်းပြန် လှန်သည်။"
+  },
+  "e867d30b9ffb": {
+    "en": "Differentiate \\(r(t)=10^{2\\sqrt t}\\).",
+    "my": "\\(r(t)=10^{2\\sqrt t}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "26439db1115a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Exponential with base \\(a\\), plus the chain rule.</p>\\[\\displaystyle \\frac{d}{dt}a^u=a^u\\ln a\\cdot u'\\]<p><strong>Step 2.</strong> \\(2\\cdot\\tfrac12t^{-1/2}\\).</p>\\[\\begin{gathered}\\displaystyle u=2\\sqrt t\\\\\\displaystyle u'=\\frac{1}{\\sqrt t}\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle r'(t)=10^{2\\sqrt t}\\ln10\\cdot\\frac{1}{\\sqrt t}\\]<p><strong>What you found:</strong></p><ul><li>\\(r'=\\frac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အခြေ \\(a\\) ပါသော exponential နှင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\frac{d}{dt}a^u=a^u\\ln a\\cdot u'\\]<p><strong>အဆင့် ၂။</strong> \\(2\\cdot\\tfrac12t^{-1/2}\\).</p>\\[\\begin{gathered}\\displaystyle u=2\\sqrt t\\\\\\displaystyle u'=\\frac{1}{\\sqrt t}\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle r'(t)=10^{2\\sqrt t}\\ln10\\cdot\\frac{1}{\\sqrt t}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(r'=\\frac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</li></ul></div>"
+  },
+  "010bd1eb7cc6": {
+    "en": "<p>\\(\\dfrac{d}{dt}a^{u}=a^{u}\\ln a\\cdot u'\\), with \\(u=2\\sqrt t\\), \\(u'=\\dfrac1{\\sqrt t}\\).</p><p class=\"ans\">\\(r'(t)=\\dfrac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</p>",
+    "my": "<p>\\(\\dfrac{d}{dt}a^{u}=a^{u}\\ln a\\cdot u'\\)၊ \\(u=2\\sqrt t\\)၊ \\(u'=\\dfrac1{\\sqrt t}\\) ဖြင့်။</p><p class=\"ans\">\\(r'(t)=\\dfrac{10^{2\\sqrt t}\\ln10}{\\sqrt t}\\)</p>"
+  },
+  "c03c36afb240": {
+    "en": "Exponential with base \\(a\\), plus the chain rule.",
+    "my": "အခြေ \\(a\\) ပါသော exponential နှင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "2081b41beb74": {
+    "en": "Differentiate \\(y=\\sin^2(x^2+1)\\).",
+    "my": "\\(y=\\sin^2(x^2+1)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "8f627595b981": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Three layers: square → sin → \\(x^2+1\\).</p>\\[\\displaystyle y=\\big[\\sin(x^2+1)\\big]^2\\]<p><strong>Step 2.</strong> One factor per layer, outside to inside.</p>\\[\\displaystyle y'=2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =4x\\sin(x^2+1)\\cos(x^2+1)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=4x\\sin(x^2+1)\\cos(x^2+1)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အလွှာ သုံးလွှာ— နှစ်ထပ် → sin → \\(x^2+1\\)။</p>\\[\\displaystyle y=\\big[\\sin(x^2+1)\\big]^2\\]<p><strong>အဆင့် ၂။</strong> အလွှာတစ်ခုစီအတွက် factor တစ်ခု၊ အပြင်မှ အတွင်းသို့။</p>\\[\\displaystyle y'=2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle =4x\\sin(x^2+1)\\cos(x^2+1)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=4x\\sin(x^2+1)\\cos(x^2+1)\\)</li></ul></div>"
+  },
+  "7e61d11a89ae": {
+    "en": "<p>Three layers: square → sin → \\(x^2+1\\).</p><p>\\(y'=2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\)</p><p class=\"ans\">\\(y'=4x\\sin(x^2+1)\\cos(x^2+1)=2x\\sin\\big(2(x^2+1)\\big)\\)</p>",
+    "my": "<p>အလွှာ သုံးလွှာ— နှစ်ထပ် → sin → \\(x^2+1\\)။</p><p>\\(y'=2\\sin(x^2+1)\\cdot\\cos(x^2+1)\\cdot2x\\)</p><p class=\"ans\">\\(y'=4x\\sin(x^2+1)\\cos(x^2+1)=2x\\sin\\big(2(x^2+1)\\big)\\)</p>"
+  },
+  "2d409e0f31f5": {
+    "en": "Three layers: square → sin → \\(x^2+1\\).",
+    "my": "အလွှာ သုံးလွှာ— နှစ်ထပ် → sin → \\(x^2+1\\)။"
+  },
+  "43e16e72db3c": {
+    "en": "One factor per layer, outside to inside.",
+    "my": "အလွှာတစ်ခုစီအတွက် factor တစ်ခု၊ အပြင်မှ အတွင်းသို့။"
+  },
+  "8b1661871e40": {
+    "en": "Find the tangent line to \\(y=\\sqrt{1+x^3}\\) at \\((2,3)\\).",
+    "my": "\\((2,3)\\) တွင် \\(y=\\sqrt{1+x^3}\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "85442c277d64": {
+    "en": "<p>\\(y'=\\dfrac{3x^2}{2\\sqrt{1+x^3}}\\); at 2: \\(\\dfrac{12}{2\\cdot3}=2\\).</p><p class=\"ans\">\\(y=2x-1\\)</p>",
+    "my": "<p>\\(y'=\\dfrac{3x^2}{2\\sqrt{1+x^3}}\\)၊ 2 တွင်— \\(\\dfrac{12}{2\\cdot3}=2\\)။</p><p class=\"ans\">\\(y=2x-1\\)</p>"
+  },
+  "268624c00017": {
+    "en": "\\(h(x)=f(g(x))\\). Given \\(g(1)=3\\), \\(g'(1)=4\\), \\(f(3)=7\\), \\(f'(3)=-2\\), \\(f'(1)=5\\). Find \\(h'(1)\\).",
+    "my": "\\(h(x)=f(g(x))\\)။ \\(g(1)=3\\)၊ \\(g'(1)=4\\)၊ \\(f(3)=7\\)၊ \\(f'(3)=-2\\)၊ \\(f'(1)=5\\) ပေးထားသည်။ \\(h'(1)\\) ကို ရှာပါ။"
+  },
+  "53d120f1f980": {
+    "en": "<p>\\(f'\\) is evaluated at \\(g(1)\\), not at 1. One of the given numbers is a decoy.</p>",
+    "my": "<p>\\(f'\\) ကို 1 တွင် မဟုတ်ဘဲ \\(g(1)\\) တွင် တွက်သည်။ ပေးထားသော ကိန်းများအနက် တစ်ခုသည် လှည့်စားရန် ဖြစ်သည်။</p>"
+  },
+  "013263264b26": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Chain rule.</p>\\[\\displaystyle h'(x)=f'(g(x))\\cdot g'(x)\\]<p><strong>Step 2.</strong> \\(f'\\) is evaluated at \\(g(1)=3\\), not at 1.</p>\\[\\displaystyle h'(1)=f'(g(1))\\cdot g'(1)=f'(3)\\cdot4\\]<p><strong>Step 3.</strong> \\(f'(1)=5\\) is a decoy.</p>\\[\\displaystyle =(-2)(4)=-8\\]<p><strong>What you found:</strong></p><ul><li>\\(h'(1)=-8\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle h'(x)=f'(g(x))\\cdot g'(x)\\]<p><strong>အဆင့် ၂။</strong> \\(f'\\) ကို 1 တွင် မဟုတ်ဘဲ \\(g(1)=3\\) တွင် တွက်သည်။</p>\\[\\displaystyle h'(1)=f'(g(1))\\cdot g'(1)=f'(3)\\cdot4\\]<p><strong>အဆင့် ၃။</strong> \\(f'(1)=5\\) သည် လှည့်စားရန် ဖြစ်သည်။</p>\\[\\displaystyle =(-2)(4)=-8\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(h'(1)=-8\\)</li></ul></div>"
+  },
+  "67fa7fa170c9": {
+    "en": "<p>\\(h'(1)=f'(g(1))\\cdot g'(1)=f'(3)\\cdot4=(-2)(4)\\)</p><p class=\"ans\">\\(h'(1)=-8\\). (\\(f'(1)=5\\) is not used.)</p>",
+    "my": "<p>\\(h'(1)=f'(g(1))\\cdot g'(1)=f'(3)\\cdot4=(-2)(4)\\)</p><p class=\"ans\">\\(h'(1)=-8\\)။ (\\(f'(1)=5\\) ကို မသုံးပါ။)</p>"
+  },
+  "73d53b78cba6": {
+    "en": "\\(f'\\) is evaluated at \\(g(1)=3\\), not at 1.",
+    "my": "\\(f'\\) ကို 1 တွင် မဟုတ်ဘဲ \\(g(1)=3\\) တွင် တွက်သည်။"
+  },
+  "968b884659f2": {
+    "en": "\\(f'(1)=5\\) is a decoy.",
+    "my": "\\(f'(1)=5\\) သည် လှည့်စားရန် ဖြစ်သည်။"
+  },
+  "0095f59a12dd": {
+    "en": "Forgetting the inside derivative",
+    "my": "အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို မေ့ခြင်း"
+  },
+  "e2db57589604": {
+    "en": "<p>\\((\\sin3x)'=3\\cos3x\\), not \\(\\cos3x\\). Every layer contributes a factor.</p>",
+    "my": "<p>\\((\\sin3x)'=3\\cos3x\\)၊ \\(\\cos3x\\) မဟုတ်ပါ။ အလွှာတိုင်းက factor တစ်ခုစီ ထည့်ပေးသည်။</p>"
+  },
+  "4b8ed56b2ac7": {
+    "en": "Changing the inside",
+    "my": "အတွင်းကို ပြောင်းလဲခြင်း"
+  },
+  "7ae86b4bcc97": {
+    "en": "<p>\\((\\cos(x^2))'\\) is \\(-\\sin(x^2)\\cdot2x\\). The inside stays \\(x^2\\); don't write \\(-\\sin(2x)\\).</p>",
+    "my": "<p>\\((\\cos(x^2))'\\) သည် \\(-\\sin(x^2)\\cdot2x\\) ဖြစ်သည်။ အတွင်းသည် \\(x^2\\) အတိုင်း ရှိနေသည်၊ \\(-\\sin(2x)\\) ဟု မရေးပါနှင့်။</p>"
+  },
+  "a1d42a02de60": {
+    "en": "f′(g(x)) vs f′(x)",
+    "my": "f′(g(x)) နှင့် f′(x)"
+  },
+  "55424e9e1d49": {
+    "en": "<p>In table problems, evaluate the outer derivative at the inner value.</p>",
+    "my": "<p>ဇယား ပုစ္ဆာများတွင် အပြင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို အတွင်းတန်ဖိုးတွင် တွက်ပါ။</p>"
+  }
+}

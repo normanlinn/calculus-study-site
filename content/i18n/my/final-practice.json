@@ -1,0 +1,98 @@
+{
+  "7b43adbdd608": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\lim_{x\\to2^-}=2a+1\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\lim_{x\\to2^+}=f(2)=4-a\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 2a+1=4-a\\Rightarrow a=1\\]<p><strong>What you found:</strong></p><ul><li>\\(a=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\lim_{x\\to2^-}=2a+1\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\lim_{x\\to2^+}=f(2)=4-a\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle 2a+1=4-a\\Rightarrow a=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(a=1\\)</li></ul></div>"
+  },
+  "4a80d1656316": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\frac{(x-1)(2x)-(x^2+1)(1)}{(x-1)^2}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\frac{2x^2-2x-x^2-1}{(x-1)^2}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle =\\frac{x^2-2x-1}{(x-1)^2}\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\frac{(x-1)(2x)-(x^2+1)(1)}{(x-1)^2}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =\\frac{2x^2-2x-x^2-1}{(x-1)^2}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle =\\frac{x^2-2x-1}{(x-1)^2}\\]</div>"
+  },
+  "31e1fc8f2f27": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2+e^x\\\\\\displaystyle u'=2x+e^x\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'=\\frac{u'}{u}\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2+e^x\\\\\\displaystyle u'=2x+e^x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle y'=\\frac{u'}{u}\\]</div>"
+  },
+  "b42edbe89f75": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=\\sqrt x\\\\\\displaystyle u'=\\tfrac1{2\\sqrt x}\\\\\\displaystyle u^2=x\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x(1+x)}\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle u=\\sqrt x\\\\\\displaystyle u'=\\tfrac1{2\\sqrt x}\\\\\\displaystyle u^2=x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle y'=\\frac{1}{2\\sqrt x(1+x)}\\]</div>"
+  },
+  "2203609b83f1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle f(4)=2\\\\\\displaystyle f'(4)=\\tfrac{1}{2\\sqrt4}=\\tfrac14\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle L(x)=2+\\tfrac14(x-4)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle L(4.1)=2+\\tfrac14(0.1)=2.025\\]<p><strong>What you found:</strong></p><ul><li>\\(\\approx=2.025\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle f(4)=2\\\\\\displaystyle f'(4)=\\tfrac{1}{2\\sqrt4}=\\tfrac14\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle L(x)=2+\\tfrac14(x-4)\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle L(4.1)=2+\\tfrac14(0.1)=2.025\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\approx=2.025\\)</li></ul></div>"
+  },
+  "9eec0e21b3f4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\frac00\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\lim\\frac{2e^{2x}}{\\cos x}=\\frac21\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\frac00\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\lim\\frac{2e^{2x}}{\\cos x}=\\frac21\\]</div>"
+  },
+  "06bf0df13325": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\ln y=\\tfrac1x\\ln x\\]<p><strong>Step 2.</strong> L'H.</p>\\[\\displaystyle \\lim\\frac{\\ln x}{x}=\\lim\\frac{1/x}{1}=0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y\\to e^0=1\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\ln y=\\tfrac1x\\ln x\\]<p><strong>အဆင့် ၂။</strong> L'H.</p>\\[\\displaystyle \\lim\\frac{\\ln x}{x}=\\lim\\frac{1/x}{1}=0\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y\\to e^0=1\\]</div>"
+  },
+  "07e9da4fc9f1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f=2x^{3/2}+2x+C\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(1)=4+C=5\\]<p><strong>What you found:</strong></p><ul><li>\\(C=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f=2x^{3/2}+2x+C\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(1)=4+C=5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(C=1\\)</li></ul></div>"
+  },
+  "8a49d35b4b51": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\Delta x=1\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(1),f(2),f(3),f(4)=2,5,10,17\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle R_4=1(34)=34\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\Delta x=1\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(1),f(2),f(3),f(4)=2,5,10,17\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle R_4=1(34)=34\\]</div>"
+  },
+  "0b52adae6001": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(g(x))=\\sqrt{1+(x^3)^2}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\cdot g'(x)=3x^2\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f(g(x))=\\sqrt{1+(x^3)^2}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\cdot g'(x)=3x^2\\]</div>"
+  },
+  "210d5ee54b3c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\frac{-2x^{-1}}{-1}=2x^{-1}\\).</p>\\[\\displaystyle F=x^3+\\tfrac2x\\]<p><strong>Step 2.</strong></p>\\[\\begin{gathered}\\displaystyle F(2)=9\\\\\\displaystyle F(1)=3\\end{gathered}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 9-3=6\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\frac{-2x^{-1}}{-1}=2x^{-1}\\).</p>\\[\\displaystyle F=x^3+\\tfrac2x\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\begin{gathered}\\displaystyle F(2)=9\\\\\\displaystyle F(1)=3\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle 9-3=6\\]</div>"
+  },
+  "198240add834": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2-1\\\\\\displaystyle x\\,dx=\\tfrac12du\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\tfrac12\\cdot\\tfrac{u^5}{5}+C\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\begin{gathered}\\displaystyle u=x^2-1\\\\\\displaystyle x\\,dx=\\tfrac12du\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\tfrac12\\cdot\\tfrac{u^5}{5}+C\\]</div>"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "8967428a51a2": {
+    "en": "Cancel \\(h\\).",
+    "my": "\\(h\\) ကို ချေပါ။"
+  },
+  "7b8defd7f696": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle y'=3x^2e^{2x}+x^3\\cdot2e^{2x}\\]<p><strong>Step 2.</strong> Factor.</p>\\[\\displaystyle =x^2e^{2x}(3+2x)\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle y'=3x^2e^{2x}+x^3\\cdot2e^{2x}\\]<p><strong>အဆင့် ၂။</strong> factor ခွဲပါ။</p>\\[\\displaystyle =x^2e^{2x}(3+2x)\\]</div>"
+  },
+  "9908303814d7": {
+    "en": "Factor.",
+    "my": "factor ခွဲပါ။"
+  },
+  "95964725779f": {
+    "en": "<p>\\(\\frac{u'}{1+u^2}\\) with \\(u=\\sqrt x\\).</p>",
+    "my": "<p>\\(u=\\sqrt x\\) ဖြင့် \\(\\frac{u'}{1+u^2}\\)။</p>"
+  },
+  "c476f17ce250": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule on \\(xy\\); chain rule on \\(y^2\\).</p>\\[\\displaystyle 2x+(y+xy')+2yy'=0\\]<p><strong>Step 2.</strong> Collect the \\(y'\\) terms.</p>\\[\\displaystyle y'(x+2y)=-(2x+y)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=-\\frac{2+2}{1+4}=-\\frac45\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=-4/5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(y^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle 2x+(y+xy')+2yy'=0\\]<p><strong>အဆင့် ၂။</strong> \\(y'\\) term များကို စုပါ။</p>\\[\\displaystyle y'(x+2y)=-(2x+y)\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=-\\frac{2+2}{1+4}=-\\frac45\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=-4/5\\)</li></ul></div>"
+  },
+  "c1adb086d777": {
+    "en": "Product rule on \\(xy\\); chain rule on \\(y^2\\).",
+    "my": "\\(xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(y^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "ee1765acd7f0": {
+    "en": "Collect the \\(y'\\) terms.",
+    "my": "\\(y'\\) term များကို စုပါ။"
+  },
+  "dc5f7e1f96a9": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\ln y=\\sin x\\,\\ln x\\]<p><strong>Step 2.</strong> Product rule.</p>\\[\\displaystyle \\tfrac{y'}{y}=\\cos x\\ln x+\\sin x\\cdot\\tfrac1x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle y'=x^{\\sin x}\\big(\\cos x\\ln x+\\tfrac{\\sin x}x\\big)\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\ln y=\\sin x\\,\\ln x\\]<p><strong>အဆင့် ၂။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\tfrac{y'}{y}=\\cos x\\ln x+\\sin x\\cdot\\tfrac1x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle y'=x^{\\sin x}\\big(\\cos x\\ln x+\\tfrac{\\sin x}x\\big)\\]</div>"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "73d9657e9453": {
+    "en": "<p>\\(\\frac{\\ln x}x\\to\\frac{1/x}1\\to0\\), so \\(y\\to e^0=1\\).</p><p class=\"ans\">\\(1\\)</p>",
+    "my": "<p>\\(\\frac{\\ln x}x\\to\\frac{1/x}1\\to0\\) ဖြစ်၍ \\(y\\to e^0=1\\)။</p><p class=\"ans\">\\(1\\)</p>"
+  },
+  "fc6394d6e40d": {
+    "en": "<p>Implicit: \\((xy)'=y+xy'\\).</p>",
+    "my": "<p>implicit— \\((xy)'=y+xy'\\)။</p>"
+  }
+}

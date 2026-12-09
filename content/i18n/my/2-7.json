@@ -1,0 +1,190 @@
+{
+  "f2b714e3604a": {
+    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
+    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "8967428a51a2": {
+    "en": "Cancel \\(h\\).",
+    "my": "\\(h\\) ကို ချေပါ။"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "da0293286076": {
+    "en": "Derivatives and Rates of Change",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များနှင့် ပြောင်းလဲနှုန်းများ"
+  },
+  "82ad899e8ed5": {
+    "en": "The derivative at a point from the limit definition, tangent lines, and velocity.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) အဓိပ္ပာယ်ဖွင့်ဆိုချက်မှ အမှတ်တစ်ခုရှိ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ tangent line (ထိမျဉ်း) များနှင့် velocity (အလျင်) ။"
+  },
+  "1d8ff21dab28": {
+    "en": "<span class=\"tag\">Derivative at a</span>\\[f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\]<p class=\"note\">or, the same thing:</p>\\[f'(a)=\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\]",
+    "my": "<span class=\"tag\">a တွင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</span>\\[f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\]<p class=\"note\">သို့မဟုတ် အတူတူပင်—</p>\\[f'(a)=\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\]"
+  },
+  "aa4043554c3a": {
+    "en": "<span class=\"tag\">Tangent line</span><p>\\(y-f(a)=f'(a)(x-a)\\)</p>",
+    "my": "<span class=\"tag\">tangent line (ထိမျဉ်း)</span><p>\\(y-f(a)=f'(a)(x-a)\\)</p>"
+  },
+  "db14ccfa016a": {
+    "en": "<span class=\"tag\">Velocity</span><p>If \\(s(t)\\) is position, \\(v(a)=s'(a)\\). The derivative is the instantaneous rate of change.</p>",
+    "my": "<span class=\"tag\">velocity (အလျင်)</span><p>\\(s(t)\\) သည် တည်နေရာ ဖြစ်လျှင် \\(v(a)=s'(a)\\)။ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် instantaneous rate of change (ချက်ချင်း ပြောင်းလဲနှုန်း) ဖြစ်သည်။</p>"
+  },
+  "ca0d550e7808": {
+    "en": "<span class=\"tag\">Recognise it</span><p>\\(\\lim_{h\\to0}\\frac{(2+h)^5-32}{h}\\) is \\(f'(2)\\) for \\(f(x)=x^5\\). Spot \\(f\\) and \\(a\\).</p>",
+    "my": "<span class=\"tag\">မှတ်မိအောင် လုပ်ပါ</span><p>\\(f(x)=x^5\\) အတွက် \\(\\lim_{h\\to0}\\frac{(2+h)^5-32}{h}\\) သည် \\(f'(2)\\) ဖြစ်သည်။ \\(f\\) နှင့် \\(a\\) ကို ရှာဖွေပါ။</p>"
+  },
+  "45317d762033": {
+    "en": "Use the definition to find \\(f'(2)\\) for \\(f(x)=3x^2-5x\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=3x^2-5x\\) အတွက် \\(f'(2)\\) ကို ရှာပါ။"
+  },
+  "8fe2c807f1c1": {
+    "en": "<p>Compute \\(f(2+h)\\) and \\(f(2)\\) separately, subtract, then divide by \\(h\\).</p>",
+    "my": "<p>\\(f(2+h)\\) နှင့် \\(f(2)\\) ကို သီးခြား တွက်ပြီး နုတ်ပါ၊ ထို့နောက် \\(h\\) ဖြင့် စားပါ။</p>"
+  },
+  "b6eaaf928538": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(2)=12-10=2\\]<p><strong>Step 2.</strong> Expand carefully.</p>\\[\\displaystyle \\begin{aligned}f(2+h)&=3(4+4h+h^2)-10-5h\\\\&=2+7h+3h^2\\end{aligned}\\]<p><strong>Step 3.</strong> Subtract, then cancel \\(h\\).</p>\\[\\displaystyle \\frac{f(2+h)-f(2)}{h}=\\frac{7h+3h^2}{h}=7+3h\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle h\\to0:\\ f'(2)=7\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(2)=7\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f(2)=12-10=2\\]<p><strong>အဆင့် ၂။</strong> ဂရုတစိုက် ဖြန့်ပါ။</p>\\[\\displaystyle \\begin{aligned}f(2+h)&=3(4+4h+h^2)-10-5h\\\\&=2+7h+3h^2\\end{aligned}\\]<p><strong>အဆင့် ၃။</strong> နုတ်ပြီး \\(h\\) ကို ချေပါ။</p>\\[\\displaystyle \\frac{f(2+h)-f(2)}{h}=\\frac{7h+3h^2}{h}=7+3h\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle h\\to0:\\ f'(2)=7\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(2)=7\\)</li></ul></div>"
+  },
+  "fb9748085356": {
+    "en": "Expand carefully.",
+    "my": "ဂရုတစိုက် ဖြန့်ပါ။"
+  },
+  "5850c717fef3": {
+    "en": "Subtract, then cancel \\(h\\).",
+    "my": "နုတ်ပြီး \\(h\\) ကို ချေပါ။"
+  },
+  "8c1bbaa8e5ad": {
+    "en": "<p>\\(v(a)=2a-6\\), so \\(v(4)=2\\).</p><p class=\"ans\">\\(v(4)=2\\)</p>",
+    "my": "<p>\\(v(a)=2a-6\\) ဖြစ်၍ \\(v(4)=2\\)။</p><p class=\"ans\">\\(v(4)=2\\)</p>"
+  },
+  "8f50145465b6": {
+    "en": "Let \\(h\\to0\\).",
+    "my": "\\(h\\to0\\) ဖြစ်စေပါ။"
+  },
+  "1dc162425713": {
+    "en": "Use the definition to find \\(f'(1)\\) for \\(f(x)=\\dfrac{x}{x+1}\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=\\dfrac{x}{x+1}\\) အတွက် \\(f'(1)\\) ကို ရှာပါ။"
+  },
+  "f622fcd7d7f5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(1+h)=\\frac{1+h}{2+h},\\ f(1)=\\tfrac12\\]<p><strong>Step 2.</strong> Common denominator.</p>\\[\\displaystyle \\frac{1+h}{2+h}-\\frac12=\\frac{2+2h-2-h}{2(2+h)}=\\frac{h}{2(2+h)}\\]<p><strong>Step 3.</strong> Divide by \\(h\\).</p>\\[\\displaystyle \\frac{h}{2(2+h)}\\cdot\\frac1h=\\frac1{2(2+h)}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle h\\to0:\\ \\tfrac14\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(1)=\\tfrac14\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f(1+h)=\\frac{1+h}{2+h},\\ f(1)=\\tfrac12\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle \\frac{1+h}{2+h}-\\frac12=\\frac{2+2h-2-h}{2(2+h)}=\\frac{h}{2(2+h)}\\]<p><strong>အဆင့် ၃။</strong> \\(h\\) ဖြင့် စားပါ။</p>\\[\\displaystyle \\frac{h}{2(2+h)}\\cdot\\frac1h=\\frac1{2(2+h)}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle h\\to0:\\ \\tfrac14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(1)=\\tfrac14\\)</li></ul></div>"
+  },
+  "16b4614408a9": {
+    "en": "Divide by \\(h\\).",
+    "my": "\\(h\\) ဖြင့် စားပါ။"
+  },
+  "63a2c2a6490a": {
+    "en": "Find the tangent line to \\(y=x^3\\) at \\((1,1)\\) using \\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\).",
+    "my": "\\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\) ကို သုံး၍ \\((1,1)\\) တွင် \\(y=x^3\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "396a77d6da87": {
+    "en": "<p>Factor \\(x^3-1\\) as a difference of cubes.</p>",
+    "my": "<p>\\(x^3-1\\) ကို သုံးထပ်ကိန်း ခြားနားချက်အဖြစ် factor ခွဲပါ။</p>"
+  },
+  "9868c27fe7ea": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Difference of cubes.</p>\\[\\displaystyle \\frac{x^3-1}{x-1}=\\frac{(x-1)(x^2+x+1)}{x-1}=x^2+x+1\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle x\\to1:\\ m=3\\]<p><strong>Step 3.</strong> Point-slope.</p>\\[\\displaystyle y-1=3(x-1)\\Rightarrow y=3x-2\\]<p><strong>What you found:</strong></p><ul><li>\\(m=3\\)</li><li>\\(y=3x-2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> သုံးထပ်ကိန်း ခြားနားချက်။</p>\\[\\displaystyle \\frac{x^3-1}{x-1}=\\frac{(x-1)(x^2+x+1)}{x-1}=x^2+x+1\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle x\\to1:\\ m=3\\]<p><strong>အဆင့် ၃။</strong> point-slope။</p>\\[\\displaystyle y-1=3(x-1)\\Rightarrow y=3x-2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m=3\\)</li><li>\\(y=3x-2\\)</li></ul></div>"
+  },
+  "8028836b0a9b": {
+    "en": "<p>Slope \\(=\\lim(x^2+x+1)=3\\); tangent \\(y=3x-2\\).</p><p class=\"ans\">\\(y=3x-2\\)</p>",
+    "my": "<p>slope (လျှောစောက်) \\(=\\lim(x^2+x+1)=3\\)၊ tangent (ထိမျဉ်း) \\(y=3x-2\\)။</p><p class=\"ans\">\\(y=3x-2\\)</p>"
+  },
+  "3899d7f5aa14": {
+    "en": "Difference of cubes.",
+    "my": "သုံးထပ်ကိန်း ခြားနားချက်။"
+  },
+  "e41454978659": {
+    "en": "Point-slope.",
+    "my": "point-slope။"
+  },
+  "d3bcc3d3a2ca": {
+    "en": "Use the definition to find \\(f'(4)\\) for \\(f(x)=\\sqrt x\\), then the tangent line at \\(x=4\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=\\sqrt x\\) အတွက် \\(f'(4)\\) ကို ရှာပြီး \\(x=4\\) ရှိ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "e23328d5496b": {
+    "en": "<p>Conjugate after you set up \\(\\frac{\\sqrt{4+h}-2}{h}\\).</p>",
+    "my": "<p>\\(\\frac{\\sqrt{4+h}-2}{h}\\) ကို တည်ဆောက်ပြီးနောက် conjugate (တွဲဖက်ပုံစံ) ။</p>"
+  },
+  "89926ca40aa6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Conjugate; the top becomes \\(h\\).</p>\\[\\displaystyle \\frac{\\sqrt{4+h}-2}{h}\\cdot\\frac{\\sqrt{4+h}+2}{\\sqrt{4+h}+2}=\\frac{1}{\\sqrt{4+h}+2}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle h\\to0:\\ f'(4)=\\tfrac14\\]<p><strong>Step 3.</strong> \\(f(4)=2\\).</p>\\[\\displaystyle y-2=\\tfrac14(x-4)\\Rightarrow y=\\tfrac14x+1\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(4)=\\tfrac14\\)</li><li>\\(y=\\tfrac14x+1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> conjugate (တွဲဖက်ပုံစံ) ၊ အပေါ်ပိုင်းသည် \\(h\\) ဖြစ်လာသည်။</p>\\[\\displaystyle \\frac{\\sqrt{4+h}-2}{h}\\cdot\\frac{\\sqrt{4+h}+2}{\\sqrt{4+h}+2}=\\frac{1}{\\sqrt{4+h}+2}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle h\\to0:\\ f'(4)=\\tfrac14\\]<p><strong>အဆင့် ၃။</strong> \\(f(4)=2\\).</p>\\[\\displaystyle y-2=\\tfrac14(x-4)\\Rightarrow y=\\tfrac14x+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(4)=\\tfrac14\\)</li><li>\\(y=\\tfrac14x+1\\)</li></ul></div>"
+  },
+  "918e22a76691": {
+    "en": "<p>\\(f'(4)=\\frac14\\); tangent \\(y=\\frac14x+1\\).</p><p class=\"ans\">\\(f'(4)=\\tfrac14\\); \\(y=\\tfrac14x+1\\)</p>",
+    "my": "<p>\\(f'(4)=\\frac14\\)၊ tangent (ထိမျဉ်း) \\(y=\\frac14x+1\\)။</p><p class=\"ans\">\\(f'(4)=\\tfrac14\\); \\(y=\\tfrac14x+1\\)</p>"
+  },
+  "210aed578c98": {
+    "en": "Conjugate; the top becomes \\(h\\).",
+    "my": "conjugate (တွဲဖက်ပုံစံ) ၊ အပေါ်ပိုင်းသည် \\(h\\) ဖြစ်လာသည်။"
+  },
+  "7e3b3fb6425f": {
+    "en": "A particle moves with \\(s(t)=t^2-6t+5\\). Use the definition to find \\(v(a)\\), then \\(v(4)\\).",
+    "my": "အမှုန်တစ်ခုသည် \\(s(t)=t^2-6t+5\\) ဖြင့် ရွေ့လျားသည်။ အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(v(a)\\) ကို ရှာပြီး \\(v(4)\\) ကို ရှာပါ။"
+  },
+  "290fac9d5cdb": {
+    "en": "<p>Find \\(\\frac{s(a+h)-s(a)}{h}\\) with letters.</p>",
+    "my": "<p>\\(\\frac{s(a+h)-s(a)}{h}\\) ကို စာလုံးများဖြင့် ရှာပါ။</p>"
+  },
+  "4066d2e620a1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Expand \\((a+h)^2-6(a+h)+5\\) and subtract \\(a^2-6a+5\\).</p>\\[\\displaystyle s(a+h)-s(a)=2ah+h^2-6h\\]<p><strong>Step 2.</strong> Cancel \\(h\\).</p>\\[\\displaystyle \\frac{2ah+h^2-6h}{h}=2a+h-6\\]<p><strong>Step 3.</strong> Let \\(h\\to0\\).</p>\\[\\displaystyle v(a)=2a-6\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle v(4)=2\\]<p><strong>What you found:</strong></p><ul><li>\\(v(a)=2a-6\\)</li><li>\\(v(4)=2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\((a+h)^2-6(a+h)+5\\) ကို ဖြန့်ပြီး \\(a^2-6a+5\\) ကို နုတ်ပါ။</p>\\[\\displaystyle s(a+h)-s(a)=2ah+h^2-6h\\]<p><strong>အဆင့် ၂။</strong> \\(h\\) ကို ချေပါ။</p>\\[\\displaystyle \\frac{2ah+h^2-6h}{h}=2a+h-6\\]<p><strong>အဆင့် ၃။</strong> \\(h\\to0\\) ဖြစ်စေပါ။</p>\\[\\displaystyle v(a)=2a-6\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle v(4)=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(v(a)=2a-6\\)</li><li>\\(v(4)=2\\)</li></ul></div>"
+  },
+  "7ca79798130f": {
+    "en": "Expand \\((a+h)^2-6(a+h)+5\\) and subtract \\(a^2-6a+5\\).",
+    "my": "\\((a+h)^2-6(a+h)+5\\) ကို ဖြန့်ပြီး \\(a^2-6a+5\\) ကို နုတ်ပါ။"
+  },
+  "3952b825095f": {
+    "en": "The limit \\(\\displaystyle\\lim_{h\\to0}\\frac{(2+h)^5-32}{h}\\) is \\(f'(a)\\). Find \\(f\\), \\(a\\), and the value.",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) \\(\\displaystyle\\lim_{h\\to0}\\frac{(2+h)^5-32}{h}\\) သည် \\(f'(a)\\) ဖြစ်သည်။ \\(f\\)၊ \\(a\\) နှင့် တန်ဖိုးကို ရှာပါ။"
+  },
+  "a756f124d270": {
+    "en": "<p>Match it to \\(\\frac{f(a+h)-f(a)}{h}\\).</p>",
+    "my": "<p>\\(\\frac{f(a+h)-f(a)}{h}\\) နှင့် တိုက်ဆိုင်ပါ။</p>"
+  },
+  "f61be87f0416": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> So \\(f(x)=x^5\\) and \\(a=2\\).</p>\\[\\displaystyle f(a+h)=(2+h)^5,\\ f(a)=32=2^5\\]<p><strong>Step 2.</strong> Power rule (you can use it to get the value).</p>\\[\\displaystyle f'(x)=5x^4\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f'(2)=5\\cdot16=80\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=x^5,\\ a=2\\)</li><li>\\(80\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ထို့ကြောင့် \\(f(x)=x^5\\) နှင့် \\(a=2\\)။</p>\\[\\displaystyle f(a+h)=(2+h)^5,\\ f(a)=32=2^5\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) (တန်ဖိုး ရယူရန် သုံးနိုင်သည်)။</p>\\[\\displaystyle f'(x)=5x^4\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f'(2)=5\\cdot16=80\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x)=x^5,\\ a=2\\)</li><li>\\(80\\)</li></ul></div>"
+  },
+  "47b06514db34": {
+    "en": "<p>\\(f(x)=x^5\\), \\(a=2\\); the value is \\(f'(2)=80\\).</p><p class=\"ans\">\\(f(x)=x^5,\\ a=2,\\) value \\(80\\)</p>",
+    "my": "<p>\\(f(x)=x^5\\)၊ \\(a=2\\)၊ တန်ဖိုးသည် \\(f'(2)=80\\) ဖြစ်သည်။</p><p class=\"ans\">\\(f(x)=x^5,\\ a=2,\\) တန်ဖိုး \\(80\\)</p>"
+  },
+  "63d57f4901b9": {
+    "en": "So \\(f(x)=x^5\\) and \\(a=2\\).",
+    "my": "ထို့ကြောင့် \\(f(x)=x^5\\) နှင့် \\(a=2\\)။"
+  },
+  "986692c9920e": {
+    "en": "Power rule (you can use it to get the value).",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း) (တန်ဖိုး ရယူရန် သုံးနိုင်သည်)။"
+  },
+  "5ce0cd74e46f": {
+    "en": "<p>Combine \\(\\frac{1+h}{2+h}-\\frac12\\) over \\(2(2+h)\\).</p>",
+    "my": "<p>\\(\\frac{1+h}{2+h}-\\frac12\\) ကို \\(2(2+h)\\) ပေါ်တွင် ပေါင်းပါ။</p>"
+  },
+  "26cc8762071d": {
+    "en": "Brackets around f(a+h)",
+    "my": "f(a+h) ကို ကွင်းခတ်ပါ"
+  },
+  "e17e2385a5c9": {
+    "en": "<p>\\(f(a+h)-f(a)\\): subtract the <em>whole</em> \\(f(a)\\). Missing brackets flip signs.</p>",
+    "my": "<p>\\(f(a+h)-f(a)\\)— \\(f(a)\\) <em>တစ်ခုလုံး</em>ကို နုတ်ပါ။ ကွင်း မပါလျှင် လက္ခဏာ ပြောင်းသွားသည်။</p>"
+  },
+  "7878cae8874b": {
+    "en": "Keep 'lim' until the end",
+    "my": "'lim' ကို အဆုံးထိ ထားပါ"
+  },
+  "0a142d9da5f2": {
+    "en": "<p>Write \\(\\lim_{h\\to0}\\) on every line until you set \\(h=0\\).</p>",
+    "my": "<p>\\(h=0\\) မထားမချင်း စာကြောင်းတိုင်းတွင် \\(\\lim_{h\\to0}\\) ကို ရေးပါ။</p>"
+  }
+}

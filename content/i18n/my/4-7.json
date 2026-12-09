@@ -1,0 +1,298 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "bfba6142f779": {
+    "en": "Substitute \\(h\\): \\(4x\\cdot\\frac{32000}{x^2}\\).",
+    "my": "\\(h\\) ကို အစားသွင်းပါ— \\(4x\\cdot\\frac{32000}{x^2}\\)။"
+  },
+  "8a6cc135c81d": {
+    "en": "Multiply by \\(x^2\\): \\(2x^3=128000\\).",
+    "my": "\\(x^2\\) ဖြင့် မြှောက်ပါ— \\(2x^3=128000\\)။"
+  },
+  "f5dabfa79877": {
+    "en": "Top = 0.",
+    "my": "အပေါ်ပိုင်း = 0။"
+  },
+  "05e44be88c86": {
+    "en": "Optimization Problems",
+    "my": "optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) ပုစ္ဆာများ"
+  },
+  "143bbf680c4d": {
+    "en": "Word problems: write one function of one variable, then use the max/min tools.",
+    "my": "စကားလုံး ပုစ္ဆာများ— variable တစ်ခုတည်း ပါသော function (ဖန်ရှင်) တစ်ခုကို ရေးပြီး max/min ကိရိယာများကို သုံးပါ။"
+  },
+  "6b7accb1a2a9": {
+    "en": "<p>Your assigned problems are #3–7 odd (number problems) and #25–27 (geometry). They follow one recipe:</p><ol class=\"steps\"><li><strong>Draw and name</strong> the variables.</li><li>Write the quantity to optimize (the <strong>objective</strong>).</li><li>Use the <strong>constraint</strong> to eliminate all but one variable.</li><li>State the domain.</li><li>Set the derivative to 0, then confirm max or min (first/second derivative test, or the endpoints).</li><li>Answer the actual question, with units.</li></ol>",
+    "my": "<p>သင့်အတွက် သတ်မှတ်ထားသော ပုစ္ဆာများမှာ #3–7 မ (ကိန်း ပုစ္ဆာများ) နှင့် #25–27 (ဂျီသြမေတြီ) ဖြစ်သည်။ ၎င်းတို့သည် နည်းလမ်း တစ်ခုတည်းကို လိုက်နာသည်—</p><ol class=\"steps\"><li>variable များကို <strong>ဆွဲ၍ နာမည်ပေးပါ</strong>။</li><li>optimize လုပ်မည့် ပမာဏ (<strong>objective</strong>) ကို ရေးပါ။</li><li>variable တစ်ခုမှလွဲ၍ အားလုံးကို ဖယ်ရှားရန် <strong>constraint</strong> ကို သုံးပါ။</li><li>domain (သတ်မှတ်နယ်) ကို ဖော်ပြပါ။</li><li>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို 0 ထားပြီး max သို့မဟုတ် min ကို အတည်ပြုပါ (first/second derivative test သို့မဟုတ် အစွန်းများ)။</li><li>အမှန်တကယ် မေးထားသော မေးခွန်းကို ယူနစ်နှင့်တကွ ဖြေပါ။</li></ol>"
+  },
+  "b2ec6603ecb2": {
+    "en": "<span class=\"tag\">Objective vs constraint</span><p>The <strong>objective</strong> is what you maximize or minimize (area, cost, distance). The <strong>constraint</strong> is the fixed fact (sum is 100, fence is 2400 ft). Solve the constraint for one variable and substitute.</p>",
+    "my": "<span class=\"tag\">objective နှင့် constraint</span><p><strong>objective</strong> သည် သင် အများဆုံး သို့မဟုတ် အနည်းဆုံး ဖြစ်အောင် လုပ်မည့် အရာ (ဧရိယာ၊ ကုန်ကျစရိတ်၊ အကွာအဝေး) ဖြစ်သည်။ <strong>constraint</strong> သည် ပုံသေ အချက် (ပေါင်းလဒ် 100၊ ခြံစည်းရိုး 2400 ft) ဖြစ်သည်။ constraint ကို variable တစ်ခုအတွက် ဖြေရှင်းပြီး အစားသွင်းပါ။</p>"
+  },
+  "5b938c7c1316": {
+    "en": "<span class=\"tag\">Distance trick</span><p>To minimise a distance, minimise \\(d^2\\) instead. Same answer, no square root.</p>",
+    "my": "<span class=\"tag\">အကွာအဝေး နည်းလမ်း</span><p>အကွာအဝေးကို အနည်းဆုံး ဖြစ်စေရန် ယင်းအစား \\(d^2\\) ကို အနည်းဆုံး ဖြစ်စေပါ။ အဖြေ တူသည်၊ square root မလိုပါ။</p>"
+  },
+  "9de6d6211206": {
+    "en": "<span class=\"tag\">Justify it</span><p>Write one line such as “\\(f''>0\\), so this is a min” or “\\(f'\\) changes \\(+\\to-\\)”. Teachers take marks off without it.</p>",
+    "my": "<span class=\"tag\">အကြောင်းပြပါ</span><p>“\\(f''>0\\)၊ ထို့ကြောင့် ၎င်းသည် min” သို့မဟုတ် “\\(f'\\) သည် \\(+\\to-\\) ပြောင်းသည်” ကဲ့သို့ စာကြောင်း တစ်ကြောင်း ရေးပါ။ ၎င်းမပါလျှင် ဆရာများ အမှတ် နုတ်သည်။</p>"
+  },
+  "c36c8f98d1a4": {
+    "en": "Watch a fenced river rectangle morph with fixed perimeter \\(2x+y=24\\) while tracking the area curve \\(A(x)=24x-2x^2\\) to its peak at \\(x=6,\\ y=12\\).",
+    "my": "ပုံသေ ပတ်လည်အနား \\(2x+y=24\\) ဖြင့် မြစ်ဘေး ခြံစည်းရိုး ထောင့်မှန်စတုဂံ ပုံပြောင်းသွားသည်ကို ကြည့်ပြီး ဧရိယာ မျဉ်းကွေး \\(A(x)=24x-2x^2\\) ကို \\(x=6,\\ y=12\\) ရှိ အထွတ်အထိ လိုက်ကြည့်ပါ။"
+  },
+  "59b46b2b5bb5": {
+    "en": "Find two positive numbers whose sum is 100 and whose product is as large as possible.",
+    "my": "ပေါင်းလဒ် 100 ဖြစ်ပြီး မြှောက်လဒ် အကြီးဆုံး ဖြစ်သော အပေါင်း ကိန်း နှစ်ခုကို ရှာပါ။"
+  },
+  "09f7ce173238": {
+    "en": "<p>Product \\(P=x\\,y\\) with \\(y=100-x\\).</p>",
+    "my": "<p>\\(y=100-x\\) ဖြင့် မြှောက်လဒ် \\(P=x\\,y\\)။</p>"
+  },
+  "84e7a123079b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Constraint.</p>\\[\\displaystyle x+y=100\\]<p><strong>Step 2.</strong> Objective, now in one variable.</p>\\[\\displaystyle P=xy=x(100-x)\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle P'(x)=100-2x=0\\]<p><strong>Step 4.</strong> Concave down, so it's the top.</p>\\[\\displaystyle P''=-2<0\\Rightarrow\\text{max}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle y=100-50=50\\]<p><strong>What you found:</strong></p><ul><li>\\(y=100-x\\)</li><li>\\(x=50\\)</li><li>\\(\\text{numbers}:\\ 50,\\ 50\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> constraint။</p>\\[\\displaystyle x+y=100\\]<p><strong>အဆင့် ၂။</strong> objective၊ ယခု variable တစ်ခုတည်းဖြင့်။</p>\\[\\displaystyle P=xy=x(100-x)\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle P'(x)=100-2x=0\\]<p><strong>အဆင့် ၄။</strong> concave down (အောက်သို့ ခွက်) ဖြစ်သဖြင့် ထိပ် ဖြစ်သည်။</p>\\[\\displaystyle P''=-2<0\\Rightarrow\\text{max}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle y=100-50=50\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y=100-x\\)</li><li>\\(x=50\\)</li><li>\\(\\text{numbers}:\\ 50,\\ 50\\)</li></ul></div>"
+  },
+  "b5fcb805b6b3": {
+    "en": "<p>\\(P(x)=x(100-x)=100x-x^2\\) on \\(0<x<100\\). \\(P'=100-2x=0\\Rightarrow x=50\\). \\(P''=-2<0\\), so it's a max.</p><p class=\"ans\">\\(50\\) and \\(50\\)</p>",
+    "my": "<p>\\(0<x<100\\) ပေါ်တွင် \\(P(x)=x(100-x)=100x-x^2\\)။ \\(P'=100-2x=0\\Rightarrow x=50\\)။ \\(P''=-2<0\\)၊ ထို့ကြောင့် max ဖြစ်သည်။</p><p class=\"ans\">\\(50\\) နှင့် \\(50\\)</p>"
+  },
+  "3d05273c7774": {
+    "en": "Constraint.",
+    "my": "constraint။"
+  },
+  "10a625b5cdf9": {
+    "en": "Objective, now in one variable.",
+    "my": "objective၊ ယခု variable တစ်ခုတည်းဖြင့်။"
+  },
+  "a47b458bde1e": {
+    "en": "Concave down, so it's the top.",
+    "my": "concave down (အောက်သို့ ခွက်) ဖြစ်သဖြင့် ထိပ် ဖြစ်သည်။"
+  },
+  "8492d9a3d39a": {
+    "en": "Find two positive numbers whose product is 100 and whose sum is as small as possible.",
+    "my": "မြှောက်လဒ် 100 ဖြစ်ပြီး ပေါင်းလဒ် အငယ်ဆုံး ဖြစ်သော အပေါင်း ကိန်း နှစ်ခုကို ရှာပါ။"
+  },
+  "4969fe262eb4": {
+    "en": "<p>\\(y=\\frac{100}{x}\\). Minimise \\(S=x+\\frac{100}{x}\\).</p>",
+    "my": "<p>\\(y=\\frac{100}{x}\\)။ \\(S=x+\\frac{100}{x}\\) ကို အနည်းဆုံး ဖြစ်စေပါ။</p>"
+  },
+  "4aa85813603f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Constraint.</p>\\[\\displaystyle xy=100\\Rightarrow y=\\tfrac{100}{x}\\]<p><strong>Step 2.</strong> Objective. Domain \\(x>0\\).</p>\\[\\displaystyle S=x+\\tfrac{100}{x}\\]<p><strong>Step 3.</strong> \\(x^2=100\\), so \\(x=10\\) (positive).</p>\\[\\displaystyle S'=1-\\tfrac{100}{x^2}=0\\]<p><strong>Step 4.</strong> Concave up, so it's a min.</p>\\[\\displaystyle S''=\\tfrac{200}{x^3}>0\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle y=\\tfrac{100}{10}=10\\]<p><strong>What you found:</strong></p><ul><li>\\(x=10\\)</li><li>\\(\\text{numbers}:\\ 10,\\ 10\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> constraint။</p>\\[\\displaystyle xy=100\\Rightarrow y=\\tfrac{100}{x}\\]<p><strong>အဆင့် ၂။</strong> objective။ domain (သတ်မှတ်နယ်) \\(x>0\\)။</p>\\[\\displaystyle S=x+\\tfrac{100}{x}\\]<p><strong>အဆင့် ၃။</strong> \\(x^2=100\\)၊ ထို့ကြောင့် \\(x=10\\) (အပေါင်း)။</p>\\[\\displaystyle S'=1-\\tfrac{100}{x^2}=0\\]<p><strong>အဆင့် ၄။</strong> concave up (အပေါ်သို့ ခွက်) ဖြစ်သဖြင့် min ဖြစ်သည်။</p>\\[\\displaystyle S''=\\tfrac{200}{x^3}>0\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle y=\\tfrac{100}{10}=10\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=10\\)</li><li>\\(\\text{numbers}:\\ 10,\\ 10\\)</li></ul></div>"
+  },
+  "f3cc722ad18f": {
+    "en": "<p>\\(S'=1-\\frac{100}{x^2}=0\\Rightarrow x=10\\). \\(S''=\\frac{200}{x^3}>0\\), so it's a min. \\(y=10\\).</p><p class=\"ans\">\\(10\\) and \\(10\\)</p>",
+    "my": "<p>\\(S'=1-\\frac{100}{x^2}=0\\Rightarrow x=10\\)။ \\(S''=\\frac{200}{x^3}>0\\)၊ ထို့ကြောင့် min ဖြစ်သည်။ \\(y=10\\)။</p><p class=\"ans\">\\(10\\) နှင့် \\(10\\)</p>"
+  },
+  "83106903c070": {
+    "en": "Objective. Domain \\(x>0\\).",
+    "my": "objective။ domain (သတ်မှတ်နယ်) \\(x>0\\)။"
+  },
+  "e13ab3f56b98": {
+    "en": "\\(x^2=100\\), so \\(x=10\\) (positive).",
+    "my": "\\(x^2=100\\)၊ ထို့ကြောင့် \\(x=10\\) (အပေါင်း)။"
+  },
+  "8757be4b0c5e": {
+    "en": "Concave up, so it's a min.",
+    "my": "concave up (အပေါ်သို့ ခွက်) ဖြစ်သဖြင့် min ဖြစ်သည်။"
+  },
+  "cdb1a8c616b3": {
+    "en": "Find the positive number for which the sum of the number and its reciprocal is smallest.",
+    "my": "ကိန်းနှင့် ၎င်း၏ ပြောင်းပြန်ကိန်း ပေါင်းလဒ် အငယ်ဆုံး ဖြစ်သော အပေါင်း ကိန်းကို ရှာပါ။"
+  },
+  "027d68a42386": {
+    "en": "<p>Minimise \\(f(x)=x+\\frac1x\\) for \\(x>0\\).</p>",
+    "my": "<p>\\(x>0\\) အတွက် \\(f(x)=x+\\frac1x\\) ကို အနည်းဆုံး ဖြစ်စေပါ။</p>"
+  },
+  "67d03428d366": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Objective.</p>\\[\\begin{gathered}\\displaystyle f(x)=x+x^{-1}\\\\\\displaystyle x>0\\end{gathered}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f'(x)=1-x^{-2}=0\\]<p><strong>Step 3.</strong> Min.</p>\\[\\displaystyle f''(1)=2>0\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle f(1)=1+1=2\\]<p><strong>What you found:</strong></p><ul><li>\\(x=1\\)</li><li>\\(\\text{min sum}:\\ 2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> objective။</p>\\[\\begin{gathered}\\displaystyle f(x)=x+x^{-1}\\\\\\displaystyle x>0\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f'(x)=1-x^{-2}=0\\]<p><strong>အဆင့် ၃။</strong> min။</p>\\[\\displaystyle f''(1)=2>0\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle f(1)=1+1=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=1\\)</li><li>\\(\\text{min sum}:\\ 2\\)</li></ul></div>"
+  },
+  "06a78beb7123": {
+    "en": "<p>\\(f'=1-\\frac1{x^2}=0\\Rightarrow x=1\\). \\(f''=\\frac2{x^3}>0\\), so it's a min. The smallest sum is 2.</p><p class=\"ans\">\\(x=1\\) (sum \\(=2\\))</p>",
+    "my": "<p>\\(f'=1-\\frac1{x^2}=0\\Rightarrow x=1\\)။ \\(f''=\\frac2{x^3}>0\\)၊ ထို့ကြောင့် min ဖြစ်သည်။ အငယ်ဆုံး ပေါင်းလဒ်သည် 2 ဖြစ်သည်။</p><p class=\"ans\">\\(x=1\\) (ပေါင်းလဒ် \\(=2\\))</p>"
+  },
+  "3340d442ca41": {
+    "en": "Objective.",
+    "my": "objective။"
+  },
+  "2c69f49bbb6d": {
+    "en": "Min.",
+    "my": "min။"
+  },
+  "4476284ba003": {
+    "en": "A farmer has 2400 ft of fencing to enclose a rectangular field along a straight river. No fence is needed along the river. What dimensions give the largest area?",
+    "my": "လယ်သမားတစ်ဦးတွင် မြစ်ဖြောင့်တစ်ခုဘေးရှိ ထောင့်မှန်စတုဂံ လယ်ကွင်းကို ကာရန် ခြံစည်းရိုး 2400 ft ရှိသည်။ မြစ်ဘက်တွင် ခြံစည်းရိုး မလိုပါ။ မည်သည့် အတိုင်းအတာများက ဧရိယာ အကြီးဆုံး ပေးသနည်း။"
+  },
+  "249983effae1": {
+    "en": "<p>Two sides of length \\(x\\) (perpendicular to the river) and one side \\(y\\): \\(2x+y=2400\\).</p>",
+    "my": "<p>အလျား \\(x\\) ရှိသော အနား နှစ်ခု (မြစ်နှင့် ထောင့်မတ်) နှင့် အနား \\(y\\) တစ်ခု— \\(2x+y=2400\\)။</p>"
+  },
+  "1ec51254995f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Three sides of fence, since the river is the fourth.</p>\\[\\displaystyle 2x+y=2400\\]<p><strong>Step 2.</strong> Objective in one variable.</p>\\[\\displaystyle A=x(2400-2x)\\]<p><strong>Step 3.</strong> Lengths can't be negative. This is a closed interval, so check the endpoints too.</p>\\[\\displaystyle 0\\le x\\le1200\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle A'=2400-4x=0\\Rightarrow x=600\\]<p><strong>Step 5.</strong> The endpoints give zero area, so \\(x=600\\) wins.</p>\\[\\displaystyle A(0)=A(1200)=0\\]<p><strong>Step 6.</strong></p>\\[\\begin{gathered}\\displaystyle y=1200\\\\\\displaystyle A=720{,}000\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(y=2400-2x\\)</li><li>\\(x=600\\)</li><li>\\(\\text{dims}:\\ 600\\times1200\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မြစ်သည် စတုတ္ထ အနား ဖြစ်သဖြင့် ခြံစည်းရိုး အနား သုံးခု။</p>\\[\\displaystyle 2x+y=2400\\]<p><strong>အဆင့် ၂။</strong> variable တစ်ခုတည်းဖြင့် objective။</p>\\[\\displaystyle A=x(2400-2x)\\]<p><strong>အဆင့် ၃။</strong> အလျားများ အနုတ် မဖြစ်နိုင်ပါ။ ၎င်းသည် ပိတ် interval ဖြစ်သဖြင့် အစွန်းများကိုလည်း စစ်ပါ။</p>\\[\\displaystyle 0\\le x\\le1200\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle A'=2400-4x=0\\Rightarrow x=600\\]<p><strong>အဆင့် ၅။</strong> အစွန်းများက ဧရိယာ သုည ပေးသဖြင့် \\(x=600\\) က အနိုင်ရသည်။</p>\\[\\displaystyle A(0)=A(1200)=0\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\begin{gathered}\\displaystyle y=1200\\\\\\displaystyle A=720{,}000\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y=2400-2x\\)</li><li>\\(x=600\\)</li><li>\\(\\text{dims}:\\ 600\\times1200\\)</li></ul></div>"
+  },
+  "5df9fa83aed4": {
+    "en": "<p>\\(A=xy=x(2400-2x)=2400x-2x^2\\), \\(0\\le x\\le1200\\). \\(A'=2400-4x=0\\Rightarrow x=600\\), \\(y=1200\\). At the endpoints \\(A=0\\), so this is the max: \\(A=720{,}000\\) ft².</p><p class=\"ans\">\\(600\\) ft by \\(1200\\) ft (area \\(720{,}000\\) ft²)</p>",
+    "my": "<p>\\(A=xy=x(2400-2x)=2400x-2x^2\\)၊ \\(0\\le x\\le1200\\)။ \\(A'=2400-4x=0\\Rightarrow x=600\\)၊ \\(y=1200\\)။ အစွန်းများတွင် \\(A=0\\) ဖြစ်သဖြင့် ၎င်းသည် max ဖြစ်သည်— \\(A=720{,}000\\) ft²။</p><p class=\"ans\">\\(600\\) ft × \\(1200\\) ft (ဧရိယာ \\(720{,}000\\) ft²)</p>"
+  },
+  "d4223f4d3e70": {
+    "en": "Three sides of fence, since the river is the fourth.",
+    "my": "မြစ်သည် စတုတ္ထ အနား ဖြစ်သဖြင့် ခြံစည်းရိုး အနား သုံးခု။"
+  },
+  "4f738a891e69": {
+    "en": "Objective in one variable.",
+    "my": "variable တစ်ခုတည်းဖြင့် objective။"
+  },
+  "c7767d66d940": {
+    "en": "Lengths can't be negative. This is a closed interval, so check the endpoints too.",
+    "my": "အလျားများ အနုတ် မဖြစ်နိုင်ပါ။ ၎င်းသည် ပိတ် interval ဖြစ်သဖြင့် အစွန်းများကိုလည်း စစ်ပါ။"
+  },
+  "5ddfa45dda68": {
+    "en": "The endpoints give zero area, so \\(x=600\\) wins.",
+    "my": "အစွန်းများက ဧရိယာ သုည ပေးသဖြင့် \\(x=600\\) က အနိုင်ရသည်။"
+  },
+  "20183e82b0f3": {
+    "en": "An open-top box with a square base must hold \\(32{,}000\\text{ cm}^3\\). Find the dimensions that use the least material.",
+    "my": "စတုရန်း အခြေရှိ အဖုံးမပါသော သေတ္တာတစ်ခုသည် \\(32{,}000\\text{ cm}^3\\) ဆံ့ရမည်။ ပစ္စည်း အနည်းဆုံး သုံးသော အတိုင်းအတာများကို ရှာပါ။"
+  },
+  "e853e1884444": {
+    "en": "<p>Base \\(x\\times x\\), height \\(h\\). Material \\(=x^2+4xh\\); volume \\(x^2h=32000\\).</p>",
+    "my": "<p>အခြေ \\(x\\times x\\)၊ အမြင့် \\(h\\)။ ပစ္စည်း \\(=x^2+4xh\\)၊ ထုထည် \\(x^2h=32000\\)။</p>"
+  },
+  "03e2c8e8703f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Constraint (volume).</p>\\[\\displaystyle x^2h=32000\\Rightarrow h=\\tfrac{32000}{x^2}\\]<p><strong>Step 2.</strong> Bottom + 4 sides (open top).</p>\\[\\displaystyle S=x^2+4xh\\]<p><strong>Step 3.</strong> Substitute \\(h\\): \\(4x\\cdot\\frac{32000}{x^2}\\).</p>\\[\\displaystyle S=x^2+\\tfrac{128000}{x}\\]<p><strong>Step 4.</strong> Multiply by \\(x^2\\): \\(2x^3=128000\\).</p>\\[\\displaystyle S'=2x-\\tfrac{128000}{x^2}=0\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle x^3=64000\\Rightarrow x=40\\]<p><strong>Step 6.</strong> Min.</p>\\[\\displaystyle S''=2+\\tfrac{256000}{x^3}>0\\]<p><strong>Step 7.</strong></p>\\[\\displaystyle h=\\tfrac{32000}{1600}=20\\]<p><strong>What you found:</strong></p><ul><li>\\(x=40\\)</li><li>\\(\\text{dims}:\\ 40\\times40\\times20\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> constraint (ထုထည်)။</p>\\[\\displaystyle x^2h=32000\\Rightarrow h=\\tfrac{32000}{x^2}\\]<p><strong>အဆင့် ၂။</strong> အောက်ခြေ + ဘေး ၄ ဖက် (အဖုံးမပါ)။</p>\\[\\displaystyle S=x^2+4xh\\]<p><strong>အဆင့် ၃။</strong> \\(h\\) ကို အစားသွင်းပါ— \\(4x\\cdot\\frac{32000}{x^2}\\)။</p>\\[\\displaystyle S=x^2+\\tfrac{128000}{x}\\]<p><strong>အဆင့် ၄။</strong> \\(x^2\\) ဖြင့် မြှောက်ပါ— \\(2x^3=128000\\)။</p>\\[\\displaystyle S'=2x-\\tfrac{128000}{x^2}=0\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle x^3=64000\\Rightarrow x=40\\]<p><strong>အဆင့် ၆။</strong> min။</p>\\[\\displaystyle S''=2+\\tfrac{256000}{x^3}>0\\]<p><strong>အဆင့် ၇။</strong></p>\\[\\displaystyle h=\\tfrac{32000}{1600}=20\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=40\\)</li><li>\\(\\text{dims}:\\ 40\\times40\\times20\\)</li></ul></div>"
+  },
+  "2ea14b4c4db5": {
+    "en": "<p>\\(h=\\frac{32000}{x^2}\\), so \\(S=x^2+\\frac{128000}{x}\\). \\(S'=2x-\\frac{128000}{x^2}=0\\Rightarrow x^3=64000\\Rightarrow x=40\\), \\(h=20\\). \\(S''>0\\), so it's a min.</p><p class=\"ans\">Base \\(40\\times40\\) cm, height \\(20\\) cm</p>",
+    "my": "<p>\\(h=\\frac{32000}{x^2}\\)၊ ထို့ကြောင့် \\(S=x^2+\\frac{128000}{x}\\)။ \\(S'=2x-\\frac{128000}{x^2}=0\\Rightarrow x^3=64000\\Rightarrow x=40\\)၊ \\(h=20\\)။ \\(S''>0\\)၊ ထို့ကြောင့် min ဖြစ်သည်။</p><p class=\"ans\">အခြေ \\(40\\times40\\) cm၊ အမြင့် \\(20\\) cm</p>"
+  },
+  "6bb4d08b45eb": {
+    "en": "Constraint (volume).",
+    "my": "constraint (ထုထည်)။"
+  },
+  "7bbb5c134eb5": {
+    "en": "Bottom + 4 sides (open top).",
+    "my": "အောက်ခြေ + ဘေး ၄ ဖက် (အဖုံးမပါ)။"
+  },
+  "2256216a1370": {
+    "en": "Find the point on the line \\(y=2x+3\\) that is closest to the origin.",
+    "my": "မူလအမှတ်နှင့် အနီးဆုံး ဖြစ်သော မျဉ်း \\(y=2x+3\\) ပေါ်ရှိ အမှတ်ကို ရှာပါ။"
+  },
+  "dd43cf3ae6f9": {
+    "en": "<p>Minimise \\(d^2=x^2+y^2=x^2+(2x+3)^2\\).</p>",
+    "my": "<p>\\(d^2=x^2+y^2=x^2+(2x+3)^2\\) ကို အနည်းဆုံး ဖြစ်စေပါ။</p>"
+  },
+  "4b6db0b120b5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Distance squared to the origin.</p>\\[\\displaystyle d^2=(x-0)^2+(y-0)^2\\]<p><strong>Step 2.</strong> Use the line to eliminate \\(y\\).</p>\\[\\displaystyle D=x^2+(2x+3)^2=5x^2+12x+9\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle D'=10x+12=0\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle y=2(-\\tfrac65)+3=\\tfrac35\\]<p><strong>What you found:</strong></p><ul><li>\\(x=-6/5\\)</li><li>\\(\\text{point}:\\ (-6/5,\\ 3/5)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မူလအမှတ်သို့ အကွာအဝေး နှစ်ထပ်။</p>\\[\\displaystyle d^2=(x-0)^2+(y-0)^2\\]<p><strong>အဆင့် ၂။</strong> \\(y\\) ကို ဖယ်ရှားရန် မျဉ်းကို သုံးပါ။</p>\\[\\displaystyle D=x^2+(2x+3)^2=5x^2+12x+9\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle D'=10x+12=0\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle y=2(-\\tfrac65)+3=\\tfrac35\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=-6/5\\)</li><li>\\(\\text{point}:\\ (-6/5,\\ 3/5)\\)</li></ul></div>"
+  },
+  "c836536956b3": {
+    "en": "<p>\\(D=5x^2+12x+9\\). \\(D'=10x+12=0\\Rightarrow x=-\\tfrac65\\), \\(y=-\\tfrac{12}5+3=\\tfrac35\\). \\(D''=10>0\\), so it's a min.</p><p class=\"ans\">\\(\\left(-\\tfrac65,\\tfrac35\\right)\\)</p>",
+    "my": "<p>\\(D=5x^2+12x+9\\)။ \\(D'=10x+12=0\\Rightarrow x=-\\tfrac65\\)၊ \\(y=-\\tfrac{12}5+3=\\tfrac35\\)။ \\(D''=10>0\\)၊ ထို့ကြောင့် min ဖြစ်သည်။</p><p class=\"ans\">\\(\\left(-\\tfrac65,\\tfrac35\\right)\\)</p>"
+  },
+  "5cab848f263e": {
+    "en": "Distance squared to the origin.",
+    "my": "မူလအမှတ်သို့ အကွာအဝေး နှစ်ထပ်။"
+  },
+  "767dd6929ff4": {
+    "en": "Use the line to eliminate \\(y\\).",
+    "my": "\\(y\\) ကို ဖယ်ရှားရန် မျဉ်းကို သုံးပါ။"
+  },
+  "71036ef71fa5": {
+    "en": "Find the point on the parabola \\(y^2=2x\\) that is closest to the point \\((1,4)\\).",
+    "my": "အမှတ် \\((1,4)\\) နှင့် အနီးဆုံး ဖြစ်သော parabola \\(y^2=2x\\) ပေါ်ရှိ အမှတ်ကို ရှာပါ။"
+  },
+  "b447b153aabd": {
+    "en": "<p>Write \\(x=\\frac{y^2}{2}\\) and minimise \\(d^2\\) as a function of \\(y\\).</p>",
+    "my": "<p>\\(x=\\frac{y^2}{2}\\) ဟု ရေး၍ \\(d^2\\) ကို \\(y\\) ၏ function (ဖန်ရှင်) အဖြစ် အနည်းဆုံး ဖြစ်စေပါ။</p>"
+  },
+  "ccf38e5d7a25": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Solving for \\(x\\) is easier than for \\(y\\).</p>\\[\\displaystyle x=\\tfrac{y^2}{2}\\]<p><strong>Step 2.</strong> Squared distance to \\((1,4)\\).</p>\\[\\displaystyle D=\\big(\\tfrac{y^2}{2}-1\\big)^2+(y-4)^2\\]<p><strong>Step 3.</strong> Chain rule on both squares.</p>\\[\\displaystyle D'=2\\big(\\tfrac{y^2}2-1\\big)(y)+2(y-4)\\]<p><strong>Step 4.</strong> Expand. The \\(2y\\) terms cancel.</p>\\[\\displaystyle =y^3-2y+2y-8=y^3-8\\]<p><strong>Step 5.</strong></p>\\[\\begin{gathered}\\displaystyle y^3=8\\Rightarrow y=2\\\\\\displaystyle x=2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{point}:\\ (2,2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(y\\) ထက် \\(x\\) အတွက် ဖြေရှင်းခြင်းက ပိုလွယ်သည်။</p>\\[\\displaystyle x=\\tfrac{y^2}{2}\\]<p><strong>အဆင့် ၂။</strong> \\((1,4)\\) သို့ အကွာအဝေး နှစ်ထပ်။</p>\\[\\displaystyle D=\\big(\\tfrac{y^2}{2}-1\\big)^2+(y-4)^2\\]<p><strong>အဆင့် ၃။</strong> နှစ်ထပ်ကိန်း နှစ်ခုစလုံးတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle D'=2\\big(\\tfrac{y^2}2-1\\big)(y)+2(y-4)\\]<p><strong>အဆင့် ၄။</strong> ဖြန့်ပါ။ \\(2y\\) term များ ချေပျက်သည်။</p>\\[\\displaystyle =y^3-2y+2y-8=y^3-8\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\begin{gathered}\\displaystyle y^3=8\\Rightarrow y=2\\\\\\displaystyle x=2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{point}:\\ (2,2)\\)</li></ul></div>"
+  },
+  "25e8488dfe35": {
+    "en": "<p>\\(D(y)=(\\tfrac{y^2}2-1)^2+(y-4)^2\\). \\(D'=2(\\tfrac{y^2}2-1)y+2(y-4)=y^3-8=0\\Rightarrow y=2\\), \\(x=2\\). \\(D'\\) changes \\(-\\to+\\), so it's a min.</p><p class=\"ans\">\\((2,2)\\)</p>",
+    "my": "<p>\\(D(y)=(\\tfrac{y^2}2-1)^2+(y-4)^2\\)။ \\(D'=2(\\tfrac{y^2}2-1)y+2(y-4)=y^3-8=0\\Rightarrow y=2\\)၊ \\(x=2\\)။ \\(D'\\) သည် \\(-\\to+\\) ပြောင်းသဖြင့် min ဖြစ်သည်။</p><p class=\"ans\">\\((2,2)\\)</p>"
+  },
+  "67d695ec349c": {
+    "en": "Solving for \\(x\\) is easier than for \\(y\\).",
+    "my": "\\(y\\) ထက် \\(x\\) အတွက် ဖြေရှင်းခြင်းက ပိုလွယ်သည်။"
+  },
+  "8a3173ab54e2": {
+    "en": "Squared distance to \\((1,4)\\).",
+    "my": "\\((1,4)\\) သို့ အကွာအဝေး နှစ်ထပ်။"
+  },
+  "f057882222db": {
+    "en": "Chain rule on both squares.",
+    "my": "နှစ်ထပ်ကိန်း နှစ်ခုစလုံးတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "57f1ed174aa7": {
+    "en": "Expand. The \\(2y\\) terms cancel.",
+    "my": "ဖြန့်ပါ။ \\(2y\\) term များ ချေပျက်သည်။"
+  },
+  "271638d48029": {
+    "en": "Find the dimensions of the rectangle of largest area that can be inscribed in a circle of radius 5.",
+    "my": "အချင်းဝက် 5 ရှိသော စက်ဝိုင်းအတွင်း ထည့်နိုင်သော ဧရိယာ အကြီးဆုံး ထောင့်မှန်စတုဂံ၏ အတိုင်းအတာများကို ရှာပါ။"
+  },
+  "fdf632f83ccc": {
+    "en": "<p>Corner at \\((x,y)\\) on the circle: width \\(2x\\), height \\(2y\\), \\(y=\\sqrt{25-x^2}\\).</p>",
+    "my": "<p>စက်ဝိုင်းပေါ်ရှိ \\((x,y)\\) တွင် ထောင့်— အနံ \\(2x\\)၊ အမြင့် \\(2y\\)၊ \\(y=\\sqrt{25-x^2}\\)။</p>"
+  },
+  "e7abb8645d61": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The corner sits on the circle.</p>\\[\\displaystyle x^2+y^2=25\\]<p><strong>Step 2.</strong> Width times height, with \\(0\\le x\\le5\\).</p>\\[\\displaystyle A=(2x)(2y)=4x\\sqrt{25-x^2}\\]<p><strong>Step 3.</strong> Product rule plus chain rule.</p>\\[\\displaystyle A'=4\\sqrt{25-x^2}+4x\\cdot\\frac{-x}{\\sqrt{25-x^2}}\\]<p><strong>Step 4.</strong> Common denominator.</p>\\[\\displaystyle A'=\\frac{4(25-x^2)-4x^2}{\\sqrt{25-x^2}}\\]<p><strong>Step 5.</strong> Top = 0.</p>\\[\\displaystyle =\\frac{4(25-2x^2)}{\\sqrt{25-x^2}}=0\\]<p><strong>Step 6.</strong> Endpoints give \\(A=0\\), so this is the max.</p>\\[\\displaystyle x^2=\\tfrac{25}{2}\\Rightarrow x=\\tfrac{5}{\\sqrt2}\\]<p><strong>Step 7.</strong> Width \\(=\\) height \\(=\\tfrac{10}{\\sqrt2}=5\\sqrt2\\).</p>\\[\\displaystyle y=\\sqrt{25-\\tfrac{25}2}=\\tfrac5{\\sqrt2}\\]<p><strong>What you found:</strong></p><ul><li>\\(y=\\sqrt{25-x^2}\\)</li><li>\\(x=5/\\sqrt2\\)</li><li>\\(\\text{area}:\\ 50\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ထောင့်သည် စက်ဝိုင်းပေါ်တွင် ရှိသည်။</p>\\[\\displaystyle x^2+y^2=25\\]<p><strong>အဆင့် ၂။</strong> အနံ × အမြင့်၊ \\(0\\le x\\le5\\) ဖြင့်။</p>\\[\\displaystyle A=(2x)(2y)=4x\\sqrt{25-x^2}\\]<p><strong>အဆင့် ၃။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) နှင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle A'=4\\sqrt{25-x^2}+4x\\cdot\\frac{-x}{\\sqrt{25-x^2}}\\]<p><strong>အဆင့် ၄။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle A'=\\frac{4(25-x^2)-4x^2}{\\sqrt{25-x^2}}\\]<p><strong>အဆင့် ၅။</strong> အပေါ်ပိုင်း = 0။</p>\\[\\displaystyle =\\frac{4(25-2x^2)}{\\sqrt{25-x^2}}=0\\]<p><strong>အဆင့် ၆။</strong> အစွန်းများက \\(A=0\\) ပေးသဖြင့် ၎င်းသည် max ဖြစ်သည်။</p>\\[\\displaystyle x^2=\\tfrac{25}{2}\\Rightarrow x=\\tfrac{5}{\\sqrt2}\\]<p><strong>အဆင့် ၇။</strong> အနံ \\(=\\) အမြင့် \\(=\\tfrac{10}{\\sqrt2}=5\\sqrt2\\)။</p>\\[\\displaystyle y=\\sqrt{25-\\tfrac{25}2}=\\tfrac5{\\sqrt2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y=\\sqrt{25-x^2}\\)</li><li>\\(x=5/\\sqrt2\\)</li><li>\\(\\text{area}:\\ 50\\)</li></ul></div>"
+  },
+  "9b17ab10a291": {
+    "en": "<p>\\(A=4x\\sqrt{25-x^2}\\). \\(A'=4\\sqrt{25-x^2}-\\frac{4x^2}{\\sqrt{25-x^2}}=\\frac{4(25-2x^2)}{\\sqrt{25-x^2}}=0\\Rightarrow x=\\frac5{\\sqrt2}\\), \\(y=\\frac5{\\sqrt2}\\). It's a square with side \\(5\\sqrt2\\) and area \\(50\\).</p><p class=\"ans\">Square, \\(5\\sqrt2\\times5\\sqrt2\\) (area \\(50\\))</p>",
+    "my": "<p>\\(A=4x\\sqrt{25-x^2}\\)။ \\(A'=4\\sqrt{25-x^2}-\\frac{4x^2}{\\sqrt{25-x^2}}=\\frac{4(25-2x^2)}{\\sqrt{25-x^2}}=0\\Rightarrow x=\\frac5{\\sqrt2}\\)၊ \\(y=\\frac5{\\sqrt2}\\)။ အနား \\(5\\sqrt2\\) နှင့် ဧရိယာ \\(50\\) ရှိသော စတုရန်း ဖြစ်သည်။</p><p class=\"ans\">စတုရန်း၊ \\(5\\sqrt2\\times5\\sqrt2\\) (ဧရိယာ \\(50\\))</p>"
+  },
+  "e1faf83a1714": {
+    "en": "The corner sits on the circle.",
+    "my": "ထောင့်သည် စက်ဝိုင်းပေါ်တွင် ရှိသည်။"
+  },
+  "02de8db4f64f": {
+    "en": "Width times height, with \\(0\\le x\\le5\\).",
+    "my": "အနံ × အမြင့်၊ \\(0\\le x\\le5\\) ဖြင့်။"
+  },
+  "2613070365a7": {
+    "en": "Product rule plus chain rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) နှင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "480aebc288f0": {
+    "en": "Endpoints give \\(A=0\\), so this is the max.",
+    "my": "အစွန်းများက \\(A=0\\) ပေးသဖြင့် ၎င်းသည် max ဖြစ်သည်။"
+  },
+  "0ed3c48f69cf": {
+    "en": "Width \\(=\\) height \\(=\\tfrac{10}{\\sqrt2}=5\\sqrt2\\).",
+    "my": "အနံ \\(=\\) အမြင့် \\(=\\tfrac{10}{\\sqrt2}=5\\sqrt2\\)။"
+  },
+  "616f43ef136d": {
+    "en": "Two variables at the derivative step",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အဆင့်တွင် variable နှစ်ခု"
+  },
+  "6646be45acf7": {
+    "en": "<p>You can't differentiate \\(A=xy\\) usefully until \\(y\\) is replaced with the constraint.</p>",
+    "my": "<p>\\(y\\) ကို constraint ဖြင့် အစားမထိုးမချင်း \\(A=xy\\) ကို အသုံးဝင်အောင် differentiate မလုပ်နိုင်ပါ။</p>"
+  },
+  "5e96b48565ca": {
+    "en": "Answering the wrong question",
+    "my": "မေးခွန်း မှားဖြေခြင်း"
+  },
+  "805b2c1387e0": {
+    "en": "<p>If it asks for <em>dimensions</em>, give both lengths. If it asks for the <em>point</em>, give \\((x,y)\\). Not just \\(x\\).</p>",
+    "my": "<p><em>အတိုင်းအတာများ</em> မေးလျှင် အလျား နှစ်ခုစလုံး ပေးပါ။ <em>အမှတ်</em> မေးလျှင် \\((x,y)\\) ပေးပါ။ \\(x\\) တစ်ခုတည်း မဟုတ်ပါ။</p>"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "3764d55667a8": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to1}\\frac{x^2-1}{x^2-x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to1}\\frac{x^2-1}{x^2-x}\\) ကို ရှာပါ။"
+  },
+  "c04c956f1968": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\tan3x}{\\sin5x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\tan3x}{\\sin5x}\\) ကို ရှာပါ။"
+  },
+  "42a5f58661ec": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin x-x}{x^3}\\) ကို ရှာပါ။"
+  },
+  "0de24f009112": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{\\ln x}{\\sqrt x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to\\infty}\\frac{\\ln x}{\\sqrt x}\\) ကို ရှာပါ။"
+  },
+  "ee8ceb789d2f": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to\\infty}x^2e^{-x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to\\infty}x^2e^{-x}\\) ကို ရှာပါ။"
+  },
+  "68e124f36950": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0^+}x\\ln x\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0^+}x\\ln x\\) ကို ရှာပါ။"
+  },
+  "890ef2d3f9ad": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\Big(\\frac1x-\\frac1{e^x-1}\\Big)\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\Big(\\frac1x-\\frac1{e^x-1}\\Big)\\) ကို ရှာပါ။"
+  },
+  "cccb9525a48f": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0^+}x^{x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0^+}x^{x}\\) ကို ရှာပါ။"
+  },
+  "7e25a95cbf0a": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0^+}(1+\\sin4x)^{\\cot x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0^+}(1+\\sin4x)^{\\cot x}\\) ကို ရှာပါ။"
+  },
+  "915ff64ad0c9": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac3x\\Big)^{x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac3x\\Big)^{x}\\) ကို ရှာပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "fa383731feca": {
+    "en": "Bring the exponent down.",
+    "my": "ထပ်ကိန်းကို ရှေ့သို့ ချပါ။"
+  },
+  "d1ede77451c4": {
+    "en": "Plug in: \\(\\cos\\pi=-1\\).",
+    "my": "အစားသွင်းပါ— \\(\\cos\\pi=-1\\)။"
+  },
+  "57d1b62bee44": {
+    "en": "Indeterminate Forms and l'Hospital's Rule",
+    "my": "indeterminate form (အဖြေမသေချာသော ပုံစံ) များနှင့် l'Hospital's Rule"
+  },
+  "e22857779710": {
+    "en": "0/0 and ∞/∞ limits by differentiating top and bottom, plus how to rewrite 0·∞, ∞−∞, 1^∞, 0⁰ and ∞⁰ first.",
+    "my": "အပေါ်နှင့် အောက်ကို differentiate လုပ်၍ 0/0 နှင့် ∞/∞ limit (ကန့်သတ်တန်ဖိုး) များ၊ ထို့အပြင် 0·∞၊ ∞−∞၊ 1^∞၊ 0⁰ နှင့် ∞⁰ ကို အရင် ပြန်ရေးနည်း။"
+  },
+  "b00d164af82d": {
+    "en": "<p>When plugging in gives \\(\\frac00\\) or \\(\\frac\\infty\\infty\\), the limit could be anything. l'Hospital's Rule says: differentiate the top and the bottom <strong>separately</strong>, then try the limit again. The homework (#1–69 odd) is mostly the same skill: recognise the form, rewrite it if needed, apply the rule (sometimes twice).</p>",
+    "my": "<p>အစားသွင်းလျှင် \\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\) ရလျှင် limit (ကန့်သတ်တန်ဖိုး) သည် မည်သည့်တန်ဖိုးမဆို ဖြစ်နိုင်သည်။ l'Hospital's Rule က ဆိုသည်— အပေါ်နှင့် အောက်ကို <strong>သီးခြားစီ</strong> differentiate လုပ်ပြီး limit ကို ထပ်ကြိုးစားပါ။ အိမ်စာ (#1–69 မ) သည် အများအားဖြင့် ကျွမ်းကျင်မှု တစ်ခုတည်း ဖြစ်သည်— form ကို မှတ်မိပါ၊ လိုအပ်လျှင် ပြန်ရေးပါ၊ စည်းမျဉ်းကို သုံးပါ (တစ်ခါတစ်ရံ နှစ်ကြိမ်)။</p>"
+  },
+  "e7aac1f606c0": {
+    "en": "<span class=\"tag\">l'Hospital's Rule</span><p>If \\(\\lim\\frac{f(x)}{g(x)}\\) is \\(\\frac00\\) or \\(\\frac{\\pm\\infty}{\\pm\\infty}\\), then</p>\\[\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}.\\]<p class=\"note\">Top' over bottom'. NOT the quotient rule.</p>",
+    "my": "<span class=\"tag\">l'Hospital's Rule</span><p>\\(\\lim\\frac{f(x)}{g(x)}\\) သည် \\(\\frac00\\) သို့မဟုတ် \\(\\frac{\\pm\\infty}{\\pm\\infty}\\) ဖြစ်လျှင်</p>\\[\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}.\\]<p class=\"note\">အပေါ်' ÷ အောက်'။ quotient rule (စားလဒ် စည်းမျဉ်း) မဟုတ်ပါ။</p>"
+  },
+  "de7c688cd447": {
+    "en": "<span class=\"tag\">0 · ∞ (product)</span><p>Rewrite as a fraction: \\(fg=\\dfrac{f}{1/g}\\) or \\(\\dfrac{g}{1/f}\\). Put the \\(\\ln\\) on top when there is one.</p>",
+    "my": "<span class=\"tag\">0 · ∞ (မြှောက်လဒ်)</span><p>အပိုင်းကိန်းအဖြစ် ပြန်ရေးပါ— \\(fg=\\dfrac{f}{1/g}\\) သို့မဟုတ် \\(\\dfrac{g}{1/f}\\)။ \\(\\ln\\) ရှိလျှင် ၎င်းကို အပေါ်တွင် ထားပါ။</p>"
+  },
+  "9f81719eef76": {
+    "en": "<span class=\"tag\">∞ − ∞ (difference)</span><p>Combine into a single fraction (common denominator), or factor something out.</p>",
+    "my": "<span class=\"tag\">∞ − ∞ (ခြားနားချက်)</span><p>အပိုင်းကိန်း တစ်ခုတည်းအဖြစ် ပေါင်းပါ (ပိုင်းခြေတူ)၊ သို့မဟုတ် တစ်ခုခုကို factor ထုတ်ပါ။</p>"
+  },
+  "1d37ec314d19": {
+    "en": "<span class=\"tag\">1^∞, 0⁰, ∞⁰ (powers)</span><p>Let \\(y=f^g\\). Take \\(\\ln y=g\\ln f\\), find \\(\\lim\\ln y=L\\) (a 0·∞ form), and the answer is \\(e^{L}\\).</p>",
+    "my": "<span class=\"tag\">1^∞၊ 0⁰၊ ∞⁰ (ထပ်ကိန်းများ)</span><p>\\(y=f^g\\) ဟု ထားပါ။ \\(\\ln y=g\\ln f\\) ကို ယူ၍ \\(\\lim\\ln y=L\\) (0·∞ form) ကို ရှာပါ၊ အဖြေသည် \\(e^{L}\\) ဖြစ်သည်။</p>"
+  },
+  "cd3e9b4a41c2": {
+    "en": "<span class=\"tag\">Not indeterminate</span><p>\\(\\frac{0}{5}=0\\), \\(\\frac{5}{0}\\) (→ ±∞), \\(\\infty+\\infty\\), \\(0^\\infty=0\\) and \\(\\infty\\cdot\\infty\\) are NOT indeterminate. Don't use l'Hospital on them.</p>",
+    "my": "<span class=\"tag\">indeterminate မဟုတ်</span><p>\\(\\frac{0}{5}=0\\)၊ \\(\\frac{5}{0}\\) (→ ±∞)၊ \\(\\infty+\\infty\\)၊ \\(0^\\infty=0\\) နှင့် \\(\\infty\\cdot\\infty\\) သည် indeterminate မဟုတ်ပါ။ ၎င်းတို့တွင် l'Hospital ကို မသုံးပါနှင့်။</p>"
+  },
+  "a4699b375530": {
+    "en": "Zooming in near \\(x=0\\) shows why two curves passing through \\((0,0)\\) act like their tangent lines \\(f'(0)x\\) and \\(g'(0)x\\), plus quick rewrites for \\(0\\cdot\\infty\\), \\(\\infty-\\infty\\), and \\(1^\\infty\\).",
+    "my": "\\(x=0\\) အနီးကို ချဲ့ကြည့်ခြင်းက \\((0,0)\\) ကို ဖြတ်သွားသော မျဉ်းကွေး နှစ်ခုသည် ၎င်းတို့၏ tangent line (ထိမျဉ်း) \\(f'(0)x\\) နှင့် \\(g'(0)x\\) ကဲ့သို့ ဘာကြောင့် ပြုမူသည်ကို ပြသည်၊ ထို့အပြင် \\(0\\cdot\\infty\\)၊ \\(\\infty-\\infty\\) နှင့် \\(1^\\infty\\) အတွက် အမြန် ပြန်ရေးနည်းများ။"
+  },
+  "d4963e6c4a4a": {
+    "en": "Used twice",
+    "my": "နှစ်ကြိမ် သုံးခြင်း"
+  },
+  "e93b07f26872": {
+    "en": "<p>\\(\\displaystyle\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}\\) is \\(\\frac00\\). L'H gives \\(\\displaystyle\\lim\\frac{e^x-1}{2x}\\), still \\(\\frac00\\). L'H again gives \\(\\displaystyle\\lim\\frac{e^x}{2}=\\frac12\\).</p><p class=\"ans\">\\(\\tfrac12\\)</p>",
+    "my": "<p>\\(\\displaystyle\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}\\) သည် \\(\\frac00\\) ဖြစ်သည်။ L'H က \\(\\displaystyle\\lim\\frac{e^x-1}{2x}\\) ကို ပေးသည်၊ \\(\\frac00\\) ဖြစ်နေဆဲ။ L'H ထပ်သုံးလျှင် \\(\\displaystyle\\lim\\frac{e^x}{2}=\\frac12\\) ရသည်။</p><p class=\"ans\">\\(\\tfrac12\\)</p>"
+  },
+  "5a23cdd49d6a": {
+    "en": "A 1^∞ limit",
+    "my": "1^∞ limit (ကန့်သတ်တန်ဖိုး) တစ်ခု"
+  },
+  "76a214928bf5": {
+    "en": "<p>\\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac3x\\Big)^x\\). \\(\\ln y=x\\ln(1+\\tfrac3x)=\\frac{\\ln(1+3/x)}{1/x}\\to3\\), so the answer is \\(e^3\\).</p><p class=\"ans\">\\(e^3\\)</p>",
+    "my": "<p>\\(\\displaystyle\\lim_{x\\to\\infty}\\Big(1+\\frac3x\\Big)^x\\)။ \\(\\ln y=x\\ln(1+\\tfrac3x)=\\frac{\\ln(1+3/x)}{1/x}\\to3\\)၊ ထို့ကြောင့် အဖြေသည် \\(e^3\\) ဖြစ်သည်။</p><p class=\"ans\">\\(e^3\\)</p>"
+  },
+  "260837f1a11c": {
+    "en": "<p>Plug in first: what form is it?</p>",
+    "my": "<p>အရင် အစားသွင်းပါ— ဘယ် form လဲ။</p>"
+  },
+  "a7e1920a470c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Always check the form before using the rule.</p>\\[\\displaystyle \\frac{1-1}{1-1}=\\frac00\\]<p><strong>Step 2.</strong> Differentiate the top and the bottom separately.</p>\\[\\displaystyle \\lim\\frac{(x^2-1)'}{(x^2-x)'}=\\lim\\frac{2x}{2x-1}\\]<p><strong>Step 3.</strong> Now plugging in works.</p>\\[\\displaystyle \\frac{2(1)}{2(1)-1}=2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ 2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> စည်းမျဉ်းကို မသုံးမီ form ကို အမြဲ စစ်ပါ။</p>\\[\\displaystyle \\frac{1-1}{1-1}=\\frac00\\]<p><strong>အဆင့် ၂။</strong> အပေါ်နှင့် အောက်ကို သီးခြားစီ differentiate လုပ်ပါ။</p>\\[\\displaystyle \\lim\\frac{(x^2-1)'}{(x^2-x)'}=\\lim\\frac{2x}{2x-1}\\]<p><strong>အဆင့် ၃။</strong> ယခု အစားသွင်း၍ ရပြီ။</p>\\[\\displaystyle \\frac{2(1)}{2(1)-1}=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ 2\\)</li></ul></div>"
+  },
+  "ce9b1d99236c": {
+    "en": "<p>\\(\\frac00\\). L'H: \\(\\frac{2x}{2x-1}\\to\\frac{2}{1}=2\\). Factoring also works: \\(\\frac{(x-1)(x+1)}{x(x-1)}=\\frac{x+1}{x}\\to2\\).</p><p class=\"ans\">\\(2\\)</p>",
+    "my": "<p>\\(\\frac00\\)။ L'H— \\(\\frac{2x}{2x-1}\\to\\frac{2}{1}=2\\)။ factor ခွဲခြင်းလည်း အလုပ်ဖြစ်သည်— \\(\\frac{(x-1)(x+1)}{x(x-1)}=\\frac{x+1}{x}\\to2\\)။</p><p class=\"ans\">\\(2\\)</p>"
+  },
+  "f6983f917eff": {
+    "en": "Always check the form before using the rule.",
+    "my": "စည်းမျဉ်းကို မသုံးမီ form ကို အမြဲ စစ်ပါ။"
+  },
+  "630c448068da": {
+    "en": "Differentiate the top and the bottom separately.",
+    "my": "အပေါ်နှင့် အောက်ကို သီးခြားစီ differentiate လုပ်ပါ။"
+  },
+  "39aa3f57464c": {
+    "en": "Now plugging in works.",
+    "my": "ယခု အစားသွင်း၍ ရပြီ။"
+  },
+  "dc9fee13a951": {
+    "en": "<p>\\(\\frac00\\). Chain rule on both: \\((\\tan3x)'=3\\sec^23x\\).</p>",
+    "my": "<p>\\(\\frac00\\)။ နှစ်ခုစလုံးတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\((\\tan3x)'=3\\sec^23x\\)။</p>"
+  },
+  "6d7cec2fd88d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Indeterminate.</p>\\[\\displaystyle \\frac{\\tan0}{\\sin0}=\\frac00\\]<p><strong>Step 2.</strong> Chain rule brings out the 3 and the 5.</p>\\[\\displaystyle \\lim\\frac{3\\sec^23x}{5\\cos5x}\\]<p><strong>Step 3.</strong> \\(\\sec0=\\cos0=1\\).</p>\\[\\displaystyle \\frac{3\\sec^20}{5\\cos0}=\\frac{3}{5}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ 3/5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> indeterminate။</p>\\[\\displaystyle \\frac{\\tan0}{\\sin0}=\\frac00\\]<p><strong>အဆင့် ၂။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) က 3 နှင့် 5 ကို ထုတ်ပေးသည်။</p>\\[\\displaystyle \\lim\\frac{3\\sec^23x}{5\\cos5x}\\]<p><strong>အဆင့် ၃။</strong> \\(\\sec0=\\cos0=1\\).</p>\\[\\displaystyle \\frac{3\\sec^20}{5\\cos0}=\\frac{3}{5}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ 3/5\\)</li></ul></div>"
+  },
+  "d502afe2a7af": {
+    "en": "Indeterminate.",
+    "my": "indeterminate။"
+  },
+  "7dc2f5cc5210": {
+    "en": "Chain rule brings out the 3 and the 5.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) က 3 နှင့် 5 ကို ထုတ်ပေးသည်။"
+  },
+  "d2cc880bf9bf": {
+    "en": "<p>You will need l'Hospital three times. Check the form each time.</p>",
+    "my": "<p>l'Hospital ကို သုံးကြိမ် လိုမည်။ အကြိမ်တိုင်း form ကို စစ်ပါ။</p>"
+  },
+  "e18ca533d00e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\frac{0-0}{0}\\]<p><strong>Step 2.</strong> L'H #1. Plugging in gives \\(\\frac{1-1}{0}\\): still \\(\\frac00\\).</p>\\[\\displaystyle \\lim\\frac{\\cos x-1}{3x^2}\\]<p><strong>Step 3.</strong> L'H #2. Still \\(\\frac00\\).</p>\\[\\displaystyle \\lim\\frac{-\\sin x}{6x}\\]<p><strong>Step 4.</strong> L'H #3. Now it plugs in.</p>\\[\\displaystyle \\lim\\frac{-\\cos x}{6}=-\\frac16\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ -1/6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\frac{0-0}{0}\\]<p><strong>အဆင့် ၂။</strong> L'H #1။ အစားသွင်းလျှင် \\(\\frac{1-1}{0}\\) ရသည်— \\(\\frac00\\) ဖြစ်နေဆဲ။</p>\\[\\displaystyle \\lim\\frac{\\cos x-1}{3x^2}\\]<p><strong>အဆင့် ၃။</strong> L'H #2။ \\(\\frac00\\) ဖြစ်နေဆဲ။</p>\\[\\displaystyle \\lim\\frac{-\\sin x}{6x}\\]<p><strong>အဆင့် ၄။</strong> L'H #3။ ယခု အစားသွင်း၍ ရပြီ။</p>\\[\\displaystyle \\lim\\frac{-\\cos x}{6}=-\\frac16\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0/0\\)</li><li>\\(\\text{limit}:\\ -1/6\\)</li></ul></div>"
+  },
+  "686c5a4b1e5b": {
+    "en": "L'H #1. Plugging in gives \\(\\frac{1-1}{0}\\): still \\(\\frac00\\).",
+    "my": "L'H #1။ အစားသွင်းလျှင် \\(\\frac{1-1}{0}\\) ရသည်— \\(\\frac00\\) ဖြစ်နေဆဲ။"
+  },
+  "bf668b8addc7": {
+    "en": "L'H #2. Still \\(\\frac00\\).",
+    "my": "L'H #2။ \\(\\frac00\\) ဖြစ်နေဆဲ။"
+  },
+  "e82a1423569f": {
+    "en": "L'H #3. Now it plugs in.",
+    "my": "L'H #3။ ယခု အစားသွင်း၍ ရပြီ။"
+  },
+  "be768d289547": {
+    "en": "<p>\\(\\frac\\infty\\infty\\). After l'Hospital, simplify the complex fraction.</p>",
+    "my": "<p>\\(\\frac\\infty\\infty\\)။ l'Hospital ပြီးနောက် ပေါင်းစပ် အပိုင်းကိန်းကို ရိုးရှင်းအောင် လုပ်ပါ။</p>"
+  },
+  "c660670b977e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Both blow up.</p>\\[\\displaystyle \\frac{\\infty}{\\infty}\\]<p><strong>Step 2.</strong> \\((\\ln x)'=\\tfrac1x\\), \\((x^{1/2})'=\\tfrac12x^{-1/2}\\).</p>\\[\\displaystyle \\lim\\frac{1/x}{\\tfrac{1}{2}x^{-1/2}}\\]<p><strong>Step 3.</strong> Flip and multiply, then cancel.</p>\\[\\displaystyle =\\lim\\frac{2\\sqrt x}{x}=\\lim\\frac{2}{\\sqrt x}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\frac{2}{\\infty}=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ \\infty/\\infty\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> နှစ်ခုစလုံး အဆုံးမရှိ ကြီးသွားသည်။</p>\\[\\displaystyle \\frac{\\infty}{\\infty}\\]<p><strong>အဆင့် ၂။</strong> \\((\\ln x)'=\\tfrac1x\\), \\((x^{1/2})'=\\tfrac12x^{-1/2}\\).</p>\\[\\displaystyle \\lim\\frac{1/x}{\\tfrac{1}{2}x^{-1/2}}\\]<p><strong>အဆင့် ၃။</strong> လှန်၍ မြှောက်ပြီး ချေပါ။</p>\\[\\displaystyle =\\lim\\frac{2\\sqrt x}{x}=\\lim\\frac{2}{\\sqrt x}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle \\frac{2}{\\infty}=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ \\infty/\\infty\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>"
+  },
+  "21c3a92f282c": {
+    "en": "<p>\\(\\frac{1/x}{1/(2\\sqrt x)}=\\frac{2\\sqrt x}{x}=\\frac{2}{\\sqrt x}\\to0\\). Powers of \\(x\\) beat logs.</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\(\\frac{1/x}{1/(2\\sqrt x)}=\\frac{2\\sqrt x}{x}=\\frac{2}{\\sqrt x}\\to0\\)။ \\(x\\) ၏ ထပ်ကိန်းများက log များကို အနိုင်ရသည်။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "0b1a207b24ee": {
+    "en": "Both blow up.",
+    "my": "နှစ်ခုစလုံး အဆုံးမရှိ ကြီးသွားသည်။"
+  },
+  "960af3aa6c8c": {
+    "en": "Flip and multiply, then cancel.",
+    "my": "လှန်၍ မြှောက်ပြီး ချေပါ။"
+  },
+  "93cec53c8174": {
+    "en": "<p>\\(\\infty\\cdot0\\). Rewrite it as \\(\\frac{x^2}{e^x}\\).</p>",
+    "my": "<p>\\(\\infty\\cdot0\\)။ ၎င်းကို \\(\\frac{x^2}{e^x}\\) အဖြစ် ပြန်ရေးပါ။</p>"
+  },
+  "d4e5e62c028d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> A product. l'Hospital needs a fraction.</p>\\[\\displaystyle \\infty\\cdot0\\]<p><strong>Step 2.</strong> \\(e^{-x}=\\frac1{e^x}\\). Now it's \\(\\frac\\infty\\infty\\).</p>\\[\\displaystyle \\frac{x^2}{e^{x}}\\]<p><strong>Step 3.</strong> L'H #1. Still \\(\\frac\\infty\\infty\\).</p>\\[\\displaystyle \\lim\\frac{2x}{e^x}\\]<p><strong>Step 4.</strong> L'H #2.</p>\\[\\displaystyle \\lim\\frac{2}{e^x}=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ \\infty\\cdot0\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> မြှောက်လဒ် ဖြစ်သည်။ l'Hospital သည် အပိုင်းကိန်း လိုသည်။</p>\\[\\displaystyle \\infty\\cdot0\\]<p><strong>အဆင့် ၂။</strong> \\(e^{-x}=\\frac1{e^x}\\)။ ယခု \\(\\frac\\infty\\infty\\) ဖြစ်ပြီ။</p>\\[\\displaystyle \\frac{x^2}{e^{x}}\\]<p><strong>အဆင့် ၃။</strong> L'H #1။ \\(\\frac\\infty\\infty\\) ဖြစ်နေဆဲ။</p>\\[\\displaystyle \\lim\\frac{2x}{e^x}\\]<p><strong>အဆင့် ၄။</strong> L'H #2.</p>\\[\\displaystyle \\lim\\frac{2}{e^x}=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ \\infty\\cdot0\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>"
+  },
+  "064d3cc3785e": {
+    "en": "<p>\\(\\frac{x^2}{e^x}\\) is \\(\\frac\\infty\\infty\\to\\frac{2x}{e^x}\\to\\frac{2}{e^x}\\to0\\). Exponentials beat powers.</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\(\\frac{x^2}{e^x}\\) သည် \\(\\frac\\infty\\infty\\to\\frac{2x}{e^x}\\to\\frac{2}{e^x}\\to0\\) ဖြစ်သည်။ exponential များက ထပ်ကိန်းများကို အနိုင်ရသည်။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "c9493b60671e": {
+    "en": "A product. l'Hospital needs a fraction.",
+    "my": "မြှောက်လဒ် ဖြစ်သည်။ l'Hospital သည် အပိုင်းကိန်း လိုသည်။"
+  },
+  "e5c3acd52974": {
+    "en": "\\(e^{-x}=\\frac1{e^x}\\). Now it's \\(\\frac\\infty\\infty\\).",
+    "my": "\\(e^{-x}=\\frac1{e^x}\\)။ ယခု \\(\\frac\\infty\\infty\\) ဖြစ်ပြီ။"
+  },
+  "d0d14fa715ad": {
+    "en": "L'H #1. Still \\(\\frac\\infty\\infty\\).",
+    "my": "L'H #1။ \\(\\frac\\infty\\infty\\) ဖြစ်နေဆဲ။"
+  },
+  "6ab628c28d08": {
+    "en": "<p>\\(0\\cdot(-\\infty)\\). Keep \\(\\ln x\\) on top: \\(\\frac{\\ln x}{1/x}\\).</p>",
+    "my": "<p>\\(0\\cdot(-\\infty)\\)။ \\(\\ln x\\) ကို အပေါ်တွင် ထားပါ— \\(\\frac{\\ln x}{1/x}\\)။</p>"
+  },
+  "d0ec521ad7fa": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Indeterminate product.</p>\\[\\displaystyle 0\\cdot(-\\infty)\\]<p><strong>Step 2.</strong> Move \\(x\\) to the bottom as \\(\\frac1x\\). This is \\(\\frac{-\\infty}{\\infty}\\).</p>\\[\\displaystyle \\lim\\frac{\\ln x}{x^{-1}}\\]<p><strong>Step 3.</strong> L'H. Derivative of \\(x^{-1}\\) is \\(-x^{-2}\\).</p>\\[\\displaystyle \\lim\\frac{1/x}{-1/x^{2}}\\]<p><strong>Step 4.</strong> \\(\\frac1x\\cdot(-x^2)=-x\\).</p>\\[\\displaystyle =\\lim(-x)=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0\\cdot\\infty\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> indeterminate မြှောက်လဒ်။</p>\\[\\displaystyle 0\\cdot(-\\infty)\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) ကို \\(\\frac1x\\) အဖြစ် အောက်သို့ ရွှေ့ပါ။ ၎င်းသည် \\(\\frac{-\\infty}{\\infty}\\) ဖြစ်သည်။</p>\\[\\displaystyle \\lim\\frac{\\ln x}{x^{-1}}\\]<p><strong>အဆင့် ၃။</strong> L'H။ \\(x^{-1}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-x^{-2}\\) ဖြစ်သည်။</p>\\[\\displaystyle \\lim\\frac{1/x}{-1/x^{2}}\\]<p><strong>အဆင့် ၄။</strong> \\(\\frac1x\\cdot(-x^2)=-x\\).</p>\\[\\displaystyle =\\lim(-x)=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0\\cdot\\infty\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>"
+  },
+  "ee5ef95bdb5a": {
+    "en": "Indeterminate product.",
+    "my": "indeterminate မြှောက်လဒ်။"
+  },
+  "b4435dd8b488": {
+    "en": "Move \\(x\\) to the bottom as \\(\\frac1x\\). This is \\(\\frac{-\\infty}{\\infty}\\).",
+    "my": "\\(x\\) ကို \\(\\frac1x\\) အဖြစ် အောက်သို့ ရွှေ့ပါ။ ၎င်းသည် \\(\\frac{-\\infty}{\\infty}\\) ဖြစ်သည်။"
+  },
+  "dae7dbb05df1": {
+    "en": "L'H. Derivative of \\(x^{-1}\\) is \\(-x^{-2}\\).",
+    "my": "L'H။ \\(x^{-1}\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(-x^{-2}\\) ဖြစ်သည်။"
+  },
+  "81ce48c2399f": {
+    "en": "<p>\\(\\infty-\\infty\\). Combine over the common denominator \\(x(e^x-1)\\).</p>",
+    "my": "<p>\\(\\infty-\\infty\\)။ ပိုင်းခြေတူ \\(x(e^x-1)\\) ပေါ်တွင် ပေါင်းပါ။</p>"
+  },
+  "c748658d2780": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle \\infty-\\infty\\]<p><strong>Step 2.</strong> One fraction.</p>\\[\\displaystyle \\frac{(e^x-1)-x}{x(e^x-1)}\\]<p><strong>Step 3.</strong> L'H. The bottom uses the product rule: \\((x(e^x-1))'=(e^x-1)+xe^x\\).</p>\\[\\displaystyle \\lim\\frac{e^x-1}{(e^x-1)+xe^x}\\]<p><strong>Step 4.</strong> Still \\(\\frac00\\), so L'H again.</p>\\[\\displaystyle \\lim\\frac{e^x}{e^x+e^x+xe^x}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle \\frac{1}{1+1+0}=\\frac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ \\infty-\\infty\\)</li><li>\\(\\text{limit}:\\ 1/2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle \\infty-\\infty\\]<p><strong>အဆင့် ၂။</strong> အပိုင်းကိန်း တစ်ခုတည်း။</p>\\[\\displaystyle \\frac{(e^x-1)-x}{x(e^x-1)}\\]<p><strong>အဆင့် ၃။</strong> L'H။ အောက်ပိုင်းသည် product rule (မြှောက်လဒ် စည်းမျဉ်း) ကို သုံးသည်— \\((x(e^x-1))'=(e^x-1)+xe^x\\)။</p>\\[\\displaystyle \\lim\\frac{e^x-1}{(e^x-1)+xe^x}\\]<p><strong>အဆင့် ၄။</strong> \\(\\frac00\\) ဖြစ်နေဆဲ၊ ထို့ကြောင့် L'H ထပ်သုံးပါ။</p>\\[\\displaystyle \\lim\\frac{e^x}{e^x+e^x+xe^x}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle \\frac{1}{1+1+0}=\\frac12\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ \\infty-\\infty\\)</li><li>\\(\\text{limit}:\\ 1/2\\)</li></ul></div>"
+  },
+  "36e8cb4b9859": {
+    "en": "<p>\\(\\frac{e^x-1-x}{x(e^x-1)}\\) is \\(\\frac00\\). L'H: \\(\\frac{e^x-1}{e^x-1+xe^x}\\), still \\(\\frac00\\). L'H: \\(\\frac{e^x}{2e^x+xe^x}\\to\\frac12\\).</p><p class=\"ans\">\\(\\tfrac12\\)</p>",
+    "my": "<p>\\(\\frac{e^x-1-x}{x(e^x-1)}\\) သည် \\(\\frac00\\) ဖြစ်သည်။ L'H— \\(\\frac{e^x-1}{e^x-1+xe^x}\\)၊ \\(\\frac00\\) ဖြစ်နေဆဲ။ L'H— \\(\\frac{e^x}{2e^x+xe^x}\\to\\frac12\\)။</p><p class=\"ans\">\\(\\tfrac12\\)</p>"
+  },
+  "acef239fcb64": {
+    "en": "One fraction.",
+    "my": "အပိုင်းကိန်း တစ်ခုတည်း။"
+  },
+  "679a1a8aba75": {
+    "en": "L'H. The bottom uses the product rule: \\((x(e^x-1))'=(e^x-1)+xe^x\\).",
+    "my": "L'H။ အောက်ပိုင်းသည် product rule (မြှောက်လဒ် စည်းမျဉ်း) ကို သုံးသည်— \\((x(e^x-1))'=(e^x-1)+xe^x\\)။"
+  },
+  "7179f103e841": {
+    "en": "Still \\(\\frac00\\), so L'H again.",
+    "my": "\\(\\frac00\\) ဖြစ်နေဆဲ၊ ထို့ကြောင့် L'H ထပ်သုံးပါ။"
+  },
+  "a7f1d0888fbe": {
+    "en": "<p>\\(0^0\\). Let \\(y=x^x\\) and take \\(\\ln\\) of both sides.</p>",
+    "my": "<p>\\(0^0\\)။ \\(y=x^x\\) ဟု ထား၍ ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။</p>"
+  },
+  "34dc990c7d86": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Indeterminate power.</p>\\[\\displaystyle 0^0\\]<p><strong>Step 2.</strong> Log rule: the exponent comes down.</p>\\[\\displaystyle \\ln y=\\ln x^x=x\\ln x\\]<p><strong>Step 3.</strong> Exactly problem #6.</p>\\[\\displaystyle \\lim_{x\\to0^+}x\\ln x=0\\]<p><strong>Step 4.</strong> Undo the ln. Don't stop at 0! The question was about \\(y\\), not \\(\\ln y\\).</p>\\[\\displaystyle y\\to e^{0}=1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0^0\\)</li><li>\\(\\lim\\ln y=0\\)</li><li>\\(\\text{limit}:\\ 1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> indeterminate ထပ်ကိန်း။</p>\\[\\displaystyle 0^0\\]<p><strong>အဆင့် ၂။</strong> log စည်းမျဉ်း— ထပ်ကိန်း ရှေ့သို့ ကျလာသည်။</p>\\[\\displaystyle \\ln y=\\ln x^x=x\\ln x\\]<p><strong>အဆင့် ၃။</strong> ပုစ္ဆာ #6 အတိအကျ။</p>\\[\\displaystyle \\lim_{x\\to0^+}x\\ln x=0\\]<p><strong>အဆင့် ၄။</strong> ln ကို ပြန်ဖြေပါ။ 0 တွင် မရပ်ပါနှင့်! မေးခွန်းသည် \\(\\ln y\\) မဟုတ်ဘဲ \\(y\\) အကြောင်း ဖြစ်သည်။</p>\\[\\displaystyle y\\to e^{0}=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0^0\\)</li><li>\\(\\lim\\ln y=0\\)</li><li>\\(\\text{limit}:\\ 1\\)</li></ul></div>"
+  },
+  "1429beaa6236": {
+    "en": "<p>\\(\\ln y=x\\ln x\\to0\\) (from #6). So \\(y\\to e^0=1\\).</p><p class=\"ans\">\\(1\\)</p>",
+    "my": "<p>\\(\\ln y=x\\ln x\\to0\\) (#6 မှ)။ ထို့ကြောင့် \\(y\\to e^0=1\\)။</p><p class=\"ans\">\\(1\\)</p>"
+  },
+  "171da77d3a1f": {
+    "en": "Indeterminate power.",
+    "my": "indeterminate ထပ်ကိန်း။"
+  },
+  "0a196f126261": {
+    "en": "Log rule: the exponent comes down.",
+    "my": "log စည်းမျဉ်း— ထပ်ကိန်း ရှေ့သို့ ကျလာသည်။"
+  },
+  "7f0e88a16528": {
+    "en": "Exactly problem #6.",
+    "my": "ပုစ္ဆာ #6 အတိအကျ။"
+  },
+  "80e30c64f02d": {
+    "en": "Undo the ln. Don't stop at 0! The question was about \\(y\\), not \\(\\ln y\\).",
+    "my": "ln ကို ပြန်ဖြေပါ။ 0 တွင် မရပ်ပါနှင့်! မေးခွန်းသည် \\(\\ln y\\) မဟုတ်ဘဲ \\(y\\) အကြောင်း ဖြစ်သည်။"
+  },
+  "ea2630125e92": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Base → 1, exponent → ∞.</p>\\[\\displaystyle 1^{\\infty}\\]<p><strong>Step 2.</strong> Bring the exponent down.</p>\\[\\displaystyle \\ln y=\\cot x\\cdot\\ln(1+\\sin4x)\\]<p><strong>Step 3.</strong> \\(\\cot x=\\frac1{\\tan x}\\). Now it's \\(\\frac00\\).</p>\\[\\displaystyle =\\frac{\\ln(1+\\sin4x)}{\\tan x}\\]<p><strong>Step 4.</strong> L'H. The top is a chain rule: \\(\\frac{1}{u}\\cdot u'\\).</p>\\[\\displaystyle \\lim\\frac{\\frac{4\\cos4x}{1+\\sin4x}}{\\sec^2x}\\]<p><strong>Step 5.</strong></p>\\[\\displaystyle \\frac{4\\cdot1/1}{1}=4\\]<p><strong>Step 6.</strong></p>\\[\\displaystyle y\\to e^4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 1^\\infty\\)</li><li>\\(\\lim\\ln y=4\\)</li><li>\\(\\text{limit}:\\ e^4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အခြေ → 1၊ ထပ်ကိန်း → ∞။</p>\\[\\displaystyle 1^{\\infty}\\]<p><strong>အဆင့် ၂။</strong> ထပ်ကိန်းကို ရှေ့သို့ ချပါ။</p>\\[\\displaystyle \\ln y=\\cot x\\cdot\\ln(1+\\sin4x)\\]<p><strong>အဆင့် ၃။</strong> \\(\\cot x=\\frac1{\\tan x}\\)။ ယခု \\(\\frac00\\) ဖြစ်ပြီ။</p>\\[\\displaystyle =\\frac{\\ln(1+\\sin4x)}{\\tan x}\\]<p><strong>အဆင့် ၄။</strong> L'H။ အပေါ်ပိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်— \\(\\frac{1}{u}\\cdot u'\\)။</p>\\[\\displaystyle \\lim\\frac{\\frac{4\\cos4x}{1+\\sin4x}}{\\sec^2x}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\displaystyle \\frac{4\\cdot1/1}{1}=4\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\displaystyle y\\to e^4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 1^\\infty\\)</li><li>\\(\\lim\\ln y=4\\)</li><li>\\(\\text{limit}:\\ e^4\\)</li></ul></div>"
+  },
+  "c103f68ab4a4": {
+    "en": "<p>\\(\\frac{\\ln(1+\\sin4x)}{\\tan x}\\) is \\(\\frac00\\). L'H: \\(\\frac{4\\cos4x/(1+\\sin4x)}{\\sec^2x}\\to\\frac{4}{1}=4\\). So the answer is \\(e^4\\).</p><p class=\"ans\">\\(e^4\\)</p>",
+    "my": "<p>\\(\\frac{\\ln(1+\\sin4x)}{\\tan x}\\) သည် \\(\\frac00\\) ဖြစ်သည်။ L'H— \\(\\frac{4\\cos4x/(1+\\sin4x)}{\\sec^2x}\\to\\frac{4}{1}=4\\)။ ထို့ကြောင့် အဖြေသည် \\(e^4\\) ဖြစ်သည်။</p><p class=\"ans\">\\(e^4\\)</p>"
+  },
+  "64de784c9c93": {
+    "en": "Base → 1, exponent → ∞.",
+    "my": "အခြေ → 1၊ ထပ်ကိန်း → ∞။"
+  },
+  "5774cc09d090": {
+    "en": "\\(\\cot x=\\frac1{\\tan x}\\). Now it's \\(\\frac00\\).",
+    "my": "\\(\\cot x=\\frac1{\\tan x}\\)။ ယခု \\(\\frac00\\) ဖြစ်ပြီ။"
+  },
+  "73539171f90c": {
+    "en": "L'H. The top is a chain rule: \\(\\frac{1}{u}\\cdot u'\\).",
+    "my": "L'H။ အပေါ်ပိုင်းသည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်— \\(\\frac{1}{u}\\cdot u'\\)။"
+  },
+  "4fdef88b4aee": {
+    "en": "<p>\\(1^\\infty\\). Write \\(\\ln y\\) as \\(\\frac{\\ln(1+3/x)}{1/x}\\).</p>",
+    "my": "<p>\\(1^\\infty\\)။ \\(\\ln y\\) ကို \\(\\frac{\\ln(1+3/x)}{1/x}\\) အဖြစ် ရေးပါ။</p>"
+  },
+  "afbbcc23eaf3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle 1^\\infty\\]<p><strong>Step 2.</strong> Move \\(x\\) down as \\(\\frac1x\\): \\(\\frac00\\).</p>\\[\\displaystyle \\ln y=x\\ln(1+\\tfrac3x)=\\frac{\\ln(1+3x^{-1})}{x^{-1}}\\]<p><strong>Step 3.</strong> L'H. The chain rule on top gives \\(-3x^{-2}\\).</p>\\[\\displaystyle \\frac{\\frac{1}{1+3/x}\\cdot(-3x^{-2})}{-x^{-2}}\\]<p><strong>Step 4.</strong> The \\(-x^{-2}\\) cancels.</p>\\[\\displaystyle =\\frac{3}{1+3/x}\\to3\\]<p><strong>Step 5.</strong> Shortcut to remember: \\((1+\\tfrac ax)^x\\to e^a\\).</p>\\[\\displaystyle y\\to e^3\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 1^\\infty\\)</li><li>\\(\\lim\\ln y=3\\)</li><li>\\(\\text{limit}:\\ e^3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle 1^\\infty\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) ကို \\(\\frac1x\\) အဖြစ် အောက်သို့ ရွှေ့ပါ— \\(\\frac00\\)။</p>\\[\\displaystyle \\ln y=x\\ln(1+\\tfrac3x)=\\frac{\\ln(1+3x^{-1})}{x^{-1}}\\]<p><strong>အဆင့် ၃။</strong> L'H။ အပေါ်ရှိ chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(-3x^{-2}\\) ကို ပေးသည်။</p>\\[\\displaystyle \\frac{\\frac{1}{1+3/x}\\cdot(-3x^{-2})}{-x^{-2}}\\]<p><strong>အဆင့် ၄။</strong> \\(-x^{-2}\\) ချေပျက်သည်။</p>\\[\\displaystyle =\\frac{3}{1+3/x}\\to3\\]<p><strong>အဆင့် ၅။</strong> မှတ်ထားရမည့် အတိုကောက်— \\((1+\\tfrac ax)^x\\to e^a\\)။</p>\\[\\displaystyle y\\to e^3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 1^\\infty\\)</li><li>\\(\\lim\\ln y=3\\)</li><li>\\(\\text{limit}:\\ e^3\\)</li></ul></div>"
+  },
+  "0e4c688bf044": {
+    "en": "<p>L'H on \\(\\frac{\\ln(1+3x^{-1})}{x^{-1}}\\): \\(\\frac{\\frac{-3x^{-2}}{1+3/x}}{-x^{-2}}=\\frac{3}{1+3/x}\\to3\\). So \\(y\\to e^3\\).</p><p class=\"ans\">\\(e^3\\)</p>",
+    "my": "<p>\\(\\frac{\\ln(1+3x^{-1})}{x^{-1}}\\) တွင် L'H— \\(\\frac{\\frac{-3x^{-2}}{1+3/x}}{-x^{-2}}=\\frac{3}{1+3/x}\\to3\\)။ ထို့ကြောင့် \\(y\\to e^3\\)။</p><p class=\"ans\">\\(e^3\\)</p>"
+  },
+  "ec2cd0f01e0b": {
+    "en": "Move \\(x\\) down as \\(\\frac1x\\): \\(\\frac00\\).",
+    "my": "\\(x\\) ကို \\(\\frac1x\\) အဖြစ် အောက်သို့ ရွှေ့ပါ— \\(\\frac00\\)။"
+  },
+  "aeeb9b44b3bd": {
+    "en": "L'H. The chain rule on top gives \\(-3x^{-2}\\).",
+    "my": "L'H။ အပေါ်ရှိ chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(-3x^{-2}\\) ကို ပေးသည်။"
+  },
+  "1b8e5c2ef0c7": {
+    "en": "The \\(-x^{-2}\\) cancels.",
+    "my": "\\(-x^{-2}\\) ချေပျက်သည်။"
+  },
+  "60f21357580c": {
+    "en": "Shortcut to remember: \\((1+\\tfrac ax)^x\\to e^a\\).",
+    "my": "မှတ်ထားရမည့် အတိုကောက်— \\((1+\\tfrac ax)^x\\to e^a\\)။"
+  },
+  "6ad919e58aba": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to\\pi^-}\\frac{\\sin x}{1-\\cos x}\\). (Careful!)",
+    "my": "\\(\\displaystyle\\lim_{x\\to\\pi^-}\\frac{\\sin x}{1-\\cos x}\\) ကို ရှာပါ။ (သတိ!)"
+  },
+  "1d3d719e1122": {
+    "en": "<p>Plug in before you do anything.</p>",
+    "my": "<p>ဘာမှ မလုပ်မီ အစားသွင်းပါ။</p>"
+  },
+  "04d104123a4c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Plug in: \\(\\cos\\pi=-1\\).</p>\\[\\displaystyle \\frac{\\sin\\pi}{1-\\cos\\pi}=\\frac{0}{1-(-1)}\\]<p><strong>Step 2.</strong> Zero over a nonzero number is just 0. Done.</p>\\[\\displaystyle =\\frac02=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{form}:\\ 0/2\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အစားသွင်းပါ— \\(\\cos\\pi=-1\\)။</p>\\[\\displaystyle \\frac{\\sin\\pi}{1-\\cos\\pi}=\\frac{0}{1-(-1)}\\]<p><strong>အဆင့် ၂။</strong> သုည ÷ သုညမဟုတ်သော ကိန်း သည် 0 သာ ဖြစ်သည်။ ပြီးပါပြီ။</p>\\[\\displaystyle =\\frac02=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{form}:\\ 0/2\\)</li><li>\\(\\text{limit}:\\ 0\\)</li></ul></div>"
+  },
+  "ad5c3c21f631": {
+    "en": "<p>\\(\\frac{\\sin\\pi}{1-\\cos\\pi}=\\frac{0}{2}=0\\). It's not indeterminate, so l'Hospital doesn't apply. Using it anyway gives \\(\\frac{\\cos x}{\\sin x}\\to-\\infty\\), which is wrong.</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\(\\frac{\\sin\\pi}{1-\\cos\\pi}=\\frac{0}{2}=0\\)။ indeterminate မဟုတ်သဖြင့် l'Hospital မသက်ဆိုင်ပါ။ သုံးလိုက်လျှင် \\(\\frac{\\cos x}{\\sin x}\\to-\\infty\\) ရပြီး မှားသည်။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "b5b6b708d374": {
+    "en": "Zero over a nonzero number is just 0. Done.",
+    "my": "သုည ÷ သုညမဟုတ်သော ကိန်း သည် 0 သာ ဖြစ်သည်။ ပြီးပါပြီ။"
+  },
+  "7e8a69a50877": {
+    "en": "Using the quotient rule",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ကို သုံးခြင်း"
+  },
+  "437bbdd53d85": {
+    "en": "<p>l'Hospital is \\(\\frac{f'}{g'}\\), the top and bottom differentiated separately. It is not \\(\\big(\\frac fg\\big)'\\).</p>",
+    "my": "<p>l'Hospital သည် \\(\\frac{f'}{g'}\\) ဖြစ်သည်၊ အပေါ်နှင့် အောက်ကို သီးခြားစီ differentiate လုပ်ခြင်း။ \\(\\big(\\frac fg\\big)'\\) မဟုတ်ပါ။</p>"
+  },
+  "61aa5b1d4131": {
+    "en": "Not checking the form",
+    "my": "form ကို မစစ်ခြင်း"
+  },
+  "442fd66df5f5": {
+    "en": "<p>Check before every application, including the 2nd and 3rd. Problem #11 shows what goes wrong.</p>",
+    "my": "<p>ဒုတိယနှင့် တတိယ အကြိမ်များ အပါအဝင် သုံးတိုင်း မတိုင်မီ စစ်ပါ။ ပုစ္ဆာ #11 က ဘာမှားသွားနိုင်သည်ကို ပြသည်။</p>"
+  },
+  "ac0fc044833c": {
+    "en": "Stopping at \\(\\ln y\\)",
+    "my": "\\(\\ln y\\) တွင် ရပ်ခြင်း"
+  },
+  "81a0b8711973": {
+    "en": "<p>For powers, \\(\\lim\\ln y=L\\) means the answer is \\(e^L\\), not \\(L\\).</p>",
+    "my": "<p>ထပ်ကိန်းများအတွက် \\(\\lim\\ln y=L\\) ဆိုသည်မှာ အဖြေသည် \\(L\\) မဟုတ်ဘဲ \\(e^L\\) ဖြစ်သည်။</p>"
+  },
+  "9e66cd792cee": {
+    "en": "Thinking \\(1^\\infty=1\\)",
+    "my": "\\(1^\\infty=1\\) ဟု ထင်ခြင်း"
+  },
+  "74a7710a6847": {
+    "en": "<p>It's indeterminate. \\((1+\\frac3x)^x\\to e^3\\), not 1.</p>",
+    "my": "<p>၎င်းသည် indeterminate ဖြစ်သည်။ \\((1+\\frac3x)^x\\to e^3\\)၊ 1 မဟုတ်ပါ။</p>"
+  }
+}

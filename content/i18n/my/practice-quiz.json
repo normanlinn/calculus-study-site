@@ -1,0 +1,110 @@
+{
+  "78fe4a525991": {
+    "en": "Power rule on each term.",
+    "my": "term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "1f76c47b8696": {
+    "en": "Differentiate \\(y=7x^5-4x^3+6x-9\\).",
+    "my": "\\(y=7x^5-4x^3+6x-9\\) ကို differentiate လုပ်ပါ။"
+  },
+  "9a6312a6be90": {
+    "en": "Differentiate \\(y=5e^x+3(2^x)-\\dfrac{8}{x^2}\\).",
+    "my": "\\(y=5e^x+3(2^x)-\\dfrac{8}{x^2}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "4733889ee437": {
+    "en": "Find the tangent line to \\(y=x^3-2x\\) at \\(x=1\\).",
+    "my": "\\(x=1\\) တွင် \\(y=x^3-2x\\) ၏ tangent line (ထိမျဉ်း) ကို ရှာပါ။"
+  },
+  "83cd2d176dae": {
+    "en": "Point-slope form.",
+    "my": "point-slope ပုံစံ။"
+  },
+  "c665f81cf60d": {
+    "en": "Differentiate \\(y=(x^2+1)(x^3-2x)\\).",
+    "my": "\\(y=(x^2+1)(x^3-2x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "ab1557dea9e9": {
+    "en": "Differentiate \\(y=\\dfrac{x^2+3}{x-1}\\).",
+    "my": "\\(y=\\dfrac{x^2+3}{x-1}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "496980f4904c": {
+    "en": "Combine like terms.",
+    "my": "တူညီသော term များကို ပေါင်းပါ။"
+  },
+  "ec3ffff931d9": {
+    "en": "Differentiate \\(y=x^2e^x\\).",
+    "my": "\\(y=x^2e^x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "0e12ac5f9d25": {
+    "en": "Differentiate \\(y=3\\sin x-2\\cos x+\\tan x\\).",
+    "my": "\\(y=3\\sin x-2\\cos x+\\tan x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "67feffb68682": {
+    "en": "Differentiate \\(y=x\\sin x\\).",
+    "my": "\\(y=x\\sin x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "ff848af8cda1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle y'=(x)'\\sin x+x(\\sin x)'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle y'=\\sin x+x\\cos x\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=\\sin x+x\\cos x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=(x)'\\sin x+x(\\sin x)'\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle y'=\\sin x+x\\cos x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=\\sin x+x\\cos x\\)</li></ul></div>"
+  },
+  "3f149d238cf9": {
+    "en": "<p>Product rule: \\(1\\cdot\\sin x+x\\cdot\\cos x\\).</p>\n<p class=\"ans\">\\(y'=\\sin x+x\\cos x\\)</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(1\\cdot\\sin x+x\\cdot\\cos x\\)။</p>\n<p class=\"ans\">\\(y'=\\sin x+x\\cos x\\)</p>"
+  },
+  "24ea4dc95936": {
+    "en": "Find \\(y'(0)\\) if \\(y=\\dfrac{\\sin x}{1+\\cos x}\\).",
+    "my": "\\(y=\\dfrac{\\sin x}{1+\\cos x}\\) ဖြစ်လျှင် \\(y'(0)\\) ကို ရှာပါ။"
+  },
+  "95eb3f0e2e54": {
+    "en": "Quotient rule: low d-high minus high d-low.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း)— အောက် d-အပေါ် နုတ် အပေါ် d-အောက်။"
+  },
+  "7f7325e58cd8": {
+    "en": "Differentiate \\(y=(3x^2-1)^5\\).",
+    "my": "\\(y=(3x^2-1)^5\\) ကို differentiate လုပ်ပါ။"
+  },
+  "6697881fccce": {
+    "en": "Differentiate \\(y=\\sin(x^3+2x)\\).",
+    "my": "\\(y=\\sin(x^3+2x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "8a6bb0e5df60": {
+    "en": "Differentiate \\(y=e^{4x^2-3x}\\).",
+    "my": "\\(y=e^{4x^2-3x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5290c7b1c788": {
+    "en": "Find \\(dy/dx\\) if \\(x^2+y^2=25\\).",
+    "my": "\\(x^2+y^2=25\\) ဖြစ်လျှင် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "49d3debfccef": {
+    "en": "Find \\(dy/dx\\) if \\(x^2y+y^3=7\\).",
+    "my": "\\(x^2y+y^3=7\\) ဖြစ်လျှင် \\(dy/dx\\) ကို ရှာပါ။"
+  },
+  "4a996d9e72bf": {
+    "en": "Chain rule.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "c1adb086d777": {
+    "en": "Product rule on \\(xy\\); chain rule on \\(y^2\\).",
+    "my": "\\(xy\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(y^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "92d2c06d2ed1": {
+    "en": "Factor out \\(h\\).",
+    "my": "\\(h\\) ကို factor ထုတ်ပါ။"
+  },
+  "ef3e147f0db3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle y'=(x^2)'e^x+x^2(e^x)'\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =2xe^x+x^2e^x\\]<p><strong>Step 3.</strong> Factor out \\(xe^x\\).</p>\\[\\displaystyle =xe^x(x+2)\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=xe^x(x+2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y'=(x^2)'e^x+x^2(e^x)'\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =2xe^x+x^2e^x\\]<p><strong>အဆင့် ၃။</strong> \\(xe^x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle =xe^x(x+2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=xe^x(x+2)\\)</li></ul></div>"
+  },
+  "443553e6102c": {
+    "en": "Factor out \\(xe^x\\).",
+    "my": "\\(xe^x\\) ကို factor ထုတ်ပါ။"
+  },
+  "856331a84a23": {
+    "en": "\\(e^x\\) is its own derivative.",
+    "my": "\\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "e7ad2d79097b": {
+    "en": "Find \\(\\sin\\dfrac{5\\pi}{6}\\).",
+    "my": "\\(\\sin\\dfrac{5\\pi}{6}\\) ကို ရှာပါ။"
+  },
+  "82185098deeb": {
+    "en": "Find \\(\\cos\\dfrac{4\\pi}{3}\\).",
+    "my": "\\(\\cos\\dfrac{4\\pi}{3}\\) ကို ရှာပါ။"
+  },
+  "3ac7c5ace0c0": {
+    "en": "Find \\(\\tan\\dfrac{3\\pi}{4}\\).",
+    "my": "\\(\\tan\\dfrac{3\\pi}{4}\\) ကို ရှာပါ။"
+  },
+  "79d4d6b99e52": {
+    "en": "Find \\(\\sec\\dfrac{5\\pi}{3}\\).",
+    "my": "\\(\\sec\\dfrac{5\\pi}{3}\\) ကို ရှာပါ။"
+  },
+  "1722936a6937": {
+    "en": "Find \\(\\cos\\!\\big(-\\tfrac{\\pi}{4}\\big)\\) and \\(\\sin\\!\\big(-\\tfrac{\\pi}{4}\\big)\\).",
+    "my": "\\(\\cos\\!\\big(-\\tfrac{\\pi}{4}\\big)\\) နှင့် \\(\\sin\\!\\big(-\\tfrac{\\pi}{4}\\big)\\) ကို ရှာပါ။"
+  },
+  "ab33d3d887d7": {
+    "en": "Find \\(\\sin\\dfrac{11\\pi}{4}\\).",
+    "my": "\\(\\sin\\dfrac{11\\pi}{4}\\) ကို ရှာပါ။"
+  },
+  "ad0b9670caf5": {
+    "en": "Find \\(\\csc\\dfrac{7\\pi}{6}\\) and \\(\\cot\\dfrac{\\pi}{3}\\).",
+    "my": "\\(\\csc\\dfrac{7\\pi}{6}\\) နှင့် \\(\\cot\\dfrac{\\pi}{3}\\) ကို ရှာပါ။"
+  },
+  "47826636200b": {
+    "en": "Find \\(\\cos^{-1}\\!\\big(-\\tfrac12\\big)\\) and \\(\\sin^{-1}\\!\\big(-\\tfrac12\\big)\\).",
+    "my": "\\(\\cos^{-1}\\!\\big(-\\tfrac12\\big)\\) နှင့် \\(\\sin^{-1}\\!\\big(-\\tfrac12\\big)\\) ကို ရှာပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "1789786e8044": {
+    "en": "<p>\\(\\csc=\\frac1{\\sin}\\) and \\(\\cot=\\frac{\\cos}{\\sin}\\).</p>",
+    "my": "<p>\\(\\csc=\\frac1{\\sin}\\) နှင့် \\(\\cot=\\frac{\\cos}{\\sin}\\)။</p>"
+  },
+  "24017d2f969f": {
+    "en": "Wrong sign",
+    "my": "လက္ခဏာ မှားခြင်း"
+  }
+}

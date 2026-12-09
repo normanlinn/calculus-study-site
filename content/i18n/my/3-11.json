@@ -1,0 +1,438 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "900dd97dfcbf": {
+    "en": "<p>Find \\(\\cosh(\\ln5)\\).</p><ol class=\"steps\"><li>\\(\\cosh(\\ln5)=\\frac{e^{\\ln5}+e^{-\\ln5}}{2}\\).</li><li>\\(e^{\\ln5}=5\\) and \\(e^{-\\ln5}=\\frac15\\).</li><li>\\(\\frac{5+\\frac15}{2}=\\frac{26/5}{2}=\\frac{13}{5}\\).</li></ol>",
+    "my": "<p>\\(\\cosh(\\ln5)\\) ကို ရှာပါ။</p><ol class=\"steps\"><li>\\(\\cosh(\\ln5)=\\frac{e^{\\ln5}+e^{-\\ln5}}{2}\\).</li><li>\\(e^{\\ln5}=5\\) နှင့် \\(e^{-\\ln5}=\\frac15\\)။</li><li>\\(\\frac{5+\\frac15}{2}=\\frac{26/5}{2}=\\frac{13}{5}\\).</li></ol>"
+  },
+  "5929d2966f34": {
+    "en": "Differentiate \\(f(x)=\\cosh3x\\).",
+    "my": "\\(f(x)=\\cosh3x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "413f8064b203": {
+    "en": "Outer \\(\\cosh\\), inner \\(3x\\).",
+    "my": "အပြင် \\(\\cosh\\)၊ အတွင်း \\(3x\\)။"
+  },
+  "576f9a2bc35e": {
+    "en": "Differentiate \\(h(x)=\\sinh(x^2)\\).",
+    "my": "\\(h(x)=\\sinh(x^2)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "a1dbf06aac72": {
+    "en": "Outer \\(\\sinh\\), inner \\(x^2\\).",
+    "my": "အပြင် \\(\\sinh\\)၊ အတွင်း \\(x^2\\)။"
+  },
+  "6f8b9a166dbb": {
+    "en": "Differentiate \\(G(t)=\\sinh(\\ln t)\\).",
+    "my": "\\(G(t)=\\sinh(\\ln t)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "6bd8b28c887c": {
+    "en": "Outer \\(\\sinh\\), inner \\(\\ln t\\).",
+    "my": "အပြင် \\(\\sinh\\)၊ အတွင်း \\(\\ln t\\)။"
+  },
+  "fd178315264b": {
+    "en": "Differentiate \\(y=\\operatorname{sech}x\\tanh x\\).",
+    "my": "\\(y=\\operatorname{sech}x\\tanh x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "46eeb43abece": {
+    "en": "<p>Product rule: \\((-\\operatorname{sech}x\\tanh x)\\tanh x+\\operatorname{sech}x\\cdot\\operatorname{sech}^2x\\).</p><p class=\"ans\">\\(y'=\\operatorname{sech}x\\,(\\operatorname{sech}^2x-\\tanh^2x)\\)</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\((-\\operatorname{sech}x\\tanh x)\\tanh x+\\operatorname{sech}x\\cdot\\operatorname{sech}^2x\\)။</p><p class=\"ans\">\\(y'=\\operatorname{sech}x\\,(\\operatorname{sech}^2x-\\tanh^2x)\\)</p>"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "6a4220254a5e": {
+    "en": "Differentiate \\(g(t)=t\\coth\\sqrt{t^2+1}\\).",
+    "my": "\\(g(t)=t\\coth\\sqrt{t^2+1}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "b66f722cf9c0": {
+    "en": "Simplify.",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "020a657a35a3": {
+    "en": "Solve for \\(\\sinh^2x\\).",
+    "my": "\\(\\sinh^2x\\) အတွက် ဖြေရှင်းပါ။"
+  },
+  "74df17a7bc6b": {
+    "en": "Factor out \\(\\operatorname{sech}x\\).",
+    "my": "\\(\\operatorname{sech}x\\) ကို factor ထုတ်ပါ။"
+  },
+  "4ec4280f9305": {
+    "en": "Hyperbolic Functions",
+    "my": "hyperbolic function (ဖန်ရှင်) များ"
+  },
+  "ca0ca6c064c1": {
+    "en": "sinh, cosh and tanh: the e-based cousins of sin, cos and tan.",
+    "my": "sinh၊ cosh နှင့် tanh— sin၊ cos နှင့် tan ၏ e အခြေပြု ဝမ်းကွဲများ။"
+  },
+  "962883a7066c": {
+    "en": "<p>Hyperbolic functions are built from \\(e^x\\) and \\(e^{-x}\\). They behave a lot like trig functions, with a few sign flips.</p>",
+    "my": "<p>hyperbolic function (ဖန်ရှင်) များကို \\(e^x\\) နှင့် \\(e^{-x}\\) မှ တည်ဆောက်ထားသည်။ ၎င်းတို့သည် trig function များနှင့် အလွန်တူစွာ ပြုမူပြီး လက္ခဏာ အနည်းငယ်သာ ပြောင်းပြန် ဖြစ်သည်။</p>"
+  },
+  "ea42fd6d8bc1": {
+    "en": "<span class=\"tag\">Definitions</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p>\\(\\tanh x=\\frac{\\sinh x}{\\cosh x}\\), \\(\\operatorname{sech}x=\\frac{1}{\\cosh x}\\), \\(\\operatorname{csch}x=\\frac1{\\sinh x}\\), \\(\\coth x=\\frac{\\cosh x}{\\sinh x}\\)</p>",
+    "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ</span>\\[\\sinh x=\\frac{e^x-e^{-x}}{2}\\]\\[\\cosh x=\\frac{e^x+e^{-x}}{2}\\]<p>\\(\\tanh x=\\frac{\\sinh x}{\\cosh x}\\), \\(\\operatorname{sech}x=\\frac{1}{\\cosh x}\\), \\(\\operatorname{csch}x=\\frac1{\\sinh x}\\), \\(\\coth x=\\frac{\\cosh x}{\\sinh x}\\)</p>"
+  },
+  "d8b1df847952": {
+    "en": "<span class=\"tag\">Key identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p class='note'>Minus, unlike \\(\\cos^2+\\sin^2=1\\). Divide by \\(\\cosh^2\\): \\(1-\\tanh^2x=\\operatorname{sech}^2x\\).</p>",
+    "my": "<span class=\"tag\">အဓိက identity</span>\\[\\cosh^2x-\\sinh^2x=1\\]<p class='note'>\\(\\cos^2+\\sin^2=1\\) နှင့် မတူဘဲ အနုတ်။ \\(\\cosh^2\\) ဖြင့် စားပါ— \\(1-\\tanh^2x=\\operatorname{sech}^2x\\)။</p>"
+  },
+  "c2ba5e471239": {
+    "en": "<span class=\"tag\">Symmetry & values</span><p>\\(\\sinh\\) is odd, \\(\\cosh\\) is even. \\(\\sinh0=0\\), \\(\\cosh0=1\\). \\(\\cosh x+\\sinh x=e^x\\).</p>",
+    "my": "<span class=\"tag\">symmetry နှင့် တန်ဖိုးများ</span><p>\\(\\sinh\\) သည် odd၊ \\(\\cosh\\) သည် even ဖြစ်သည်။ \\(\\sinh0=0\\)၊ \\(\\cosh0=1\\)။ \\(\\cosh x+\\sinh x=e^x\\)။</p>"
+  },
+  "658c03f0affc": {
+    "en": "<div class=\"lab-head\"><h4>cosh and sinh live on a hyperbola</h4><span class=\"tag\">Lab · slide t</span></div>\n<div class=\"lab-pair\"><canvas id=\"hy-left\" aria-label=\"The hyperbola x squared minus y squared equals 1 with the point (cosh t, sinh t)\"></canvas><canvas id=\"hy-right\" aria-label=\"Graphs of cosh, sinh and tanh with the current t marked\"></canvas></div>\n<div class=\"controls\">\n  <label for=\"hy-t\">t <input id=\"hy-t\" type=\"range\" min=\"-2.2\" max=\"2.2\" step=\"0.01\" value=\"1\"></label>\n  <button type=\"button\" id=\"hy-anim\">Sweep</button>\n</div>\n<div class=\"readout\">\n  <div class=\"c-f\">cosh t = (eᵗ + e⁻ᵗ)/2<b id=\"hy-c\">–</b></div>\n  <div class=\"c-d\">sinh t = (eᵗ − e⁻ᵗ)/2<b id=\"hy-s\">–</b></div>\n  <div>cosh² t − sinh² t<b id=\"hy-id\">–</b></div>\n</div>\n<p class=\"note\">Just as (cos t, sin t) is always on the circle x² + y² = 1, the point (cosh t, sinh t) is always on the hyperbola x² − y² = 1. That's where the name comes from, and why the identity has a minus sign.</p>",
+    "my": "<div class=\"lab-head\"><h4>cosh နှင့် sinh သည် hyperbola ပေါ်တွင် ရှိသည်</h4><span class=\"tag\">Lab · t ကို လျှောပါ</span></div>\n<div class=\"lab-pair\"><canvas id=\"hy-left\" aria-label=\"The hyperbola x squared minus y squared equals 1 with the point (cosh t, sinh t)\"></canvas><canvas id=\"hy-right\" aria-label=\"Graphs of cosh, sinh and tanh with the current t marked\"></canvas></div>\n<div class=\"controls\">\n  <label for=\"hy-t\">t <input id=\"hy-t\" type=\"range\" min=\"-2.2\" max=\"2.2\" step=\"0.01\" value=\"1\"></label> <button type=\"button\" id=\"hy-anim\">ဖြတ်ပြပါ</button>\n</div>\n<div class=\"readout\">\n  <div class=\"c-f\">cosh t = (eᵗ + e⁻ᵗ)/2<b id=\"hy-c\">–</b></div>\n  <div class=\"c-d\">sinh t = (eᵗ − e⁻ᵗ)/2<b id=\"hy-s\">–</b></div>\n  <div>cosh² t − sinh² t<b id=\"hy-id\">–</b></div>\n</div>\n<p class=\"note\">(cos t, sin t) သည် စက်ဝိုင်း x² + y² = 1 ပေါ်တွင် အမြဲ ရှိသကဲ့သို့ အမှတ် (cosh t, sinh t) သည် hyperbola x² − y² = 1 ပေါ်တွင် အမြဲ ရှိသည်။ အမည်သည် ထိုမှ ဆင်းသက်လာပြီး identity တွင် အနုတ်လက္ခဏာ ပါရခြင်း အကြောင်းလည်း ဖြစ်သည်။</p>"
+  },
+  "b3420389e883": {
+    "en": "Derivatives",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "cff6c17aba2e": {
+    "en": "<span class=\"tag\">sinh and cosh</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]<p class='note'><strong>No minus sign</strong> on cosh, unlike \\((\\cos x)'=-\\sin x\\).</p>",
+    "my": "<span class=\"tag\">sinh နှင့် cosh</span>\\[(\\sinh x)'=\\cosh x\\]\\[(\\cosh x)'=\\sinh x\\]<p class='note'>\\((\\cos x)'=-\\sin x\\) နှင့် မတူဘဲ cosh တွင် <strong>အနုတ်လက္ခဏာ မပါ</strong>ပါ။</p>"
+  },
+  "0fc1ac011e47": {
+    "en": "<span class=\"tag\">tanh and coth</span>\\[(\\tanh x)'=\\operatorname{sech}^2x\\]\\[(\\coth x)'=-\\operatorname{csch}^2x\\]",
+    "my": "<span class=\"tag\">tanh နှင့် coth</span>\\[(\\tanh x)'=\\operatorname{sech}^2x\\]\\[(\\coth x)'=-\\operatorname{csch}^2x\\]"
+  },
+  "c4f525274bc9": {
+    "en": "<span class=\"tag\">sech and csch</span>\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\]\\[(\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x\\]",
+    "my": "<span class=\"tag\">sech နှင့် csch</span>\\[(\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\]\\[(\\operatorname{csch}x)'=-\\operatorname{csch}x\\coth x\\]"
+  },
+  "1ca4816e7beb": {
+    "en": "<span class=\"tag\">Inverses</span>\\[(\\sinh^{-1}x)'=\\frac{1}{\\sqrt{1+x^2}}\\]\\[(\\cosh^{-1}x)'=\\frac{1}{\\sqrt{x^2-1}}\\]\\[(\\tanh^{-1}x)'=\\frac{1}{1-x^2}\\]",
+    "my": "<span class=\"tag\">inverse များ</span>\\[(\\sinh^{-1}x)'=\\frac{1}{\\sqrt{1+x^2}}\\]\\[(\\cosh^{-1}x)'=\\frac{1}{\\sqrt{x^2-1}}\\]\\[(\\tanh^{-1}x)'=\\frac{1}{1-x^2}\\]"
+  },
+  "b5336855e776": {
+    "en": "<p class=\"callout\"><strong>Memory trick:</strong> it's the trig table with one change: cosh's derivative has no minus. sech, csch and coth keep their minus signs, just like sec, csc and cot.</p>",
+    "my": "<p class=\"callout\"><strong>မှတ်ဉာဏ် နည်းလမ်း—</strong> trig ဇယားနှင့် အတူတူ ဖြစ်ပြီး ပြောင်းလဲမှု တစ်ခုသာ ရှိသည်— cosh ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တွင် အနုတ် မပါပါ။ sech၊ csch နှင့် coth သည် sec၊ csc နှင့် cot ကဲ့သို့ပင် အနုတ်လက္ခဏာများ ထိန်းထားသည်။</p>"
+  },
+  "bd4de77001b0": {
+    "en": "Evaluate with the definition (§3.11 #3a)",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ဖြင့် တွက်ပါ (§3.11 #3a)"
+  },
+  "1b9958049cee": {
+    "en": "Prove the identity",
+    "my": "identity ကို သက်သေပြပါ"
+  },
+  "2e348040da92": {
+    "en": "<p>Show \\(\\cosh^2x-\\sinh^2x=1\\).</p><ol class=\"steps\"><li>\\(\\cosh^2x=\\frac{e^{2x}+2+e^{-2x}}{4}\\) and \\(\\sinh^2x=\\frac{e^{2x}-2+e^{-2x}}{4}\\).</li><li>Subtract: \\(\\frac{(2)-(-2)}{4}=\\frac44=1\\). ✓</li></ol>",
+    "my": "<p>\\(\\cosh^2x-\\sinh^2x=1\\) ကို ပြပါ။</p><ol class=\"steps\"><li>\\(\\cosh^2x=\\frac{e^{2x}+2+e^{-2x}}{4}\\) နှင့် \\(\\sinh^2x=\\frac{e^{2x}-2+e^{-2x}}{4}\\)။</li><li>နုတ်ပါ— \\(\\frac{(2)-(-2)}{4}=\\frac44=1\\)။ ✓</li></ol>"
+  },
+  "c034cf67680a": {
+    "en": "Chain rule (§3.11 #41)",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) (§3.11 #41)"
+  },
+  "3f826bc884c7": {
+    "en": "<p>Differentiate \\(f(x)=\\tanh\\sqrt x\\).</p><ol class=\"steps\"><li>Outside \\(\\tanh u\\to\\operatorname{sech}^2u\\); inside \\(u=\\sqrt x\\), \\(u'=\\frac{1}{2\\sqrt x}\\).</li><li>\\(f'(x)=\\dfrac{\\operatorname{sech}^2\\sqrt x}{2\\sqrt x}\\).</li></ol>",
+    "my": "<p>\\(f(x)=\\tanh\\sqrt x\\) ကို differentiate လုပ်ပါ။</p><ol class=\"steps\"><li>အပြင် \\(\\tanh u\\to\\operatorname{sech}^2u\\)၊ အတွင်း \\(u=\\sqrt x\\)၊ \\(u'=\\frac{1}{2\\sqrt x}\\)။</li><li>\\(f'(x)=\\dfrac{\\operatorname{sech}^2\\sqrt x}{2\\sqrt x}\\).</li></ol>"
+  },
+  "498f9dce7ae4": {
+    "en": "Find (a) \\(\\sinh0\\) (b) \\(\\cosh0\\).",
+    "my": "(a) \\(\\sinh0\\) (b) \\(\\cosh0\\) ကို ရှာပါ။"
+  },
+  "482eb1e5cd4c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Definitions: \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (minus), \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (plus). Every hyperbolic question starts from these.</p>\\[\\displaystyle \\sinh0=\\frac{e^0-e^{-0}}{2}\\]<p><strong>Step 2.</strong> \\(e^0=1\\).</p>\\[\\displaystyle =\\frac{1-1}{2}=0\\]<p><strong>Step 3.</strong> Same idea with the plus sign. Like \\(\\sin0=0\\), \\(\\cos0=1\\).</p>\\[\\displaystyle \\cosh0=\\frac{1+1}{2}=1\\]<p><strong>What you found:</strong></p><ul><li>\\(\\sinh0=0\\)</li><li>\\(\\cosh0=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ— \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (အနုတ်)၊ \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (အပေါင်း)။ hyperbolic မေးခွန်းတိုင်းသည် ဤတို့မှ စတင်သည်။</p>\\[\\displaystyle \\sinh0=\\frac{e^0-e^{-0}}{2}\\]<p><strong>အဆင့် ၂။</strong> \\(e^0=1\\).</p>\\[\\displaystyle =\\frac{1-1}{2}=0\\]<p><strong>အဆင့် ၃။</strong> အပေါင်းလက္ခဏာဖြင့် အယူအဆ တူသည်။ \\(\\sin0=0\\) ကဲ့သို့ \\(\\cos0=1\\)။</p>\\[\\displaystyle \\cosh0=\\frac{1+1}{2}=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\sinh0=0\\)</li><li>\\(\\cosh0=1\\)</li></ul></div>"
+  },
+  "fdba2014a6b7": {
+    "en": "Definitions: \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (minus), \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (plus). Every hyperbolic question starts from these.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ— \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (အနုတ်)၊ \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (အပေါင်း)။ hyperbolic မေးခွန်းတိုင်းသည် ဤတို့မှ စတင်သည်။"
+  },
+  "64d2a433b4f0": {
+    "en": "Same idea with the plus sign. Like \\(\\sin0=0\\), \\(\\cos0=1\\).",
+    "my": "အပေါင်းလက္ခဏာဖြင့် အယူအဆ တူသည်။ \\(\\sin0=0\\) ကဲ့သို့ \\(\\cos0=1\\)။"
+  },
+  "c4b0ef2898a6": {
+    "en": "Find (a) \\(\\cosh(\\ln5)\\) (b) \\(\\cosh5\\).",
+    "my": "(a) \\(\\cosh(\\ln5)\\) (b) \\(\\cosh5\\) ကို ရှာပါ။"
+  },
+  "e19e041596c7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Definitions: \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (minus), \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (plus). Every hyperbolic question starts from these.</p>\\[\\displaystyle \\cosh(\\ln5)=\\frac{e^{\\ln5}+e^{-\\ln5}}{2}\\]<p><strong>Step 2.</strong> \\(e\\) and \\(\\ln\\) cancel. A minus in the exponent means reciprocal: \\(e^{-\\ln5}=\\frac1{e^{\\ln5}}\\).</p>\\[\\begin{gathered}\\displaystyle e^{\\ln5}=5\\\\\\displaystyle e^{-\\ln5}=\\frac15\\end{gathered}\\]<p><strong>Step 3.</strong> Simplify.</p>\\[\\displaystyle \\cosh(\\ln5)=\\frac{5+\\frac15}{2}=\\frac{26/5}{2}=\\frac{13}5\\]<p><strong>Step 4.</strong> No log to cancel here, so use a calculator.</p>\\[\\displaystyle \\cosh5=\\frac{e^5+e^{-5}}{2}\\approx74.21\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cosh(\\ln5)=\\frac{13}5\\)</li><li>\\(\\cosh5=\\approx74.21\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ— \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (အနုတ်)၊ \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (အပေါင်း)။ hyperbolic မေးခွန်းတိုင်းသည် ဤတို့မှ စတင်သည်။</p>\\[\\displaystyle \\cosh(\\ln5)=\\frac{e^{\\ln5}+e^{-\\ln5}}{2}\\]<p><strong>အဆင့် ၂။</strong> \\(e\\) နှင့် \\(\\ln\\) ချေပျက်သည်။ ထပ်ကိန်းတွင် အနုတ် ဆိုသည်မှာ ပြောင်းပြန်ကိန်း ဖြစ်သည်— \\(e^{-\\ln5}=\\frac1{e^{\\ln5}}\\)။</p>\\[\\begin{gathered}\\displaystyle e^{\\ln5}=5\\\\\\displaystyle e^{-\\ln5}=\\frac15\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle \\cosh(\\ln5)=\\frac{5+\\frac15}{2}=\\frac{26/5}{2}=\\frac{13}5\\]<p><strong>အဆင့် ၄။</strong> ဤနေရာတွင် ချေရန် log မရှိသဖြင့် calculator ကို သုံးပါ။</p>\\[\\displaystyle \\cosh5=\\frac{e^5+e^{-5}}{2}\\approx74.21\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cosh(\\ln5)=\\frac{13}5\\)</li><li>\\(\\cosh5=\\approx74.21\\)</li></ul></div>"
+  },
+  "ea5788b51c1e": {
+    "en": "\\(e\\) and \\(\\ln\\) cancel. A minus in the exponent means reciprocal: \\(e^{-\\ln5}=\\frac1{e^{\\ln5}}\\).",
+    "my": "\\(e\\) နှင့် \\(\\ln\\) ချေပျက်သည်။ ထပ်ကိန်းတွင် အနုတ် ဆိုသည်မှာ ပြောင်းပြန်ကိန်း ဖြစ်သည်— \\(e^{-\\ln5}=\\frac1{e^{\\ln5}}\\)။"
+  },
+  "a328f50da615": {
+    "en": "No log to cancel here, so use a calculator.",
+    "my": "ဤနေရာတွင် ချေရန် log မရှိသဖြင့် calculator ကို သုံးပါ။"
+  },
+  "d8b44261a5d9": {
+    "en": "Find (a) \\(\\operatorname{sech}0\\) (b) \\(\\cosh^{-1}1\\).",
+    "my": "(a) \\(\\operatorname{sech}0\\) (b) \\(\\cosh^{-1}1\\) ကို ရှာပါ။"
+  },
+  "2e2bd4c61215": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\operatorname{sech}\\) is the reciprocal of \\(\\cosh\\), just as \\(\\sec=\\frac1{\\cos}\\).</p>\\[\\displaystyle \\operatorname{sech}0=\\frac1{\\cosh0}=\\frac11=1\\]<p><strong>Step 2.</strong> Inverse means: which \\(y\\ge0\\) has \\(\\cosh y=1\\)?</p>\\[\\begin{gathered}\\displaystyle y=\\cosh^{-1}1\\iff\\cosh y=1\\\\\\displaystyle y\\ge0\\end{gathered}\\]<p><strong>Step 3.</strong> \\(\\cosh\\) has its minimum value 1 at 0 (it is shaped like a U).</p>\\[\\displaystyle \\cosh y\\ge1\\text{, with equality only at }y=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\operatorname{sech}0=1\\)</li><li>\\(\\cosh^{-1}1=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\sec=\\frac1{\\cos}\\) ကဲ့သို့ပင် \\(\\operatorname{sech}\\) သည် \\(\\cosh\\) ၏ ပြောင်းပြန်ကိန်း ဖြစ်သည်။</p>\\[\\displaystyle \\operatorname{sech}0=\\frac1{\\cosh0}=\\frac11=1\\]<p><strong>အဆင့် ၂။</strong> inverse ဆိုသည်မှာ— မည်သည့် \\(y\\ge0\\) တွင် \\(\\cosh y=1\\) ရှိသနည်း။</p>\\[\\begin{gathered}\\displaystyle y=\\cosh^{-1}1\\iff\\cosh y=1\\\\\\displaystyle y\\ge0\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> \\(\\cosh\\) သည် 0 တွင် အနိမ့်ဆုံး တန်ဖိုး 1 ရှိသည် (U ပုံသဏ္ဌာန်)။</p>\\[\\displaystyle \\cosh y\\ge1\\text{, with equality only at }y=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\operatorname{sech}0=1\\)</li><li>\\(\\cosh^{-1}1=0\\)</li></ul></div>"
+  },
+  "d4040c737642": {
+    "en": "<p>(a) \\(\\frac{1}{\\cosh0}=1\\).</p><p>(b) \\(\\cosh y=1\\) only when \\(y=0\\).</p><p class=\"ans\">(a) 1 (b) 0</p>",
+    "my": "<p>(a) \\(\\frac{1}{\\cosh0}=1\\).</p><p>(b) \\(y=0\\) ဖြစ်မှသာ \\(\\cosh y=1\\)။</p><p class=\"ans\">(a) 1 (b) 0</p>"
+  },
+  "b53794ddab97": {
+    "en": "\\(\\operatorname{sech}\\) is the reciprocal of \\(\\cosh\\), just as \\(\\sec=\\frac1{\\cos}\\).",
+    "my": "\\(\\sec=\\frac1{\\cos}\\) ကဲ့သို့ပင် \\(\\operatorname{sech}\\) သည် \\(\\cosh\\) ၏ ပြောင်းပြန်ကိန်း ဖြစ်သည်။"
+  },
+  "68de844cd817": {
+    "en": "Inverse means: which \\(y\\ge0\\) has \\(\\cosh y=1\\)?",
+    "my": "inverse ဆိုသည်မှာ— မည်သည့် \\(y\\ge0\\) တွင် \\(\\cosh y=1\\) ရှိသနည်း။"
+  },
+  "7be438704d44": {
+    "en": "\\(\\cosh\\) has its minimum value 1 at 0 (it is shaped like a U).",
+    "my": "\\(\\cosh\\) သည် 0 တွင် အနိမ့်ဆုံး တန်ဖိုး 1 ရှိသည် (U ပုံသဏ္ဌာန်)။"
+  },
+  "ab3ef0bdb19f": {
+    "en": "Write \\(8\\sinh x+5\\cosh x\\) in terms of \\(e^x\\) and \\(e^{-x}\\).",
+    "my": "\\(8\\sinh x+5\\cosh x\\) ကို \\(e^x\\) နှင့် \\(e^{-x}\\) ဖြင့် ရေးပါ။"
+  },
+  "11ab6b214071": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Definitions: \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (minus), \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (plus). Every hyperbolic question starts from these.</p>\\[\\displaystyle 8\\sinh x+5\\cosh x=4(e^x-e^{-x})+\\tfrac52(e^x+e^{-x})\\]<p><strong>Step 2.</strong> Distribute: \\(\\frac82=4\\), \\(\\frac52\\) stays.</p>\\[\\displaystyle =4e^x-4e^{-x}+\\tfrac52e^x+\\tfrac52e^{-x}\\]<p><strong>Step 3.</strong> Combine like terms: \\(4+\\frac52=\\frac{13}2\\) and \\(-4+\\frac52=-\\frac32\\).</p>\\[\\displaystyle =\\tfrac{13}2e^x-\\tfrac32e^{-x}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{result}:\\ \\tfrac{13}2e^x-\\tfrac32e^{-x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ— \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (အနုတ်)၊ \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (အပေါင်း)။ hyperbolic မေးခွန်းတိုင်းသည် ဤတို့မှ စတင်သည်။</p>\\[\\displaystyle 8\\sinh x+5\\cosh x=4(e^x-e^{-x})+\\tfrac52(e^x+e^{-x})\\]<p><strong>အဆင့် ၂။</strong> ဖြန့်ပါ— \\(\\frac82=4\\)၊ \\(\\frac52\\) ကျန်သည်။</p>\\[\\displaystyle =4e^x-4e^{-x}+\\tfrac52e^x+\\tfrac52e^{-x}\\]<p><strong>အဆင့် ၃။</strong> တူညီသော term များကို ပေါင်းပါ— \\(4+\\frac52=\\frac{13}2\\) နှင့် \\(-4+\\frac52=-\\frac32\\)။</p>\\[\\displaystyle =\\tfrac{13}2e^x-\\tfrac32e^{-x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{result}:\\ \\tfrac{13}2e^x-\\tfrac32e^{-x}\\)</li></ul></div>"
+  },
+  "879086d83b0c": {
+    "en": "Distribute: \\(\\frac82=4\\), \\(\\frac52\\) stays.",
+    "my": "ဖြန့်ပါ— \\(\\frac82=4\\)၊ \\(\\frac52\\) ကျန်သည်။"
+  },
+  "370fd876d266": {
+    "en": "Combine like terms: \\(4+\\frac52=\\frac{13}2\\) and \\(-4+\\frac52=-\\frac32\\).",
+    "my": "တူညီသော term များကို ပေါင်းပါ— \\(4+\\frac52=\\frac{13}2\\) နှင့် \\(-4+\\frac52=-\\frac32\\)။"
+  },
+  "41530a211830": {
+    "en": "Write \\(\\sinh(\\ln x)\\) as a rational function of \\(x\\).",
+    "my": "\\(\\sinh(\\ln x)\\) ကို \\(x\\) ၏ rational function (ဖန်ရှင်) အဖြစ် ရေးပါ။"
+  },
+  "774da892a24e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Definitions: \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (minus), \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (plus). Every hyperbolic question starts from these.</p>\\[\\displaystyle \\sinh(\\ln x)=\\frac{e^{\\ln x}-e^{-\\ln x}}2\\]<p><strong>Step 2.</strong> \\(e^{\\ln x}=x\\), \\(e^{-\\ln x}=\\frac1x\\).</p>\\[\\displaystyle =\\frac{x-\\frac1x}{2}\\]<p><strong>Step 3.</strong> Combine the top over \\(x\\), then divide by 2.</p>\\[\\displaystyle =\\frac{\\frac{x^2-1}{x}}{2}=\\frac{x^2-1}{2x}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\sinh(\\ln x)=\\frac{x^2-1}{2x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ— \\(\\sinh x=\\dfrac{e^x-e^{-x}}{2}\\) (အနုတ်)၊ \\(\\cosh x=\\dfrac{e^x+e^{-x}}{2}\\) (အပေါင်း)။ hyperbolic မေးခွန်းတိုင်းသည် ဤတို့မှ စတင်သည်။</p>\\[\\displaystyle \\sinh(\\ln x)=\\frac{e^{\\ln x}-e^{-\\ln x}}2\\]<p><strong>အဆင့် ၂။</strong> \\(e^{\\ln x}=x\\), \\(e^{-\\ln x}=\\frac1x\\).</p>\\[\\displaystyle =\\frac{x-\\frac1x}{2}\\]<p><strong>အဆင့် ၃။</strong> အပေါ်ပိုင်းကို \\(x\\) ပေါ်တွင် ပေါင်းပြီး 2 ဖြင့် စားပါ။</p>\\[\\displaystyle =\\frac{\\frac{x^2-1}{x}}{2}=\\frac{x^2-1}{2x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\sinh(\\ln x)=\\frac{x^2-1}{2x}\\)</li></ul></div>"
+  },
+  "64371b26e079": {
+    "en": "Combine the top over \\(x\\), then divide by 2.",
+    "my": "အပေါ်ပိုင်းကို \\(x\\) ပေါ်တွင် ပေါင်းပြီး 2 ဖြင့် စားပါ။"
+  },
+  "bcf34c948134": {
+    "en": "Prove \\(\\cosh x+\\sinh x=e^x\\).",
+    "my": "\\(\\cosh x+\\sinh x=e^x\\) ကို သက်သေပြပါ။"
+  },
+  "65cbbfb5f602": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Proof strategy for hyperbolic identities: replace every hyperbolic function by its exponential definition, then simplify with algebra.</p>\\[\\displaystyle \\cosh x+\\sinh x=\\frac{e^x+e^{-x}}2+\\frac{e^x-e^{-x}}2\\]<p><strong>Step 2.</strong> Same denominator, so add the tops: the \\(e^{-x}\\) terms cancel.</p>\\[\\displaystyle =\\frac{2e^x}{2}\\]<p><strong>Step 3.</strong> Done.</p>\\[\\displaystyle =e^x\\ \\ \\checkmark\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> hyperbolic identity များအတွက် သက်သေပြ နည်းဗျူဟာ— hyperbolic function (ဖန်ရှင်) တိုင်းကို ၎င်း၏ exponential အဓိပ္ပာယ်ဖွင့်ဆိုချက်ဖြင့် အစားထိုးပြီး algebra ဖြင့် ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle \\cosh x+\\sinh x=\\frac{e^x+e^{-x}}2+\\frac{e^x-e^{-x}}2\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေ တူသဖြင့် အပေါ်ပိုင်းများကို ပေါင်းပါ— \\(e^{-x}\\) term များ ချေပျက်သည်။</p>\\[\\displaystyle =\\frac{2e^x}{2}\\]<p><strong>အဆင့် ၃။</strong> ပြီးပါပြီ။</p>\\[\\displaystyle =e^x\\ \\ \\checkmark\\]</div>"
+  },
+  "74f91d0d42ae": {
+    "en": "Proof strategy for hyperbolic identities: replace every hyperbolic function by its exponential definition, then simplify with algebra.",
+    "my": "hyperbolic identity များအတွက် သက်သေပြ နည်းဗျူဟာ— hyperbolic function (ဖန်ရှင်) တိုင်းကို ၎င်း၏ exponential အဓိပ္ပာယ်ဖွင့်ဆိုချက်ဖြင့် အစားထိုးပြီး algebra ဖြင့် ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "79c8b7c8f685": {
+    "en": "Same denominator, so add the tops: the \\(e^{-x}\\) terms cancel.",
+    "my": "ပိုင်းခြေ တူသဖြင့် အပေါ်ပိုင်းများကို ပေါင်းပါ— \\(e^{-x}\\) term များ ချေပျက်သည်။"
+  },
+  "024e61ad8c1f": {
+    "en": "Done.",
+    "my": "ပြီးပါပြီ။"
+  },
+  "eddaf5342dc5": {
+    "en": "Prove \\(\\sinh2x=2\\sinh x\\cosh x\\).",
+    "my": "\\(\\sinh2x=2\\sinh x\\cosh x\\) ကို သက်သေပြပါ။"
+  },
+  "5f8cd64f6c58": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Start from the more complicated side (the right) and use the definitions.</p>\\[\\displaystyle 2\\sinh x\\cosh x=2\\cdot\\frac{e^x-e^{-x}}2\\cdot\\frac{e^x+e^{-x}}2\\]<p><strong>Step 2.</strong> \\(2\\cdot\\frac12\\cdot\\frac12=\\frac12\\).</p>\\[\\displaystyle =\\frac{(e^x-e^{-x})(e^x+e^{-x})}{2}\\]<p><strong>Step 3.</strong> Difference of squares \\((a-b)(a+b)=a^2-b^2\\), with \\((e^x)^2=e^{2x}\\).</p>\\[\\displaystyle =\\frac{e^{2x}-e^{-2x}}{2}\\]<p><strong>Step 4.</strong> That is the definition of \\(\\sinh\\) with input \\(2x\\).</p>\\[\\displaystyle =\\sinh2x\\ \\ \\checkmark\\]</div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ပိုရှုပ်ထွေးသော ဘက် (ညာ) မှ စ၍ အဓိပ္ပာယ်ဖွင့်ဆိုချက်များကို သုံးပါ။</p>\\[\\displaystyle 2\\sinh x\\cosh x=2\\cdot\\frac{e^x-e^{-x}}2\\cdot\\frac{e^x+e^{-x}}2\\]<p><strong>အဆင့် ၂။</strong> \\(2\\cdot\\frac12\\cdot\\frac12=\\frac12\\).</p>\\[\\displaystyle =\\frac{(e^x-e^{-x})(e^x+e^{-x})}{2}\\]<p><strong>အဆင့် ၃။</strong> နှစ်ထပ်ကိန်း ခြားနားချက် \\((a-b)(a+b)=a^2-b^2\\)၊ \\((e^x)^2=e^{2x}\\) ဖြင့်။</p>\\[\\displaystyle =\\frac{e^{2x}-e^{-2x}}{2}\\]<p><strong>အဆင့် ၄။</strong> ၎င်းသည် input \\(2x\\) ဖြင့် \\(\\sinh\\) ၏ အဓိပ္ပာယ်ဖွင့်ဆိုချက် ဖြစ်သည်။</p>\\[\\displaystyle =\\sinh2x\\ \\ \\checkmark\\]</div>"
+  },
+  "f0cf267bbef5": {
+    "en": "<p>Right side: \\(2\\cdot\\frac{e^x-e^{-x}}{2}\\cdot\\frac{e^x+e^{-x}}{2}=\\frac{e^{2x}-e^{-2x}}{2}\\) (difference of squares).</p><p class=\"ans\">\\(=\\sinh2x\\) ✓</p>",
+    "my": "<p>ညာဘက်— \\(2\\cdot\\frac{e^x-e^{-x}}{2}\\cdot\\frac{e^x+e^{-x}}{2}=\\frac{e^{2x}-e^{-2x}}{2}\\) (နှစ်ထပ်ကိန်း ခြားနားချက်)။</p><p class=\"ans\">\\(=\\sinh2x\\) ✓</p>"
+  },
+  "cbe7cee86bc3": {
+    "en": "Start from the more complicated side (the right) and use the definitions.",
+    "my": "ပိုရှုပ်ထွေးသော ဘက် (ညာ) မှ စ၍ အဓိပ္ပာယ်ဖွင့်ဆိုချက်များကို သုံးပါ။"
+  },
+  "1f94fcf6f3da": {
+    "en": "Difference of squares \\((a-b)(a+b)=a^2-b^2\\), with \\((e^x)^2=e^{2x}\\).",
+    "my": "နှစ်ထပ်ကိန်း ခြားနားချက် \\((a-b)(a+b)=a^2-b^2\\)၊ \\((e^x)^2=e^{2x}\\) ဖြင့်။"
+  },
+  "ba449d59a6fe": {
+    "en": "That is the definition of \\(\\sinh\\) with input \\(2x\\).",
+    "my": "၎င်းသည် input \\(2x\\) ဖြင့် \\(\\sinh\\) ၏ အဓိပ္ပာယ်ဖွင့်ဆိုချက် ဖြစ်သည်။"
+  },
+  "8a801a439703": {
+    "en": "If \\(\\cosh x=\\frac53\\) and \\(x>0\\), find the other hyperbolic functions at \\(x\\).",
+    "my": "\\(\\cosh x=\\frac53\\) နှင့် \\(x>0\\) ဖြစ်လျှင် \\(x\\) တွင် ကျန် hyperbolic function (ဖန်ရှင်) များကို ရှာပါ။"
+  },
+  "16672facaab2": {
+    "en": "<p>Use \\(\\cosh^2x-\\sinh^2x=1\\). For \\(x>0\\), \\(\\sinh x\\) is positive.</p>",
+    "my": "<p>\\(\\cosh^2x-\\sinh^2x=1\\) ကို သုံးပါ။ \\(x>0\\) အတွက် \\(\\sinh x\\) သည် အပေါင်း ဖြစ်သည်။</p>"
+  },
+  "9fafef8676d0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The key hyperbolic identity (like \\(\\cos^2+\\sin^2=1\\) but with a <b>minus</b>).</p>\\[\\displaystyle \\cosh^2x-\\sinh^2x=1\\]<p><strong>Step 2.</strong> Solve for \\(\\sinh^2x\\).</p>\\[\\displaystyle \\sinh^2x=\\frac{25}9-1=\\frac{16}9\\]<p><strong>Step 3.</strong> Take the positive root because \\(x>0\\) makes \\(\\sinh x>0\\).</p>\\[\\displaystyle \\sinh x=\\frac43\\]<p><strong>Step 4.</strong> Same definition as tangent.</p>\\[\\displaystyle \\tanh x=\\frac{\\sinh x}{\\cosh x}=\\frac{4/3}{5/3}=\\frac45\\]<p><strong>Step 5.</strong> The other three are reciprocals of cosh, sinh and tanh: flip each fraction.</p>\\[\\begin{gathered}\\displaystyle \\operatorname{sech}x=\\tfrac35\\\\\\displaystyle \\operatorname{csch}x=\\tfrac34\\\\\\displaystyle \\coth x=\\tfrac54\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cosh x=\\frac53\\)</li><li>\\(\\sinh x=\\frac43\\)</li><li>\\(\\tanh x=\\frac45\\)</li><li>\\(\\operatorname{sech}x=\\frac35\\)</li><li>\\(\\operatorname{csch}x=\\frac34\\)</li><li>\\(\\coth x=\\frac54\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိက hyperbolic identity (\\(\\cos^2+\\sin^2=1\\) နှင့် တူသော်လည်း <b>အနုတ်</b> ပါ)။</p>\\[\\displaystyle \\cosh^2x-\\sinh^2x=1\\]<p><strong>အဆင့် ၂။</strong> \\(\\sinh^2x\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle \\sinh^2x=\\frac{25}9-1=\\frac{16}9\\]<p><strong>အဆင့် ၃။</strong> \\(x>0\\) က \\(\\sinh x>0\\) ကို ဖြစ်စေသဖြင့် အပေါင်း root ကို ယူပါ။</p>\\[\\displaystyle \\sinh x=\\frac43\\]<p><strong>အဆင့် ၄။</strong> tangent (ထိမျဉ်း) နှင့် အဓိပ္ပာယ်ဖွင့်ဆိုချက် တူသည်။</p>\\[\\displaystyle \\tanh x=\\frac{\\sinh x}{\\cosh x}=\\frac{4/3}{5/3}=\\frac45\\]<p><strong>အဆင့် ၅။</strong> ကျန်သုံးခုသည် cosh၊ sinh နှင့် tanh ၏ ပြောင်းပြန်ကိန်းများ ဖြစ်သည်— အပိုင်းကိန်း တစ်ခုစီကို လှန်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\operatorname{sech}x=\\tfrac35\\\\\\displaystyle \\operatorname{csch}x=\\tfrac34\\\\\\displaystyle \\coth x=\\tfrac54\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cosh x=\\frac53\\)</li><li>\\(\\sinh x=\\frac43\\)</li><li>\\(\\tanh x=\\frac45\\)</li><li>\\(\\operatorname{sech}x=\\frac35\\)</li><li>\\(\\operatorname{csch}x=\\frac34\\)</li><li>\\(\\coth x=\\frac54\\)</li></ul></div>"
+  },
+  "80f0d648e197": {
+    "en": "<p>\\(\\sinh^2x=\\cosh^2x-1=\\frac{25}{9}-1=\\frac{16}{9}\\). Since \\(x>0\\), \\(\\sinh x=\\frac43\\).</p><p>\\(\\tanh x=\\frac{4/3}{5/3}=\\frac45\\), then take reciprocals.</p><p class=\"ans\">\\(\\sinh x=\\frac43\\), \\(\\tanh x=\\frac45\\), \\(\\operatorname{sech}x=\\frac35\\), \\(\\operatorname{csch}x=\\frac34\\), \\(\\coth x=\\frac54\\)</p>",
+    "my": "<p>\\(\\sinh^2x=\\cosh^2x-1=\\frac{25}{9}-1=\\frac{16}{9}\\)။ \\(x>0\\) ဖြစ်သဖြင့် \\(\\sinh x=\\frac43\\)။</p><p>\\(\\tanh x=\\frac{4/3}{5/3}=\\frac45\\)၊ ထို့နောက် ပြောင်းပြန်ကိန်းများ ယူပါ။</p><p class=\"ans\">\\(\\sinh x=\\frac43\\), \\(\\tanh x=\\frac45\\), \\(\\operatorname{sech}x=\\frac35\\), \\(\\operatorname{csch}x=\\frac34\\), \\(\\coth x=\\frac54\\)</p>"
+  },
+  "4a1a6688670b": {
+    "en": "The key hyperbolic identity (like \\(\\cos^2+\\sin^2=1\\) but with a <b>minus</b>).",
+    "my": "အဓိက hyperbolic identity (\\(\\cos^2+\\sin^2=1\\) နှင့် တူသော်လည်း <b>အနုတ်</b> ပါ)။"
+  },
+  "dfcd858df701": {
+    "en": "Take the positive root because \\(x>0\\) makes \\(\\sinh x>0\\).",
+    "my": "\\(x>0\\) က \\(\\sinh x>0\\) ကို ဖြစ်စေသဖြင့် အပေါင်း root ကို ယူပါ။"
+  },
+  "55df7b914df0": {
+    "en": "Same definition as tangent.",
+    "my": "tangent (ထိမျဉ်း) နှင့် အဓိပ္ပာယ်ဖွင့်ဆိုချက် တူသည်။"
+  },
+  "65d8ddbd08cf": {
+    "en": "The other three are reciprocals of cosh, sinh and tanh: flip each fraction.",
+    "my": "ကျန်သုံးခုသည် cosh၊ sinh နှင့် tanh ၏ ပြောင်းပြန်ကိန်းများ ဖြစ်သည်— အပိုင်းကိန်း တစ်ခုစီကို လှန်ပါ။"
+  },
+  "c076354df99a": {
+    "en": "Find \\(\\lim_{x\\to\\infty}\\tanh x\\), \\(\\lim_{x\\to-\\infty}\\tanh x\\), \\(\\lim_{x\\to\\infty}\\operatorname{sech}x\\) and \\(\\lim_{x\\to\\infty}\\frac{\\sinh x}{e^x}\\).",
+    "my": "\\(\\lim_{x\\to\\infty}\\tanh x\\)၊ \\(\\lim_{x\\to-\\infty}\\tanh x\\)၊ \\(\\lim_{x\\to\\infty}\\operatorname{sech}x\\) နှင့် \\(\\lim_{x\\to\\infty}\\frac{\\sinh x}{e^x}\\) ကို ရှာပါ။"
+  },
+  "d608e213bb4a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Write in exponentials.</p>\\[\\displaystyle \\tanh x=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\]<p><strong>Step 2.</strong> For large \\(x\\), \\(e^{-x}\\) is tiny, so only \\(e^x\\) matters.</p>\\[\\displaystyle x\\to\\infty:\\ e^{-x}\\to0\\Rightarrow\\tanh x\\to\\frac{e^x}{e^x}=1\\]<p><strong>Step 3.</strong> Now \\(e^x\\) is tiny and \\(e^{-x}\\) dominates.</p>\\[\\displaystyle x\\to-\\infty:\\ e^{x}\\to0\\Rightarrow\\tanh x\\to\\frac{-e^{-x}}{e^{-x}}=-1\\]<p><strong>Step 4.</strong> Denominator grows without bound, so the fraction goes to 0.</p>\\[\\displaystyle \\operatorname{sech}x=\\frac{2}{e^x+e^{-x}}\\to0\\]<p><strong>Step 5.</strong> Divide each term by \\(e^x\\); \\(e^{-2x}\\to0\\).</p>\\[\\displaystyle \\frac{\\sinh x}{e^x}=\\frac{e^x-e^{-x}}{2e^x}=\\frac{1-e^{-2x}}{2}\\to\\frac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim_{+\\infty}\\tanh=1\\)</li><li>\\(\\lim_{-\\infty}\\tanh=-1\\)</li><li>\\(\\lim\\operatorname{sech}=0\\)</li><li>\\(\\lim\\frac{\\sinh x}{e^x}=\\frac12\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> exponential များဖြင့် ရေးပါ။</p>\\[\\displaystyle \\tanh x=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) ကြီးလျှင် \\(e^{-x}\\) သည် အလွန်သေးသဖြင့် \\(e^x\\) သာ အရေးပါသည်။</p>\\[\\displaystyle x\\to\\infty:\\ e^{-x}\\to0\\Rightarrow\\tanh x\\to\\frac{e^x}{e^x}=1\\]<p><strong>အဆင့် ၃။</strong> ယခု \\(e^x\\) သည် အလွန်သေးပြီး \\(e^{-x}\\) က လွှမ်းမိုးသည်။</p>\\[\\displaystyle x\\to-\\infty:\\ e^{x}\\to0\\Rightarrow\\tanh x\\to\\frac{-e^{-x}}{e^{-x}}=-1\\]<p><strong>အဆင့် ၄။</strong> ပိုင်းခြေ အကန့်အသတ်မရှိ ကြီးလာသဖြင့် အပိုင်းကိန်းသည် 0 သို့ သွားသည်။</p>\\[\\displaystyle \\operatorname{sech}x=\\frac{2}{e^x+e^{-x}}\\to0\\]<p><strong>အဆင့် ၅။</strong> term တစ်ခုစီကို \\(e^x\\) ဖြင့် စားပါ၊ \\(e^{-2x}\\to0\\)။</p>\\[\\displaystyle \\frac{\\sinh x}{e^x}=\\frac{e^x-e^{-x}}{2e^x}=\\frac{1-e^{-2x}}{2}\\to\\frac12\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim_{+\\infty}\\tanh=1\\)</li><li>\\(\\lim_{-\\infty}\\tanh=-1\\)</li><li>\\(\\lim\\operatorname{sech}=0\\)</li><li>\\(\\lim\\frac{\\sinh x}{e^x}=\\frac12\\)</li></ul></div>"
+  },
+  "b0ea4e9da1d1": {
+    "en": "<p>\\(\\tanh x=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\). As \\(x\\to\\infty\\), \\(e^{-x}\\to0\\) so it \\(\\to\\frac{e^x}{e^x}=1\\). As \\(x\\to-\\infty\\), \\(e^x\\to0\\) so it \\(\\to\\frac{-e^{-x}}{e^{-x}}=-1\\).</p><p>\\(\\operatorname{sech}x=\\frac{2}{e^x+e^{-x}}\\to0\\).</p><p>\\(\\frac{\\sinh x}{e^x}=\\frac{1-e^{-2x}}{2}\\to\\frac12\\).</p><p class=\"ans\">\\(1\\), \\(-1\\), \\(0\\), \\(\\frac12\\)</p>",
+    "my": "<p>\\(\\tanh x=\\frac{e^x-e^{-x}}{e^x+e^{-x}}\\)။ \\(x\\to\\infty\\) ဖြစ်လျှင် \\(e^{-x}\\to0\\) ဖြစ်၍ \\(\\to\\frac{e^x}{e^x}=1\\)။ \\(x\\to-\\infty\\) ဖြစ်လျှင် \\(e^x\\to0\\) ဖြစ်၍ \\(\\to\\frac{-e^{-x}}{e^{-x}}=-1\\)။</p><p>\\(\\operatorname{sech}x=\\frac{2}{e^x+e^{-x}}\\to0\\).</p><p>\\(\\frac{\\sinh x}{e^x}=\\frac{1-e^{-2x}}{2}\\to\\frac12\\).</p><p class=\"ans\">\\(1\\), \\(-1\\), \\(0\\), \\(\\frac12\\)</p>"
+  },
+  "276928e137ae": {
+    "en": "Write in exponentials.",
+    "my": "exponential များဖြင့် ရေးပါ။"
+  },
+  "f4a51ee3517f": {
+    "en": "For large \\(x\\), \\(e^{-x}\\) is tiny, so only \\(e^x\\) matters.",
+    "my": "\\(x\\) ကြီးလျှင် \\(e^{-x}\\) သည် အလွန်သေးသဖြင့် \\(e^x\\) သာ အရေးပါသည်။"
+  },
+  "fd40659b6fbe": {
+    "en": "Now \\(e^x\\) is tiny and \\(e^{-x}\\) dominates.",
+    "my": "ယခု \\(e^x\\) သည် အလွန်သေးပြီး \\(e^{-x}\\) က လွှမ်းမိုးသည်။"
+  },
+  "912e9b9ff728": {
+    "en": "Denominator grows without bound, so the fraction goes to 0.",
+    "my": "ပိုင်းခြေ အကန့်အသတ်မရှိ ကြီးလာသဖြင့် အပိုင်းကိန်းသည် 0 သို့ သွားသည်။"
+  },
+  "fbc7f621f835": {
+    "en": "Divide each term by \\(e^x\\); \\(e^{-2x}\\to0\\).",
+    "my": "term တစ်ခုစီကို \\(e^x\\) ဖြင့် စားပါ၊ \\(e^{-2x}\\to0\\)။"
+  },
+  "60e1d3e5a257": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\cosh\\), inner \\(3x\\).</p>\\[\\begin{gathered}\\displaystyle f=\\cosh(3x)\\\\\\displaystyle u=3x\\\\\\displaystyle u'=3\\end{gathered}\\]<p><strong>Step 2.</strong> Hyperbolic derivatives: \\((\\sinh u)'=\\cosh u\\cdot u'\\) and \\((\\cosh u)'=\\sinh u\\cdot u'\\). <b>No minus signs</b> (unlike \\(\\cos\\)).</p>\\[\\displaystyle f'=\\sinh(3x)\\cdot3\\]<p><strong>Step 3.</strong> Tidy.</p>\\[\\displaystyle f'=3\\sinh3x\\]<p><strong>What you found:</strong></p><ul><li>\\(u'=3\\)</li><li>\\(f'=3\\sinh3x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\cosh\\)၊ အတွင်း \\(3x\\)။</p>\\[\\begin{gathered}\\displaystyle f=\\cosh(3x)\\\\\\displaystyle u=3x\\\\\\displaystyle u'=3\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— \\((\\sinh u)'=\\cosh u\\cdot u'\\) နှင့် \\((\\cosh u)'=\\sinh u\\cdot u'\\)။ <b>အနုတ်လက္ခဏာ မပါ</b> (\\(\\cos\\) နှင့် မတူ)။</p>\\[\\displaystyle f'=\\sinh(3x)\\cdot3\\]<p><strong>အဆင့် ၃။</strong> သပ်ရပ်အောင် လုပ်ပါ။</p>\\[\\displaystyle f'=3\\sinh3x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u'=3\\)</li><li>\\(f'=3\\sinh3x\\)</li></ul></div>"
+  },
+  "cee7c995fd98": {
+    "en": "<p>Chain rule, no minus sign.</p><p class=\"ans\">\\(f'(x)=3\\sinh3x\\)</p>",
+    "my": "<p>chain rule (ကွင်းဆက် စည်းမျဉ်း) ၊ အနုတ် မပါ။</p><p class=\"ans\">\\(f'(x)=3\\sinh3x\\)</p>"
+  },
+  "6c068fca29b6": {
+    "en": "Hyperbolic derivatives: \\((\\sinh u)'=\\cosh u\\cdot u'\\) and \\((\\cosh u)'=\\sinh u\\cdot u'\\). <b>No minus signs</b> (unlike \\(\\cos\\)).",
+    "my": "hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— \\((\\sinh u)'=\\cosh u\\cdot u'\\) နှင့် \\((\\cosh u)'=\\sinh u\\cdot u'\\)။ <b>အနုတ်လက္ခဏာ မပါ</b> (\\(\\cos\\) နှင့် မတူ)။"
+  },
+  "3bb0f3a18b58": {
+    "en": "Tidy.",
+    "my": "သပ်ရပ်အောင် လုပ်ပါ။"
+  },
+  "41f46aa02f92": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\sinh\\), inner \\(x^2\\).</p>\\[\\begin{gathered}\\displaystyle h=\\sinh(x^2)\\\\\\displaystyle u=x^2\\\\\\displaystyle u'=2x\\end{gathered}\\]<p><strong>Step 2.</strong> Hyperbolic derivatives: \\((\\sinh u)'=\\cosh u\\cdot u'\\) and \\((\\cosh u)'=\\sinh u\\cdot u'\\). <b>No minus signs</b> (unlike \\(\\cos\\)).</p>\\[\\displaystyle h'=\\cosh(x^2)\\cdot2x\\]<p><strong>Step 3.</strong> Put the polynomial factor in front.</p>\\[\\displaystyle h'=2x\\cosh(x^2)\\]<p><strong>What you found:</strong></p><ul><li>\\(u'=2x\\)</li><li>\\(h'=2x\\cosh(x^2)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\sinh\\)၊ အတွင်း \\(x^2\\)။</p>\\[\\begin{gathered}\\displaystyle h=\\sinh(x^2)\\\\\\displaystyle u=x^2\\\\\\displaystyle u'=2x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— \\((\\sinh u)'=\\cosh u\\cdot u'\\) နှင့် \\((\\cosh u)'=\\sinh u\\cdot u'\\)။ <b>အနုတ်လက္ခဏာ မပါ</b> (\\(\\cos\\) နှင့် မတူ)။</p>\\[\\displaystyle h'=\\cosh(x^2)\\cdot2x\\]<p><strong>အဆင့် ၃။</strong> polynomial factor ကို ရှေ့တွင် ထားပါ။</p>\\[\\displaystyle h'=2x\\cosh(x^2)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u'=2x\\)</li><li>\\(h'=2x\\cosh(x^2)\\)</li></ul></div>"
+  },
+  "8c197fee9e2d": {
+    "en": "<p>Outside \\(\\sinh u\\to\\cosh u\\), inside \\(x^2\\to2x\\).</p><p class=\"ans\">\\(h'(x)=2x\\cosh(x^2)\\)</p>",
+    "my": "<p>အပြင် \\(\\sinh u\\to\\cosh u\\)၊ အတွင်း \\(x^2\\to2x\\)။</p><p class=\"ans\">\\(h'(x)=2x\\cosh(x^2)\\)</p>"
+  },
+  "67701dcad284": {
+    "en": "Put the polynomial factor in front.",
+    "my": "polynomial factor ကို ရှေ့တွင် ထားပါ။"
+  },
+  "3590887ff560": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Outer \\(\\sinh\\), inner \\(\\ln t\\).</p>\\[\\begin{gathered}\\displaystyle G=\\sinh(\\ln t)\\\\\\displaystyle u=\\ln t\\\\\\displaystyle u'=\\tfrac1t\\end{gathered}\\]<p><strong>Step 2.</strong> Hyperbolic derivatives: \\((\\sinh u)'=\\cosh u\\cdot u'\\) and \\((\\cosh u)'=\\sinh u\\cdot u'\\). <b>No minus signs</b> (unlike \\(\\cos\\)).</p>\\[\\displaystyle G'=\\cosh(\\ln t)\\cdot\\frac1t\\]<p><strong>Step 3.</strong> Bonus simplification: use the definition, \\(e^{\\ln t}=t\\).</p>\\[\\displaystyle \\cosh(\\ln t)=\\frac{t+\\frac1t}{2}=\\frac{t^2+1}{2t}\\]<p><strong>Step 4.</strong> Multiply.</p>\\[\\displaystyle G'=\\frac{t^2+1}{2t}\\cdot\\frac1t=\\frac{t^2+1}{2t^2}\\]<p><strong>What you found:</strong></p><ul><li>\\(u'=\\frac1t\\)</li><li>\\(G'=\\frac{t^2+1}{2t^2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပြင် \\(\\sinh\\)၊ အတွင်း \\(\\ln t\\)။</p>\\[\\begin{gathered}\\displaystyle G=\\sinh(\\ln t)\\\\\\displaystyle u=\\ln t\\\\\\displaystyle u'=\\tfrac1t\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— \\((\\sinh u)'=\\cosh u\\cdot u'\\) နှင့် \\((\\cosh u)'=\\sinh u\\cdot u'\\)။ <b>အနုတ်လက္ခဏာ မပါ</b> (\\(\\cos\\) နှင့် မတူ)။</p>\\[\\displaystyle G'=\\cosh(\\ln t)\\cdot\\frac1t\\]<p><strong>အဆင့် ၃။</strong> အပို ရိုးရှင်းအောင် လုပ်ခြင်း— အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ၊ \\(e^{\\ln t}=t\\)။</p>\\[\\displaystyle \\cosh(\\ln t)=\\frac{t+\\frac1t}{2}=\\frac{t^2+1}{2t}\\]<p><strong>အဆင့် ၄။</strong> မြှောက်ပါ။</p>\\[\\displaystyle G'=\\frac{t^2+1}{2t}\\cdot\\frac1t=\\frac{t^2+1}{2t^2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u'=\\frac1t\\)</li><li>\\(G'=\\frac{t^2+1}{2t^2}\\)</li></ul></div>"
+  },
+  "5ec1c9348045": {
+    "en": "<p>\\(G'(t)=\\cosh(\\ln t)\\cdot\\frac1t\\).</p><p>Simplify: \\(\\cosh(\\ln t)=\\frac{t+1/t}{2}=\\frac{t^2+1}{2t}\\).</p><p class=\"ans\">\\(G'(t)=\\dfrac{\\cosh(\\ln t)}{t}=\\dfrac{t^2+1}{2t^2}\\)</p>",
+    "my": "<p>\\(G'(t)=\\cosh(\\ln t)\\cdot\\frac1t\\).</p><p>ရိုးရှင်းအောင် လုပ်ပါ— \\(\\cosh(\\ln t)=\\frac{t+1/t}{2}=\\frac{t^2+1}{2t}\\)။</p><p class=\"ans\">\\(G'(t)=\\dfrac{\\cosh(\\ln t)}{t}=\\dfrac{t^2+1}{2t^2}\\)</p>"
+  },
+  "b9cf51ed2521": {
+    "en": "Bonus simplification: use the definition, \\(e^{\\ln t}=t\\).",
+    "my": "အပို ရိုးရှင်းအောင် လုပ်ခြင်း— အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံးပါ၊ \\(e^{\\ln t}=t\\)။"
+  },
+  "8332111189ae": {
+    "en": "Multiply.",
+    "my": "မြှောက်ပါ။"
+  },
+  "975d92d1bca7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule.</p>\\[\\displaystyle y=\\underbrace{\\operatorname{sech}x}_{f}\\cdot\\underbrace{\\tanh x}_{g}\\]<p><strong>Step 2.</strong> Table: \\((\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\) (one of the few hyperbolic derivatives with a minus), \\((\\tanh x)'=\\operatorname{sech}^2x\\).</p>\\[\\begin{gathered}\\displaystyle f'=-\\operatorname{sech}x\\tanh x\\\\\\displaystyle g'=\\operatorname{sech}^2x\\end{gathered}\\]<p><strong>Step 3.</strong> \\(f'g+fg'\\).</p>\\[\\displaystyle y'=-\\operatorname{sech}x\\tanh^2x+\\operatorname{sech}^3x\\]<p><strong>Step 4.</strong> Factor out \\(\\operatorname{sech}x\\).</p>\\[\\displaystyle y'=\\operatorname{sech}x\\big(\\operatorname{sech}^2x-\\tanh^2x\\big)\\]<p><strong>What you found:</strong></p><ul><li>\\(f=\\operatorname{sech}x\\)</li><li>\\(g=\\tanh x\\)</li><li>\\(f'=-\\operatorname{sech}x\\tanh x\\)</li><li>\\(g'=\\operatorname{sech}^2x\\)</li><li>\\(y'=\\operatorname{sech}x(\\operatorname{sech}^2x-\\tanh^2x)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle y=\\underbrace{\\operatorname{sech}x}_{f}\\cdot\\underbrace{\\tanh x}_{g}\\]<p><strong>အဆင့် ၂။</strong> ဇယား— \\((\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\) (အနုတ်ပါသော hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အနည်းငယ်အနက် တစ်ခု)၊ \\((\\tanh x)'=\\operatorname{sech}^2x\\)။</p>\\[\\begin{gathered}\\displaystyle f'=-\\operatorname{sech}x\\tanh x\\\\\\displaystyle g'=\\operatorname{sech}^2x\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> \\(f'g+fg'\\).</p>\\[\\displaystyle y'=-\\operatorname{sech}x\\tanh^2x+\\operatorname{sech}^3x\\]<p><strong>အဆင့် ၄။</strong> \\(\\operatorname{sech}x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle y'=\\operatorname{sech}x\\big(\\operatorname{sech}^2x-\\tanh^2x\\big)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f=\\operatorname{sech}x\\)</li><li>\\(g=\\tanh x\\)</li><li>\\(f'=-\\operatorname{sech}x\\tanh x\\)</li><li>\\(g'=\\operatorname{sech}^2x\\)</li><li>\\(y'=\\operatorname{sech}x(\\operatorname{sech}^2x-\\tanh^2x)\\)</li></ul></div>"
+  },
+  "284af0698004": {
+    "en": "Table: \\((\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\) (one of the few hyperbolic derivatives with a minus), \\((\\tanh x)'=\\operatorname{sech}^2x\\).",
+    "my": "ဇယား— \\((\\operatorname{sech}x)'=-\\operatorname{sech}x\\tanh x\\) (အနုတ်ပါသော hyperbolic derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အနည်းငယ်အနက် တစ်ခု)၊ \\((\\tanh x)'=\\operatorname{sech}^2x\\)။"
+  },
+  "719e8fa90e19": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule, and \\(h\\) needs the chain rule inside it.</p>\\[\\displaystyle g=\\underbrace{t}_{f}\\cdot\\underbrace{\\coth\\sqrt{t^2+1}}_{h}\\]<p><strong>Step 2.</strong> Inner of \\(h\\): \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\) with \\(w'=2t\\).</p>\\[\\begin{gathered}\\displaystyle u=\\sqrt{t^2+1}\\\\\\displaystyle u'=\\frac{t}{\\sqrt{t^2+1}}\\end{gathered}\\]<p><strong>Step 3.</strong> Table: \\((\\coth u)'=-\\operatorname{csch}^2u\\cdot u'\\).</p>\\[\\displaystyle h'=-\\operatorname{csch}^2u\\cdot u'\\]<p><strong>Step 4.</strong> Product rule \\(f'h+fh'\\).</p>\\[\\displaystyle g'=1\\cdot\\coth u+t\\cdot\\Big(-\\operatorname{csch}^2u\\Big)\\frac{t}{\\sqrt{t^2+1}}\\]<p><strong>Step 5.</strong> Substitute \\(u\\) back and combine \\(t\\cdot t=t^2\\).</p>\\[\\displaystyle g'=\\coth\\sqrt{t^2+1}-\\frac{t^2\\operatorname{csch}^2\\sqrt{t^2+1}}{\\sqrt{t^2+1}}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=\\sqrt{t^2+1}\\)</li><li>\\(u'=\\frac{t}{\\sqrt{t^2+1}}\\)</li><li>\\(g'=\\coth u-\\frac{t^2\\operatorname{csch}^2u}{u}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(h\\) ၏ အတွင်းတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုသည်။</p>\\[\\displaystyle g=\\underbrace{t}_{f}\\cdot\\underbrace{\\coth\\sqrt{t^2+1}}_{h}\\]<p><strong>အဆင့် ၂။</strong> \\(h\\) ၏ အတွင်း— \\(w'=2t\\) ဖြင့် \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\)။</p>\\[\\begin{gathered}\\displaystyle u=\\sqrt{t^2+1}\\\\\\displaystyle u'=\\frac{t}{\\sqrt{t^2+1}}\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> ဇယား— \\((\\coth u)'=-\\operatorname{csch}^2u\\cdot u'\\)။</p>\\[\\displaystyle h'=-\\operatorname{csch}^2u\\cdot u'\\]<p><strong>အဆင့် ၄။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) \\(f'h+fh'\\)။</p>\\[\\displaystyle g'=1\\cdot\\coth u+t\\cdot\\Big(-\\operatorname{csch}^2u\\Big)\\frac{t}{\\sqrt{t^2+1}}\\]<p><strong>အဆင့် ၅။</strong> \\(u\\) ကို ပြန်အစားသွင်းပြီး \\(t\\cdot t=t^2\\) ကို ပေါင်းပါ။</p>\\[\\displaystyle g'=\\coth\\sqrt{t^2+1}-\\frac{t^2\\operatorname{csch}^2\\sqrt{t^2+1}}{\\sqrt{t^2+1}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u=\\sqrt{t^2+1}\\)</li><li>\\(u'=\\frac{t}{\\sqrt{t^2+1}}\\)</li><li>\\(g'=\\coth u-\\frac{t^2\\operatorname{csch}^2u}{u}\\)</li></ul></div>"
+  },
+  "ee64310e66e1": {
+    "en": "<p>Product rule. Derivative of \\(\\coth u\\) is \\(-\\operatorname{csch}^2u\\cdot u'\\) with \\(u=\\sqrt{t^2+1}\\), \\(u'=\\frac{t}{\\sqrt{t^2+1}}\\).</p><p>\\(g'=\\coth\\sqrt{t^2+1}+t\\cdot\\left(-\\operatorname{csch}^2\\sqrt{t^2+1}\\right)\\frac{t}{\\sqrt{t^2+1}}\\).</p><p class=\"ans\">\\(g'(t)=\\coth\\sqrt{t^2+1}-\\dfrac{t^2\\operatorname{csch}^2\\sqrt{t^2+1}}{\\sqrt{t^2+1}}\\)</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း) ။ \\(\\coth u\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(u=\\sqrt{t^2+1}\\)၊ \\(u'=\\frac{t}{\\sqrt{t^2+1}}\\) ဖြင့် \\(-\\operatorname{csch}^2u\\cdot u'\\) ဖြစ်သည်။</p><p>\\(g'=\\coth\\sqrt{t^2+1}+t\\cdot\\left(-\\operatorname{csch}^2\\sqrt{t^2+1}\\right)\\frac{t}{\\sqrt{t^2+1}}\\).</p><p class=\"ans\">\\(g'(t)=\\coth\\sqrt{t^2+1}-\\dfrac{t^2\\operatorname{csch}^2\\sqrt{t^2+1}}{\\sqrt{t^2+1}}\\)</p>"
+  },
+  "6accbae80165": {
+    "en": "Product rule, and \\(h\\) needs the chain rule inside it.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\(h\\) ၏ အတွင်းတွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) လိုသည်။"
+  },
+  "28d1ae0bcf92": {
+    "en": "Inner of \\(h\\): \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\) with \\(w'=2t\\).",
+    "my": "\\(h\\) ၏ အတွင်း— \\(w'=2t\\) ဖြင့် \\((\\sqrt w)'=\\frac{w'}{2\\sqrt w}\\)။"
+  },
+  "4a97ab30b586": {
+    "en": "Table: \\((\\coth u)'=-\\operatorname{csch}^2u\\cdot u'\\).",
+    "my": "ဇယား— \\((\\coth u)'=-\\operatorname{csch}^2u\\cdot u'\\)။"
+  },
+  "6fd06cb629f0": {
+    "en": "Product rule \\(f'h+fh'\\).",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) \\(f'h+fh'\\)။"
+  },
+  "5f3333d0ce22": {
+    "en": "Substitute \\(u\\) back and combine \\(t\\cdot t=t^2\\).",
+    "my": "\\(u\\) ကို ပြန်အစားသွင်းပြီး \\(t\\cdot t=t^2\\) ကို ပေါင်းပါ။"
+  },
+  "d7350d206b9c": {
+    "en": "A minus on cosh′",
+    "my": "cosh′ တွင် အနုတ် ထည့်ခြင်း"
+  },
+  "ed45d6093854": {
+    "en": "<p>\\((\\cosh x)'=\\sinh x\\), with no minus. That's the opposite of cos.</p>",
+    "my": "<p>\\((\\cosh x)'=\\sinh x\\)၊ အနုတ် မပါ။ ၎င်းသည် cos ၏ ဆန့်ကျင်ဘက် ဖြစ်သည်။</p>"
+  },
+  "f96504d96a58": {
+    "en": "Wrong identity sign",
+    "my": "identity လက္ခဏာ မှားခြင်း"
+  },
+  "7c752f792cd4": {
+    "en": "<p>\\(\\cosh^2x-\\sinh^2x=1\\). The trig version has a plus.</p>",
+    "my": "<p>\\(\\cosh^2x-\\sinh^2x=1\\)။ trig ပုံစံတွင် အပေါင်း ပါသည်။</p>"
+  },
+  "196d5ee93aff": {
+    "en": "Treating sinh as sin",
+    "my": "sinh ကို sin လို သဘောထားခြင်း"
+  },
+  "d4eefeceea4c": {
+    "en": "<p>\\(\\sinh x\\) is not periodic and not bounded: \\(\\sinh x\\to\\infty\\) as \\(x\\to\\infty\\).</p>",
+    "my": "<p>\\(\\sinh x\\) သည် periodic မဟုတ်ပါ၊ ကန့်သတ်ထားခြင်းလည်း မရှိပါ— \\(x\\to\\infty\\) ဖြစ်လျှင် \\(\\sinh x\\to\\infty\\)။</p>"
+  }
+}

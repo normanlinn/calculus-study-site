@@ -1,0 +1,682 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "5c9649808463": {
+    "en": "Quotient rule.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "8bdfb7da370c": {
+    "en": "Solve.",
+    "my": "ဖြေရှင်းပါ။"
+  },
+  "f95e7d9d613a": {
+    "en": "Factor out \\(x\\).",
+    "my": "\\(x\\) ကို factor ထုတ်ပါ။"
+  },
+  "39ed962a9071": {
+    "en": "Combine: \\(x^{-3}(1-2\\ln x)\\).",
+    "my": "ပေါင်းပါ— \\(x^{-3}(1-2\\ln x)\\)။"
+  },
+  "8e09233e80e5": {
+    "en": "Maximum and Minimum Values",
+    "my": "အမြင့်ဆုံးနှင့် အနိမ့်ဆုံး တန်ဖိုးများ"
+  },
+  "dfbe67aba385": {
+    "en": "Critical numbers, and the Closed Interval Method for absolute extremes.",
+    "my": "critical number (အရေးပါသော ကိန်း) များနှင့် absolute extreme များအတွက် Closed Interval Method။"
+  },
+  "37efb5b3e147": {
+    "en": "<p>This section is about finding the highest and lowest values of a function. It starts the “applications of derivatives” chapter, and every optimization problem later builds on it.</p>",
+    "my": "<p>ဤအပိုင်းသည် function (ဖန်ရှင်) ၏ အမြင့်ဆုံးနှင့် အနိမ့်ဆုံး တန်ဖိုးများကို ရှာခြင်း အကြောင်း ဖြစ်သည်။ ၎င်းသည် “derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၏ အသုံးချမှုများ” အခန်းကို စတင်ပြီး နောက်ပိုင်း optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) ပုစ္ဆာတိုင်းသည် ၎င်းပေါ်တွင် တည်ဆောက်သည်။</p>"
+  },
+  "8787e76a56a8": {
+    "en": "<span class=\"tag\">Absolute vs local</span><p><strong>Absolute</strong> max/min: the highest/lowest value on the whole domain or interval. <strong>Local</strong>: highest/lowest compared with nearby points only.</p>",
+    "my": "<span class=\"tag\">absolute နှင့် local</span><p><strong>absolute</strong> max/min— domain (သတ်မှတ်နယ်) သို့မဟုတ် interval တစ်ခုလုံးပေါ်ရှိ အမြင့်ဆုံး/အနိမ့်ဆုံး တန်ဖိုး။ <strong>local</strong>— အနီးရှိ အမှတ်များနှင့်သာ နှိုင်းယှဉ်လျှင် အမြင့်ဆုံး/အနိမ့်ဆုံး။</p>"
+  },
+  "ad4fa841ab90": {
+    "en": "<span class=\"tag\">Extreme Value Theorem</span><p>If \\(f\\) is <strong>continuous</strong> on a <strong>closed</strong> interval \\([a,b]\\), it has an absolute max and an absolute min there.</p>",
+    "my": "<span class=\"tag\">Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ)</span><p>\\(f\\) သည် <strong>ပိတ်</strong>ထားသော interval \\([a,b]\\) ပေါ်တွင် <strong>continuous (ပြတ်တောက်မှုမရှိသော)</strong> ဖြစ်လျှင် ထိုနေရာတွင် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) ရှိသည်။</p>"
+  },
+  "aed65e94e030": {
+    "en": "<span class=\"tag\">Fermat's Theorem</span><p>If \\(f\\) has a local max or min at \\(c\\) and \\(f'(c)\\) exists, then \\(f'(c)=0\\).</p>",
+    "my": "<span class=\"tag\">Fermat ၏ သီအိုရီ</span><p>\\(f\\) တွင် \\(c\\) ၌ local max (ဒေသတွင်း အမြင့်ဆုံး) သို့မဟုတ် min ရှိပြီး \\(f'(c)\\) ရှိလျှင် \\(f'(c)=0\\) ဖြစ်သည်။</p>"
+  },
+  "f70b05b48dac": {
+    "en": "<span class=\"tag\">Critical number</span><p>A number \\(c\\) <strong>in the domain</strong> of \\(f\\) where \\(f'(c)=0\\) <strong>or</strong> \\(f'(c)\\) does not exist.</p>",
+    "my": "<span class=\"tag\">critical number (အရေးပါသော ကိန်း)</span><p>\\(f\\) ၏ <strong>domain (သတ်မှတ်နယ်) အတွင်း</strong>ရှိ \\(f'(c)=0\\) <strong>သို့မဟုတ်</strong> \\(f'(c)\\) မရှိသော ကိန်း \\(c\\)။</p>"
+  },
+  "4cb1da0ea568": {
+    "en": "The Closed Interval Method",
+    "my": "Closed Interval Method"
+  },
+  "68e9f1727fe8": {
+    "en": "<p>To find the absolute max and min of a continuous \\(f\\) on \\([a,b]\\):</p><ol class=\"steps\"><li>Find the <strong>critical numbers</strong> of \\(f\\) that lie <strong>inside</strong> \\((a,b)\\).</li><li>Evaluate \\(f\\) at each of those critical numbers.</li><li>Evaluate \\(f\\) at the <strong>endpoints</strong> \\(a\\) and \\(b\\).</li><li>The largest value is the absolute max; the smallest is the absolute min.</li></ol><p class=\"callout\">A table of candidates (\\(x\\) and \\(f(x)\\)) is the cleanest way to show your work on the quiz.</p>",
+    "my": "<p>\\([a,b]\\) ပေါ်ရှိ continuous (ပြတ်တောက်မှုမရှိသော) \\(f\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာရန်—</p><ol class=\"steps\"><li>\\((a,b)\\) ၏ <strong>အတွင်း</strong>ရှိ \\(f\\) ၏ <strong>critical number (အရေးပါသော ကိန်း)</strong> များကို ရှာပါ။</li><li>ထို critical number (အရေးပါသော ကိန်း) တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။</li><li><strong>အစွန်းများ</strong> \\(a\\) နှင့် \\(b\\) တွင် \\(f\\) ကို တွက်ပါ။</li><li>အကြီးဆုံး တန်ဖိုးသည် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) ၊ အငယ်ဆုံးသည် absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) ဖြစ်သည်။</li></ol><p class=\"callout\">ကိုယ်စားလှယ်များ၏ ဇယား (\\(x\\) နှင့် \\(f(x)\\)) သည် quiz တွင် သင့်အလုပ်ကို ပြရန် အသန့်ရှင်းဆုံး နည်းလမ်း ဖြစ်သည်။</p>"
+  },
+  "90916a1fab4b": {
+    "en": "<div class=\"lab-head\"><h4>The closed interval method, live</h4><span class=\"tag\">Lab · move the endpoints</span></div>\n<canvas class=\"tall\" id=\"ex-cv\" aria-label=\"Graph of f on an interval with critical points and endpoints marked, and the absolute max and min highlighted\"></canvas>\n<div class=\"controls\">\n  <label for=\"ex-fn\">f(x)\n    <select id=\"ex-fn\">\n      <option value=\"cubic\">x³ − 3x² + 1</option>\n      <option value=\"quartic\">3x⁴ − 4x³ − 12x² + 1</option>\n      <option value=\"frac\">x + 1/x</option>\n    </select>\n  </label>\n  <label for=\"ex-a\">a <input id=\"ex-a\" type=\"range\" min=\"-2\" max=\"4\" step=\"0.05\" value=\"-0.5\"></label>\n  <label for=\"ex-b\">b <input id=\"ex-b\" type=\"range\" min=\"-2\" max=\"4\" step=\"0.05\" value=\"4\"></label>\n</div>\n<div class=\"readout\" id=\"ex-table\"></div>\n<p class=\"note\" id=\"ex-note\">Candidates are the critical numbers inside [a, b] (orange) and the two endpoints (gray). The biggest value is the absolute max (green), the smallest the absolute min (red). Shrink the interval and watch the winner change, sometimes to an endpoint.</p>",
+    "my": "<div class=\"lab-head\"><h4>Closed Interval Method ကို တိုက်ရိုက်ကြည့်ပါ</h4><span class=\"tag\">Lab · အစွန်းများကို ရွှေ့ပါ</span></div>\n<canvas class=\"tall\" id=\"ex-cv\" aria-label=\"Graph of f on an interval with critical points and endpoints marked, and the absolute max and min highlighted\"></canvas>\n<div class=\"controls\">\n  <label for=\"ex-fn\">f(x)\n    <select id=\"ex-fn\">\n      <option value=\"cubic\">x³ − 3x² + 1</option>\n      <option value=\"quartic\">3x⁴ − 4x³ − 12x² + 1</option>\n      <option value=\"frac\">x + 1/x</option>\n    </select>\n  </label>\n  <label for=\"ex-a\">a <input id=\"ex-a\" type=\"range\" min=\"-2\" max=\"4\" step=\"0.05\" value=\"-0.5\"></label>\n  <label for=\"ex-b\">b <input id=\"ex-b\" type=\"range\" min=\"-2\" max=\"4\" step=\"0.05\" value=\"4\"></label>\n</div>\n<div class=\"readout\" id=\"ex-table\"></div>\n<p class=\"note\" id=\"ex-note\">ကိုယ်စားလှယ်များမှာ [a, b] အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ (လိမ္မော်) နှင့် အစွန်း နှစ်ခု (မီးခိုး) ဖြစ်သည်။ အကြီးဆုံး တန်ဖိုးသည် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) (အစိမ်း)၊ အငယ်ဆုံးသည် absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) (အနီ) ဖြစ်သည်။ interval ကို ကျုံ့ပြီး အနိုင်ရသူ ပြောင်းလဲသည်ကို ကြည့်ပါ၊ တစ်ခါတစ်ရံ အစွန်းသို့ ပြောင်းသည်။</p>"
+  },
+  "dc5ede6a171f": {
+    "en": "Closed interval method (Stewart Example 8)",
+    "my": "Closed Interval Method (Stewart Example 8)"
+  },
+  "acee1ee3be5f": {
+    "en": "<p>Find the absolute max and min of \\(f(x)=x^3-3x^2+1\\) on \\([-\\tfrac12,4]\\).</p><ol class=\"steps\"><li>\\(f'(x)=3x^2-6x=3x(x-2)\\Rightarrow\\) critical numbers \\(0\\) and \\(2\\), both inside the interval.</li><li>\\(f(0)=1\\), \\(f(2)=8-12+1=-3\\).</li><li>Endpoints: \\(f(-\\tfrac12)=-\\tfrac18-\\tfrac34+1=\\tfrac18\\), \\(f(4)=64-48+1=17\\).</li><li>Largest \\(17\\) (at \\(x=4\\)); smallest \\(-3\\) (at \\(x=2\\)).</li></ol><p class='ans'>Absolute max \\(f(4)=17\\); absolute min \\(f(2)=-3\\)</p>",
+    "my": "<p>\\([-\\tfrac12,4]\\) ပေါ်တွင် \\(f(x)=x^3-3x^2+1\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။</p><ol class=\"steps\"><li>\\(f'(x)=3x^2-6x=3x(x-2)\\Rightarrow\\) critical number (အရေးပါသော ကိန်း) \\(0\\) နှင့် \\(2\\)၊ နှစ်ခုစလုံး interval အတွင်း ရှိသည်။</li><li>\\(f(0)=1\\), \\(f(2)=8-12+1=-3\\).</li><li>အစွန်းများ— \\(f(-\\tfrac12)=-\\tfrac18-\\tfrac34+1=\\tfrac18\\)၊ \\(f(4)=64-48+1=17\\)။</li><li>အကြီးဆုံး \\(17\\) (\\(x=4\\) တွင်)၊ အငယ်ဆုံး \\(-3\\) (\\(x=2\\) တွင်)။</li></ol><p class='ans'>absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) \\(f(4)=17\\)၊ absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) \\(f(2)=-3\\)</p>"
+  },
+  "10586901c02a": {
+    "en": "Critical numbers where f′ doesn't exist (Stewart Example 6)",
+    "my": "f′ မရှိသည့်နေရာရှိ critical number (အရေးပါသော ကိန်း) များ (Stewart Example 6)"
+  },
+  "62fa7f3d62d4": {
+    "en": "<p>Find the critical numbers of \\(f(x)=x^{3/5}(4-x)\\).</p><ol class=\"steps\"><li>Product rule: \\(f'(x)=\\tfrac35x^{-2/5}(4-x)-x^{3/5}\\).</li><li>Common denominator \\(5x^{2/5}\\): \\(f'(x)=\\dfrac{3(4-x)-5x}{5x^{2/5}}=\\dfrac{12-8x}{5x^{2/5}}\\).</li><li>\\(f'=0\\) when \\(12-8x=0\\Rightarrow x=\\tfrac32\\). \\(f'\\) is undefined at \\(x=0\\), and 0 is in the domain.</li><li>Critical numbers: \\(0\\) and \\(\\tfrac32\\).</li></ol>",
+    "my": "<p>\\(f(x)=x^{3/5}(4-x)\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။</p><ol class=\"steps\"><li>product rule (မြှောက်လဒ် စည်းမျဉ်း)— \\(f'(x)=\\tfrac35x^{-2/5}(4-x)-x^{3/5}\\)။</li><li>ပိုင်းခြေတူ \\(5x^{2/5}\\)— \\(f'(x)=\\dfrac{3(4-x)-5x}{5x^{2/5}}=\\dfrac{12-8x}{5x^{2/5}}\\)။</li><li>\\(12-8x=0\\Rightarrow x=\\tfrac32\\) ဖြစ်လျှင် \\(f'=0\\)။ \\(f'\\) သည် \\(x=0\\) တွင် မသတ်မှတ်ထားပါ၊ 0 သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိသည်။</li><li>critical number (အရေးပါသော ကိန်း) များ— \\(0\\) နှင့် \\(\\tfrac32\\)။</li></ol>"
+  },
+  "00db712109e6": {
+    "en": "f′(c) = 0 isn't always an extreme",
+    "my": "f′(c) = 0 သည် extreme အမြဲ မဟုတ်"
+  },
+  "73c8397ede6b": {
+    "en": "<p>\\(f(x)=x^3\\) has \\(f'(0)=0\\), but 0 is neither a max nor a min: the graph keeps rising through it. Critical numbers are only <em>candidates</em>.</p>",
+    "my": "<p>\\(f(x)=x^3\\) တွင် \\(f'(0)=0\\) ရှိသော်လည်း 0 သည် max လည်း မဟုတ်၊ min လည်း မဟုတ်ပါ— ဂရပ်သည် ၎င်းကို ဖြတ်၍ ဆက်တက်သည်။ critical number (အရေးပါသော ကိန်း) များသည် <em>ကိုယ်စားလှယ်</em>များသာ ဖြစ်သည်။</p>"
+  },
+  "4781877bde5d": {
+    "en": "Sketch \\(f(x)=\\sin x\\) on \\(0\\le x<\\pi/2\\) and find its absolute and local max and min values.",
+    "my": "\\(0\\le x<\\pi/2\\) ပေါ်တွင် \\(f(x)=\\sin x\\) ကို ပုံကြမ်းဆွဲပြီး ၎င်း၏ absolute နှင့် local max (ဒေသတွင်း အမြင့်ဆုံး) ၊ min တန်ဖိုးများကို ရှာပါ။"
+  },
+  "d9969a5af4dd": {
+    "en": "<p>Is the right endpoint included? The interval isn't closed, so the Extreme Value Theorem doesn't apply.</p>",
+    "my": "<p>ညာအစွန်း ပါဝင်သလား။ interval မပိတ်ထားသဖြင့် Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ) မသက်ဆိုင်ပါ။</p>"
+  },
+  "d9a30cde8c03": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Read the interval carefully: \\(0\\) is <b>included</b> (\\(\\le\\)) but \\(\\frac\\pi2\\) is <b>not</b> (\\(<\\)).</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sin x\\\\\\displaystyle 0\\le x<\\tfrac\\pi2\\end{gathered}\\]<p><strong>Step 2.</strong> Positive derivative, so \\(\\sin x\\) is strictly increasing the whole time.</p>\\[\\displaystyle f'(x)=\\cos x>0\\ \\text{ on }[0,\\tfrac\\pi2)\\]<p><strong>Step 3.</strong> Increasing function: smallest value at the start.</p>\\[\\displaystyle \\text{min at the left end: }f(0)=0\\]<p><strong>Step 4.</strong> The max would be at \\(\\frac\\pi2\\), but that point is excluded. You can get as close to 1 as you like, yet no \\(x\\) gives exactly 1, so <b>no absolute max</b>.</p>\\[\\displaystyle \\sin x\\to1\\text{ but never reaches it}\\]<p><strong>Step 5.</strong> A local extreme needs a turnaround (the graph going up then down, or vice versa) at an interior point. Strictly increasing never turns around.</p>\\[\\displaystyle \\text{no local max or min}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{abs min}:\\ f(0)=0\\)</li><li>\\(\\text{abs max}:\\ \\text{none}\\)</li><li>\\(\\text{local}:\\ \\text{none}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> interval ကို ဂရုတစိုက် ဖတ်ပါ— \\(0\\) <b>ပါဝင်</b>သည် (\\(\\le\\)) သို့သော် \\(\\frac\\pi2\\) <b>မပါဝင်</b>ပါ (\\(<\\))။</p>\\[\\begin{gathered}\\displaystyle f(x)=\\sin x\\\\\\displaystyle 0\\le x<\\tfrac\\pi2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အပေါင်း ဖြစ်သဖြင့် \\(\\sin x\\) သည် တစ်လျှောက်လုံး တင်းကြပ်စွာ တက်နေသည်။</p>\\[\\displaystyle f'(x)=\\cos x>0\\ \\text{ on }[0,\\tfrac\\pi2)\\]<p><strong>အဆင့် ၃။</strong> တက်နေသော function (ဖန်ရှင်)— အစတွင် အငယ်ဆုံး တန်ဖိုး။</p>\\[\\displaystyle \\text{min at the left end: }f(0)=0\\]<p><strong>အဆင့် ၄။</strong> max သည် \\(\\frac\\pi2\\) တွင် ဖြစ်မည်ဖြစ်သော်လည်း ထိုအမှတ်ကို ဖယ်ထားသည်။ 1 သို့ လိုသလောက် နီးနိုင်သော်လည်း 1 အတိအကျ ပေးသော \\(x\\) မရှိသဖြင့် <b>absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) မရှိပါ</b>။</p>\\[\\displaystyle \\sin x\\to1\\text{ but never reaches it}\\]<p><strong>အဆင့် ၅။</strong> local extreme တစ်ခုသည် အတွင်းပိုင်း အမှတ်တွင် ပြန်လှည့်ခြင်း (ဂရပ် တက်ပြီး ကျ သို့မဟုတ် ပြောင်းပြန်) လိုသည်။ တင်းကြပ်စွာ တက်နေခြင်းသည် ဘယ်တော့မှ ပြန်မလှည့်ပါ။</p>\\[\\displaystyle \\text{no local max or min}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{abs min}:\\ f(0)=0\\)</li><li>\\(\\text{abs max}:\\ \\text{none}\\)</li><li>\\(\\text{local}:\\ \\text{none}\\)</li></ul></div>"
+  },
+  "b6d62a511e16": {
+    "en": "<p>On this interval \\(\\sin x\\) increases from \\(\\sin0=0\\) toward 1, but \\(x=\\pi/2\\) is <em>not included</em>, so it never reaches 1.</p><p class=\"ans\">Absolute min \\(f(0)=0\\); no absolute max; no local max or min</p>",
+    "my": "<p>ဤ interval ပေါ်တွင် \\(\\sin x\\) သည် \\(\\sin0=0\\) မှ 1 ဘက်သို့ တက်သော်လည်း \\(x=\\pi/2\\) <em>မပါဝင်</em>သဖြင့် 1 သို့ ဘယ်တော့မှ မရောက်ပါ။</p><p class=\"ans\">absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) \\(f(0)=0\\)၊ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) မရှိ၊ local max (ဒေသတွင်း အမြင့်ဆုံး) သို့မဟုတ် min မရှိ</p>"
+  },
+  "bd2c43fa8699": {
+    "en": "Read the interval carefully: \\(0\\) is <b>included</b> (\\(\\le\\)) but \\(\\frac\\pi2\\) is <b>not</b> (\\(<\\)).",
+    "my": "interval ကို ဂရုတစိုက် ဖတ်ပါ— \\(0\\) <b>ပါဝင်</b>သည် (\\(\\le\\)) သို့သော် \\(\\frac\\pi2\\) <b>မပါဝင်</b>ပါ (\\(<\\))။"
+  },
+  "e11a6d3a7308": {
+    "en": "Positive derivative, so \\(\\sin x\\) is strictly increasing the whole time.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အပေါင်း ဖြစ်သဖြင့် \\(\\sin x\\) သည် တစ်လျှောက်လုံး တင်းကြပ်စွာ တက်နေသည်။"
+  },
+  "4871c1f47544": {
+    "en": "Increasing function: smallest value at the start.",
+    "my": "တက်နေသော function (ဖန်ရှင်)— အစတွင် အငယ်ဆုံး တန်ဖိုး။"
+  },
+  "96313e265b56": {
+    "en": "The max would be at \\(\\frac\\pi2\\), but that point is excluded. You can get as close to 1 as you like, yet no \\(x\\) gives exactly 1, so <b>no absolute max</b>.",
+    "my": "max သည် \\(\\frac\\pi2\\) တွင် ဖြစ်မည်ဖြစ်သော်လည်း ထိုအမှတ်ကို ဖယ်ထားသည်။ 1 သို့ လိုသလောက် နီးနိုင်သော်လည်း 1 အတိအကျ ပေးသော \\(x\\) မရှိသဖြင့် <b>absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) မရှိပါ</b>။"
+  },
+  "c13901aed75b": {
+    "en": "A local extreme needs a turnaround (the graph going up then down, or vice versa) at an interior point. Strictly increasing never turns around.",
+    "my": "local extreme တစ်ခုသည် အတွင်းပိုင်း အမှတ်တွင် ပြန်လှည့်ခြင်း (ဂရပ် တက်ပြီး ကျ သို့မဟုတ် ပြောင်းပြန်) လိုသည်။ တင်းကြပ်စွာ တက်နေခြင်းသည် ဘယ်တော့မှ ပြန်မလှည့်ပါ။"
+  },
+  "f281df32ff4f": {
+    "en": "Sketch \\(f(x)=\\ln x\\) on \\(0<x\\le2\\) and find its absolute and local extreme values.",
+    "my": "\\(0<x\\le2\\) ပေါ်တွင် \\(f(x)=\\ln x\\) ကို ပုံကြမ်းဆွဲပြီး ၎င်း၏ absolute နှင့် local extreme တန်ဖိုးများကို ရှာပါ။"
+  },
+  "a7ba22e683dd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(2\\) is included, \\(0\\) is not (and \\(\\ln0\\) is undefined anyway).</p>\\[\\begin{gathered}\\displaystyle f(x)=\\ln x\\\\\\displaystyle 0<x\\le2\\end{gathered}\\]<p><strong>Step 2.</strong> Always increasing.</p>\\[\\displaystyle f'(x)=\\frac1x>0\\]<p><strong>Step 3.</strong> Increasing function, included right endpoint: that is the biggest value.</p>\\[\\displaystyle \\text{max at the right end: }f(2)=\\ln2\\]<p><strong>Step 4.</strong> Going left, the values drop without bound, so there is <b>no absolute min</b>.</p>\\[\\displaystyle x\\to0^+\\Rightarrow\\ln x\\to-\\infty\\]<p><strong>Step 5.</strong> No turnaround points.</p>\\[\\displaystyle \\text{no local extremes}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{abs max}:\\ \\ln2\\)</li><li>\\(\\text{abs min}:\\ \\text{none}\\)</li><li>\\(\\text{local}:\\ \\text{none}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(2\\) ပါဝင်သည်၊ \\(0\\) မပါဝင်ပါ (\\(\\ln0\\) သည်လည်း မသတ်မှတ်ထားပါ)။</p>\\[\\begin{gathered}\\displaystyle f(x)=\\ln x\\\\\\displaystyle 0<x\\le2\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> အမြဲ တက်နေသည်။</p>\\[\\displaystyle f'(x)=\\frac1x>0\\]<p><strong>အဆင့် ၃။</strong> တက်နေသော function (ဖန်ရှင်) ၊ ပါဝင်သော ညာအစွန်း— ၎င်းသည် အကြီးဆုံး တန်ဖိုး ဖြစ်သည်။</p>\\[\\displaystyle \\text{max at the right end: }f(2)=\\ln2\\]<p><strong>အဆင့် ၄။</strong> ဘယ်ဘက်သို့ သွားလျှင် တန်ဖိုးများ အကန့်အသတ်မရှိ ကျသဖြင့် <b>absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) မရှိပါ</b>။</p>\\[\\displaystyle x\\to0^+\\Rightarrow\\ln x\\to-\\infty\\]<p><strong>အဆင့် ၅။</strong> ပြန်လှည့်သည့် အမှတ် မရှိပါ။</p>\\[\\displaystyle \\text{no local extremes}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{abs max}:\\ \\ln2\\)</li><li>\\(\\text{abs min}:\\ \\text{none}\\)</li><li>\\(\\text{local}:\\ \\text{none}\\)</li></ul></div>"
+  },
+  "c1cc099a8431": {
+    "en": "<p>\\(\\ln x\\) increases. It reaches \\(\\ln2\\) at the included endpoint 2, but drops toward \\(-\\infty\\) as \\(x\\to0^+\\).</p><p class=\"ans\">Absolute max \\(f(2)=\\ln2\\); no absolute min; no local extremes</p>",
+    "my": "<p>\\(\\ln x\\) တက်သည်။ ပါဝင်သော အစွန်း 2 တွင် \\(\\ln2\\) သို့ ရောက်သော်လည်း \\(x\\to0^+\\) ဖြစ်လျှင် \\(-\\infty\\) ဘက်သို့ ကျသည်။</p><p class=\"ans\">absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) \\(f(2)=\\ln2\\)၊ absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) မရှိ၊ local extreme မရှိ</p>"
+  },
+  "912896a2cdba": {
+    "en": "\\(2\\) is included, \\(0\\) is not (and \\(\\ln0\\) is undefined anyway).",
+    "my": "\\(2\\) ပါဝင်သည်၊ \\(0\\) မပါဝင်ပါ (\\(\\ln0\\) သည်လည်း မသတ်မှတ်ထားပါ)။"
+  },
+  "5b43cad36c85": {
+    "en": "Always increasing.",
+    "my": "အမြဲ တက်နေသည်။"
+  },
+  "2eb54d0138fc": {
+    "en": "Increasing function, included right endpoint: that is the biggest value.",
+    "my": "တက်နေသော function (ဖန်ရှင်) ၊ ပါဝင်သော ညာအစွန်း— ၎င်းသည် အကြီးဆုံး တန်ဖိုး ဖြစ်သည်။"
+  },
+  "07f4e54f0095": {
+    "en": "Going left, the values drop without bound, so there is <b>no absolute min</b>.",
+    "my": "ဘယ်ဘက်သို့ သွားလျှင် တန်ဖိုးများ အကန့်အသတ်မရှိ ကျသဖြင့် <b>absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) မရှိပါ</b>။"
+  },
+  "3f8cb0ff494f": {
+    "en": "No turnaround points.",
+    "my": "ပြန်လှည့်သည့် အမှတ် မရှိပါ။"
+  },
+  "0621c021739f": {
+    "en": "Find the critical numbers of \\(f(x)=3x^2+x-2\\).",
+    "my": "\\(f(x)=3x^2+x-2\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "ecec21d92491": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Critical number: a point <b>in the domain</b> of \\(f\\) where \\(f'=0\\) or \\(f'\\) does not exist. Recipe: find \\(f'\\), factor it, set the top \\(=0\\), and check where the bottom \\(=0\\).</p>\\[\\displaystyle f'(x)=6x+1\\]<p><strong>Step 2.</strong> A polynomial derivative exists everywhere, so the only critical numbers come from \\(f'=0\\).</p>\\[\\displaystyle 6x+1=0\\]<p><strong>Step 3.</strong> Solve.</p>\\[\\displaystyle x=-\\tfrac16\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ -\\tfrac16\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> critical number (အရေးပါသော ကိန်း)— \\(f\\) ၏ <b>domain (သတ်မှတ်နယ်) အတွင်း</b>ရှိ \\(f'=0\\) သို့မဟုတ် \\(f'\\) မရှိသော အမှတ်။ နည်းလမ်း— \\(f'\\) ကို ရှာ၍ factor ခွဲပါ၊ အပေါ်ပိုင်း \\(=0\\) ထားပြီး အောက်ပိုင်း \\(=0\\) ဖြစ်သည့်နေရာကို စစ်ပါ။</p>\\[\\displaystyle f'(x)=6x+1\\]<p><strong>အဆင့် ၂။</strong> polynomial derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် နေရာတိုင်းတွင် ရှိသဖြင့် critical number (အရေးပါသော ကိန်း) များသည် \\(f'=0\\) မှသာ လာသည်။</p>\\[\\displaystyle 6x+1=0\\]<p><strong>အဆင့် ၃။</strong> ဖြေရှင်းပါ။</p>\\[\\displaystyle x=-\\tfrac16\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ -\\tfrac16\\)</li></ul></div>"
+  },
+  "9bb1ff820b36": {
+    "en": "Critical number: a point <b>in the domain</b> of \\(f\\) where \\(f'=0\\) or \\(f'\\) does not exist. Recipe: find \\(f'\\), factor it, set the top \\(=0\\), and check where the bottom \\(=0\\).",
+    "my": "critical number (အရေးပါသော ကိန်း)— \\(f\\) ၏ <b>domain (သတ်မှတ်နယ်) အတွင်း</b>ရှိ \\(f'=0\\) သို့မဟုတ် \\(f'\\) မရှိသော အမှတ်။ နည်းလမ်း— \\(f'\\) ကို ရှာ၍ factor ခွဲပါ၊ အပေါ်ပိုင်း \\(=0\\) ထားပြီး အောက်ပိုင်း \\(=0\\) ဖြစ်သည့်နေရာကို စစ်ပါ။"
+  },
+  "b04403f43fd9": {
+    "en": "A polynomial derivative exists everywhere, so the only critical numbers come from \\(f'=0\\).",
+    "my": "polynomial derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် နေရာတိုင်းတွင် ရှိသဖြင့် critical number (အရေးပါသော ကိန်း) များသည် \\(f'=0\\) မှသာ လာသည်။"
+  },
+  "06258da63a7b": {
+    "en": "Find the critical numbers of \\(f(x)=3x^4+8x^3-48x^2\\).",
+    "my": "\\(f(x)=3x^4+8x^3-48x^2\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "ecb183ad3174": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Critical number: a point <b>in the domain</b> of \\(f\\) where \\(f'=0\\) or \\(f'\\) does not exist. Recipe: find \\(f'\\), factor it, set the top \\(=0\\), and check where the bottom \\(=0\\).</p>\\[\\displaystyle f'(x)=12x^3+24x^2-96x\\]<p><strong>Step 2.</strong> Factor out the GCF \\(12x\\) first. Never divide by \\(x\\); you would lose the solution \\(x=0\\).</p>\\[\\displaystyle =12x\\,(x^2+2x-8)\\]<p><strong>Step 3.</strong> Factor the quadratic: two numbers that multiply to \\(-8\\) and add to \\(2\\): \\(4\\) and \\(-2\\).</p>\\[\\displaystyle =12x\\,(x+4)(x-2)\\]<p><strong>Step 4.</strong> Set each factor to zero.</p>\\[\\begin{gathered}\\displaystyle x=-4\\\\\\displaystyle 0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ -4,0,2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> critical number (အရေးပါသော ကိန်း)— \\(f\\) ၏ <b>domain (သတ်မှတ်နယ်) အတွင်း</b>ရှိ \\(f'=0\\) သို့မဟုတ် \\(f'\\) မရှိသော အမှတ်။ နည်းလမ်း— \\(f'\\) ကို ရှာ၍ factor ခွဲပါ၊ အပေါ်ပိုင်း \\(=0\\) ထားပြီး အောက်ပိုင်း \\(=0\\) ဖြစ်သည့်နေရာကို စစ်ပါ။</p>\\[\\displaystyle f'(x)=12x^3+24x^2-96x\\]<p><strong>အဆင့် ၂။</strong> GCF \\(12x\\) ကို အရင် factor ထုတ်ပါ။ \\(x\\) ဖြင့် ဘယ်တော့မှ မစားပါနှင့်၊ အဖြေ \\(x=0\\) ပျောက်သွားမည်။</p>\\[\\displaystyle =12x\\,(x^2+2x-8)\\]<p><strong>အဆင့် ၃။</strong> quadratic ကို factor ခွဲပါ— မြှောက်လျှင် \\(-8\\)၊ ပေါင်းလျှင် \\(2\\) ရသော ကိန်း နှစ်ခု— \\(4\\) နှင့် \\(-2\\)။</p>\\[\\displaystyle =12x\\,(x+4)(x-2)\\]<p><strong>အဆင့် ၄။</strong> factor တစ်ခုစီကို သုညနှင့် ညီအောင် ထားပါ။</p>\\[\\begin{gathered}\\displaystyle x=-4\\\\\\displaystyle 0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ -4,0,2\\)</li></ul></div>"
+  },
+  "7c35cebc46ca": {
+    "en": "Factor out the GCF \\(12x\\) first. Never divide by \\(x\\); you would lose the solution \\(x=0\\).",
+    "my": "GCF \\(12x\\) ကို အရင် factor ထုတ်ပါ။ \\(x\\) ဖြင့် ဘယ်တော့မှ မစားပါနှင့်၊ အဖြေ \\(x=0\\) ပျောက်သွားမည်။"
+  },
+  "7e9f5e55a2fa": {
+    "en": "Factor the quadratic: two numbers that multiply to \\(-8\\) and add to \\(2\\): \\(4\\) and \\(-2\\).",
+    "my": "quadratic ကို factor ခွဲပါ— မြှောက်လျှင် \\(-8\\)၊ ပေါင်းလျှင် \\(2\\) ရသော ကိန်း နှစ်ခု— \\(4\\) နှင့် \\(-2\\)။"
+  },
+  "573a99c0711c": {
+    "en": "Set each factor to zero.",
+    "my": "factor တစ်ခုစီကို သုညနှင့် ညီအောင် ထားပါ။"
+  },
+  "dba66891010e": {
+    "en": "Find the critical numbers of \\(g(t)=t^5+5t^3+50t\\).",
+    "my": "\\(g(t)=t^5+5t^3+50t\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "b69cf694ea7c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Critical number: a point <b>in the domain</b> of \\(f\\) where \\(f'=0\\) or \\(f'\\) does not exist. Recipe: find \\(f'\\), factor it, set the top \\(=0\\), and check where the bottom \\(=0\\).</p>\\[\\displaystyle g'(t)=5t^4+15t^2+50\\]<p><strong>Step 2.</strong> Even powers are never negative, so the smallest \\(g'\\) can be is 50.</p>\\[\\begin{gathered}\\displaystyle 5t^4\\ge0\\\\\\displaystyle 15t^2\\ge0\\Rightarrow g'(t)\\ge50\\end{gathered}\\]<p><strong>Step 3.</strong> Neither condition for a critical number ever happens.</p>\\[\\displaystyle g'(t)\\ne0\\text{ and is defined everywhere}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ \\text{none}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> critical number (အရေးပါသော ကိန်း)— \\(f\\) ၏ <b>domain (သတ်မှတ်နယ်) အတွင်း</b>ရှိ \\(f'=0\\) သို့မဟုတ် \\(f'\\) မရှိသော အမှတ်။ နည်းလမ်း— \\(f'\\) ကို ရှာ၍ factor ခွဲပါ၊ အပေါ်ပိုင်း \\(=0\\) ထားပြီး အောက်ပိုင်း \\(=0\\) ဖြစ်သည့်နေရာကို စစ်ပါ။</p>\\[\\displaystyle g'(t)=5t^4+15t^2+50\\]<p><strong>အဆင့် ၂။</strong> စုံ ထပ်ကိန်းများသည် ဘယ်တော့မှ အနုတ် မဖြစ်သဖြင့် \\(g'\\) ၏ အငယ်ဆုံး ဖြစ်နိုင်ခြေမှာ 50 ဖြစ်သည်။</p>\\[\\begin{gathered}\\displaystyle 5t^4\\ge0\\\\\\displaystyle 15t^2\\ge0\\Rightarrow g'(t)\\ge50\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> critical number (အရေးပါသော ကိန်း) အတွက် အခြေအနေ နှစ်ခုစလုံး ဘယ်တော့မှ မဖြစ်ပါ။</p>\\[\\displaystyle g'(t)\\ne0\\text{ and is defined everywhere}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ \\text{none}\\)</li></ul></div>"
+  },
+  "565503c95ac4": {
+    "en": "<p>\\(g'(t)=5t^4+15t^2+50\\). Every term is \\(\\ge0\\) and the constant is 50, so \\(g'(t)\\ge50>0\\). It's never 0 and always defined.</p><p class=\"ans\">No critical numbers</p>",
+    "my": "<p>\\(g'(t)=5t^4+15t^2+50\\)။ term တိုင်းသည် \\(\\ge0\\) ဖြစ်ပြီး ကိန်းသေသည် 50 ဖြစ်၍ \\(g'(t)\\ge50>0\\)။ ၎င်းသည် ဘယ်တော့မှ 0 မဖြစ်ဘဲ အမြဲ သတ်မှတ်ထားသည်။</p><p class=\"ans\">critical number (အရေးပါသော ကိန်း) မရှိပါ</p>"
+  },
+  "9e1fdeb744fb": {
+    "en": "Even powers are never negative, so the smallest \\(g'\\) can be is 50.",
+    "my": "စုံ ထပ်ကိန်းများသည် ဘယ်တော့မှ အနုတ် မဖြစ်သဖြင့် \\(g'\\) ၏ အငယ်ဆုံး ဖြစ်နိုင်ခြေမှာ 50 ဖြစ်သည်။"
+  },
+  "e9b3eaeeacfb": {
+    "en": "Neither condition for a critical number ever happens.",
+    "my": "critical number (အရေးပါသော ကိန်း) အတွက် အခြေအနေ နှစ်ခုစလုံး ဘယ်တော့မှ မဖြစ်ပါ။"
+  },
+  "7effe4ea9cc0": {
+    "en": "Find the critical numbers of \\(g(y)=\\dfrac{y-1}{y^2-y+1}\\).",
+    "my": "\\(g(y)=\\dfrac{y-1}{y^2-y+1}\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "b0b2f440076e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule: (bottom·top′ − top·bottom′)/bottom².</p>\\[\\displaystyle g'(y)=\\frac{(y^2-y+1)(1)-(y-1)(2y-1)}{(y^2-y+1)^2}\\]<p><strong>Step 2.</strong> Expand \\((y-1)(2y-1)=2y^2-3y+1\\), then subtract. Distribute the minus to every term.</p>\\[\\displaystyle \\text{top}=y^2-y+1-(2y^2-3y+1)=-y^2+2y\\]<p><strong>Step 3.</strong> Factor the top.</p>\\[\\displaystyle g'(y)=\\frac{-y(y-2)}{(y^2-y+1)^2}\\]<p><strong>Step 4.</strong> Check the bottom: negative discriminant means no real roots, so \\(g'\\) is defined everywhere.</p>\\[\\displaystyle y^2-y+1=0\\text{ has }\\Delta=1-4<0\\]<p><strong>Step 5.</strong> Top = 0.</p>\\[\\begin{gathered}\\displaystyle y=0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(g'=\\frac{-y(y-2)}{(y^2-y+1)^2}\\)</li><li>\\(\\text{c.n.}:\\ 0,2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။</p>\\[\\displaystyle g'(y)=\\frac{(y^2-y+1)(1)-(y-1)(2y-1)}{(y^2-y+1)^2}\\]<p><strong>အဆင့် ၂။</strong> \\((y-1)(2y-1)=2y^2-3y+1\\) ကို ဖြန့်ပြီး နုတ်ပါ။ အနုတ်ကို term တိုင်းသို့ ဖြန့်ပါ။</p>\\[\\displaystyle \\text{top}=y^2-y+1-(2y^2-3y+1)=-y^2+2y\\]<p><strong>အဆင့် ၃။</strong> အပေါ်ပိုင်းကို factor ခွဲပါ။</p>\\[\\displaystyle g'(y)=\\frac{-y(y-2)}{(y^2-y+1)^2}\\]<p><strong>အဆင့် ၄။</strong> အောက်ပိုင်းကို စစ်ပါ— discriminant အနုတ် ဆိုသည်မှာ ကိန်းစစ် root မရှိခြင်း ဖြစ်သဖြင့် \\(g'\\) သည် နေရာတိုင်းတွင် သတ်မှတ်ထားသည်။</p>\\[\\displaystyle y^2-y+1=0\\text{ has }\\Delta=1-4<0\\]<p><strong>အဆင့် ၅။</strong> အပေါ်ပိုင်း = 0။</p>\\[\\begin{gathered}\\displaystyle y=0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g'=\\frac{-y(y-2)}{(y^2-y+1)^2}\\)</li><li>\\(\\text{c.n.}:\\ 0,2\\)</li></ul></div>"
+  },
+  "c9b273bab3b4": {
+    "en": "<p>Quotient rule numerator: \\((y^2-y+1)-(y-1)(2y-1)=y^2-y+1-(2y^2-3y+1)=-y^2+2y\\).</p><p>\\(g'(y)=\\dfrac{-y(y-2)}{(y^2-y+1)^2}\\). The denominator is never 0 (its discriminant is negative).</p><p class=\"ans\">\\(y=0\\) and \\(y=2\\)</p>",
+    "my": "<p>quotient rule (စားလဒ် စည်းမျဉ်း) numerator (ပိုင်းဝေ)— \\((y^2-y+1)-(y-1)(2y-1)=y^2-y+1-(2y^2-3y+1)=-y^2+2y\\)။</p><p>\\(g'(y)=\\dfrac{-y(y-2)}{(y^2-y+1)^2}\\)။ ပိုင်းခြေသည် ဘယ်တော့မှ 0 မဖြစ်ပါ (၎င်း၏ discriminant အနုတ် ဖြစ်သည်)။</p><p class=\"ans\">\\(y=0\\) နှင့် \\(y=2\\)</p>"
+  },
+  "2dfc2511e37d": {
+    "en": "Quotient rule: (bottom·top′ − top·bottom′)/bottom².",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း)— (အောက်·အပေါ်′ − အပေါ်·အောက်′)/အောက်²။"
+  },
+  "4be09e8268bc": {
+    "en": "Expand \\((y-1)(2y-1)=2y^2-3y+1\\), then subtract. Distribute the minus to every term.",
+    "my": "\\((y-1)(2y-1)=2y^2-3y+1\\) ကို ဖြန့်ပြီး နုတ်ပါ။ အနုတ်ကို term တိုင်းသို့ ဖြန့်ပါ။"
+  },
+  "471cc45c7eb9": {
+    "en": "Factor the top.",
+    "my": "အပေါ်ပိုင်းကို factor ခွဲပါ။"
+  },
+  "f4f512093f48": {
+    "en": "Check the bottom: negative discriminant means no real roots, so \\(g'\\) is defined everywhere.",
+    "my": "အောက်ပိုင်းကို စစ်ပါ— discriminant အနုတ် ဆိုသည်မှာ ကိန်းစစ် root မရှိခြင်း ဖြစ်သဖြင့် \\(g'\\) သည် နေရာတိုင်းတွင် သတ်မှတ်ထားသည်။"
+  },
+  "f5dabfa79877": {
+    "en": "Top = 0.",
+    "my": "အပေါ်ပိုင်း = 0။"
+  },
+  "ff8395cf423c": {
+    "en": "Find the critical numbers of \\(p(x)=\\dfrac{x^2+2}{2x-1}\\).",
+    "my": "\\(p(x)=\\dfrac{x^2+2}{2x-1}\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "9b99253c526c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Quotient rule.</p>\\[\\displaystyle p'(x)=\\frac{2x(2x-1)-2(x^2+2)}{(2x-1)^2}\\]<p><strong>Step 2.</strong> Expand the top.</p>\\[\\displaystyle =\\frac{4x^2-2x-2x^2-4}{(2x-1)^2}=\\frac{2x^2-2x-4}{(2x-1)^2}\\]<p><strong>Step 3.</strong> Factor: \\(2(x^2-x-2)\\).</p>\\[\\displaystyle =\\frac{2(x-2)(x+1)}{(2x-1)^2}\\]<p><strong>Step 4.</strong> \\(p'\\) is undefined at \\(\\frac12\\), but so is \\(p\\) itself. A critical number must be in the domain, so \\(\\frac12\\) does not count. This is the trap of the problem.</p>\\[\\displaystyle x=\\tfrac12\\ \\text{is NOT in the domain of }p\\]<p><strong>Step 5.</strong> Top = 0.</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(p'=\\frac{2(x-2)(x+1)}{(2x-1)^2}\\)</li><li>\\(\\text{c.n.}:\\ -1,2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> quotient rule (စားလဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle p'(x)=\\frac{2x(2x-1)-2(x^2+2)}{(2x-1)^2}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်ပိုင်းကို ဖြန့်ပါ။</p>\\[\\displaystyle =\\frac{4x^2-2x-2x^2-4}{(2x-1)^2}=\\frac{2x^2-2x-4}{(2x-1)^2}\\]<p><strong>အဆင့် ၃။</strong> factor ခွဲပါ— \\(2(x^2-x-2)\\)။</p>\\[\\displaystyle =\\frac{2(x-2)(x+1)}{(2x-1)^2}\\]<p><strong>အဆင့် ၄။</strong> \\(p'\\) သည် \\(\\frac12\\) တွင် မသတ်မှတ်ထားသော်လည်း \\(p\\) ကိုယ်တိုင်လည်း မသတ်မှတ်ထားပါ။ critical number (အရေးပါသော ကိန်း) သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိရမည် ဖြစ်သဖြင့် \\(\\frac12\\) ကို မထည့်ပါ။ ဤသည်မှာ ဤပုစ္ဆာ၏ ထောင်ချောက် ဖြစ်သည်။</p>\\[\\displaystyle x=\\tfrac12\\ \\text{is NOT in the domain of }p\\]<p><strong>အဆင့် ၅။</strong> အပေါ်ပိုင်း = 0။</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(p'=\\frac{2(x-2)(x+1)}{(2x-1)^2}\\)</li><li>\\(\\text{c.n.}:\\ -1,2\\)</li></ul></div>"
+  },
+  "2b2bf9f880eb": {
+    "en": "<p>\\(p'(x)=\\dfrac{2x(2x-1)-2(x^2+2)}{(2x-1)^2}=\\dfrac{2x^2-2x-4}{(2x-1)^2}=\\dfrac{2(x-2)(x+1)}{(2x-1)^2}\\).</p><p>\\(p'\\) is undefined at \\(x=\\frac12\\), but \\(\\frac12\\) is <strong>not in the domain</strong> of \\(p\\), so it isn't a critical number.</p><p class=\"ans\">\\(x=-1\\) and \\(x=2\\)</p>",
+    "my": "<p>\\(p'(x)=\\dfrac{2x(2x-1)-2(x^2+2)}{(2x-1)^2}=\\dfrac{2x^2-2x-4}{(2x-1)^2}=\\dfrac{2(x-2)(x+1)}{(2x-1)^2}\\).</p><p>\\(p'\\) သည် \\(x=\\frac12\\) တွင် မသတ်မှတ်ထားသော်လည်း \\(\\frac12\\) သည် \\(p\\) ၏ <strong>domain (သတ်မှတ်နယ်) အတွင်း မရှိ</strong>သဖြင့် critical number (အရေးပါသော ကိန်း) မဟုတ်ပါ။</p><p class=\"ans\">\\(x=-1\\) နှင့် \\(x=2\\)</p>"
+  },
+  "81e6a671aa53": {
+    "en": "Expand the top.",
+    "my": "အပေါ်ပိုင်းကို ဖြန့်ပါ။"
+  },
+  "c57b516e9fbc": {
+    "en": "Factor: \\(2(x^2-x-2)\\).",
+    "my": "factor ခွဲပါ— \\(2(x^2-x-2)\\)။"
+  },
+  "b0d12510955e": {
+    "en": "\\(p'\\) is undefined at \\(\\frac12\\), but so is \\(p\\) itself. A critical number must be in the domain, so \\(\\frac12\\) does not count. This is the trap of the problem.",
+    "my": "\\(p'\\) သည် \\(\\frac12\\) တွင် မသတ်မှတ်ထားသော်လည်း \\(p\\) ကိုယ်တိုင်လည်း မသတ်မှတ်ထားပါ။ critical number (အရေးပါသော ကိန်း) သည် domain (သတ်မှတ်နယ်) အတွင်း ရှိရမည် ဖြစ်သဖြင့် \\(\\frac12\\) ကို မထည့်ပါ။ ဤသည်မှာ ဤပုစ္ဆာ၏ ထောင်ချောက် ဖြစ်သည်။"
+  },
+  "a4a2020fc2f5": {
+    "en": "Find the critical numbers of \\(h(t)=t^{3/4}-2t^{1/4}\\).",
+    "my": "\\(h(t)=t^{3/4}-2t^{1/4}\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "ee01c5b2faa8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Power rule on each term. Domain: \\(t\\ge0\\) (fourth roots).</p>\\[\\displaystyle h'(t)=\\tfrac34t^{-1/4}-\\tfrac12t^{-3/4}\\]<p><strong>Step 2.</strong> Combine over the common denominator \\(4t^{3/4}\\): multiply the first term by \\(\\frac{t^{3/4}}{t^{3/4}}\\), giving \\(t^{-1/4+3/4}=t^{1/2}\\) on top.</p>\\[\\displaystyle =\\frac{3t^{1/2}-2}{4t^{3/4}}\\]<p><strong>Step 3.</strong> Top = 0: \\(\\sqrt t=\\frac23\\), square both sides.</p>\\[\\displaystyle 3\\sqrt t-2=0\\Rightarrow t=\\tfrac49\\]<p><strong>Step 4.</strong> \\(h'\\) undefined at 0, and \\(0\\) <b>is</b> in the domain of \\(h\\), so it counts.</p>\\[\\displaystyle t=0:\\ \\text{denominator}=0\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ 0,\\tfrac49\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ domain (သတ်မှတ်နယ်)— \\(t\\ge0\\) (စတုတ္ထ root များ)။</p>\\[\\displaystyle h'(t)=\\tfrac34t^{-1/4}-\\tfrac12t^{-3/4}\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ \\(4t^{3/4}\\) ပေါ်တွင် ပေါင်းပါ— ပထမ term ကို \\(\\frac{t^{3/4}}{t^{3/4}}\\) ဖြင့် မြှောက်၍ အပေါ်တွင် \\(t^{-1/4+3/4}=t^{1/2}\\) ရသည်။</p>\\[\\displaystyle =\\frac{3t^{1/2}-2}{4t^{3/4}}\\]<p><strong>အဆင့် ၃။</strong> အပေါ်ပိုင်း = 0— \\(\\sqrt t=\\frac23\\)၊ ဘက်နှစ်ဖက်စလုံးကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle 3\\sqrt t-2=0\\Rightarrow t=\\tfrac49\\]<p><strong>အဆင့် ၄။</strong> \\(h'\\) သည် 0 တွင် မသတ်မှတ်ထားပြီး \\(0\\) သည် \\(h\\) ၏ domain (သတ်မှတ်နယ်) အတွင်း <b>ရှိ</b>သဖြင့် ထည့်တွက်သည်။</p>\\[\\displaystyle t=0:\\ \\text{denominator}=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ 0,\\tfrac49\\)</li></ul></div>"
+  },
+  "9c06ed69cbeb": {
+    "en": "<p>\\(h'(t)=\\frac34t^{-1/4}-\\frac12t^{-3/4}=\\dfrac{3t^{1/2}-2}{4t^{3/4}}\\).</p><p>Zero when \\(\\sqrt t=\\frac23\\Rightarrow t=\\frac49\\). Undefined at \\(t=0\\), which is in the domain (\\(t\\ge0\\)).</p><p class=\"ans\">\\(t=0\\) and \\(t=\\frac49\\)</p>",
+    "my": "<p>\\(h'(t)=\\frac34t^{-1/4}-\\frac12t^{-3/4}=\\dfrac{3t^{1/2}-2}{4t^{3/4}}\\).</p><p>\\(\\sqrt t=\\frac23\\Rightarrow t=\\frac49\\) ဖြစ်လျှင် သုည။ \\(t=0\\) တွင် မသတ်မှတ်ထားပြီး ၎င်းသည် domain (သတ်မှတ်နယ်) အတွင်း ရှိသည် (\\(t\\ge0\\))။</p><p class=\"ans\">\\(t=0\\) နှင့် \\(t=\\frac49\\)</p>"
+  },
+  "026106b1ce8d": {
+    "en": "Power rule on each term. Domain: \\(t\\ge0\\) (fourth roots).",
+    "my": "term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ domain (သတ်မှတ်နယ်)— \\(t\\ge0\\) (စတုတ္ထ root များ)။"
+  },
+  "3039116a7ff2": {
+    "en": "Combine over the common denominator \\(4t^{3/4}\\): multiply the first term by \\(\\frac{t^{3/4}}{t^{3/4}}\\), giving \\(t^{-1/4+3/4}=t^{1/2}\\) on top.",
+    "my": "ပိုင်းခြေတူ \\(4t^{3/4}\\) ပေါ်တွင် ပေါင်းပါ— ပထမ term ကို \\(\\frac{t^{3/4}}{t^{3/4}}\\) ဖြင့် မြှောက်၍ အပေါ်တွင် \\(t^{-1/4+3/4}=t^{1/2}\\) ရသည်။"
+  },
+  "28dd0b58e576": {
+    "en": "Top = 0: \\(\\sqrt t=\\frac23\\), square both sides.",
+    "my": "အပေါ်ပိုင်း = 0— \\(\\sqrt t=\\frac23\\)၊ ဘက်နှစ်ဖက်စလုံးကို နှစ်ထပ်တင်ပါ။"
+  },
+  "3edc6fdcb9f9": {
+    "en": "\\(h'\\) undefined at 0, and \\(0\\) <b>is</b> in the domain of \\(h\\), so it counts.",
+    "my": "\\(h'\\) သည် 0 တွင် မသတ်မှတ်ထားပြီး \\(0\\) သည် \\(h\\) ၏ domain (သတ်မှတ်နယ်) အတွင်း <b>ရှိ</b>သဖြင့် ထည့်တွက်သည်။"
+  },
+  "b15021e87548": {
+    "en": "Find the critical numbers of \\(F(x)=x^{4/5}(x-4)^2\\).",
+    "my": "\\(F(x)=x^{4/5}(x-4)^2\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "521ca119515c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule; chain rule on \\((x-4)^2\\).</p>\\[\\displaystyle F'=\\tfrac45x^{-1/5}(x-4)^2+x^{4/5}\\cdot2(x-4)\\]<p><strong>Step 2.</strong> Factor out the <b>lowest</b> power of each common piece: \\(x^{-1/5}\\) and \\((x-4)^1\\). (\\(x^{4/5}=x^{-1/5}\\cdot x\\).)</p>\\[\\displaystyle =x^{-1/5}(x-4)\\Big[\\tfrac45(x-4)+2x\\Big]\\]<p><strong>Step 3.</strong> Simplify the bracket.</p>\\[\\displaystyle \\tfrac45(x-4)+2x=\\frac{4x-16+10x}{5}=\\frac{14x-16}5\\]<p><strong>Step 4.</strong> Move \\(x^{-1/5}\\) to the bottom; factor 2 from \\(14x-16\\).</p>\\[\\displaystyle F'(x)=\\frac{2(x-4)(7x-8)}{5x^{1/5}}\\]<p><strong>Step 5.</strong> Top = 0 gives \\(4\\) and \\(\\frac87\\); bottom = 0 gives \\(0\\), which is in the domain.</p>\\[\\begin{gathered}\\displaystyle x=0\\\\\\displaystyle \\tfrac87\\\\\\displaystyle 4\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(F'=\\frac{2(x-4)(7x-8)}{5x^{1/5}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\tfrac87,4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((x-4)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle F'=\\tfrac45x^{-1/5}(x-4)^2+x^{4/5}\\cdot2(x-4)\\]<p><strong>အဆင့် ၂။</strong> ဘုံအပိုင်း တစ်ခုစီ၏ <b>အနိမ့်ဆုံး</b> ထပ်ကိန်းကို factor ထုတ်ပါ— \\(x^{-1/5}\\) နှင့် \\((x-4)^1\\)။ (\\(x^{4/5}=x^{-1/5}\\cdot x\\)။)</p>\\[\\displaystyle =x^{-1/5}(x-4)\\Big[\\tfrac45(x-4)+2x\\Big]\\]<p><strong>အဆင့် ၃။</strong> ကွင်းကို ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle \\tfrac45(x-4)+2x=\\frac{4x-16+10x}{5}=\\frac{14x-16}5\\]<p><strong>အဆင့် ၄။</strong> \\(x^{-1/5}\\) ကို အောက်သို့ ရွှေ့ပါ၊ \\(14x-16\\) မှ 2 ကို factor ထုတ်ပါ။</p>\\[\\displaystyle F'(x)=\\frac{2(x-4)(7x-8)}{5x^{1/5}}\\]<p><strong>အဆင့် ၅။</strong> အပေါ်ပိုင်း = 0 က \\(4\\) နှင့် \\(\\frac87\\) ကို ပေးသည်၊ အောက်ပိုင်း = 0 က domain (သတ်မှတ်နယ်) အတွင်းရှိ \\(0\\) ကို ပေးသည်။</p>\\[\\begin{gathered}\\displaystyle x=0\\\\\\displaystyle \\tfrac87\\\\\\displaystyle 4\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F'=\\frac{2(x-4)(7x-8)}{5x^{1/5}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\tfrac87,4\\)</li></ul></div>"
+  },
+  "78ebbc976078": {
+    "en": "<p>\\(F'=\\frac45x^{-1/5}(x-4)^2+2x^{4/5}(x-4)=x^{-1/5}(x-4)\\left[\\frac45(x-4)+2x\\right]\\).</p><p>Bracket: \\(\\frac{14x-16}{5}\\). So \\(F'(x)=\\dfrac{2(x-4)(7x-8)}{5x^{1/5}}\\).</p><p class=\"ans\">\\(x=0,\\ \\frac87,\\ 4\\)</p>",
+    "my": "<p>\\(F'=\\frac45x^{-1/5}(x-4)^2+2x^{4/5}(x-4)=x^{-1/5}(x-4)\\left[\\frac45(x-4)+2x\\right]\\).</p><p>ကွင်း— \\(\\frac{14x-16}{5}\\)။ ထို့ကြောင့် \\(F'(x)=\\dfrac{2(x-4)(7x-8)}{5x^{1/5}}\\)။</p><p class=\"ans\">\\(x=0,\\ \\frac87,\\ 4\\)</p>"
+  },
+  "1f521d3424e2": {
+    "en": "Product rule; chain rule on \\((x-4)^2\\).",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((x-4)^2\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "a26fd21f31e5": {
+    "en": "Factor out the <b>lowest</b> power of each common piece: \\(x^{-1/5}\\) and \\((x-4)^1\\). (\\(x^{4/5}=x^{-1/5}\\cdot x\\).)",
+    "my": "ဘုံအပိုင်း တစ်ခုစီ၏ <b>အနိမ့်ဆုံး</b> ထပ်ကိန်းကို factor ထုတ်ပါ— \\(x^{-1/5}\\) နှင့် \\((x-4)^1\\)။ (\\(x^{4/5}=x^{-1/5}\\cdot x\\)။)"
+  },
+  "a7b2908de399": {
+    "en": "Simplify the bracket.",
+    "my": "ကွင်းကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "609f3d341d75": {
+    "en": "Move \\(x^{-1/5}\\) to the bottom; factor 2 from \\(14x-16\\).",
+    "my": "\\(x^{-1/5}\\) ကို အောက်သို့ ရွှေ့ပါ၊ \\(14x-16\\) မှ 2 ကို factor ထုတ်ပါ။"
+  },
+  "d95a1c5a18b5": {
+    "en": "Top = 0 gives \\(4\\) and \\(\\frac87\\); bottom = 0 gives \\(0\\), which is in the domain.",
+    "my": "အပေါ်ပိုင်း = 0 က \\(4\\) နှင့် \\(\\frac87\\) ကို ပေးသည်၊ အောက်ပိုင်း = 0 က domain (သတ်မှတ်နယ်) အတွင်းရှိ \\(0\\) ကို ပေးသည်။"
+  },
+  "47ac91cb9c43": {
+    "en": "Find the critical numbers of \\(f(x)=x^{1/3}(4-x)^{2/3}\\).",
+    "my": "\\(f(x)=x^{1/3}(4-x)^{2/3}\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "8a746203e042": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product rule; the \\((-1)\\) is the chain rule on \\(4-x\\).</p>\\[\\displaystyle f'=\\tfrac13x^{-2/3}(4-x)^{2/3}+x^{1/3}\\cdot\\tfrac23(4-x)^{-1/3}(-1)\\]<p><strong>Step 2.</strong> Common denominator \\(3x^{2/3}(4-x)^{1/3}\\). First term needs one more \\((4-x)\\) on top, second needs one more \\(x\\).</p>\\[\\displaystyle =\\frac{(4-x)-2x}{3x^{2/3}(4-x)^{1/3}}\\]<p><strong>Step 3.</strong> Simplify the top.</p>\\[\\displaystyle =\\frac{4-3x}{3x^{2/3}(4-x)^{1/3}}\\]<p><strong>Step 4.</strong> Top = 0.</p>\\[\\displaystyle 4-3x=0\\Rightarrow x=\\tfrac43\\]<p><strong>Step 5.</strong> Bottom = 0 at both. Cube roots are defined for all \\(x\\), so both are in the domain and count.</p>\\[\\begin{gathered}\\displaystyle x=0\\\\\\displaystyle x=4\\ \\ (f'\\text{ undefined})\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac{4-3x}{3x^{2/3}(4-x)^{1/3}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\tfrac43,4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((-1)\\) သည် \\(4-x\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။</p>\\[\\displaystyle f'=\\tfrac13x^{-2/3}(4-x)^{2/3}+x^{1/3}\\cdot\\tfrac23(4-x)^{-1/3}(-1)\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ \\(3x^{2/3}(4-x)^{1/3}\\)။ ပထမ term သည် အပေါ်တွင် \\((4-x)\\) တစ်ခု ထပ်လိုပြီး ဒုတိယသည် \\(x\\) တစ်ခု ထပ်လိုသည်။</p>\\[\\displaystyle =\\frac{(4-x)-2x}{3x^{2/3}(4-x)^{1/3}}\\]<p><strong>အဆင့် ၃။</strong> အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle =\\frac{4-3x}{3x^{2/3}(4-x)^{1/3}}\\]<p><strong>အဆင့် ၄။</strong> အပေါ်ပိုင်း = 0။</p>\\[\\displaystyle 4-3x=0\\Rightarrow x=\\tfrac43\\]<p><strong>အဆင့် ၅။</strong> နှစ်ခုစလုံးတွင် အောက်ပိုင်း = 0။ cube root များသည် \\(x\\) အားလုံးအတွက် သတ်မှတ်ထားသဖြင့် နှစ်ခုစလုံး domain (သတ်မှတ်နယ်) အတွင်း ရှိပြီး ထည့်တွက်သည်။</p>\\[\\begin{gathered}\\displaystyle x=0\\\\\\displaystyle x=4\\ \\ (f'\\text{ undefined})\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac{4-3x}{3x^{2/3}(4-x)^{1/3}}\\)</li><li>\\(\\text{c.n.}:\\ 0,\\tfrac43,4\\)</li></ul></div>"
+  },
+  "de7ecdebd9a6": {
+    "en": "<p>\\(f'=\\frac13x^{-2/3}(4-x)^{2/3}-\\frac23x^{1/3}(4-x)^{-1/3}=\\dfrac{(4-x)-2x}{3x^{2/3}(4-x)^{1/3}}\\).</p><p>\\(f'=0\\) at \\(x=\\frac43\\); undefined at \\(x=0\\) and \\(x=4\\) (both in the domain).</p><p class=\"ans\">\\(x=0,\\ \\frac43,\\ 4\\)</p>",
+    "my": "<p>\\(f'=\\frac13x^{-2/3}(4-x)^{2/3}-\\frac23x^{1/3}(4-x)^{-1/3}=\\dfrac{(4-x)-2x}{3x^{2/3}(4-x)^{1/3}}\\).</p><p>\\(x=\\frac43\\) တွင် \\(f'=0\\)၊ \\(x=0\\) နှင့် \\(x=4\\) တွင် မသတ်မှတ်ထား (နှစ်ခုစလုံး domain (သတ်မှတ်နယ်) အတွင်း)။</p><p class=\"ans\">\\(x=0,\\ \\frac43,\\ 4\\)</p>"
+  },
+  "feae7061c784": {
+    "en": "Product rule; the \\((-1)\\) is the chain rule on \\(4-x\\).",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ၊ \\((-1)\\) သည် \\(4-x\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြစ်သည်။"
+  },
+  "6ec799f39bbb": {
+    "en": "Common denominator \\(3x^{2/3}(4-x)^{1/3}\\). First term needs one more \\((4-x)\\) on top, second needs one more \\(x\\).",
+    "my": "ပိုင်းခြေတူ \\(3x^{2/3}(4-x)^{1/3}\\)။ ပထမ term သည် အပေါ်တွင် \\((4-x)\\) တစ်ခု ထပ်လိုပြီး ဒုတိယသည် \\(x\\) တစ်ခု ထပ်လိုသည်။"
+  },
+  "212b03305faf": {
+    "en": "Simplify the top.",
+    "my": "အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "444353d2dfae": {
+    "en": "Bottom = 0 at both. Cube roots are defined for all \\(x\\), so both are in the domain and count.",
+    "my": "နှစ်ခုစလုံးတွင် အောက်ပိုင်း = 0။ cube root များသည် \\(x\\) အားလုံးအတွက် သတ်မှတ်ထားသဖြင့် နှစ်ခုစလုံး domain (သတ်မှတ်နယ်) အတွင်း ရှိပြီး ထည့်တွက်သည်။"
+  },
+  "4d1c50aeeb27": {
+    "en": "Find the critical numbers of \\(f(\\theta)=2\\cos\\theta+\\sin^2\\theta\\).",
+    "my": "\\(f(\\theta)=2\\cos\\theta+\\sin^2\\theta\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "101b22f9b47f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\((2\\cos\\theta)'=-2\\sin\\theta\\); chain rule \\((\\sin^2\\theta)'=2\\sin\\theta\\cos\\theta\\).</p>\\[\\displaystyle f'(\\theta)=-2\\sin\\theta+2\\sin\\theta\\cos\\theta\\]<p><strong>Step 2.</strong> Factor out \\(2\\sin\\theta\\). Never divide by \\(\\sin\\theta\\) (you would lose solutions).</p>\\[\\displaystyle =2\\sin\\theta(\\cos\\theta-1)\\]<p><strong>Step 3.</strong> First factor.</p>\\[\\displaystyle \\sin\\theta=0\\Rightarrow\\theta=n\\pi\\]<p><strong>Step 4.</strong> Second factor. These are already included in \\(n\\pi\\).</p>\\[\\displaystyle \\cos\\theta=1\\Rightarrow\\theta=2n\\pi\\]<p><strong>Step 5.</strong> Combined answer.</p>\\[\\begin{gathered}\\displaystyle \\theta=n\\pi\\\\\\displaystyle n\\in\\mathbb Z\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{c.n.}:\\ n\\pi\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\((2\\cos\\theta)'=-2\\sin\\theta\\)၊ chain rule (ကွင်းဆက် စည်းမျဉ်း) \\((\\sin^2\\theta)'=2\\sin\\theta\\cos\\theta\\)။</p>\\[\\displaystyle f'(\\theta)=-2\\sin\\theta+2\\sin\\theta\\cos\\theta\\]<p><strong>အဆင့် ၂။</strong> \\(2\\sin\\theta\\) ကို factor ထုတ်ပါ။ \\(\\sin\\theta\\) ဖြင့် ဘယ်တော့မှ မစားပါနှင့် (အဖြေများ ပျောက်သွားမည်)။</p>\\[\\displaystyle =2\\sin\\theta(\\cos\\theta-1)\\]<p><strong>အဆင့် ၃။</strong> ပထမ factor။</p>\\[\\displaystyle \\sin\\theta=0\\Rightarrow\\theta=n\\pi\\]<p><strong>အဆင့် ၄။</strong> ဒုတိယ factor။ ဤတို့သည် \\(n\\pi\\) တွင် ပါဝင်ပြီးသား ဖြစ်သည်။</p>\\[\\displaystyle \\cos\\theta=1\\Rightarrow\\theta=2n\\pi\\]<p><strong>အဆင့် ၅။</strong> ပေါင်းစပ် အဖြေ။</p>\\[\\begin{gathered}\\displaystyle \\theta=n\\pi\\\\\\displaystyle n\\in\\mathbb Z\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{c.n.}:\\ n\\pi\\)</li></ul></div>"
+  },
+  "4fd307eea849": {
+    "en": "<p>\\(f'(\\theta)=-2\\sin\\theta+2\\sin\\theta\\cos\\theta=2\\sin\\theta(\\cos\\theta-1)\\).</p><p>Zero when \\(\\sin\\theta=0\\) or \\(\\cos\\theta=1\\). Both happen exactly at multiples of \\(\\pi\\).</p><p class=\"ans\">\\(\\theta=n\\pi\\), \\(n\\) any integer</p>",
+    "my": "<p>\\(f'(\\theta)=-2\\sin\\theta+2\\sin\\theta\\cos\\theta=2\\sin\\theta(\\cos\\theta-1)\\).</p><p>\\(\\sin\\theta=0\\) သို့မဟုတ် \\(\\cos\\theta=1\\) ဖြစ်လျှင် သုည။ နှစ်ခုစလုံး \\(\\pi\\) ၏ ဆတိုးများတွင် အတိအကျ ဖြစ်သည်။</p><p class=\"ans\">\\(\\theta=n\\pi\\)၊ \\(n\\) မည်သည့် integer မဆို</p>"
+  },
+  "7693a1c2c756": {
+    "en": "\\((2\\cos\\theta)'=-2\\sin\\theta\\); chain rule \\((\\sin^2\\theta)'=2\\sin\\theta\\cos\\theta\\).",
+    "my": "\\((2\\cos\\theta)'=-2\\sin\\theta\\)၊ chain rule (ကွင်းဆက် စည်းမျဉ်း) \\((\\sin^2\\theta)'=2\\sin\\theta\\cos\\theta\\)။"
+  },
+  "5f493516651d": {
+    "en": "Factor out \\(2\\sin\\theta\\). Never divide by \\(\\sin\\theta\\) (you would lose solutions).",
+    "my": "\\(2\\sin\\theta\\) ကို factor ထုတ်ပါ။ \\(\\sin\\theta\\) ဖြင့် ဘယ်တော့မှ မစားပါနှင့် (အဖြေများ ပျောက်သွားမည်)။"
+  },
+  "0cf43016cdd0": {
+    "en": "First factor.",
+    "my": "ပထမ factor။"
+  },
+  "77930c2c66fd": {
+    "en": "Second factor. These are already included in \\(n\\pi\\).",
+    "my": "ဒုတိယ factor။ ဤတို့သည် \\(n\\pi\\) တွင် ပါဝင်ပြီးသား ဖြစ်သည်။"
+  },
+  "9b09fbb2f18c": {
+    "en": "Combined answer.",
+    "my": "ပေါင်းစပ် အဖြေ။"
+  },
+  "e10960a738cd": {
+    "en": "Find the critical numbers of \\(g(x)=x^2\\ln x\\).",
+    "my": "\\(g(x)=x^2\\ln x\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "c0dba6a9009b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Because of \\(\\ln x\\). Remember this; it rules out candidates later.</p>\\[\\displaystyle \\text{Domain: }x>0\\]<p><strong>Step 2.</strong> Product rule.</p>\\[\\displaystyle g'(x)=2x\\ln x+x^2\\cdot\\frac1x=2x\\ln x+x\\]<p><strong>Step 3.</strong> Factor out \\(x\\).</p>\\[\\displaystyle =x(2\\ln x+1)\\]<p><strong>Step 4.</strong> First factor is 0 only at \\(x=0\\), outside the domain.</p>\\[\\displaystyle x=0\\ \\text{rejected (not in domain)}\\]<p><strong>Step 5.</strong> Exponentiate both sides to undo \\(\\ln\\).</p>\\[\\displaystyle 2\\ln x+1=0\\Rightarrow\\ln x=-\\tfrac12\\Rightarrow x=e^{-1/2}\\]<p><strong>What you found:</strong></p><ul><li>\\(g'=x(2\\ln x+1)\\)</li><li>\\(\\text{c.n.}:\\ \\frac1{\\sqrt e}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\ln x\\) ကြောင့်။ ၎င်းကို မှတ်ထားပါ၊ နောက်ပိုင်း ကိုယ်စားလှယ်များကို ဖယ်ရှားရာတွင် အသုံးဝင်သည်။</p>\\[\\displaystyle \\text{Domain: }x>0\\]<p><strong>အဆင့် ၂။</strong> product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle g'(x)=2x\\ln x+x^2\\cdot\\frac1x=2x\\ln x+x\\]<p><strong>အဆင့် ၃။</strong> \\(x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle =x(2\\ln x+1)\\]<p><strong>အဆင့် ၄။</strong> ပထမ factor သည် domain (သတ်မှတ်နယ်) ပြင်ပရှိ \\(x=0\\) တွင်သာ 0 ဖြစ်သည်။</p>\\[\\displaystyle x=0\\ \\text{rejected (not in domain)}\\]<p><strong>အဆင့် ၅။</strong> \\(\\ln\\) ကို ပြန်ဖြေရန် ဘက်နှစ်ဖက်စလုံးကို exponential ယူပါ။</p>\\[\\displaystyle 2\\ln x+1=0\\Rightarrow\\ln x=-\\tfrac12\\Rightarrow x=e^{-1/2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g'=x(2\\ln x+1)\\)</li><li>\\(\\text{c.n.}:\\ \\frac1{\\sqrt e}\\)</li></ul></div>"
+  },
+  "6bd47b867bdd": {
+    "en": "<p>Domain \\(x>0\\). \\(g'(x)=2x\\ln x+x=x(2\\ln x+1)\\).</p><p>\\(x\\neq0\\), so \\(2\\ln x+1=0\\Rightarrow\\ln x=-\\frac12\\).</p><p class=\"ans\">\\(x=e^{-1/2}=\\frac{1}{\\sqrt e}\\)</p>",
+    "my": "<p>domain (သတ်မှတ်နယ်) \\(x>0\\)။ \\(g'(x)=2x\\ln x+x=x(2\\ln x+1)\\)။</p><p>\\(x\\neq0\\) ဖြစ်၍ \\(2\\ln x+1=0\\Rightarrow\\ln x=-\\frac12\\)။</p><p class=\"ans\">\\(x=e^{-1/2}=\\frac{1}{\\sqrt e}\\)</p>"
+  },
+  "02db4743e8d0": {
+    "en": "Because of \\(\\ln x\\). Remember this; it rules out candidates later.",
+    "my": "\\(\\ln x\\) ကြောင့်။ ၎င်းကို မှတ်ထားပါ၊ နောက်ပိုင်း ကိုယ်စားလှယ်များကို ဖယ်ရှားရာတွင် အသုံးဝင်သည်။"
+  },
+  "03a079795104": {
+    "en": "First factor is 0 only at \\(x=0\\), outside the domain.",
+    "my": "ပထမ factor သည် domain (သတ်မှတ်နယ်) ပြင်ပရှိ \\(x=0\\) တွင်သာ 0 ဖြစ်သည်။"
+  },
+  "c7e307fc5cf4": {
+    "en": "Exponentiate both sides to undo \\(\\ln\\).",
+    "my": "\\(\\ln\\) ကို ပြန်ဖြေရန် ဘက်နှစ်ဖက်စလုံးကို exponential ယူပါ။"
+  },
+  "67d81299b63f": {
+    "en": "Find the absolute max and min of \\(f(x)=12+4x-x^2\\) on \\([0,5]\\).",
+    "my": "\\([0,5]\\) ပေါ်တွင် \\(f(x)=12+4x-x^2\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "d14f202200f3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Step 1: critical numbers. \\(2\\in[0,5]\\) ✓</p>\\[\\displaystyle f'(x)=4-2x=0\\Rightarrow x=2\\]<p><strong>Step 2.</strong> Step 2: endpoints plus critical numbers.</p>\\[\\begin{gathered}\\displaystyle \\text{candidates: }0\\\\\\displaystyle 2\\\\\\displaystyle 5\\end{gathered}\\]<p><strong>Step 3.</strong> Step 3: evaluate the <b>original</b> \\(f\\) (not \\(f'\\)) at each.</p>\\[\\begin{gathered}\\displaystyle f(0)=12\\\\\\displaystyle f(2)=12+8-4=16\\\\\\displaystyle f(5)=12+20-25=7\\end{gathered}\\]<p><strong>Step 4.</strong> Step 4: biggest and smallest from the list.</p>\\[\\begin{gathered}\\displaystyle \\max=f(2)=16\\\\\\displaystyle \\min=f(5)=7\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{check}:\\ 0,2,5\\)</li><li>\\(f(0)=12\\)</li><li>\\(f(2)=16\\)</li><li>\\(f(5)=7\\)</li><li>\\(\\max=16\\)</li><li>\\(\\min=7\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ အဆင့် ၁— critical number များ။ \\(2\\in[0,5]\\) ✓</p>\\[\\displaystyle f'(x)=4-2x=0\\Rightarrow x=2\\]<p><strong>အဆင့် ၂။</strong> အဆင့် ၂— အစွန်းများ နှင့် critical number (အရေးပါသော ကိန်း) များ။</p>\\[\\begin{gathered}\\displaystyle \\text{candidates: }0\\\\\\displaystyle 2\\\\\\displaystyle 5\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အဆင့် ၃— တစ်ခုစီတွင် <b>မူလ</b> \\(f\\) (\\(f'\\) မဟုတ်) ကို တွက်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(0)=12\\\\\\displaystyle f(2)=12+8-4=16\\\\\\displaystyle f(5)=12+20-25=7\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> အဆင့် ၄— စာရင်းမှ အကြီးဆုံးနှင့် အငယ်ဆုံး။</p>\\[\\begin{gathered}\\displaystyle \\max=f(2)=16\\\\\\displaystyle \\min=f(5)=7\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{check}:\\ 0,2,5\\)</li><li>\\(f(0)=12\\)</li><li>\\(f(2)=16\\)</li><li>\\(f(5)=7\\)</li><li>\\(\\max=16\\)</li><li>\\(\\min=7\\)</li></ul></div>"
+  },
+  "4539cd412953": {
+    "en": "<p>\\(f'=4-2x=0\\Rightarrow x=2\\).</p><p>\\(f(0)=12\\), \\(f(2)=16\\), \\(f(5)=7\\).</p><p class=\"ans\">Max \\(f(2)=16\\); min \\(f(5)=7\\)</p>",
+    "my": "<p>\\(f'=4-2x=0\\Rightarrow x=2\\).</p><p>\\(f(0)=12\\), \\(f(2)=16\\), \\(f(5)=7\\).</p><p class=\"ans\">max \\(f(2)=16\\)၊ min \\(f(5)=7\\)</p>"
+  },
+  "f4ac45fee2c3": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Step 1: critical numbers. \\(2\\in[0,5]\\) ✓",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ အဆင့် ၁— critical number များ။ \\(2\\in[0,5]\\) ✓"
+  },
+  "2c860522283b": {
+    "en": "Step 2: endpoints plus critical numbers.",
+    "my": "အဆင့် ၂— အစွန်းများ နှင့် critical number (အရေးပါသော ကိန်း) များ။"
+  },
+  "d41366551993": {
+    "en": "Step 3: evaluate the <b>original</b> \\(f\\) (not \\(f'\\)) at each.",
+    "my": "အဆင့် ၃— တစ်ခုစီတွင် <b>မူလ</b> \\(f\\) (\\(f'\\) မဟုတ်) ကို တွက်ပါ။"
+  },
+  "0710a5598018": {
+    "en": "Step 4: biggest and smallest from the list.",
+    "my": "အဆင့် ၄— စာရင်းမှ အကြီးဆုံးနှင့် အငယ်ဆုံး။"
+  },
+  "ae7ea75e8c46": {
+    "en": "Find the absolute max and min of \\(f(x)=2x^3-3x^2-12x+1\\) on \\([-2,3]\\).",
+    "my": "\\([-2,3]\\) ပေါ်တွင် \\(f(x)=2x^3-3x^2-12x+1\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "6a89c0135134": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Find and factor \\(f'\\).</p>\\[\\displaystyle f'=6x^2-6x-12=6(x-2)(x+1)\\]<p><strong>Step 2.</strong> Both are inside the interval, so keep both.</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 2\\ \\in[-2,3]\\ \\checkmark\\end{gathered}\\]<p><strong>Step 3.</strong> Add the endpoints.</p>\\[\\begin{gathered}\\displaystyle \\text{candidates: }-2\\\\\\displaystyle -1\\\\\\displaystyle 2\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>Step 4.</strong> Evaluate carefully with signs.</p>\\[\\begin{gathered}\\displaystyle f(-2)=-16-12+24+1=-3\\\\\\displaystyle f(-1)=-2-3+12+1=8\\end{gathered}\\]<p><strong>Step 5.</strong> Keep going.</p>\\[\\begin{gathered}\\displaystyle f(2)=16-12-24+1=-19\\\\\\displaystyle f(3)=54-27-36+1=-8\\end{gathered}\\]<p><strong>Step 6.</strong> Compare.</p>\\[\\begin{gathered}\\displaystyle \\max=f(-1)=8\\\\\\displaystyle \\min=f(2)=-19\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(-2)=-3\\)</li><li>\\(f(-1)=8\\)</li><li>\\(f(2)=-19\\)</li><li>\\(f(3)=-8\\)</li><li>\\(\\max=8\\)</li><li>\\(\\min=-19\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(f'\\) ကို ရှာ၍ factor ခွဲပါ။</p>\\[\\displaystyle f'=6x^2-6x-12=6(x-2)(x+1)\\]<p><strong>အဆင့် ၂။</strong> နှစ်ခုစလုံး interval အတွင်း ရှိသဖြင့် နှစ်ခုစလုံး ထားပါ။</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 2\\ \\in[-2,3]\\ \\checkmark\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အစွန်းများကို ထည့်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\text{candidates: }-2\\\\\\displaystyle -1\\\\\\displaystyle 2\\\\\\displaystyle 3\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> လက္ခဏာများကို ဂရုစိုက်၍ တွက်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(-2)=-16-12+24+1=-3\\\\\\displaystyle f(-1)=-2-3+12+1=8\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong> ဆက်လုပ်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(2)=16-12-24+1=-19\\\\\\displaystyle f(3)=54-27-36+1=-8\\end{gathered}\\]<p><strong>အဆင့် ၆။</strong> နှိုင်းယှဉ်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=f(-1)=8\\\\\\displaystyle \\min=f(2)=-19\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(-2)=-3\\)</li><li>\\(f(-1)=8\\)</li><li>\\(f(2)=-19\\)</li><li>\\(f(3)=-8\\)</li><li>\\(\\max=8\\)</li><li>\\(\\min=-19\\)</li></ul></div>"
+  },
+  "a7e0bf274549": {
+    "en": "<p>\\(f'=6x^2-6x-12=6(x-2)(x+1)\\Rightarrow x=-1,2\\).</p><p>\\(f(-2)=-3\\), \\(f(-1)=8\\), \\(f(2)=-19\\), \\(f(3)=-8\\).</p><p class=\"ans\">Max \\(f(-1)=8\\); min \\(f(2)=-19\\)</p>",
+    "my": "<p>\\(f'=6x^2-6x-12=6(x-2)(x+1)\\Rightarrow x=-1,2\\).</p><p>\\(f(-2)=-3\\), \\(f(-1)=8\\), \\(f(2)=-19\\), \\(f(3)=-8\\).</p><p class=\"ans\">max \\(f(-1)=8\\)၊ min \\(f(2)=-19\\)</p>"
+  },
+  "669518e18002": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Find and factor \\(f'\\).",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(f'\\) ကို ရှာ၍ factor ခွဲပါ။"
+  },
+  "518b6a240102": {
+    "en": "Both are inside the interval, so keep both.",
+    "my": "နှစ်ခုစလုံး interval အတွင်း ရှိသဖြင့် နှစ်ခုစလုံး ထားပါ။"
+  },
+  "1335d031ad49": {
+    "en": "Add the endpoints.",
+    "my": "အစွန်းများကို ထည့်ပါ။"
+  },
+  "5951b47d63c8": {
+    "en": "Evaluate carefully with signs.",
+    "my": "လက္ခဏာများကို ဂရုစိုက်၍ တွက်ပါ။"
+  },
+  "b6fcf84c6648": {
+    "en": "Keep going.",
+    "my": "ဆက်လုပ်ပါ။"
+  },
+  "891e7e0e5d0e": {
+    "en": "Compare.",
+    "my": "နှိုင်းယှဉ်ပါ။"
+  },
+  "28075566dfb1": {
+    "en": "Find the absolute max and min of \\(f(x)=3x^4-4x^3-12x^2+1\\) on \\([-2,3]\\).",
+    "my": "\\([-2,3]\\) ပေါ်တွင် \\(f(x)=3x^4-4x^3-12x^2+1\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "7123c6e26763": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each.</p>\\[\\displaystyle f'=12x^3-12x^2-24x=12x(x-2)(x+1)\\]<p><strong>Step 2.</strong> All three are in \\([-2,3]\\).</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>Step 3.</strong> \\((-2)^4=16\\), \\((-2)^3=-8\\).</p>\\[\\begin{gathered}\\displaystyle f(-2)=48+32-48+1=33\\\\\\displaystyle f(-1)=3+4-12+1=-4\\end{gathered}\\]<p><strong>Step 4.</strong> Evaluate the rest.</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f(2)=48-32-48+1=-31\\\\\\displaystyle f(3)=243-108-108+1=28\\end{gathered}\\]<p><strong>Step 5.</strong> The max is at an <b>endpoint</b>. That is why you must never skip the endpoints.</p>\\[\\begin{gathered}\\displaystyle \\max=f(-2)=33\\\\\\displaystyle \\min=f(2)=-31\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(-2)=33\\)</li><li>\\(f(-1)=-4\\)</li><li>\\(f(0)=1\\)</li><li>\\(f(2)=-31\\)</li><li>\\(f(3)=28\\)</li><li>\\(\\max=33\\)</li><li>\\(\\min=-31\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။</p>\\[\\displaystyle f'=12x^3-12x^2-24x=12x(x-2)(x+1)\\]<p><strong>အဆင့် ၂။</strong> သုံးခုစလုံး \\([-2,3]\\) အတွင်း ရှိသည်။</p>\\[\\begin{gathered}\\displaystyle x=-1\\\\\\displaystyle 0\\\\\\displaystyle 2\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> \\((-2)^4=16\\), \\((-2)^3=-8\\).</p>\\[\\begin{gathered}\\displaystyle f(-2)=48+32-48+1=33\\\\\\displaystyle f(-1)=3+4-12+1=-4\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> ကျန်သည်များကို တွက်ပါ။</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f(2)=48-32-48+1=-31\\\\\\displaystyle f(3)=243-108-108+1=28\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong> max သည် <b>အစွန်း</b>တွင် ဖြစ်သည်။ ထို့ကြောင့် အစွန်းများကို ဘယ်တော့မှ မကျော်ရပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=f(-2)=33\\\\\\displaystyle \\min=f(2)=-31\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(-2)=33\\)</li><li>\\(f(-1)=-4\\)</li><li>\\(f(0)=1\\)</li><li>\\(f(2)=-31\\)</li><li>\\(f(3)=28\\)</li><li>\\(\\max=33\\)</li><li>\\(\\min=-31\\)</li></ul></div>"
+  },
+  "2014cecd2f33": {
+    "en": "<p>\\(f'=12x^3-12x^2-24x=12x(x-2)(x+1)\\Rightarrow x=-1,0,2\\).</p><p>\\(f(-2)=33\\), \\(f(-1)=-4\\), \\(f(0)=1\\), \\(f(2)=-31\\), \\(f(3)=28\\).</p><p class=\"ans\">Max \\(f(-2)=33\\) (an endpoint!); min \\(f(2)=-31\\)</p>",
+    "my": "<p>\\(f'=12x^3-12x^2-24x=12x(x-2)(x+1)\\Rightarrow x=-1,0,2\\).</p><p>\\(f(-2)=33\\), \\(f(-1)=-4\\), \\(f(0)=1\\), \\(f(2)=-31\\), \\(f(3)=28\\).</p><p class=\"ans\">max \\(f(-2)=33\\) (အစွန်း!)၊ min \\(f(2)=-31\\)</p>"
+  },
+  "6335a2dac2a4": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each.",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။"
+  },
+  "ad3c268c93b4": {
+    "en": "All three are in \\([-2,3]\\).",
+    "my": "သုံးခုစလုံး \\([-2,3]\\) အတွင်း ရှိသည်။"
+  },
+  "38ec7b2dd88d": {
+    "en": "Evaluate the rest.",
+    "my": "ကျန်သည်များကို တွက်ပါ။"
+  },
+  "24bacc19c85f": {
+    "en": "The max is at an <b>endpoint</b>. That is why you must never skip the endpoints.",
+    "my": "max သည် <b>အစွန်း</b>တွင် ဖြစ်သည်။ ထို့ကြောင့် အစွန်းများကို ဘယ်တော့မှ မကျော်ရပါ။"
+  },
+  "1d14db85cde4": {
+    "en": "Find the absolute max and min of \\(f(x)=x+\\frac1x\\) on \\([0.2,4]\\).",
+    "my": "\\([0.2,4]\\) ပေါ်တွင် \\(f(x)=x+\\frac1x\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "7ac3a19d73af": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each.</p>\\[\\displaystyle f'=1-\\frac1{x^2}=0\\Rightarrow x^2=1\\]<p><strong>Step 2.</strong> Throw away \\(-1\\): it is outside the interval.</p>\\[\\begin{gathered}\\displaystyle x=\\pm1\\\\\\displaystyle \\text{only }x=1\\in[0.2,4]\\end{gathered}\\]<p><strong>Step 3.</strong> Endpoints and the critical number.</p>\\[\\begin{gathered}\\displaystyle f(0.2)=0.2+5=5.2\\\\\\displaystyle f(1)=2\\\\\\displaystyle f(4)=4.25\\end{gathered}\\]<p><strong>Step 4.</strong> Compare.</p>\\[\\begin{gathered}\\displaystyle \\max=f(0.2)=5.2\\\\\\displaystyle \\min=f(1)=2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(0.2)=5.2\\)</li><li>\\(f(1)=2\\)</li><li>\\(f(4)=4.25\\)</li><li>\\(\\max=5.2\\)</li><li>\\(\\min=2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။</p>\\[\\displaystyle f'=1-\\frac1{x^2}=0\\Rightarrow x^2=1\\]<p><strong>အဆင့် ၂။</strong> \\(-1\\) ကို ပယ်ပါ— interval ပြင်ပတွင် ရှိသည်။</p>\\[\\begin{gathered}\\displaystyle x=\\pm1\\\\\\displaystyle \\text{only }x=1\\in[0.2,4]\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> အစွန်းများနှင့် critical number (အရေးပါသော ကိန်း) ။</p>\\[\\begin{gathered}\\displaystyle f(0.2)=0.2+5=5.2\\\\\\displaystyle f(1)=2\\\\\\displaystyle f(4)=4.25\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> နှိုင်းယှဉ်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=f(0.2)=5.2\\\\\\displaystyle \\min=f(1)=2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(0.2)=5.2\\)</li><li>\\(f(1)=2\\)</li><li>\\(f(4)=4.25\\)</li><li>\\(\\max=5.2\\)</li><li>\\(\\min=2\\)</li></ul></div>"
+  },
+  "d52feb508e73": {
+    "en": "<p>\\(f'=1-\\frac1{x^2}=0\\Rightarrow x=\\pm1\\); only \\(x=1\\) is in the interval.</p><p>\\(f(0.2)=5.2\\), \\(f(1)=2\\), \\(f(4)=4.25\\).</p><p class=\"ans\">Max \\(f(0.2)=5.2\\); min \\(f(1)=2\\)</p>",
+    "my": "<p>\\(f'=1-\\frac1{x^2}=0\\Rightarrow x=\\pm1\\)၊ \\(x=1\\) တစ်ခုတည်းသာ interval အတွင်း ရှိသည်။</p><p>\\(f(0.2)=5.2\\), \\(f(1)=2\\), \\(f(4)=4.25\\).</p><p class=\"ans\">max \\(f(0.2)=5.2\\)၊ min \\(f(1)=2\\)</p>"
+  },
+  "5bc1b5bcdf90": {
+    "en": "Throw away \\(-1\\): it is outside the interval.",
+    "my": "\\(-1\\) ကို ပယ်ပါ— interval ပြင်ပတွင် ရှိသည်။"
+  },
+  "ce8297b93cad": {
+    "en": "Endpoints and the critical number.",
+    "my": "အစွန်းများနှင့် critical number (အရေးပါသော ကိန်း) ။"
+  },
+  "1a4e8c9d0343": {
+    "en": "Find the absolute max and min of \\(f(t)=t-\\sqrt[3]{t}\\) on \\([-1,4]\\).",
+    "my": "\\([-1,4]\\) ပေါ်တွင် \\(f(t)=t-\\sqrt[3]{t}\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "7cbac2303e4a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. \\(\\sqrt[3]t=t^{1/3}\\).</p>\\[\\displaystyle f'=1-\\tfrac13t^{-2/3}\\]<p><strong>Step 2.</strong> Raise both sides to the \\(\\frac32\\) power; even root on \\(t^{2/3}\\) gives \\(\\pm\\).</p>\\[\\begin{gathered}\\displaystyle f'=0\\Rightarrow t^{2/3}=\\tfrac13\\\\\\displaystyle t=\\pm\\Big(\\tfrac13\\Big)^{3/2}=\\pm\\tfrac{1}{3\\sqrt3}\\approx\\pm0.192\\end{gathered}\\]<p><strong>Step 3.</strong> \\(t^{-2/3}\\) blows up at 0, which is in \\([-1,4]\\). So 0 is also a critical number.</p>\\[\\displaystyle f'\\text{ undefined at }t=0\\]<p><strong>Step 4.</strong> Evaluate. \\(\\sqrt[3]{-1}=-1\\).</p>\\[\\begin{gathered}\\displaystyle f(-1)=0\\\\\\displaystyle f(-0.192)\\approx0.385\\\\\\displaystyle f(0)=0\\end{gathered}\\]<p><strong>Step 5.</strong> The rest.</p>\\[\\begin{gathered}\\displaystyle f(0.192)\\approx-0.385\\\\\\displaystyle f(4)=4-\\sqrt[3]4\\approx2.41\\end{gathered}\\]<p><strong>Step 6.</strong> Compare. Note \\(\\frac1{3\\sqrt3}=\\frac{\\sqrt3}9\\).</p>\\[\\begin{gathered}\\displaystyle \\max=f(4)\\approx2.41\\\\\\displaystyle \\min=f\\big(\\tfrac{\\sqrt3}9\\big)=-\\tfrac{2\\sqrt3}9\\approx-0.385\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(-1)=0\\)</li><li>\\(f(-0.192)=0.385\\)</li><li>\\(f(0)=0\\)</li><li>\\(f(0.192)=-0.385\\)</li><li>\\(f(4)=2.41\\)</li><li>\\(\\max=4-\\sqrt[3]4\\)</li><li>\\(\\min=-\\tfrac{2\\sqrt3}9\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\sqrt[3]t=t^{1/3}\\)။</p>\\[\\displaystyle f'=1-\\tfrac13t^{-2/3}\\]<p><strong>အဆင့် ၂။</strong> ဘက်နှစ်ဖက်စလုံးကို \\(\\frac32\\) ထပ် တင်ပါ၊ \\(t^{2/3}\\) ပေါ်ရှိ စုံ root က \\(\\pm\\) ကို ပေးသည်။</p>\\[\\begin{gathered}\\displaystyle f'=0\\Rightarrow t^{2/3}=\\tfrac13\\\\\\displaystyle t=\\pm\\Big(\\tfrac13\\Big)^{3/2}=\\pm\\tfrac{1}{3\\sqrt3}\\approx\\pm0.192\\end{gathered}\\]<p><strong>အဆင့် ၃။</strong> \\(t^{-2/3}\\) သည် \\([-1,4]\\) အတွင်းရှိ 0 တွင် အဆုံးမရှိ ကြီးသွားသည်။ ထို့ကြောင့် 0 သည်လည်း critical number (အရေးပါသော ကိန်း) ဖြစ်သည်။</p>\\[\\displaystyle f'\\text{ undefined at }t=0\\]<p><strong>အဆင့် ၄။</strong> တွက်ပါ။ \\(\\sqrt[3]{-1}=-1\\)။</p>\\[\\begin{gathered}\\displaystyle f(-1)=0\\\\\\displaystyle f(-0.192)\\approx0.385\\\\\\displaystyle f(0)=0\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong> ကျန်သည်များ။</p>\\[\\begin{gathered}\\displaystyle f(0.192)\\approx-0.385\\\\\\displaystyle f(4)=4-\\sqrt[3]4\\approx2.41\\end{gathered}\\]<p><strong>အဆင့် ၆။</strong> နှိုင်းယှဉ်ပါ။ \\(\\frac1{3\\sqrt3}=\\frac{\\sqrt3}9\\) ကို သတိပြုပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=f(4)\\approx2.41\\\\\\displaystyle \\min=f\\big(\\tfrac{\\sqrt3}9\\big)=-\\tfrac{2\\sqrt3}9\\approx-0.385\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(-1)=0\\)</li><li>\\(f(-0.192)=0.385\\)</li><li>\\(f(0)=0\\)</li><li>\\(f(0.192)=-0.385\\)</li><li>\\(f(4)=2.41\\)</li><li>\\(\\max=4-\\sqrt[3]4\\)</li><li>\\(\\min=-\\tfrac{2\\sqrt3}9\\)</li></ul></div>"
+  },
+  "df169ffa6102": {
+    "en": "<p>\\(f'=1-\\frac13t^{-2/3}\\). Zero when \\(t^{2/3}=\\frac13\\Rightarrow t=\\pm\\frac{1}{3\\sqrt3}\\approx\\pm0.192\\). Undefined at \\(t=0\\).</p><p>\\(f(-1)=0\\), \\(f(-0.192)\\approx0.385\\), \\(f(0)=0\\), \\(f(0.192)\\approx-0.385\\), \\(f(4)=4-\\sqrt[3]4\\approx2.413\\).</p><p class=\"ans\">Max \\(f(4)=4-\\sqrt[3]{4}\\approx2.41\\); min \\(f\\!\\left(\\tfrac{\\sqrt3}{9}\\right)=-\\tfrac{2\\sqrt3}{9}\\approx-0.385\\)</p>",
+    "my": "<p>\\(f'=1-\\frac13t^{-2/3}\\)။ \\(t^{2/3}=\\frac13\\Rightarrow t=\\pm\\frac{1}{3\\sqrt3}\\approx\\pm0.192\\) ဖြစ်လျှင် သုည။ \\(t=0\\) တွင် မသတ်မှတ်ထား။</p><p>\\(f(-1)=0\\), \\(f(-0.192)\\approx0.385\\), \\(f(0)=0\\), \\(f(0.192)\\approx-0.385\\), \\(f(4)=4-\\sqrt[3]4\\approx2.413\\).</p><p class=\"ans\">max \\(f(4)=4-\\sqrt[3]{4}\\approx2.41\\)၊ min \\(f\\!\\left(\\tfrac{\\sqrt3}{9}\\right)=-\\tfrac{2\\sqrt3}{9}\\approx-0.385\\)</p>"
+  },
+  "58214988c47c": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. \\(\\sqrt[3]t=t^{1/3}\\).",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\sqrt[3]t=t^{1/3}\\)။"
+  },
+  "10a2495ecdbf": {
+    "en": "Raise both sides to the \\(\\frac32\\) power; even root on \\(t^{2/3}\\) gives \\(\\pm\\).",
+    "my": "ဘက်နှစ်ဖက်စလုံးကို \\(\\frac32\\) ထပ် တင်ပါ၊ \\(t^{2/3}\\) ပေါ်ရှိ စုံ root က \\(\\pm\\) ကို ပေးသည်။"
+  },
+  "e79b91493114": {
+    "en": "\\(t^{-2/3}\\) blows up at 0, which is in \\([-1,4]\\). So 0 is also a critical number.",
+    "my": "\\(t^{-2/3}\\) သည် \\([-1,4]\\) အတွင်းရှိ 0 တွင် အဆုံးမရှိ ကြီးသွားသည်။ ထို့ကြောင့် 0 သည်လည်း critical number (အရေးပါသော ကိန်း) ဖြစ်သည်။"
+  },
+  "292517917667": {
+    "en": "Evaluate. \\(\\sqrt[3]{-1}=-1\\).",
+    "my": "တွက်ပါ။ \\(\\sqrt[3]{-1}=-1\\)။"
+  },
+  "3a2c48345c25": {
+    "en": "The rest.",
+    "my": "ကျန်သည်များ။"
+  },
+  "2ece4f81c8d0": {
+    "en": "Compare. Note \\(\\frac1{3\\sqrt3}=\\frac{\\sqrt3}9\\).",
+    "my": "နှိုင်းယှဉ်ပါ။ \\(\\frac1{3\\sqrt3}=\\frac{\\sqrt3}9\\) ကို သတိပြုပါ။"
+  },
+  "1193dbcf0594": {
+    "en": "Find the absolute max and min of \\(f(t)=2\\cos t+\\sin2t\\) on \\([0,\\pi/2]\\).",
+    "my": "\\([0,\\pi/2]\\) ပေါ်တွင် \\(f(t)=2\\cos t+\\sin2t\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "175370d03c9a": {
+    "en": "<p>Write \\(\\cos2t=1-2\\sin^2t\\) to get a quadratic in \\(\\sin t\\).</p>",
+    "my": "<p>\\(\\sin t\\) ပါသော quadratic ရရန် \\(\\cos2t=1-2\\sin^2t\\) ဟု ရေးပါ။</p>"
+  },
+  "9be32777966e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Chain rule on \\(\\sin2t\\) gives \\(2\\cos2t\\).</p>\\[\\displaystyle f'=-2\\sin t+2\\cos2t\\]<p><strong>Step 2.</strong> Rewrite \\(\\cos2t=1-2\\sin^2t\\) so everything is in \\(\\sin t\\).</p>\\[\\displaystyle =-2\\sin t+2(1-2\\sin^2t)\\]<p><strong>Step 3.</strong> It is a quadratic in \\(\\sin t\\); factor it.</p>\\[\\displaystyle =-2(2\\sin^2t+\\sin t-1)\\]<p><strong>Step 4.</strong> Factor it like \\(2u^2+u-1=(2u-1)(u+1)\\) with \\(u=\\sin t\\).</p>\\[\\displaystyle =-2(2\\sin t-1)(\\sin t+1)\\]<p><strong>Step 5.</strong> In \\([0,\\frac\\pi2]\\) only. (\\(\\sin t=-1\\) has no solution there.)</p>\\[\\displaystyle \\sin t=\\tfrac12\\Rightarrow t=\\tfrac\\pi6\\]<p><strong>Step 6.</strong> \\(2\\cos\\frac\\pi6=\\sqrt3\\), \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\).</p>\\[\\begin{gathered}\\displaystyle f(0)=2\\\\\\displaystyle f(\\tfrac\\pi6)=\\sqrt3+\\tfrac{\\sqrt3}2=\\tfrac{3\\sqrt3}2\\approx2.60\\\\\\displaystyle f(\\tfrac\\pi2)=0\\end{gathered}\\]<p><strong>Step 7.</strong> Compare.</p>\\[\\begin{gathered}\\displaystyle \\max=\\tfrac{3\\sqrt3}2\\\\\\displaystyle \\min=0\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(0)=2\\)</li><li>\\(f(\\pi/6)=2.60\\)</li><li>\\(f(\\pi/2)=0\\)</li><li>\\(\\max=\\tfrac{3\\sqrt3}2\\)</li><li>\\(\\min=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\sin2t\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(2\\cos2t\\) ကို ပေးသည်။</p>\\[\\displaystyle f'=-2\\sin t+2\\cos2t\\]<p><strong>အဆင့် ၂။</strong> အားလုံး \\(\\sin t\\) ဖြင့် ဖြစ်စေရန် \\(\\cos2t=1-2\\sin^2t\\) ကို ပြန်ရေးပါ။</p>\\[\\displaystyle =-2\\sin t+2(1-2\\sin^2t)\\]<p><strong>အဆင့် ၃။</strong> ၎င်းသည် \\(\\sin t\\) ပါသော quadratic ဖြစ်သည်၊ factor ခွဲပါ။</p>\\[\\displaystyle =-2(2\\sin^2t+\\sin t-1)\\]<p><strong>အဆင့် ၄။</strong> \\(u=\\sin t\\) ဖြင့် \\(2u^2+u-1=(2u-1)(u+1)\\) ကဲ့သို့ factor ခွဲပါ။</p>\\[\\displaystyle =-2(2\\sin t-1)(\\sin t+1)\\]<p><strong>အဆင့် ၅။</strong> \\([0,\\frac\\pi2]\\) အတွင်းတွင်သာ။ (\\(\\sin t=-1\\) သည် ထိုနေရာတွင် အဖြေ မရှိပါ။)</p>\\[\\displaystyle \\sin t=\\tfrac12\\Rightarrow t=\\tfrac\\pi6\\]<p><strong>အဆင့် ၆။</strong> \\(2\\cos\\frac\\pi6=\\sqrt3\\), \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\).</p>\\[\\begin{gathered}\\displaystyle f(0)=2\\\\\\displaystyle f(\\tfrac\\pi6)=\\sqrt3+\\tfrac{\\sqrt3}2=\\tfrac{3\\sqrt3}2\\approx2.60\\\\\\displaystyle f(\\tfrac\\pi2)=0\\end{gathered}\\]<p><strong>အဆင့် ၇။</strong> နှိုင်းယှဉ်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=\\tfrac{3\\sqrt3}2\\\\\\displaystyle \\min=0\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(0)=2\\)</li><li>\\(f(\\pi/6)=2.60\\)</li><li>\\(f(\\pi/2)=0\\)</li><li>\\(\\max=\\tfrac{3\\sqrt3}2\\)</li><li>\\(\\min=0\\)</li></ul></div>"
+  },
+  "033ad6eea2d6": {
+    "en": "<p>\\(f'=-2\\sin t+2\\cos2t=-2\\sin t+2(1-2\\sin^2t)=-2(2\\sin t-1)(\\sin t+1)\\).</p><p>In \\([0,\\pi/2]\\): \\(\\sin t=\\frac12\\Rightarrow t=\\frac\\pi6\\).</p><p>\\(f(0)=2\\), \\(f(\\frac\\pi6)=\\sqrt3+\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{2}\\approx2.60\\), \\(f(\\frac\\pi2)=0\\).</p><p class=\"ans\">Max \\(f(\\frac\\pi6)=\\frac{3\\sqrt3}{2}\\); min \\(f(\\frac\\pi2)=0\\)</p>",
+    "my": "<p>\\(f'=-2\\sin t+2\\cos2t=-2\\sin t+2(1-2\\sin^2t)=-2(2\\sin t-1)(\\sin t+1)\\).</p><p>\\([0,\\pi/2]\\) အတွင်း— \\(\\sin t=\\frac12\\Rightarrow t=\\frac\\pi6\\)။</p><p>\\(f(0)=2\\), \\(f(\\frac\\pi6)=\\sqrt3+\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{2}\\approx2.60\\), \\(f(\\frac\\pi2)=0\\).</p><p class=\"ans\">max \\(f(\\frac\\pi6)=\\frac{3\\sqrt3}{2}\\)၊ min \\(f(\\frac\\pi2)=0\\)</p>"
+  },
+  "75726061aa42": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Chain rule on \\(\\sin2t\\) gives \\(2\\cos2t\\).",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\sin2t\\) တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) က \\(2\\cos2t\\) ကို ပေးသည်။"
+  },
+  "0b7486e767ec": {
+    "en": "Rewrite \\(\\cos2t=1-2\\sin^2t\\) so everything is in \\(\\sin t\\).",
+    "my": "အားလုံး \\(\\sin t\\) ဖြင့် ဖြစ်စေရန် \\(\\cos2t=1-2\\sin^2t\\) ကို ပြန်ရေးပါ။"
+  },
+  "fc29684c114d": {
+    "en": "It is a quadratic in \\(\\sin t\\); factor it.",
+    "my": "၎င်းသည် \\(\\sin t\\) ပါသော quadratic ဖြစ်သည်၊ factor ခွဲပါ။"
+  },
+  "de0573ea27a9": {
+    "en": "Factor it like \\(2u^2+u-1=(2u-1)(u+1)\\) with \\(u=\\sin t\\).",
+    "my": "\\(u=\\sin t\\) ဖြင့် \\(2u^2+u-1=(2u-1)(u+1)\\) ကဲ့သို့ factor ခွဲပါ။"
+  },
+  "1450530342e0": {
+    "en": "In \\([0,\\frac\\pi2]\\) only. (\\(\\sin t=-1\\) has no solution there.)",
+    "my": "\\([0,\\frac\\pi2]\\) အတွင်းတွင်သာ။ (\\(\\sin t=-1\\) သည် ထိုနေရာတွင် အဖြေ မရှိပါ။)"
+  },
+  "d9bf1963cf72": {
+    "en": "Find the absolute max and min of \\(f(x)=x^{-2}\\ln x\\) on \\([\\frac12,4]\\).",
+    "my": "\\([\\frac12,4]\\) ပေါ်တွင် \\(f(x)=x^{-2}\\ln x\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "3517a8eb7824": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Product rule on \\(x^{-2}\\cdot\\ln x\\).</p>\\[\\displaystyle f'=-2x^{-3}\\ln x+x^{-2}\\cdot\\frac1x\\]<p><strong>Step 2.</strong> Combine: \\(x^{-3}(1-2\\ln x)\\).</p>\\[\\displaystyle =\\frac{1-2\\ln x}{x^3}\\]<p><strong>Step 3.</strong> In the interval ✓.</p>\\[\\displaystyle 1-2\\ln x=0\\Rightarrow x=e^{1/2}=\\sqrt e\\approx1.65\\]<p><strong>Step 4.</strong> Evaluate. \\(\\ln\\sqrt e=\\frac12\\), \\((\\sqrt e)^2=e\\).</p>\\[\\begin{gathered}\\displaystyle f(\\tfrac12)=4\\ln\\tfrac12\\approx-2.77\\\\\\displaystyle f(\\sqrt e)=\\frac{1/2}{e}\\approx0.184\\\\\\displaystyle f(4)=\\frac{\\ln4}{16}\\approx0.087\\end{gathered}\\]<p><strong>Step 5.</strong> \\(4\\ln\\frac12=-4\\ln2\\).</p>\\[\\begin{gathered}\\displaystyle \\max=\\frac1{2e}\\\\\\displaystyle \\min=-4\\ln2\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(1/2)=-2.77\\)</li><li>\\(f(\\sqrt e)=0.184\\)</li><li>\\(f(4)=0.087\\)</li><li>\\(\\max=\\frac1{2e}\\)</li><li>\\(\\min=-4\\ln2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(x^{-2}\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။</p>\\[\\displaystyle f'=-2x^{-3}\\ln x+x^{-2}\\cdot\\frac1x\\]<p><strong>အဆင့် ၂။</strong> ပေါင်းပါ— \\(x^{-3}(1-2\\ln x)\\)။</p>\\[\\displaystyle =\\frac{1-2\\ln x}{x^3}\\]<p><strong>အဆင့် ၃။</strong> interval အတွင်း ✓။</p>\\[\\displaystyle 1-2\\ln x=0\\Rightarrow x=e^{1/2}=\\sqrt e\\approx1.65\\]<p><strong>အဆင့် ၄။</strong> တွက်ပါ။ \\(\\ln\\sqrt e=\\frac12\\)၊ \\((\\sqrt e)^2=e\\)။</p>\\[\\begin{gathered}\\displaystyle f(\\tfrac12)=4\\ln\\tfrac12\\approx-2.77\\\\\\displaystyle f(\\sqrt e)=\\frac{1/2}{e}\\approx0.184\\\\\\displaystyle f(4)=\\frac{\\ln4}{16}\\approx0.087\\end{gathered}\\]<p><strong>အဆင့် ၅။</strong> \\(4\\ln\\frac12=-4\\ln2\\).</p>\\[\\begin{gathered}\\displaystyle \\max=\\frac1{2e}\\\\\\displaystyle \\min=-4\\ln2\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(1/2)=-2.77\\)</li><li>\\(f(\\sqrt e)=0.184\\)</li><li>\\(f(4)=0.087\\)</li><li>\\(\\max=\\frac1{2e}\\)</li><li>\\(\\min=-4\\ln2\\)</li></ul></div>"
+  },
+  "01c71aceede6": {
+    "en": "<p>\\(f'=-2x^{-3}\\ln x+x^{-3}=\\dfrac{1-2\\ln x}{x^3}\\Rightarrow x=\\sqrt e\\approx1.65\\).</p><p>\\(f(\\frac12)=4\\ln\\frac12\\approx-2.77\\), \\(f(\\sqrt e)=\\frac{1/2}{e}\\approx0.184\\), \\(f(4)=\\frac{\\ln4}{16}\\approx0.087\\).</p><p class=\"ans\">Max \\(f(\\sqrt e)=\\frac{1}{2e}\\); min \\(f(\\frac12)=-4\\ln2\\)</p>",
+    "my": "<p>\\(f'=-2x^{-3}\\ln x+x^{-3}=\\dfrac{1-2\\ln x}{x^3}\\Rightarrow x=\\sqrt e\\approx1.65\\).</p><p>\\(f(\\frac12)=4\\ln\\frac12\\approx-2.77\\), \\(f(\\sqrt e)=\\frac{1/2}{e}\\approx0.184\\), \\(f(4)=\\frac{\\ln4}{16}\\approx0.087\\).</p><p class=\"ans\">max \\(f(\\sqrt e)=\\frac{1}{2e}\\)၊ min \\(f(\\frac12)=-4\\ln2\\)</p>"
+  },
+  "1db25be2ef0f": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. Product rule on \\(x^{-2}\\cdot\\ln x\\).",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(x^{-2}\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "fd9dc503a1f8": {
+    "en": "In the interval ✓.",
+    "my": "interval အတွင်း ✓။"
+  },
+  "f4c6f8af03ca": {
+    "en": "Evaluate. \\(\\ln\\sqrt e=\\frac12\\), \\((\\sqrt e)^2=e\\).",
+    "my": "တွက်ပါ။ \\(\\ln\\sqrt e=\\frac12\\)၊ \\((\\sqrt e)^2=e\\)။"
+  },
+  "00db22e85e83": {
+    "en": "Find the absolute max and min of \\(f(x)=\\ln(x^2+x+1)\\) on \\([-1,1]\\).",
+    "my": "\\([-1,1]\\) ပေါ်တွင် \\(f(x)=\\ln(x^2+x+1)\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "61635e758c59": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. \\(\\frac{u'}{u}\\). The bottom is never 0 (negative discriminant).</p>\\[\\displaystyle f'=\\frac{2x+1}{x^2+x+1}\\]<p><strong>Step 2.</strong> In \\([-1,1]\\) ✓.</p>\\[\\displaystyle 2x+1=0\\Rightarrow x=-\\tfrac12\\]<p><strong>Step 3.</strong> \\(\\frac14-\\frac12+1=\\frac34\\).</p>\\[\\begin{gathered}\\displaystyle f(-1)=\\ln1=0\\\\\\displaystyle f(-\\tfrac12)=\\ln\\tfrac34\\approx-0.288\\\\\\displaystyle f(1)=\\ln3\\approx1.10\\end{gathered}\\]<p><strong>Step 4.</strong> Compare.</p>\\[\\begin{gathered}\\displaystyle \\max=\\ln3\\\\\\displaystyle \\min=\\ln\\tfrac34\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(-1)=0\\)</li><li>\\(f(-1/2)=-0.288\\)</li><li>\\(f(1)=1.10\\)</li><li>\\(\\max=\\ln3\\)</li><li>\\(\\min=\\ln\\tfrac34\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\frac{u'}{u}\\)။ အောက်ပိုင်းသည် ဘယ်တော့မှ 0 မဖြစ်ပါ (discriminant အနုတ်)။</p>\\[\\displaystyle f'=\\frac{2x+1}{x^2+x+1}\\]<p><strong>အဆင့် ၂။</strong> \\([-1,1]\\) အတွင်း ✓။</p>\\[\\displaystyle 2x+1=0\\Rightarrow x=-\\tfrac12\\]<p><strong>အဆင့် ၃။</strong> \\(\\frac14-\\frac12+1=\\frac34\\).</p>\\[\\begin{gathered}\\displaystyle f(-1)=\\ln1=0\\\\\\displaystyle f(-\\tfrac12)=\\ln\\tfrac34\\approx-0.288\\\\\\displaystyle f(1)=\\ln3\\approx1.10\\end{gathered}\\]<p><strong>အဆင့် ၄။</strong> နှိုင်းယှဉ်ပါ။</p>\\[\\begin{gathered}\\displaystyle \\max=\\ln3\\\\\\displaystyle \\min=\\ln\\tfrac34\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(-1)=0\\)</li><li>\\(f(-1/2)=-0.288\\)</li><li>\\(f(1)=1.10\\)</li><li>\\(\\max=\\ln3\\)</li><li>\\(\\min=\\ln\\tfrac34\\)</li></ul></div>"
+  },
+  "3ea609cf2113": {
+    "en": "<p>\\(f'=\\frac{2x+1}{x^2+x+1}=0\\Rightarrow x=-\\frac12\\).</p><p>\\(f(-1)=\\ln1=0\\), \\(f(-\\frac12)=\\ln\\frac34\\approx-0.288\\), \\(f(1)=\\ln3\\approx1.10\\).</p><p class=\"ans\">Max \\(f(1)=\\ln3\\); min \\(f(-\\frac12)=\\ln\\frac34\\)</p>",
+    "my": "<p>\\(f'=\\frac{2x+1}{x^2+x+1}=0\\Rightarrow x=-\\frac12\\).</p><p>\\(f(-1)=\\ln1=0\\), \\(f(-\\frac12)=\\ln\\frac34\\approx-0.288\\), \\(f(1)=\\ln3\\approx1.10\\).</p><p class=\"ans\">max \\(f(1)=\\ln3\\)၊ min \\(f(-\\frac12)=\\ln\\frac34\\)</p>"
+  },
+  "fb532b0fb0e5": {
+    "en": "Closed Interval Method: the absolute max and min on \\([a,b]\\) can only happen at critical numbers inside the interval or at the two endpoints. Make a list and evaluate \\(f\\) at each. \\(\\frac{u'}{u}\\). The bottom is never 0 (negative discriminant).",
+    "my": "Closed Interval Method— \\([a,b]\\) ပေါ်ရှိ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min သည် interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များ သို့မဟုတ် အစွန်း နှစ်ခုတွင်သာ ဖြစ်နိုင်သည်။ စာရင်းပြုလုပ်ပြီး တစ်ခုစီတွင် \\(f\\) ကို တွက်ပါ။ \\(\\frac{u'}{u}\\)။ အောက်ပိုင်းသည် ဘယ်တော့မှ 0 မဖြစ်ပါ (discriminant အနုတ်)။"
+  },
+  "5a43e5b33e3f": {
+    "en": "In \\([-1,1]\\) ✓.",
+    "my": "\\([-1,1]\\) အတွင်း ✓။"
+  },
+  "e28ae3f1ab86": {
+    "en": "Forgetting the endpoints",
+    "my": "အစွန်းများကို မေ့ခြင်း"
+  },
+  "c6bf2e86db09": {
+    "en": "<p>On a closed interval, the absolute max or min is often at an endpoint (#55: the max is at \\(x=-2\\)).</p>",
+    "my": "<p>ပိတ် interval ပေါ်တွင် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) သို့မဟုတ် min သည် အစွန်းတွင် မကြာခဏ ဖြစ်သည် (#55— max သည် \\(x=-2\\) တွင်)။</p>"
+  },
+  "e41057c3ef62": {
+    "en": "Critical numbers outside the interval",
+    "my": "interval ပြင်ပရှိ critical number (အရေးပါသော ကိန်း) များ"
+  },
+  "fd9f37744379": {
+    "en": "<p>Only test critical numbers that lie inside \\([a,b]\\).</p>",
+    "my": "<p>\\([a,b]\\) အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များကိုသာ စစ်ပါ။</p>"
+  },
+  "fb98cb878397": {
+    "en": "Points not in the domain",
+    "my": "domain (သတ်မှတ်နယ်) အတွင်း မရှိသော အမှတ်များ"
+  },
+  "6fc12d5584a1": {
+    "en": "<p>Where \\(f'\\) is undefined only counts if \\(f\\) itself is defined there (#37: \\(x=\\frac12\\) doesn't count).</p>",
+    "my": "<p>\\(f'\\) မသတ်မှတ်ထားသည့်နေရာသည် ထိုနေရာတွင် \\(f\\) ကိုယ်တိုင် သတ်မှတ်ထားမှသာ ထည့်တွက်သည် (#37— \\(x=\\frac12\\) ကို မထည့်ပါ)။</p>"
+  },
+  "70c04638a86d": {
+    "en": "f′ = 0 means extreme",
+    "my": "f′ = 0 ဆိုလျှင် extreme ဖြစ်သည်"
+  },
+  "a869c5f88c53": {
+    "en": "<p>Not always: \\(x^3\\) has \\(f'(0)=0\\) and no extreme there.</p>",
+    "my": "<p>အမြဲ မဟုတ်ပါ— \\(x^3\\) တွင် \\(f'(0)=0\\) ရှိသော်လည်း ထိုနေရာတွင် extreme မရှိပါ။</p>"
+  }
+}

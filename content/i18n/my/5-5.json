@@ -1,0 +1,42 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "8491bb17dcdb": {
+    "en": "Find \\(\\displaystyle\\int2x(x^2+1)^5\\,dx\\).",
+    "my": "\\(\\displaystyle\\int2x(x^2+1)^5\\,dx\\) ကို ရှာပါ။"
+  },
+  "a947a76cb664": {
+    "en": "Find \\(\\displaystyle\\int x^2\\sqrt{x^3+1}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int x^2\\sqrt{x^3+1}\\,dx\\) ကို ရှာပါ။"
+  },
+  "05831f6e429e": {
+    "en": "Find \\(\\displaystyle\\int\\cos(3x)\\,dx\\) and \\(\\displaystyle\\int e^{5x}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int\\cos(3x)\\,dx\\) နှင့် \\(\\displaystyle\\int e^{5x}\\,dx\\) ကို ရှာပါ။"
+  },
+  "1964c219a192": {
+    "en": "Find \\(\\displaystyle\\int\\frac{\\ln x}{x}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int\\frac{\\ln x}{x}\\,dx\\) ကို ရှာပါ။"
+  },
+  "a1e3550c5f94": {
+    "en": "Find \\(\\displaystyle\\int\\frac{x}{x^2+4}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int\\frac{x}{x^2+4}\\,dx\\) ကို ရှာပါ။"
+  },
+  "e188ad9a7d14": {
+    "en": "Find \\(\\displaystyle\\int\\tan x\\,dx\\).",
+    "my": "\\(\\displaystyle\\int\\tan x\\,dx\\) ကို ရှာပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "8b5679e0e890": {
+    "en": "<p>\\(\\frac13\\sin3x+C\\) and \\(\\frac15e^{5x}+C\\).</p><p class=\"ans\">\\(\\tfrac13\\sin3x+C,\\ \\ \\tfrac15e^{5x}+C\\)</p>",
+    "my": "<p>\\(\\frac13\\sin3x+C\\) နှင့် \\(\\frac15e^{5x}+C\\)။</p><p class=\"ans\">\\(\\tfrac13\\sin3x+C,\\ \\ \\tfrac15e^{5x}+C\\)</p>"
+  },
+  "802953d7fba7": {
+    "en": "<p>\\(u=x^3+1\\), \\(du=3x^2dx\\), so \\(x^2dx=\\frac13du\\).</p>",
+    "my": "<p>\\(u=x^3+1\\)၊ \\(du=3x^2dx\\)၊ ထို့ကြောင့် \\(x^2dx=\\frac13du\\)။</p>"
+  }
+}

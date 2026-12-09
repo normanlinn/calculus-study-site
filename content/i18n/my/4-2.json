@@ -1,0 +1,118 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "13808d8eac09": {
+    "en": "Derivative of \\(x^3-x\\).",
+    "my": "\\(x^3-x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "40dc48645499": {
+    "en": "The Mean Value Theorem",
+    "my": "Mean Value Theorem (ပျမ်းမျှတန်ဖိုး သီအိုရီ)"
+  },
+  "747a41aa9005": {
+    "en": "Rolle's Theorem and the Mean Value Theorem: the ideas and the statements. Read-only for now: no practice set yet.",
+    "my": "Rolle's Theorem နှင့် Mean Value Theorem (ပျမ်းမျှတန်ဖိုး သီအိုရီ)— အယူအဆများနှင့် ဖော်ပြချက်များ။ လောလောဆယ် ဖတ်ရန်သာ— လေ့ကျင့်ခန်း မရှိသေးပါ။"
+  },
+  "43e1c6b8b430": {
+    "en": "<p class=\"callout\"><strong>Not on Quiz 5.</strong> §4.2 is “read only”. Skim it once; the idea explains <em>why</em> the tests in §4.3 work.</p>",
+    "my": "<p class=\"callout\"><strong>Quiz 5 တွင် မပါပါ။</strong> §4.2 သည် “ဖတ်ရန်သာ” ဖြစ်သည်။ တစ်ကြိမ် ဖတ်ကြည့်ပါ၊ ၎င်း၏ အယူအဆက §4.3 ရှိ စစ်ဆေးမှုများ <em>ဘာကြောင့်</em> အလုပ်ဖြစ်သည်ကို ရှင်းပြသည်။</p>"
+  },
+  "55cc1eb464af": {
+    "en": "<span class=\"tag\">Rolle's Theorem</span><p>If \\(f\\) is continuous on \\([a,b]\\), differentiable on \\((a,b)\\), and \\(f(a)=f(b)\\), then there is a \\(c\\) in \\((a,b)\\) with \\(f'(c)=0\\).</p><p class=\"note\">Same height at both ends ⇒ somewhere the tangent is flat.</p>",
+    "my": "<span class=\"tag\">Rolle's Theorem</span><p>\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ၊ \\((a,b)\\) ပေါ်တွင် differentiable ဖြစ်ပြီး \\(f(a)=f(b)\\) ဖြစ်လျှင် \\(f'(c)=0\\) ဖြစ်စေသော \\(c\\) တစ်ခု \\((a,b)\\) အတွင်း ရှိသည်။</p><p class=\"note\">အစွန်း နှစ်ဖက်စလုံးတွင် အမြင့် တူ ⇒ တစ်နေရာရာတွင် tangent (ထိမျဉ်း) ပြားသည်။</p>"
+  },
+  "20eec172a51b": {
+    "en": "<span class=\"tag\">Mean Value Theorem</span><p>If \\(f\\) is continuous on \\([a,b]\\) and differentiable on \\((a,b)\\), there is a \\(c\\) in \\((a,b)\\) with</p>\\[f'(c)=\\frac{f(b)-f(a)}{b-a}.\\]<p class=\"note\">Somewhere the instant slope equals the average slope.</p>",
+    "my": "<span class=\"tag\">Mean Value Theorem (ပျမ်းမျှတန်ဖိုး သီအိုရီ)</span><p>\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\((a,b)\\) ပေါ်တွင် differentiable ဖြစ်လျှင် \\((a,b)\\) အတွင်း၌ အောက်ပါအတိုင်း \\(c\\) တစ်ခု ရှိသည်—</p>\\[f'(c)=\\frac{f(b)-f(a)}{b-a}.\\]<p class=\"note\">တစ်နေရာရာတွင် ချက်ချင်း slope (လျှောစောက်) သည် ပျမ်းမျှ slope နှင့် ညီသည်။</p>"
+  },
+  "c3241814c0b7": {
+    "en": "<span class=\"tag\">Recipe</span><p>1) Check continuity and differentiability. 2) Work out the average slope \\(\\frac{f(b)-f(a)}{b-a}\\). 3) Set \\(f'(c)\\) equal to it and solve. 4) Keep only \\(c\\) strictly inside \\((a,b)\\).</p>",
+    "my": "<span class=\"tag\">နည်းလမ်း</span><p>၁) continuity (ပြတ်တောက်မှုမရှိခြင်း) နှင့် differentiability ကို စစ်ပါ။ ၂) ပျမ်းမျှ slope (လျှောစောက်) \\(\\frac{f(b)-f(a)}{b-a}\\) ကို တွက်ပါ။ ၃) \\(f'(c)\\) ကို ၎င်းနှင့် ညီအောင် ထား၍ ဖြေရှင်းပါ။ ၄) \\((a,b)\\) အတွင်း တင်းကြပ်စွာ ရှိသော \\(c\\) ကိုသာ ထားပါ။</p>"
+  },
+  "c622f38886d1": {
+    "en": "Verify that \\(f(x)=x^2-4x+1\\) satisfies Rolle's Theorem on \\([0,4]\\), then find every \\(c\\) it promises.",
+    "my": "\\(f(x)=x^2-4x+1\\) သည် \\([0,4]\\) ပေါ်တွင် Rolle's Theorem ကို ပြည့်မီကြောင်း စစ်ဆေးပြီး ၎င်း အာမခံသော \\(c\\) အားလုံးကို ရှာပါ။"
+  },
+  "d979a69e3c5c": {
+    "en": "<p>Check \\(f(0)\\) and \\(f(4)\\) first, then solve \\(f'(c)=0\\).</p>",
+    "my": "<p>\\(f(0)\\) နှင့် \\(f(4)\\) ကို အရင် စစ်ပြီး \\(f'(c)=0\\) ကို ဖြေရှင်းပါ။</p>"
+  },
+  "0e8db0d1769b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rolle needs equal heights at the ends. They match.</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f(4)=1\\end{gathered}\\]<p><strong>Step 2.</strong> Power rule. Polynomials are smooth, so the hypotheses hold.</p>\\[\\displaystyle f'(x)=2x-4\\]<p><strong>Step 3.</strong> Rolle promises a flat tangent. \\(2\\) lies inside \\((0,4)\\).</p>\\[\\displaystyle 2c-4=0\\ \\Rightarrow\\ c=2\\]<p><strong>What you found:</strong></p><ul><li>\\(f(a)=f(b)=1\\)</li><li>\\(c=2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Rolle သည် အစွန်းများတွင် အမြင့် တူရန် လိုသည်။ တူကြသည်။</p>\\[\\begin{gathered}\\displaystyle f(0)=1\\\\\\displaystyle f(4)=1\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ polynomial များသည် ချောမွေ့သဖြင့် ကြိုတင်လိုအပ်ချက်များ ပြည့်မီသည်။</p>\\[\\displaystyle f'(x)=2x-4\\]<p><strong>အဆင့် ၃။</strong> Rolle က ပြားသော tangent (ထိမျဉ်း) ကို အာမခံသည်။ \\(2\\) သည် \\((0,4)\\) အတွင်း ရှိသည်။</p>\\[\\displaystyle 2c-4=0\\ \\Rightarrow\\ c=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(a)=f(b)=1\\)</li><li>\\(c=2\\)</li></ul></div>"
+  },
+  "f31de199d3e2": {
+    "en": "<p>A polynomial is continuous and differentiable everywhere. \\(f(0)=1\\) and \\(f(4)=16-16+1=1\\), so the ends match. \\(f'(x)=2x-4=0\\Rightarrow x=2\\), which is in \\((0,4)\\).</p><p class=\"ans\">\\(c=2\\)</p>",
+    "my": "<p>polynomial သည် နေရာတိုင်းတွင် continuous (ပြတ်တောက်မှုမရှိသော) နှင့် differentiable ဖြစ်သည်။ \\(f(0)=1\\) နှင့် \\(f(4)=16-16+1=1\\)၊ ထို့ကြောင့် အစွန်းများ ကိုက်ညီသည်။ \\(f'(x)=2x-4=0\\Rightarrow x=2\\)၊ ၎င်းသည် \\((0,4)\\) အတွင်း ရှိသည်။</p><p class=\"ans\">\\(c=2\\)</p>"
+  },
+  "683e071db64f": {
+    "en": "Rolle needs equal heights at the ends. They match.",
+    "my": "Rolle သည် အစွန်းများတွင် အမြင့် တူရန် လိုသည်။ တူကြသည်။"
+  },
+  "6024cf212211": {
+    "en": "Power rule. Polynomials are smooth, so the hypotheses hold.",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ polynomial များသည် ချောမွေ့သဖြင့် ကြိုတင်လိုအပ်ချက်များ ပြည့်မီသည်။"
+  },
+  "908805b43365": {
+    "en": "Rolle promises a flat tangent. \\(2\\) lies inside \\((0,4)\\).",
+    "my": "Rolle က ပြားသော tangent (ထိမျဉ်း) ကို အာမခံသည်။ \\(2\\) သည် \\((0,4)\\) အတွင်း ရှိသည်။"
+  },
+  "da5e61c24240": {
+    "en": "Find every \\(c\\) that satisfies the Mean Value Theorem for \\(f(x)=x^3-x\\) on \\([0,2]\\).",
+    "my": "\\([0,2]\\) ပေါ်ရှိ \\(f(x)=x^3-x\\) အတွက် Mean Value Theorem (ပျမ်းမျှတန်ဖိုး သီအိုရီ) ကို ပြည့်မီသော \\(c\\) အားလုံးကို ရှာပါ။"
+  },
+  "30f9b09d720d": {
+    "en": "<p>Average slope first: \\(\\frac{f(2)-f(0)}{2-0}\\).</p>",
+    "my": "<p>ပျမ်းမျှ slope (လျှောစောက်) ကို အရင်— \\(\\frac{f(2)-f(0)}{2-0}\\)။</p>"
+  },
+  "2ae8b7567de2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> This is the slope of the secant line from end to end.</p>\\[\\displaystyle \\frac{f(2)-f(0)}{2-0}=\\frac{6-0}{2}=3\\]<p><strong>Step 2.</strong> Derivative of \\(x^3-x\\).</p>\\[\\displaystyle f'(c)=3c^2-1\\]<p><strong>Step 3.</strong> Set the instant slope equal to the average slope.</p>\\[\\displaystyle 3c^2-1=3\\ \\Rightarrow\\ c^2=\\tfrac43\\]<p><strong>Step 4.</strong> \\(-\\tfrac{2}{\\sqrt3}\\) is outside \\((0,2)\\), so throw it out.</p>\\[\\displaystyle c=\\tfrac{2}{\\sqrt3}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{avg slope}:\\ 3\\)</li><li>\\(c=2/\\sqrt3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ၎င်းသည် အစွန်းမှ အစွန်းသို့ secant line (ဖြတ်မျဉ်း) ၏ slope (လျှောစောက်) ဖြစ်သည်။</p>\\[\\displaystyle \\frac{f(2)-f(0)}{2-0}=\\frac{6-0}{2}=3\\]<p><strong>အဆင့် ၂။</strong> \\(x^3-x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။</p>\\[\\displaystyle f'(c)=3c^2-1\\]<p><strong>အဆင့် ၃။</strong> ချက်ချင်း slope (လျှောစောက်) ကို ပျမ်းမျှ slope နှင့် ညီအောင် ထားပါ။</p>\\[\\displaystyle 3c^2-1=3\\ \\Rightarrow\\ c^2=\\tfrac43\\]<p><strong>အဆင့် ၄။</strong> \\(-\\tfrac{2}{\\sqrt3}\\) သည် \\((0,2)\\) ပြင်ပတွင် ရှိသဖြင့် ပယ်ပါ။</p>\\[\\displaystyle c=\\tfrac{2}{\\sqrt3}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{avg slope}:\\ 3\\)</li><li>\\(c=2/\\sqrt3\\)</li></ul></div>"
+  },
+  "dcfa00501ad5": {
+    "en": "<p>\\(f(2)=6\\), \\(f(0)=0\\), so the average slope is \\(3\\). \\(f'(c)=3c^2-1=3\\Rightarrow c^2=\\tfrac43\\Rightarrow c=\\pm\\tfrac{2}{\\sqrt3}\\). Only the positive one is in \\((0,2)\\).</p><p class=\"ans\">\\(c=\\dfrac{2}{\\sqrt3}\\approx1.155\\)</p>",
+    "my": "<p>\\(f(2)=6\\)၊ \\(f(0)=0\\)၊ ထို့ကြောင့် ပျမ်းမျှ slope (လျှောစောက်) သည် \\(3\\) ဖြစ်သည်။ \\(f'(c)=3c^2-1=3\\Rightarrow c^2=\\tfrac43\\Rightarrow c=\\pm\\tfrac{2}{\\sqrt3}\\)။ အပေါင်း တစ်ခုတည်းသာ \\((0,2)\\) အတွင်း ရှိသည်။</p><p class=\"ans\">\\(c=\\dfrac{2}{\\sqrt3}\\approx1.155\\)</p>"
+  },
+  "f389b462321f": {
+    "en": "This is the slope of the secant line from end to end.",
+    "my": "၎င်းသည် အစွန်းမှ အစွန်းသို့ secant line (ဖြတ်မျဉ်း) ၏ slope (လျှောစောက်) ဖြစ်သည်။"
+  },
+  "cc4f0d6a1e30": {
+    "en": "Set the instant slope equal to the average slope.",
+    "my": "ချက်ချင်း slope (လျှောစောက်) ကို ပျမ်းမျှ slope နှင့် ညီအောင် ထားပါ။"
+  },
+  "2c8b92f8dbec": {
+    "en": "\\(-\\tfrac{2}{\\sqrt3}\\) is outside \\((0,2)\\), so throw it out.",
+    "my": "\\(-\\tfrac{2}{\\sqrt3}\\) သည် \\((0,2)\\) ပြင်ပတွင် ရှိသဖြင့် ပယ်ပါ။"
+  },
+  "a42b83cb70cb": {
+    "en": "Find the \\(c\\) promised by the MVT for \\(f(x)=\\sqrt{x}\\) on \\([0,4]\\).",
+    "my": "\\([0,4]\\) ပေါ်ရှိ \\(f(x)=\\sqrt{x}\\) အတွက် MVT အာမခံသော \\(c\\) ကို ရှာပါ။"
+  },
+  "35a5bb80ecf2": {
+    "en": "<p>\\(f'(x)=\\frac{1}{2\\sqrt x}\\). Set it equal to the average slope.</p>",
+    "my": "<p>\\(f'(x)=\\frac{1}{2\\sqrt x}\\)။ ၎င်းကို ပျမ်းမျှ slope (လျှောစောက်) နှင့် ညီအောင် ထားပါ။</p>"
+  },
+  "a89ae61b4170": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Average slope over the interval.</p>\\[\\displaystyle \\frac{\\sqrt4-\\sqrt0}{4-0}=\\frac12\\]<p><strong>Step 2.</strong> \\(\\sqrt x\\) is continuous on \\([0,4]\\) and differentiable on \\((0,4)\\), which is all the MVT needs.</p>\\[\\displaystyle \\frac{1}{2\\sqrt c}=\\frac12\\]<p><strong>Step 3.</strong> Cross-multiply.</p>\\[\\displaystyle \\sqrt c=1\\ \\Rightarrow\\ c=1\\]<p><strong>What you found:</strong></p><ul><li>\\(c=1\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> interval ပေါ်ရှိ ပျမ်းမျှ slope (လျှောစောက်) ။</p>\\[\\displaystyle \\frac{\\sqrt4-\\sqrt0}{4-0}=\\frac12\\]<p><strong>အဆင့် ၂။</strong> \\(\\sqrt x\\) သည် \\([0,4]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\((0,4)\\) ပေါ်တွင် differentiable ဖြစ်သည်၊ MVT လိုအပ်သည်မှာ ဤမျှသာ။</p>\\[\\displaystyle \\frac{1}{2\\sqrt c}=\\frac12\\]<p><strong>အဆင့် ၃။</strong> ကန့်လန့်ဖြတ် မြှောက်ပါ။</p>\\[\\displaystyle \\sqrt c=1\\ \\Rightarrow\\ c=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(c=1\\)</li></ul></div>"
+  },
+  "c0a828dd1373": {
+    "en": "<p>Average slope \\(\\frac{2-0}{4}=\\frac12\\). \\(\\frac{1}{2\\sqrt c}=\\frac12\\Rightarrow\\sqrt c=1\\Rightarrow c=1\\).</p><p class=\"ans\">\\(c=1\\)</p>",
+    "my": "<p>ပျမ်းမျှ slope (လျှောစောက်) \\(\\frac{2-0}{4}=\\frac12\\)။ \\(\\frac{1}{2\\sqrt c}=\\frac12\\Rightarrow\\sqrt c=1\\Rightarrow c=1\\)။</p><p class=\"ans\">\\(c=1\\)</p>"
+  },
+  "463199b9f391": {
+    "en": "Average slope over the interval.",
+    "my": "interval ပေါ်ရှိ ပျမ်းမျှ slope (လျှောစောက်) ။"
+  },
+  "4d64a6b2c863": {
+    "en": "\\(\\sqrt x\\) is continuous on \\([0,4]\\) and differentiable on \\((0,4)\\), which is all the MVT needs.",
+    "my": "\\(\\sqrt x\\) သည် \\([0,4]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ပြီး \\((0,4)\\) ပေါ်တွင် differentiable ဖြစ်သည်၊ MVT လိုအပ်သည်မှာ ဤမျှသာ။"
+  },
+  "022b1bb49956": {
+    "en": "Cross-multiply.",
+    "my": "ကန့်လန့်ဖြတ် မြှောက်ပါ။"
+  }
+}

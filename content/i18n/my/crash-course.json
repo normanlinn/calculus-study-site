@@ -1,0 +1,94 @@
+{
+  "cae883fdb2f7": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin 5x}{x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin 5x}{x}\\) ကို ရှာပါ။"
+  },
+  "0935c81a44c2": {
+    "en": "<p class=\"ans\">\\(x=1\\) and \\(x=3\\)</p>",
+    "my": "<p class=\"ans\">\\(x=1\\) နှင့် \\(x=3\\)</p>"
+  },
+  "001a095a62b1": {
+    "en": "<p class=\"ans\">\\(x=0\\) and \\(x=2\\)</p>",
+    "my": "<p class=\"ans\">\\(x=0\\) နှင့် \\(x=2\\)</p>"
+  },
+  "616f14c1500e": {
+    "en": "Use the definition to find \\(f'(x)\\) for \\(f(x)=x^2-3x\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=x^2-3x\\) အတွက် \\(f'(x)\\) ကို ရှာပါ။"
+  },
+  "a9ac0ae84170": {
+    "en": "Differentiate \\(y=3\\sqrt x-\\dfrac{4}{x^2}+5\\).",
+    "my": "\\(y=3\\sqrt x-\\dfrac{4}{x^2}+5\\) ကို differentiate လုပ်ပါ။"
+  },
+  "acdcdb0a5f6d": {
+    "en": "Differentiate \\(y=\\dfrac{x^2+1}{x-3}\\).",
+    "my": "\\(y=\\dfrac{x^2+1}{x-3}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "41b7d56a9099": {
+    "en": "Differentiate \\(y=x^2\\sin x\\).",
+    "my": "\\(y=x^2\\sin x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5bc88dfca5d1": {
+    "en": "Product rule.",
+    "my": "product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "54650da61764": {
+    "en": "Differentiate \\(y=\\sin^2(3x)\\).",
+    "my": "\\(y=\\sin^2(3x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "9d67e64c3d16": {
+    "en": "Differentiate \\(y=\\ln(x^2+1)+\\tan^{-1}(2x)\\).",
+    "my": "\\(y=\\ln(x^2+1)+\\tan^{-1}(2x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "3310edbaef00": {
+    "en": "Differentiate \\(y=x^x\\).",
+    "my": "\\(y=x^x\\) ကို differentiate လုပ်ပါ။"
+  },
+  "78fe4a525991": {
+    "en": "Power rule on each term.",
+    "my": "term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "7bc74b6350b6": {
+    "en": "Plug in \\(x=2\\), \\(dx=0.1\\).",
+    "my": "\\(x=2\\)၊ \\(dx=0.1\\) ကို အစားသွင်းပါ။"
+  },
+  "1ba10b9e4c28": {
+    "en": "Differentiate \\(y=\\cosh(3x)+\\tanh(x^2)\\).",
+    "my": "\\(y=\\cosh(3x)+\\tanh(x^2)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "c8ddac19b6db": {
+    "en": "\\((\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\) with \\(u=x^2\\).",
+    "my": "\\(u=x^2\\) ဖြင့် \\((\\tanh u)'=\\operatorname{sech}^2u\\cdot u'\\)။"
+  },
+  "2138ee679d85": {
+    "en": "Derivative of \\(3x\\).",
+    "my": "\\(3x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ။"
+  },
+  "274d861ac633": {
+    "en": "Divide.",
+    "my": "စားပါ။"
+  },
+  "b66f722cf9c0": {
+    "en": "Simplify.",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "8bdfb7da370c": {
+    "en": "Solve.",
+    "my": "ဖြေရှင်းပါ။"
+  },
+  "a58cfe6e5865": {
+    "en": "Find the critical numbers of \\(f(x)=x^3-6x^2+9x+1\\).",
+    "my": "\\(f(x)=x^3-6x^2+9x+1\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "1fdd51638c8b": {
+    "en": "Find the absolute max and min of \\(f(x)=x^3-6x^2+9x+1\\) on \\([-1,4]\\).",
+    "my": "\\([-1,4]\\) ပေါ်တွင် \\(f(x)=x^3-6x^2+9x+1\\) ၏ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ကို ရှာပါ။"
+  },
+  "7c5bdd5370fa": {
+    "en": "Find the critical numbers of \\(f(x)=x^{2/3}(x-5)\\).",
+    "my": "\\(f(x)=x^{2/3}(x-5)\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "329490c4b838": {
+    "en": "Use a linear approximation to estimate \\(\\sqrt{4.1}\\).",
+    "my": "\\(\\sqrt{4.1}\\) ကို ခန့်မှန်းရန် linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို သုံးပါ။"
+  }
+}

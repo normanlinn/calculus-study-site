@@ -1,0 +1,386 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "1bf618fd138d": {
+    "en": "Expand.",
+    "my": "ဖြန့်ပါ။"
+  },
+  "0c4b67907dd4": {
+    "en": "Factor out \\(h\\) and cancel.",
+    "my": "\\(h\\) ကို factor ထုတ်ပြီး ချေပါ။"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "d31b63d011f4": {
+    "en": "The Derivative as a Function",
+    "my": "function (ဖန်ရှင်) တစ်ခုအဖြစ် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)"
+  },
+  "065ea08413bc": {
+    "en": "The slope of the tangent line at every point, collected into a brand-new function.",
+    "my": "အမှတ်တိုင်းရှိ tangent line (ထိမျဉ်း) ၏ slope (လျှောစောက်) များကို စုစည်း၍ function (ဖန်ရှင်) အသစ်တစ်ခု ဖြစ်လာခြင်း။"
+  },
+  "6ce70ec1782b": {
+    "en": "<p>In §2.7 you found the slope at <em>one</em> point \\(a\\). Now let the point move. For every \\(x\\), the slope of the tangent line to \\(y=f(x)\\) is a number, so the slopes themselves form a function, written \\(f'\\):</p>\n    \\[f'(x) = \\lim_{h\\to 0} \\frac{f(x+h)-f(x)}{h}\\]\n    <p>The fraction is the slope of a <strong>secant line</strong> through two points on the curve, a horizontal distance \\(h\\) apart. As \\(h\\to 0\\), the second point slides into the first and the secant becomes the <strong>tangent</strong>. Try it in the first lab.</p>",
+    "my": "<p>§2.7 တွင် <em>အမှတ်တစ်ခုတည်း</em> \\(a\\) ရှိ slope (လျှောစောက်) ကို ရှာခဲ့သည်။ ယခု အမှတ်ကို ရွှေ့ကြည့်ပါ။ \\(x\\) တိုင်းအတွက် \\(y=f(x)\\) ၏ tangent line (ထိမျဉ်း) slope သည် ကိန်းတစ်ခု ဖြစ်သဖြင့် slope များ ကိုယ်တိုင်က function (ဖန်ရှင်) တစ်ခု ဖြစ်လာပြီး \\(f'\\) ဟု ရေးသည်—</p>\n    \\[f'(x) = \\lim_{h\\to 0} \\frac{f(x+h)-f(x)}{h}\\]\n    <p>ဤအပိုင်းကိန်းသည် မျဉ်းကွေးပေါ်ရှိ ရေပြင်ညီ အကွာအဝေး \\(h\\) ခြားသော အမှတ်နှစ်ခုကို ဖြတ်သွားသည့် <strong>secant line (ဖြတ်မျဉ်း)</strong> ၏ slope (လျှောစောက်) ဖြစ်သည်။ \\(h\\to 0\\) ဖြစ်လာသည်နှင့်အမျှ ဒုတိယအမှတ်သည် ပထမအမှတ်ထဲ လျှောဝင်သွားပြီး secant သည် <strong>tangent (ထိမျဉ်း)</strong> ဖြစ်လာသည်။ ပထမ lab တွင် စမ်းကြည့်ပါ။</p>"
+  },
+  "18b5e88ea877": {
+    "en": "<div class=\"lab-head\"><h4>Secant → tangent</h4><span class=\"tag\">Lab 1 · drag the sliders</span></div>\n<canvas aria-label=\"Graph of f(x) = 0.25x³ − x + 1 with a secant line and the tangent line\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"sec-a\">point a <input id=\"sec-a\" max=\"3\" min=\"-3\" step=\"0.01\" type=\"range\" value=\"1\"/></label>\n<label for=\"sec-h\">gap h <input id=\"sec-h\" max=\"2\" min=\"-2\" step=\"0.01\" type=\"range\" value=\"1.5\"/></label>\n<button id=\"sec-anim\" type=\"button\">Animate h → 0</button>\n</div>\n<div class=\"readout\">\n<div>f(x) = 0.25x³ − x + 1<b class=\"c-f\" id=\"sec-pt\">a = 1</b></div>\n<div>secant slope [f(a+h) − f(a)] / h<b class=\"c-t\" id=\"sec-m\">–</b></div>\n<div>true slope f′(a) = 0.75a² − 1<b class=\"c-d\" id=\"sec-d\">–</b></div>\n</div>\n<p class=\"note\">Watch the secant slope approach f′(a) as h shrinks, from either side (h &gt; 0 or h &lt; 0). That limit is the derivative.</p>",
+    "my": "<div class=\"lab-head\"><h4>secant (ဖြတ်မျဉ်း) → tangent (ထိမျဉ်း)</h4><span class=\"tag\">Lab 1 · slider များကို ဆွဲပါ</span></div>\n<canvas aria-label=\"Graph of f(x) = 0.25x³ − x + 1 with a secant line and the tangent line\" class=\"tall\"></canvas>\n<div class=\"controls\">\n<label for=\"sec-a\">အမှတ် a <input id=\"sec-a\" max=\"3\" min=\"-3\" step=\"0.01\" type=\"range\" value=\"1\"/></label> <label for=\"sec-h\">ကွာဟချက် h <input id=\"sec-h\" max=\"2\" min=\"-2\" step=\"0.01\" type=\"range\" value=\"1.5\"/></label> <button id=\"sec-anim\" type=\"button\">h → 0 လှုပ်ရှားပြပါ</button>\n</div>\n<div class=\"readout\">\n<div>f(x) = 0.25x³ − x + 1<b class=\"c-f\" id=\"sec-pt\">a = 1</b></div>\n<div>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) [f(a+h) − f(a)] / h<b class=\"c-t\" id=\"sec-m\">–</b></div>\n<div>အမှန် slope (လျှောစောက်) f′(a) = 0.75a² − 1<b class=\"c-d\" id=\"sec-d\">–</b></div>\n</div>\n<p class=\"note\">h ကျုံ့လာသည်နှင့်အမျှ secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) သည် ဘက်နှစ်ဖက်စလုံးမှ (h &gt; 0 သို့မဟုတ် h &lt; 0) f′(a) သို့ ချဉ်းကပ်လာသည်ကို ကြည့်ပါ။ ထို limit (ကန့်သတ်တန်ဖိုး) သည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>"
+  },
+  "3e3213fa89e2": {
+    "en": "Reading f′ off the graph of f",
+    "my": "f ၏ ဂရပ်မှ f′ ကို ဖတ်ခြင်း"
+  },
+  "c21e9e358f65": {
+    "en": "<p>Exercises 1–14 ask you to sketch \\(f'\\) from a picture of \\(f\\). You never need a formula. Just ask, at each \\(x\\): <em>how steep is \\(f\\), and is it going up or down?</em></p>\n<ul class=\"steps\">\n<li>Where \\(f\\) has a <strong>peak or valley</strong> (horizontal tangent), \\(f'=0\\): the \\(f'\\) graph crosses the x-axis.</li>\n<li>Where \\(f\\) is <strong>increasing</strong>, \\(f'&gt;0\\) (above the axis). Where \\(f\\) is <strong>decreasing</strong>, \\(f'\\lt 0\\) (below).</li>\n<li>Where \\(f\\) is <strong>steepest</strong>, \\(|f'|\\) is largest.</li>\n<li>Where \\(f\\) is a straight line, \\(f'\\) is a constant (a flat segment).</li>\n</ul>",
+    "my": "<p>လေ့ကျင့်ခန်း ၁–၁၄ တွင် \\(f\\) ၏ ပုံမှ \\(f'\\) ကို ပုံကြမ်းဆွဲခိုင်းသည်။ ပုံသေနည်း မလိုပါ။ \\(x\\) တစ်ခုစီတွင် မေးရုံသာ— <em>\\(f\\) သည် ဘယ်လောက် မတ်စောက်သနည်း၊ တက်နေသလား ကျနေသလား။</em></p>\n<ul class=\"steps\">\n<li>\\(f\\) တွင် <strong>အထွတ် သို့မဟုတ် ချိုင့်</strong> (ရေပြင်ညီ tangent (ထိမျဉ်း)) ရှိသည့်နေရာတွင် \\(f'=0\\)— \\(f'\\) ဂရပ်သည် x-ဝင်ရိုးကို ဖြတ်သည်။</li>\n<li>\\(f\\) <strong>တက်နေ</strong>သည့်နေရာတွင် \\(f'&gt;0\\) (ဝင်ရိုးအထက်)။ \\(f\\) <strong>ကျနေ</strong>သည့်နေရာတွင် \\(f'\\lt 0\\) (အောက်)။</li>\n<li>\\(f\\) <strong>အမတ်စောက်ဆုံး</strong>ဖြစ်သည့်နေရာတွင် \\(|f'|\\) အကြီးဆုံး ဖြစ်သည်။</li>\n<li>\\(f\\) မျဉ်းဖြောင့် ဖြစ်သည့်နေရာတွင် \\(f'\\) သည် ကိန်းသေ (အပြားအပိုင်း) ဖြစ်သည်။</li>\n</ul>"
+  },
+  "bcc976d26862": {
+    "en": "<div class=\"lab-head\"><h4>Build f′ point by point</h4><span class=\"tag\">Lab 2 · drag on the top graph</span></div>\n<div class=\"controls\">\n<label for=\"tr-fn\">function\n        <select id=\"tr-fn\">\n<option value=\"cubic\">x³ − 3x</option>\n<option value=\"sin\">sin x</option>\n<option value=\"abs\">|x| (corner)</option>\n<option value=\"cbrt\">∛x (vertical tangent)</option>\n<option value=\"jump\">jump (discontinuous)</option>\n</select>\n</label>\n<label for=\"tr-x\">x <input id=\"tr-x\" max=\"3\" min=\"-3\" step=\"0.01\" type=\"range\" value=\"-2\"/></label>\n<button id=\"tr-anim\" type=\"button\">Sweep</button>\n</div>\n<canvas aria-label=\"Graph of f with tangent line at x\" class=\"short\" id=\"tr-top\"></canvas>\n<canvas aria-label=\"Graph of f prime traced up to x\" class=\"short\" id=\"tr-bot\"></canvas>\n<div class=\"readout\">\n<div>x<b id=\"tr-xv\">–</b></div>\n<div>slope of tangent = f′(x)<b class=\"c-d\" id=\"tr-m\">–</b></div>\n<div>differentiable here?<b id=\"tr-ok\">–</b></div>\n</div>\n<p class=\"note\" id=\"tr-note\"></p>",
+    "my": "<div class=\"lab-head\"><h4>f′ ကို အမှတ်တစ်ခုချင်း တည်ဆောက်ပါ</h4><span class=\"tag\">Lab 2 · အပေါ်ဂရပ်ပေါ်တွင် ဆွဲပါ</span></div>\n<div class=\"controls\">\n<label for=\"tr-fn\">function (ဖန်ရှင်) <select id=\"tr-fn\"> <option value=\"cubic\">x³ − 3x</option> <option value=\"sin\">sin x</option> <option value=\"abs\">|x| (ထောင့်)</option> <option value=\"cbrt\">∛x (ဒေါင်လိုက် tangent (ထိမျဉ်း))</option> <option value=\"jump\">ခုန် (discontinuous)</option> </select> </label> <label for=\"tr-x\">x <input id=\"tr-x\" max=\"3\" min=\"-3\" step=\"0.01\" type=\"range\" value=\"-2\"/></label> <button id=\"tr-anim\" type=\"button\">ဖြတ်ပြပါ</button>\n</div>\n<canvas aria-label=\"Graph of f with tangent line at x\" class=\"short\" id=\"tr-top\"></canvas>\n<canvas aria-label=\"Graph of f prime traced up to x\" class=\"short\" id=\"tr-bot\"></canvas>\n<div class=\"readout\">\n<div>x<b id=\"tr-xv\">–</b></div>\n<div>tangent (ထိမျဉ်း) slope (လျှောစောက်) = f′(x)<b class=\"c-d\" id=\"tr-m\">–</b></div>\n<div>ဤနေရာတွင် differentiable ဖြစ်သလား<b id=\"tr-ok\">–</b></div>\n</div>\n<p class=\"note\" id=\"tr-note\"></p>"
+  },
+  "4a7f6f411196": {
+    "en": "When is f not differentiable?",
+    "my": "f သည် ဘယ်အချိန်တွင် differentiable မဖြစ်သနည်း"
+  },
+  "95e31783bf87": {
+    "en": "<span class=\"tag\">Corner</span><p>Left slope ≠ right slope. Example: \\(|x|\\) at 0 (slopes −1 and +1).</p>",
+    "my": "<span class=\"tag\">ထောင့်</span><p>ဘယ် slope (လျှောစောက်) ≠ ညာ slope ။ ဥပမာ— 0 တွင် \\(|x|\\) (slope −1 နှင့် +1)။</p>"
+  },
+  "ffe017636d2b": {
+    "en": "<span class=\"tag\">Discontinuity</span><p>A jump or hole. <strong>Theorem 4:</strong> differentiable ⇒ continuous, so not continuous ⇒ not differentiable.</p>",
+    "my": "<span class=\"tag\">discontinuity (ပြတ်တောက်မှု)</span><p>ခုန်ခြင်း သို့မဟုတ် အပေါက်။ <strong>Theorem 4—</strong> differentiable ⇒ continuous (ပြတ်တောက်မှုမရှိသော) ၊ ထို့ကြောင့် continuous မဟုတ် ⇒ differentiable မဟုတ်။</p>"
+  },
+  "5cfcf6e6fb4a": {
+    "en": "<span class=\"tag\">Vertical tangent</span><p>The slope blows up: \\(|f'(x)|\\to\\infty\\). Example: \\(\\sqrt[3]{x}\\) at 0.</p>",
+    "my": "<span class=\"tag\">ဒေါင်လိုက် tangent (ထိမျဉ်း)</span><p>slope (လျှောစောက်) အဆုံးမရှိ ကြီးသွားသည်— \\(|f'(x)|\\to\\infty\\)။ ဥပမာ— 0 တွင် \\(\\sqrt[3]{x}\\)။</p>"
+  },
+  "077471f1949f": {
+    "en": "<span class=\"tag\">Careful</span><p>Continuous does <strong>not</strong> imply differentiable. \\(|x|\\) is continuous at 0 but has a corner.</p>",
+    "my": "<span class=\"tag\">သတိ</span><p>continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ခြင်းက differentiable ဖြစ်ကြောင်း <strong>မဆိုလို</strong>ပါ။ \\(|x|\\) သည် 0 တွင် continuous ဖြစ်သော်လည်း ထောင့် ရှိသည်။</p>"
+  },
+  "5e675083f065": {
+    "en": "Notation and higher derivatives",
+    "my": "သင်္ကေတများနှင့် အဆင့်မြင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "72bc63a21d9d": {
+    "en": "<span class=\"tag\">Same thing, many names</span><p>\\(f'(x) = y' = \\dfrac{dy}{dx} = \\dfrac{df}{dx} = \\dfrac{d}{dx}f(x) = Df(x)\\)</p>",
+    "my": "<span class=\"tag\">အရာတစ်ခုတည်း၊ နာမည်အမျိုးမျိုး</span><p>\\(f'(x) = y' = \\dfrac{dy}{dx} = \\dfrac{df}{dx} = \\dfrac{d}{dx}f(x) = Df(x)\\)</p>"
+  },
+  "71036415d501": {
+    "en": "<span class=\"tag\">Second derivative</span><p>\\(f''=(f')'\\), \\(\\dfrac{d^2y}{dx^2}\\). If \\(s(t)\\) is position: \\(v=s'\\), \\(a=v'=s''\\), jerk \\(j=s'''\\).</p>",
+    "my": "<span class=\"tag\">ဒုတိယ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</span><p>\\(f''=(f')'\\)၊ \\(\\dfrac{d^2y}{dx^2}\\)။ \\(s(t)\\) သည် တည်နေရာ ဖြစ်လျှင်— \\(v=s'\\)၊ \\(a=v'=s''\\)၊ jerk \\(j=s'''\\)။</p>"
+  },
+  "fe70215ed50b": {
+    "en": "<span class=\"tag\">Domain of f′</span><p>\\(f'\\) can have a <em>smaller</em> domain than \\(f\\). \\(\\sqrt{x}\\): domain \\([0,\\infty)\\), but \\(f'(x)=\\frac1{2\\sqrt x}\\) only on \\((0,\\infty)\\).</p>",
+    "my": "<span class=\"tag\">f′ ၏ domain (သတ်မှတ်နယ်)</span><p>\\(f'\\) ၏ domain (သတ်မှတ်နယ်) သည် \\(f\\) ထက် <em>ငယ်</em>နိုင်သည်။ \\(\\sqrt{x}\\)— domain \\([0,\\infty)\\)၊ သို့သော် \\(f'(x)=\\frac1{2\\sqrt x}\\) သည် \\((0,\\infty)\\) ပေါ်တွင်သာ။</p>"
+  },
+  "88ff1e60682e": {
+    "en": "Worked examples",
+    "my": "တွက်ပြထားသော ဥပမာများ"
+  },
+  "f5fc050d519e": {
+    "en": "Example · definition with a square root (Stewart Ex. 3 style)",
+    "my": "ဥပမာ · square root ပါသော အဓိပ္ပာယ်ဖွင့်ဆိုချက် (Stewart Ex. 3 ပုံစံ)"
+  },
+  "e8ddd44b30d8": {
+    "en": "<p>Find \\(f'(x)\\) for \\(f(x)=\\sqrt{x}\\) using the definition. State the domain of \\(f'\\).</p>\n<ol class=\"steps\">\n<li>Write the difference quotient: \\(\\dfrac{\\sqrt{x+h}-\\sqrt{x}}{h}\\).</li>\n<li>Plugging in \\(h=0\\) gives \\(\\frac00\\). <span class=\"why\">For square roots, multiply by the conjugate.</span><br/>\\(\\dfrac{\\sqrt{x+h}-\\sqrt{x}}{h}\\cdot\\dfrac{\\sqrt{x+h}+\\sqrt{x}}{\\sqrt{x+h}+\\sqrt{x}} = \\dfrac{(x+h)-x}{h(\\sqrt{x+h}+\\sqrt{x})}\\)</li>\n<li>The \\(x\\)'s cancel, leaving \\(\\dfrac{h}{h(\\sqrt{x+h}+\\sqrt x)} = \\dfrac{1}{\\sqrt{x+h}+\\sqrt x}\\). The \\(h\\) cancels.</li>\n<li>Now let \\(h\\to0\\): \\(f'(x)=\\dfrac{1}{2\\sqrt x}\\).</li>\n<li>Domain of \\(f'\\): \\((0,\\infty)\\). At \\(x=0\\) we would divide by zero (vertical tangent).</li>\n</ol>",
+    "my": "<p>အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=\\sqrt{x}\\) အတွက် \\(f'(x)\\) ကို ရှာပါ။ \\(f'\\) ၏ domain (သတ်မှတ်နယ်) ကို ဖော်ပြပါ။</p>\n<ol class=\"steps\">\n<li>difference quotient ကို ရေးပါ— \\(\\dfrac{\\sqrt{x+h}-\\sqrt{x}}{h}\\)။</li>\n<li>\\(h=0\\) အစားသွင်းလျှင် \\(\\frac00\\) ရသည်။ <span class=\"why\">square root များအတွက် conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ။</span><br/>\\(\\dfrac{\\sqrt{x+h}-\\sqrt{x}}{h}\\cdot\\dfrac{\\sqrt{x+h}+\\sqrt{x}}{\\sqrt{x+h}+\\sqrt{x}} = \\dfrac{(x+h)-x}{h(\\sqrt{x+h}+\\sqrt{x})}\\)</li>\n<li>\\(x\\) များ ချေပျက်ပြီး \\(\\dfrac{h}{h(\\sqrt{x+h}+\\sqrt x)} = \\dfrac{1}{\\sqrt{x+h}+\\sqrt x}\\) ကျန်သည်။ \\(h\\) ချေပျက်သည်။</li>\n<li>ယခု \\(h\\to0\\) ဖြစ်စေပါ— \\(f'(x)=\\dfrac{1}{2\\sqrt x}\\)။</li>\n<li>\\(f'\\) ၏ domain (သတ်မှတ်နယ်)— \\((0,\\infty)\\)။ \\(x=0\\) တွင် သုညဖြင့် စားရမည် (ဒေါင်လိုက် tangent (ထိမျဉ်း))။</li>\n</ol>"
+  },
+  "abf5bdcd72ec": {
+    "en": "Example · definition with a fraction (Stewart Ex. 4 style)",
+    "my": "ဥပမာ · အပိုင်းကိန်း ပါသော အဓိပ္ပာယ်ဖွင့်ဆိုချက် (Stewart Ex. 4 ပုံစံ)"
+  },
+  "83b320c552af": {
+    "en": "<p>Find \\(f'(x)\\) for \\(f(x)=\\dfrac{1-x}{2+x}\\).</p>\n<ol class=\"steps\">\n<li>\\(\\dfrac{f(x+h)-f(x)}{h} = \\dfrac{1}{h}\\left[\\dfrac{1-x-h}{2+x+h}-\\dfrac{1-x}{2+x}\\right]\\)</li>\n<li><span class=\"why\">Fractions: combine over a common denominator.</span> Numerator: \\((1-x-h)(2+x)-(1-x)(2+x+h)\\).</li>\n<li>Expand: \\((2 - x - 2h - x^2 - xh) - (2 - x + h - x^2 - xh) = -3h\\).</li>\n<li>So the quotient is \\(\\dfrac{-3h}{h(2+x+h)(2+x)} = \\dfrac{-3}{(2+x+h)(2+x)}\\).</li>\n<li>Let \\(h\\to0\\): \\(f'(x) = \\dfrac{-3}{(2+x)^2}\\). Domain: \\(x\\neq-2\\).</li>\n</ol>",
+    "my": "<p>\\(f(x)=\\dfrac{1-x}{2+x}\\) အတွက် \\(f'(x)\\) ကို ရှာပါ။</p>\n<ol class=\"steps\">\n<li>\\(\\dfrac{f(x+h)-f(x)}{h} = \\dfrac{1}{h}\\left[\\dfrac{1-x-h}{2+x+h}-\\dfrac{1-x}{2+x}\\right]\\)</li>\n<li><span class=\"why\">အပိုင်းကိန်းများ— ပိုင်းခြေတူဖြင့် ပေါင်းပါ။</span> numerator (ပိုင်းဝေ)— \\((1-x-h)(2+x)-(1-x)(2+x+h)\\)။</li>\n<li>ဖြန့်ပါ— \\((2 - x - 2h - x^2 - xh) - (2 - x + h - x^2 - xh) = -3h\\)။</li>\n<li>ထို့ကြောင့် quotient သည် \\(\\dfrac{-3h}{h(2+x+h)(2+x)} = \\dfrac{-3}{(2+x+h)(2+x)}\\) ဖြစ်သည်။</li>\n<li>\\(h\\to0\\) ဖြစ်စေပါ— \\(f'(x) = \\dfrac{-3}{(2+x)^2}\\)။ domain (သတ်မှတ်နယ်)— \\(x\\neq-2\\)။</li>\n</ol>"
+  },
+  "190d5b1bbc3a": {
+    "en": "Use the definition to find \\(f'(x)\\) for \\(f(x)=3x-8\\). State the domains of \\(f\\) and \\(f'\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=3x-8\\) အတွက် \\(f'(x)\\) ကို ရှာပါ။ \\(f\\) နှင့် \\(f'\\) ၏ domain (သတ်မှတ်နယ်) များကို ဖော်ပြပါ။"
+  },
+  "92c375779ec3": {
+    "en": "<p>\\(f(x+h)=3(x+h)-8\\). Subtract \\(f(x)\\) and see what survives.</p>",
+    "my": "<p>\\(f(x+h)=3(x+h)-8\\)။ \\(f(x)\\) ကို နုတ်ပြီး ဘာကျန်သည်ကို ကြည့်ပါ။</p>"
+  },
+  "2fe6cbfab7b2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Plug into the definition.</p>\\[\\displaystyle \\frac{f(x+h)-f(x)}{h}=\\frac{[3(x+h)-8]-[3x-8]}{h}\\]<p><strong>Step 2.</strong> Everything except \\(3h\\) cancels.</p>\\[\\displaystyle =\\frac{3h}{h}=3\\]<p><strong>Step 3.</strong> A line has the same slope everywhere.</p>\\[\\displaystyle f'(x)=3\\]<p><strong>Step 4.</strong> Nothing is ever undefined.</p>\\[\\begin{gathered}\\displaystyle \\text{domain of }f\\\\\\displaystyle f':\\ \\mathbb R\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=3\\)</li><li>\\(\\text{domains}:\\ \\mathbb R\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အဓိပ္ပာယ်ဖွင့်ဆိုချက်ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle \\frac{f(x+h)-f(x)}{h}=\\frac{[3(x+h)-8]-[3x-8]}{h}\\]<p><strong>အဆင့် ၂။</strong> \\(3h\\) မှလွဲ၍ အားလုံး ချေပျက်သည်။</p>\\[\\displaystyle =\\frac{3h}{h}=3\\]<p><strong>အဆင့် ၃။</strong> မျဉ်းဖြောင့်တစ်ခုသည် နေရာတိုင်းတွင် slope (လျှောစောက်) တူသည်။</p>\\[\\displaystyle f'(x)=3\\]<p><strong>အဆင့် ၄။</strong> မည်သည့်နေရာမှ မသတ်မှတ်နိုင်သည် မရှိပါ။</p>\\[\\begin{gathered}\\displaystyle \\text{domain of }f\\\\\\displaystyle f':\\ \\mathbb R\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=3\\)</li><li>\\(\\text{domains}:\\ \\mathbb R\\)</li></ul></div>"
+  },
+  "3976ffa390ef": {
+    "en": "<p>\\(\\dfrac{[3(x+h)-8]-[3x-8]}{h}=\\dfrac{3h}{h}=3\\), so \\(f'(x)=3\\).</p><p class=\"ans\">\\(f'(x)=3\\); both domains are \\(\\mathbb{R}\\). A line has the same slope everywhere.</p>",
+    "my": "<p>\\(\\dfrac{[3(x+h)-8]-[3x-8]}{h}=\\dfrac{3h}{h}=3\\) ဖြစ်၍ \\(f'(x)=3\\)။</p><p class=\"ans\">\\(f'(x)=3\\)၊ domain (သတ်မှတ်နယ်) နှစ်ခုစလုံး \\(\\mathbb{R}\\) ဖြစ်သည်။ မျဉ်းဖြောင့်တစ်ခုသည် နေရာတိုင်းတွင် slope (လျှောစောက်) တူသည်။</p>"
+  },
+  "261febc7a2d7": {
+    "en": "Plug into the definition.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ထဲ အစားသွင်းပါ။"
+  },
+  "324c38361f15": {
+    "en": "Everything except \\(3h\\) cancels.",
+    "my": "\\(3h\\) မှလွဲ၍ အားလုံး ချေပျက်သည်။"
+  },
+  "c041775aa0bb": {
+    "en": "A line has the same slope everywhere.",
+    "my": "မျဉ်းဖြောင့်တစ်ခုသည် နေရာတိုင်းတွင် slope (လျှောစောက်) တူသည်။"
+  },
+  "ba3da1a04363": {
+    "en": "Nothing is ever undefined.",
+    "my": "မည်သည့်နေရာမှ မသတ်မှတ်နိုင်သည် မရှိပါ။"
+  },
+  "2fcc9735ffaf": {
+    "en": "Use the definition to find \\(f'(t)\\) for \\(f(t)=2.5t^2+6t\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(t)=2.5t^2+6t\\) အတွက် \\(f'(t)\\) ကို ရှာပါ။"
+  },
+  "14223bbe8e14": {
+    "en": "<p>Expand \\((t+h)^2=t^2+2th+h^2\\). After subtracting, every surviving term has an \\(h\\) you can factor out.</p>",
+    "my": "<p>\\((t+h)^2=t^2+2th+h^2\\) ကို ဖြန့်ပါ။ နုတ်ပြီးနောက် ကျန်ရှိသော term တိုင်းတွင် factor ထုတ်နိုင်သော \\(h\\) ပါသည်။</p>"
+  },
+  "5dbffe38175c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Replace \\(t\\) with \\(t+h\\).</p>\\[\\displaystyle f(t+h)=2.5(t+h)^2+6(t+h)\\]<p><strong>Step 2.</strong> Expand.</p>\\[\\displaystyle =2.5t^2+5th+2.5h^2+6t+6h\\]<p><strong>Step 3.</strong> Subtract \\(2.5t^2+6t\\).</p>\\[\\displaystyle f(t+h)-f(t)=5th+2.5h^2+6h\\]<p><strong>Step 4.</strong> Factor out \\(h\\) and cancel.</p>\\[\\displaystyle \\frac{h(5t+2.5h+6)}{h}=5t+2.5h+6\\]<p><strong>Step 5.</strong> Let \\(h\\to0\\).</p>\\[\\displaystyle f'(t)=5t+6\\]<p><strong>What you found:</strong></p><ul><li>\\(f'(t)=5t+6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(t\\) ကို \\(t+h\\) ဖြင့် အစားထိုးပါ။</p>\\[\\displaystyle f(t+h)=2.5(t+h)^2+6(t+h)\\]<p><strong>အဆင့် ၂။</strong> ဖြန့်ပါ။</p>\\[\\displaystyle =2.5t^2+5th+2.5h^2+6t+6h\\]<p><strong>အဆင့် ၃။</strong> \\(2.5t^2+6t\\) ကို နုတ်ပါ။</p>\\[\\displaystyle f(t+h)-f(t)=5th+2.5h^2+6h\\]<p><strong>အဆင့် ၄။</strong> \\(h\\) ကို factor ထုတ်ပြီး ချေပါ။</p>\\[\\displaystyle \\frac{h(5t+2.5h+6)}{h}=5t+2.5h+6\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်စေပါ။</p>\\[\\displaystyle f'(t)=5t+6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'(t)=5t+6\\)</li></ul></div>"
+  },
+  "007f264374f3": {
+    "en": "<p>\\(f(t+h)=2.5(t^2+2th+h^2)+6t+6h = 2.5t^2+5th+2.5h^2+6t+6h\\)</p>\n<p>\\(f(t+h)-f(t)=5th+2.5h^2+6h = h(5t+2.5h+6)\\)</p>\n<p>Divide by \\(h\\): \\(5t+2.5h+6\\). Let \\(h\\to0\\).</p>\n<p class=\"ans\">\\(f'(t)=5t+6\\). Domains: all real numbers.</p>",
+    "my": "<p>\\(f(t+h)=2.5(t^2+2th+h^2)+6t+6h = 2.5t^2+5th+2.5h^2+6t+6h\\)</p>\n<p>\\(f(t+h)-f(t)=5th+2.5h^2+6h = h(5t+2.5h+6)\\)</p>\n<p>\\(h\\) ဖြင့် စားပါ— \\(5t+2.5h+6\\)။ \\(h\\to0\\) ဖြစ်စေပါ။</p>\n<p class=\"ans\">\\(f'(t)=5t+6\\)။ domain (သတ်မှတ်နယ်) များ— ကိန်းစစ် အားလုံး။</p>"
+  },
+  "d25a3222e63a": {
+    "en": "Replace \\(t\\) with \\(t+h\\).",
+    "my": "\\(t\\) ကို \\(t+h\\) ဖြင့် အစားထိုးပါ။"
+  },
+  "417301fc082d": {
+    "en": "Subtract \\(2.5t^2+6t\\).",
+    "my": "\\(2.5t^2+6t\\) ကို နုတ်ပါ။"
+  },
+  "8f50145465b6": {
+    "en": "Let \\(h\\to0\\).",
+    "my": "\\(h\\to0\\) ဖြစ်စေပါ။"
+  },
+  "54a954a2b4bb": {
+    "en": "Use the definition to find \\(F'(v)\\) for \\(F(v)=\\dfrac{v}{v+2}\\). State domains.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(F(v)=\\dfrac{v}{v+2}\\) အတွက် \\(F'(v)\\) ကို ရှာပါ။ domain (သတ်မှတ်နယ်) များကို ဖော်ပြပါ။"
+  },
+  "1dc41a7f5c47": {
+    "en": "<p>Common denominator \\((v+h+2)(v+2)\\). The numerator collapses to a multiple of \\(h\\).</p>",
+    "my": "<p>ပိုင်းခြေတူ \\((v+h+2)(v+2)\\)။ numerator (ပိုင်းဝေ) သည် \\(h\\) ၏ ဆတိုးကိန်း အဖြစ် ကျုံ့သွားသည်။</p>"
+  },
+  "68528d62084b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The top of the difference quotient.</p>\\[\\displaystyle \\frac{v+h}{v+h+2}-\\frac{v}{v+2}\\]<p><strong>Step 2.</strong> Common denominator.</p>\\[\\displaystyle =\\frac{(v+h)(v+2)-v(v+h+2)}{(v+h+2)(v+2)}\\]<p><strong>Step 3.</strong> Expand; almost everything cancels.</p>\\[\\displaystyle \\text{top}=v^2+2v+hv+2h-v^2-vh-2v=2h\\]<p><strong>Step 4.</strong> Divide by \\(h\\) and cancel.</p>\\[\\displaystyle \\frac{2h}{h(v+h+2)(v+2)}=\\frac{2}{(v+h+2)(v+2)}\\]<p><strong>Step 5.</strong> Let \\(h\\to0\\).</p>\\[\\displaystyle F'(v)=\\frac{2}{(v+2)^2}\\]<p><strong>Step 6.</strong></p>\\[\\displaystyle \\text{domains: }v\\ne-2\\]<p><strong>What you found:</strong></p><ul><li>\\(F'=2/(v+2)^2\\)</li><li>\\(\\text{domains}:\\ v\\ne-2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> difference quotient ၏ အပေါ်ပိုင်း။</p>\\[\\displaystyle \\frac{v+h}{v+h+2}-\\frac{v}{v+2}\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle =\\frac{(v+h)(v+2)-v(v+h+2)}{(v+h+2)(v+2)}\\]<p><strong>အဆင့် ၃။</strong> ဖြန့်ပါ၊ အားလုံးနီးပါး ချေပျက်သည်။</p>\\[\\displaystyle \\text{top}=v^2+2v+hv+2h-v^2-vh-2v=2h\\]<p><strong>အဆင့် ၄။</strong> \\(h\\) ဖြင့် စားပြီး ချေပါ။</p>\\[\\displaystyle \\frac{2h}{h(v+h+2)(v+2)}=\\frac{2}{(v+h+2)(v+2)}\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်စေပါ။</p>\\[\\displaystyle F'(v)=\\frac{2}{(v+2)^2}\\]<p><strong>အဆင့် ၆။</strong></p>\\[\\displaystyle \\text{domains: }v\\ne-2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F'=2/(v+2)^2\\)</li><li>\\(\\text{domains}:\\ v\\ne-2\\)</li></ul></div>"
+  },
+  "fe2e2de9a880": {
+    "en": "<p>\\(\\dfrac{v+h}{v+h+2}-\\dfrac{v}{v+2} = \\dfrac{(v+h)(v+2)-v(v+h+2)}{(v+h+2)(v+2)}\\)</p>\n<p>Numerator: \\(v^2+2v+hv+2h - v^2-vh-2v = 2h\\).</p>\n<p>Quotient: \\(\\dfrac{2h}{h(v+h+2)(v+2)}=\\dfrac{2}{(v+h+2)(v+2)}\\xrightarrow{h\\to0}\\dfrac{2}{(v+2)^2}\\).</p>\n<p class=\"ans\">\\(F'(v)=\\dfrac{2}{(v+2)^2}\\). Domain of \\(F\\) and \\(F'\\): \\(v\\neq-2\\).</p>",
+    "my": "<p>\\(\\dfrac{v+h}{v+h+2}-\\dfrac{v}{v+2} = \\dfrac{(v+h)(v+2)-v(v+h+2)}{(v+h+2)(v+2)}\\)</p>\n<p>numerator (ပိုင်းဝေ)— \\(v^2+2v+hv+2h - v^2-vh-2v = 2h\\)။</p>\n<p>quotient— \\(\\dfrac{2h}{h(v+h+2)(v+2)}=\\dfrac{2}{(v+h+2)(v+2)}\\xrightarrow{h\\to0}\\dfrac{2}{(v+2)^2}\\)။</p>\n<p class=\"ans\">\\(F'(v)=\\dfrac{2}{(v+2)^2}\\)။ \\(F\\) နှင့် \\(F'\\) ၏ domain (သတ်မှတ်နယ်)— \\(v\\neq-2\\)။</p>"
+  },
+  "93d3fa3b19c2": {
+    "en": "The top of the difference quotient.",
+    "my": "difference quotient ၏ အပေါ်ပိုင်း။"
+  },
+  "17360cc0d375": {
+    "en": "Expand; almost everything cancels.",
+    "my": "ဖြန့်ပါ၊ အားလုံးနီးပါး ချေပျက်သည်။"
+  },
+  "13bdf5c7cda0": {
+    "en": "Divide by \\(h\\) and cancel.",
+    "my": "\\(h\\) ဖြင့် စားပြီး ချေပါ။"
+  },
+  "19a0d0b31ec1": {
+    "en": "Use the definition to find \\(g'(u)\\) for \\(g(u)=\\dfrac{u+1}{4u-1}\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(g(u)=\\dfrac{u+1}{4u-1}\\) အတွက် \\(g'(u)\\) ကို ရှာပါ။"
+  },
+  "b38267241468": {
+    "en": "<p>Same fraction strategy. After expanding, \\(u^2\\) and \\(u\\) terms cancel and you get \\(-5h\\).</p>",
+    "my": "<p>အပိုင်းကိန်း နည်းဗျူဟာ အတူတူပင်။ ဖြန့်ပြီးနောက် \\(u^2\\) နှင့် \\(u\\) term များ ချေပျက်ပြီး \\(-5h\\) ရသည်။</p>"
+  },
+  "31f86b6bf70e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The top of the difference quotient.</p>\\[\\displaystyle \\frac{u+h+1}{4u+4h-1}-\\frac{u+1}{4u-1}\\]<p><strong>Step 2.</strong> Over the common denominator \\((4u+4h-1)(4u-1)\\).</p>\\[\\displaystyle \\begin{aligned}\\text{top}=&\\,(u+h+1)(4u-1)\\\\&-(u+1)(4u+4h-1)\\end{aligned}\\]<p><strong>Step 3.</strong> Expand both products: the \\(u^2\\), \\(u\\) and constant terms cancel.</p>\\[\\displaystyle =-5h\\]<p><strong>Step 4.</strong> Cancel \\(h\\), let \\(h\\to0\\).</p>\\[\\displaystyle \\frac{-5h}{h(4u+4h-1)(4u-1)}\\to\\frac{-5}{(4u-1)^2}\\]<p><strong>Step 5.</strong></p>\\[\\begin{gathered}\\displaystyle g'(u)=\\frac{-5}{(4u-1)^2}\\\\\\displaystyle u\\ne\\tfrac14\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(g'=-5/(4u-1)^2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> difference quotient ၏ အပေါ်ပိုင်း။</p>\\[\\displaystyle \\frac{u+h+1}{4u+4h-1}-\\frac{u+1}{4u-1}\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ \\((4u+4h-1)(4u-1)\\) ပေါ်တွင်။</p>\\[\\displaystyle \\begin{aligned}\\text{top}=&\\,(u+h+1)(4u-1)\\\\&-(u+1)(4u+4h-1)\\end{aligned}\\]<p><strong>အဆင့် ၃။</strong> မြှောက်လဒ် နှစ်ခုစလုံးကို ဖြန့်ပါ— \\(u^2\\)၊ \\(u\\) နှင့် ကိန်းသေ term များ ချေပျက်သည်။</p>\\[\\displaystyle =-5h\\]<p><strong>အဆင့် ၄။</strong> \\(h\\) ကို ချေပြီး \\(h\\to0\\) ဖြစ်စေပါ။</p>\\[\\displaystyle \\frac{-5h}{h(4u+4h-1)(4u-1)}\\to\\frac{-5}{(4u-1)^2}\\]<p><strong>အဆင့် ၅။</strong></p>\\[\\begin{gathered}\\displaystyle g'(u)=\\frac{-5}{(4u-1)^2}\\\\\\displaystyle u\\ne\\tfrac14\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g'=-5/(4u-1)^2\\)</li></ul></div>"
+  },
+  "734962779d5e": {
+    "en": "<p>Numerator of the combined fraction: \\((u+h+1)(4u-1)-(u+1)(4u+4h-1)\\).</p>\n<p>\\(=(4u^2-u+4uh-h+4u-1)-(4u^2+4uh-u+4u+4h-1) = -5h\\).</p>\n<p>So \\(\\dfrac{g(u+h)-g(u)}{h}=\\dfrac{-5}{(4u+4h-1)(4u-1)}\\to\\dfrac{-5}{(4u-1)^2}\\).</p>\n<p class=\"ans\">\\(g'(u)=\\dfrac{-5}{(4u-1)^2}\\), domain \\(u\\neq\\tfrac14\\).</p>",
+    "my": "<p>ပေါင်းထားသော အပိုင်းကိန်း၏ numerator (ပိုင်းဝေ)— \\((u+h+1)(4u-1)-(u+1)(4u+4h-1)\\)။</p>\n<p>\\(=(4u^2-u+4uh-h+4u-1)-(4u^2+4uh-u+4u+4h-1) = -5h\\).</p>\n<p>ထို့ကြောင့် \\(\\dfrac{g(u+h)-g(u)}{h}=\\dfrac{-5}{(4u+4h-1)(4u-1)}\\to\\dfrac{-5}{(4u-1)^2}\\)။</p>\n<p class=\"ans\">\\(g'(u)=\\dfrac{-5}{(4u-1)^2}\\)၊ domain (သတ်မှတ်နယ်) \\(u\\neq\\tfrac14\\)။</p>"
+  },
+  "625f8fc3c7a3": {
+    "en": "Over the common denominator \\((4u+4h-1)(4u-1)\\).",
+    "my": "ပိုင်းခြေတူ \\((4u+4h-1)(4u-1)\\) ပေါ်တွင်။"
+  },
+  "99ebbeb96c63": {
+    "en": "Expand both products: the \\(u^2\\), \\(u\\) and constant terms cancel.",
+    "my": "မြှောက်လဒ် နှစ်ခုစလုံးကို ဖြန့်ပါ— \\(u^2\\)၊ \\(u\\) နှင့် ကိန်းသေ term များ ချေပျက်သည်။"
+  },
+  "6bc7d0e5924d": {
+    "en": "Cancel \\(h\\), let \\(h\\to0\\).",
+    "my": "\\(h\\) ကို ချေပြီး \\(h\\to0\\) ဖြစ်စေပါ။"
+  },
+  "52d71d563974": {
+    "en": "Use the definition to find \\(f'(x)\\) for \\(f(x)=\\dfrac{1}{\\sqrt{1+x}}\\). State domains.",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f(x)=\\dfrac{1}{\\sqrt{1+x}}\\) အတွက် \\(f'(x)\\) ကို ရှာပါ။ domain (သတ်မှတ်နယ်) များကို ဖော်ပြပါ။"
+  },
+  "dba800cbabbd": {
+    "en": "<p>Combine the fractions first: \\(\\dfrac{\\sqrt{1+x}-\\sqrt{1+x+h}}{\\sqrt{1+x+h}\\,\\sqrt{1+x}}\\). Then multiply the top and bottom by the conjugate \\(\\sqrt{1+x}+\\sqrt{1+x+h}\\).</p>",
+    "my": "<p>အပိုင်းကိန်းများကို အရင် ပေါင်းပါ— \\(\\dfrac{\\sqrt{1+x}-\\sqrt{1+x+h}}{\\sqrt{1+x+h}\\,\\sqrt{1+x}}\\)။ ထို့နောက် အပေါ်နှင့် အောက်ကို conjugate (တွဲဖက်ပုံစံ) \\(\\sqrt{1+x}+\\sqrt{1+x+h}\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "4624babc1f00": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The difference quotient.</p>\\[\\displaystyle \\frac{\\frac1{\\sqrt{1+x+h}}-\\frac1{\\sqrt{1+x}}}{h}\\]<p><strong>Step 2.</strong> Common denominator.</p>\\[\\displaystyle =\\frac{\\sqrt{1+x}-\\sqrt{1+x+h}}{h\\sqrt{1+x+h}\\sqrt{1+x}}\\]<p><strong>Step 3.</strong> Multiply top and bottom by the conjugate: \\((1+x)-(1+x+h)=-h\\).</p>\\[\\displaystyle \\text{top}\\times(\\sqrt{1+x}+\\sqrt{1+x+h})=-h\\]<p><strong>Step 4.</strong> Cancel \\(h\\). To keep it short, call \\(A=\\sqrt{1+x+h}\\) and \\(B=\\sqrt{1+x}\\).</p>\\[\\displaystyle =\\frac{-1}{A\\,B\\,(A+B)}\\]<p><strong>Step 5.</strong> As \\(h\\to0\\), \\(A\\to B\\).</p>\\[\\displaystyle \\to\\frac{-1}{B\\cdot B\\cdot2B}=\\frac{-1}{2B^3}\\]<p><strong>Step 6.</strong> Domains: \\((-1,\\infty)\\) for both.</p>\\[\\displaystyle f'(x)=-\\frac{1}{2(1+x)^{3/2}}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=-\\frac{1}{2(1+x)^{3/2}}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> difference quotient။</p>\\[\\displaystyle \\frac{\\frac1{\\sqrt{1+x+h}}-\\frac1{\\sqrt{1+x}}}{h}\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle =\\frac{\\sqrt{1+x}-\\sqrt{1+x+h}}{h\\sqrt{1+x+h}\\sqrt{1+x}}\\]<p><strong>အဆင့် ၃။</strong> အပေါ်နှင့် အောက်ကို conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ— \\((1+x)-(1+x+h)=-h\\)။</p>\\[\\displaystyle \\text{top}\\times(\\sqrt{1+x}+\\sqrt{1+x+h})=-h\\]<p><strong>အဆင့် ၄။</strong> \\(h\\) ကို ချေပါ။ တိုစေရန် \\(A=\\sqrt{1+x+h}\\) နှင့် \\(B=\\sqrt{1+x}\\) ဟု ခေါ်ပါ။</p>\\[\\displaystyle =\\frac{-1}{A\\,B\\,(A+B)}\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်လာလျှင် \\(A\\to B\\)။</p>\\[\\displaystyle \\to\\frac{-1}{B\\cdot B\\cdot2B}=\\frac{-1}{2B^3}\\]<p><strong>အဆင့် ၆။</strong> domain (သတ်မှတ်နယ်) များ— နှစ်ခုစလုံး \\((-1,\\infty)\\)။</p>\\[\\displaystyle f'(x)=-\\frac{1}{2(1+x)^{3/2}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=-\\frac{1}{2(1+x)^{3/2}}\\)</li></ul></div>"
+  },
+  "d7cd3c979b29": {
+    "en": "<p>\\(\\dfrac{f(x+h)-f(x)}{h}=\\dfrac{\\sqrt{1+x}-\\sqrt{1+x+h}}{h\\sqrt{1+x+h}\\sqrt{1+x}}\\)</p>\n<p>Multiply by the conjugate. The numerator becomes \\((1+x)-(1+x+h)=-h\\):</p>\n<p>\\(=\\dfrac{-h}{h\\sqrt{1+x+h}\\sqrt{1+x}\\,(\\sqrt{1+x}+\\sqrt{1+x+h})}\\)</p>\n<p>Cancel \\(h\\), let \\(h\\to0\\): \\(\\dfrac{-1}{\\sqrt{1+x}\\sqrt{1+x}\\cdot2\\sqrt{1+x}}=\\dfrac{-1}{2(1+x)^{3/2}}\\).</p>\n<p class=\"ans\">\\(f'(x)=-\\dfrac{1}{2(1+x)^{3/2}}\\). Domain of \\(f\\) and \\(f'\\): \\((-1,\\infty)\\).</p>",
+    "my": "<p>\\(\\dfrac{f(x+h)-f(x)}{h}=\\dfrac{\\sqrt{1+x}-\\sqrt{1+x+h}}{h\\sqrt{1+x+h}\\sqrt{1+x}}\\)</p>\n<p>conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ။ numerator (ပိုင်းဝေ) သည် \\((1+x)-(1+x+h)=-h\\) ဖြစ်လာသည်—</p>\n<p>\\(=\\dfrac{-h}{h\\sqrt{1+x+h}\\sqrt{1+x}\\,(\\sqrt{1+x}+\\sqrt{1+x+h})}\\)</p>\n<p>\\(h\\) ကို ချေပြီး \\(h\\to0\\) ဖြစ်စေပါ— \\(\\dfrac{-1}{\\sqrt{1+x}\\sqrt{1+x}\\cdot2\\sqrt{1+x}}=\\dfrac{-1}{2(1+x)^{3/2}}\\)။</p>\n<p class=\"ans\">\\(f'(x)=-\\dfrac{1}{2(1+x)^{3/2}}\\)။ \\(f\\) နှင့် \\(f'\\) ၏ domain (သတ်မှတ်နယ်)— \\((-1,\\infty)\\)။</p>"
+  },
+  "d7b33ae29cd8": {
+    "en": "The difference quotient.",
+    "my": "difference quotient။"
+  },
+  "afef42bd63ee": {
+    "en": "Multiply top and bottom by the conjugate: \\((1+x)-(1+x+h)=-h\\).",
+    "my": "အပေါ်နှင့် အောက်ကို conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ— \\((1+x)-(1+x+h)=-h\\)။"
+  },
+  "5a6d121ca4ad": {
+    "en": "Cancel \\(h\\). To keep it short, call \\(A=\\sqrt{1+x+h}\\) and \\(B=\\sqrt{1+x}\\).",
+    "my": "\\(h\\) ကို ချေပါ။ တိုစေရန် \\(A=\\sqrt{1+x+h}\\) နှင့် \\(B=\\sqrt{1+x}\\) ဟု ခေါ်ပါ။"
+  },
+  "ca17fc1ef497": {
+    "en": "As \\(h\\to0\\), \\(A\\to B\\).",
+    "my": "\\(h\\to0\\) ဖြစ်လာလျှင် \\(A\\to B\\)။"
+  },
+  "86c25c2e6b69": {
+    "en": "Domains: \\((-1,\\infty)\\) for both.",
+    "my": "domain (သတ်မှတ်နယ်) များ— နှစ်ခုစလုံး \\((-1,\\infty)\\)။"
+  },
+  "ae9f316b1e27": {
+    "en": "For \\(f(x)=1+\\sqrt{x+3}\\), use the definition to find \\(f'(x)\\). What are the domains of \\(f\\) and \\(f'\\)?",
+    "my": "\\(f(x)=1+\\sqrt{x+3}\\) အတွက် အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(f'(x)\\) ကို ရှာပါ။ \\(f\\) နှင့် \\(f'\\) ၏ domain (သတ်မှတ်နယ်) များ ဘာလဲ။"
+  },
+  "6bc4294302d5": {
+    "en": "<p>The 1 cancels immediately. What remains is the \\(\\sqrt{\\ }\\) conjugate trick.</p>",
+    "my": "<p>1 သည် ချက်ချင်း ချေပျက်သည်။ ကျန်သည်မှာ \\(\\sqrt{\\ }\\) conjugate (တွဲဖက်ပုံစံ) နည်းလမ်း ဖြစ်သည်။</p>"
+  },
+  "7840a07e62a5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The 1's cancel right away.</p>\\[\\displaystyle \\frac{[1+\\sqrt{x+h+3}]-[1+\\sqrt{x+3}]}{h}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =\\frac{\\sqrt{x+h+3}-\\sqrt{x+3}}{h}\\]<p><strong>Step 3.</strong> Multiply by the conjugate.</p>\\[\\displaystyle =\\frac{(x+h+3)-(x+3)}{h(\\sqrt{x+h+3}+\\sqrt{x+3})}\\]<p><strong>Step 4.</strong> The top is \\(h\\); cancel it.</p>\\[\\displaystyle =\\frac{1}{\\sqrt{x+h+3}+\\sqrt{x+3}}\\]<p><strong>Step 5.</strong> Let \\(h\\to0\\).</p>\\[\\displaystyle f'(x)=\\frac{1}{2\\sqrt{x+3}}\\]<p><strong>Step 6.</strong> \\(f'\\) needs \\(x+3>0\\) because it's in a denominator.</p>\\[\\begin{gathered}\\displaystyle f:[-3,\\infty)\\\\\\displaystyle f':(-3,\\infty)\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(f'=\\frac{1}{2\\sqrt{x+3}}\\)</li><li>\\(\\text{domains}:\\ [-3,\\infty),\\ (-3,\\infty)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 1 များ ချက်ချင်း ချေပျက်သည်။</p>\\[\\displaystyle \\frac{[1+\\sqrt{x+h+3}]-[1+\\sqrt{x+3}]}{h}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =\\frac{\\sqrt{x+h+3}-\\sqrt{x+3}}{h}\\]<p><strong>အဆင့် ၃။</strong> conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle =\\frac{(x+h+3)-(x+3)}{h(\\sqrt{x+h+3}+\\sqrt{x+3})}\\]<p><strong>အဆင့် ၄။</strong> အပေါ်ပိုင်းသည် \\(h\\) ဖြစ်သည်၊ ၎င်းကို ချေပါ။</p>\\[\\displaystyle =\\frac{1}{\\sqrt{x+h+3}+\\sqrt{x+3}}\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်စေပါ။</p>\\[\\displaystyle f'(x)=\\frac{1}{2\\sqrt{x+3}}\\]<p><strong>အဆင့် ၆။</strong> \\(f'\\) သည် ပိုင်းခြေထဲ ရှိနေသဖြင့် \\(x+3>0\\) လိုအပ်သည်။</p>\\[\\begin{gathered}\\displaystyle f:[-3,\\infty)\\\\\\displaystyle f':(-3,\\infty)\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f'=\\frac{1}{2\\sqrt{x+3}}\\)</li><li>\\(\\text{domains}:\\ [-3,\\infty),\\ (-3,\\infty)\\)</li></ul></div>"
+  },
+  "f7b3ab8e3d3e": {
+    "en": "<p>\\(\\dfrac{\\sqrt{x+h+3}-\\sqrt{x+3}}{h}\\cdot\\dfrac{\\sqrt{x+h+3}+\\sqrt{x+3}}{\\sqrt{x+h+3}+\\sqrt{x+3}}=\\dfrac{1}{\\sqrt{x+h+3}+\\sqrt{x+3}}\\)</p>\n<p class=\"ans\">\\(f'(x)=\\dfrac{1}{2\\sqrt{x+3}}\\). Domain of \\(f\\): \\([-3,\\infty)\\). Domain of \\(f'\\): \\((-3,\\infty)\\).</p>",
+    "my": "<p>\\(\\dfrac{\\sqrt{x+h+3}-\\sqrt{x+3}}{h}\\cdot\\dfrac{\\sqrt{x+h+3}+\\sqrt{x+3}}{\\sqrt{x+h+3}+\\sqrt{x+3}}=\\dfrac{1}{\\sqrt{x+h+3}+\\sqrt{x+3}}\\)</p>\n<p class=\"ans\">\\(f'(x)=\\dfrac{1}{2\\sqrt{x+3}}\\)။ \\(f\\) ၏ domain (သတ်မှတ်နယ်)— \\([-3,\\infty)\\)။ \\(f'\\) ၏ domain— \\((-3,\\infty)\\)။</p>"
+  },
+  "b3c3644356aa": {
+    "en": "The 1's cancel right away.",
+    "my": "1 များ ချက်ချင်း ချေပျက်သည်။"
+  },
+  "44c4c9ab8e65": {
+    "en": "Multiply by the conjugate.",
+    "my": "conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ။"
+  },
+  "6ad57f3aec53": {
+    "en": "The top is \\(h\\); cancel it.",
+    "my": "အပေါ်ပိုင်းသည် \\(h\\) ဖြစ်သည်၊ ၎င်းကို ချေပါ။"
+  },
+  "1e4fb864bbc3": {
+    "en": "\\(f'\\) needs \\(x+3>0\\) because it's in a denominator.",
+    "my": "\\(f'\\) သည် ပိုင်းခြေထဲ ရှိနေသဖြင့် \\(x+3>0\\) လိုအပ်သည်။"
+  },
+  "f6e10e555401": {
+    "en": "Use the definition to show \\(\\dfrac{d}{dx}x^4=4x^3\\).",
+    "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို သုံး၍ \\(\\dfrac{d}{dx}x^4=4x^3\\) ကို ပြပါ။"
+  },
+  "1da63b65e5f6": {
+    "en": "<p>\\((x+h)^4=x^4+4x^3h+6x^2h^2+4xh^3+h^4\\) (Pascal's row 1 4 6 4 1).</p>",
+    "my": "<p>\\((x+h)^4=x^4+4x^3h+6x^2h^2+4xh^3+h^4\\) (Pascal ၏ အတန်း 1 4 6 4 1)။</p>"
+  },
+  "079f3b21966d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pascal's row 1 4 6 4 1.</p>\\[\\displaystyle (x+h)^4=x^4+4x^3h+6x^2h^2+4xh^3+h^4\\]<p><strong>Step 2.</strong> Subtract \\(x^4\\).</p>\\[\\displaystyle (x+h)^4-x^4=4x^3h+6x^2h^2+4xh^3+h^4\\]<p><strong>Step 3.</strong> Every term has an \\(h\\) to cancel.</p>\\[\\displaystyle \\div h:\\ 4x^3+6x^2h+4xh^2+h^3\\]<p><strong>Step 4.</strong> Every term with an \\(h\\) vanishes.</p>\\[\\displaystyle h\\to0:\\ 4x^3\\]<p><strong>What you found:</strong></p><ul><li>\\((x^4)'=4x^3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Pascal ၏ အတန်း 1 4 6 4 1။</p>\\[\\displaystyle (x+h)^4=x^4+4x^3h+6x^2h^2+4xh^3+h^4\\]<p><strong>အဆင့် ၂။</strong> \\(x^4\\) ကို နုတ်ပါ။</p>\\[\\displaystyle (x+h)^4-x^4=4x^3h+6x^2h^2+4xh^3+h^4\\]<p><strong>အဆင့် ၃။</strong> term တိုင်းတွင် ချေရန် \\(h\\) ပါသည်။</p>\\[\\displaystyle \\div h:\\ 4x^3+6x^2h+4xh^2+h^3\\]<p><strong>အဆင့် ၄။</strong> \\(h\\) ပါသော term တိုင်း ပျောက်သွားသည်။</p>\\[\\displaystyle h\\to0:\\ 4x^3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\((x^4)'=4x^3\\)</li></ul></div>"
+  },
+  "8845e49c4b0c": {
+    "en": "<p>\\(\\dfrac{(x+h)^4-x^4}{h}=\\dfrac{4x^3h+6x^2h^2+4xh^3+h^4}{h}=4x^3+6x^2h+4xh^2+h^3\\)</p>\n<p class=\"ans\">As \\(h\\to0\\), every term with \\(h\\) vanishes: \\(f'(x)=4x^3\\). This is the Power Rule you'll use in 3.1.</p>",
+    "my": "<p>\\(\\dfrac{(x+h)^4-x^4}{h}=\\dfrac{4x^3h+6x^2h^2+4xh^3+h^4}{h}=4x^3+6x^2h+4xh^2+h^3\\)</p>\n<p class=\"ans\">\\(h\\to0\\) ဖြစ်လာလျှင် \\(h\\) ပါသော term တိုင်း ပျောက်သွားသည်— \\(f'(x)=4x^3\\)။ ဤသည်မှာ 3.1 တွင် သုံးမည့် power rule (ထပ်ကိန်း စည်းမျဉ်း) ဖြစ်သည်။</p>"
+  },
+  "2becb49970b6": {
+    "en": "Pascal's row 1 4 6 4 1.",
+    "my": "Pascal ၏ အတန်း 1 4 6 4 1။"
+  },
+  "cc2d035ad87b": {
+    "en": "Subtract \\(x^4\\).",
+    "my": "\\(x^4\\) ကို နုတ်ပါ။"
+  },
+  "e8418e875fcd": {
+    "en": "Every term has an \\(h\\) to cancel.",
+    "my": "term တိုင်းတွင် ချေရန် \\(h\\) ပါသည်။"
+  },
+  "490b470116ab": {
+    "en": "Every term with an \\(h\\) vanishes.",
+    "my": "\\(h\\) ပါသော term တိုင်း ပျောက်သွားသည်။"
+  },
+  "48a25937150c": {
+    "en": "Where is \\(f(x)=|x-2|+\\begin{cases}0&amp;x\\lt 5\\\\ 1 &amp; x\\ge5\\end{cases}\\) not differentiable, and why?",
+    "my": "\\(f(x)=|x-2|+\\begin{cases}0&amp;x\\lt 5\\\\ 1 &amp; x\\ge5\\end{cases}\\) သည် ဘယ်နေရာတွင် differentiable မဖြစ်သနည်း၊ ဘာကြောင့်နည်း။"
+  },
+  "09aeac391468": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Slope \\(-1\\) on the left, \\(+1\\) on the right.</p>\\[\\displaystyle x=2:\\ |x-2|\\text{ has a corner}\\]<p><strong>Step 2.</strong> The second piece jumps from 0 to 1, so \\(f\\) isn't continuous there.</p>\\[\\displaystyle x=5:\\ \\text{a jump of }1\\]<p><strong>Step 3.</strong> Differentiable always requires continuous.</p>\\[\\displaystyle \\text{not continuous}\\Rightarrow\\text{not differentiable}\\]<p><strong>Step 4.</strong></p>\\[\\begin{gathered}\\displaystyle \\text{not differentiable at }x=2\\\\\\displaystyle 5\\end{gathered}\\]<p><strong>What you found:</strong></p><ul><li>\\(x=2\\ (\\text{corner}),\\ 5\\ (\\text{jump})\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘယ်ဘက်တွင် slope (လျှောစောက်) \\(-1\\)၊ ညာဘက်တွင် \\(+1\\)။</p>\\[\\displaystyle x=2:\\ |x-2|\\text{ has a corner}\\]<p><strong>အဆင့် ၂။</strong> ဒုတိယအပိုင်းသည် 0 မှ 1 သို့ ခုန်သဖြင့် \\(f\\) သည် ထိုနေရာတွင် continuous (ပြတ်တောက်မှုမရှိသော) မဖြစ်ပါ။</p>\\[\\displaystyle x=5:\\ \\text{a jump of }1\\]<p><strong>အဆင့် ၃။</strong> differentiable ဖြစ်ရန် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ရန် အမြဲ လိုအပ်သည်။</p>\\[\\displaystyle \\text{not continuous}\\Rightarrow\\text{not differentiable}\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\begin{gathered}\\displaystyle \\text{not differentiable at }x=2\\\\\\displaystyle 5\\end{gathered}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=2\\ (\\text{corner}),\\ 5\\ (\\text{jump})\\)</li></ul></div>"
+  },
+  "ab044389ab6f": {
+    "en": "<p>At \\(x=2\\): a <strong>corner</strong>. Slope is −1 on the left and +1 on the right.</p>\n<p>At \\(x=5\\): a <strong>jump</strong>, so it is not continuous, so it is not differentiable.</p>\n<p class=\"ans\">Not differentiable at \\(x=2\\) (corner) and \\(x=5\\) (discontinuity).</p>",
+    "my": "<p>\\(x=2\\) တွင်— <strong>ထောင့်</strong>။ slope (လျှောစောက်) သည် ဘယ်ဘက်တွင် −1 နှင့် ညာဘက်တွင် +1။</p>\n<p>\\(x=5\\) တွင်— <strong>ခုန်ခြင်း</strong>၊ ထို့ကြောင့် continuous (ပြတ်တောက်မှုမရှိသော) မဟုတ်၊ ထို့ကြောင့် differentiable မဟုတ်။</p>\n<p class=\"ans\">\\(x=2\\) (ထောင့်) နှင့် \\(x=5\\) (discontinuity (ပြတ်တောက်မှု)) တွင် differentiable မဖြစ်ပါ။</p>"
+  },
+  "3b1d56937a36": {
+    "en": "Slope \\(-1\\) on the left, \\(+1\\) on the right.",
+    "my": "ဘယ်ဘက်တွင် slope (လျှောစောက်) \\(-1\\)၊ ညာဘက်တွင် \\(+1\\)။"
+  },
+  "8396bb3ad857": {
+    "en": "The second piece jumps from 0 to 1, so \\(f\\) isn't continuous there.",
+    "my": "ဒုတိယအပိုင်းသည် 0 မှ 1 သို့ ခုန်သဖြင့် \\(f\\) သည် ထိုနေရာတွင် continuous (ပြတ်တောက်မှုမရှိသော) မဖြစ်ပါ။"
+  },
+  "b4ae6d11acad": {
+    "en": "Differentiable always requires continuous.",
+    "my": "differentiable ဖြစ်ရန် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ရန် အမြဲ လိုအပ်သည်။"
+  },
+  "1ad55f07a222": {
+    "en": "If \\(f(x)=x^3-x\\), find \\(f'\\), \\(f''\\), \\(f'''\\), \\(f^{(4)}\\).",
+    "my": "\\(f(x)=x^3-x\\) ဖြစ်လျှင် \\(f'\\)၊ \\(f''\\)၊ \\(f'''\\)၊ \\(f^{(4)}\\) ကို ရှာပါ။"
+  },
+  "b929ba4074bf": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f'=3x^2-1\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f''=6x\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f'''=6\\]<p><strong>Step 4.</strong> Each derivative lowers the degree by one; a cubic hits 0 at the 4th.</p>\\[\\displaystyle f^{(4)}=0\\]<p><strong>What you found:</strong></p><ul><li>\\(f^{(4)}=0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f'=3x^2-1\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f''=6x\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f'''=6\\]<p><strong>အဆင့် ၄။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ကြိမ်ယူတိုင်း degree တစ်ခု လျော့သည်၊ cubic သည် စတုတ္ထမြောက်တွင် 0 ဖြစ်သည်။</p>\\[\\displaystyle f^{(4)}=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f^{(4)}=0\\)</li></ul></div>"
+  },
+  "be5b9d703f56": {
+    "en": "<p class=\"ans\">\\(f'=3x^2-1\\), \\(f''=6x\\), \\(f'''=6\\), \\(f^{(4)}=0\\).</p><p>Each derivative of a polynomial lowers the degree by one, so a cubic hits 0 at the 4th derivative.</p>",
+    "my": "<p class=\"ans\">\\(f'=3x^2-1\\), \\(f''=6x\\), \\(f'''=6\\), \\(f^{(4)}=0\\).</p><p>polynomial ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ကြိမ်ယူတိုင်း degree တစ်ခု လျော့သဖြင့် cubic သည် စတုတ္ထ derivative တွင် 0 ဖြစ်သည်။</p>"
+  },
+  "973d5bfdef60": {
+    "en": "Each derivative lowers the degree by one; a cubic hits 0 at the 4th.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ကြိမ်ယူတိုင်း degree တစ်ခု လျော့သည်၊ cubic သည် စတုတ္ထမြောက်တွင် 0 ဖြစ်သည်။"
+  },
+  "1f97b39f11ec": {
+    "en": "Plugging in h = 0 too early",
+    "my": "h = 0 ကို စောစော အစားသွင်းခြင်း"
+  },
+  "e095535e9f7c": {
+    "en": "<p>You always get 0/0 at first. Simplify until the \\(h\\) in the denominator cancels, <em>then</em> set \\(h=0\\).</p>",
+    "my": "<p>အစပိုင်းတွင် 0/0 အမြဲ ရသည်။ ပိုင်းခြေရှိ \\(h\\) ချေပျက်သည်အထိ ရိုးရှင်းအောင် လုပ်ပြီး <em>ထို့နောက်မှ</em> \\(h=0\\) ထားပါ။</p>"
+  },
+  "33e1d2f3d538": {
+    "en": "Forgetting to distribute the minus",
+    "my": "အနုတ်လက္ခဏာကို ဖြန့်ရန် မေ့ခြင်း"
+  },
+  "34b63e2d400a": {
+    "en": "<p>\\(f(x+h)-f(x)\\): put \\(f(x)\\) in brackets. Most definition errors are sign errors here.</p>",
+    "my": "<p>\\(f(x+h)-f(x)\\)— \\(f(x)\\) ကို ကွင်းထဲ ထည့်ပါ။ အဓိပ္ပာယ်ဖွင့်ဆိုချက် အမှားအများစုမှာ ဤနေရာရှိ လက္ခဏာ အမှားများ ဖြစ်သည်။</p>"
+  },
+  "7a0dcf2298d2": {
+    "en": "Domain of f′ = domain of f",
+    "my": "f′ ၏ domain (သတ်မှတ်နယ်) = f ၏ domain"
+  },
+  "c2f54031f160": {
+    "en": "<p>Not always. Check for division by zero in \\(f'\\) (e.g. \\(\\sqrt{x}\\) at 0).</p>",
+    "my": "<p>အမြဲ မဟုတ်ပါ။ \\(f'\\) တွင် သုညဖြင့် စားခြင်း ရှိမရှိ စစ်ပါ (ဥပမာ 0 တွင် \\(\\sqrt{x}\\))။</p>"
+  }
+}

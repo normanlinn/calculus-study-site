@@ -1,0 +1,74 @@
+{
+  "a36a64ba5457": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to4}\\frac{\\sqrt x-2}{x-4}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to4}\\frac{\\sqrt x-2}{x-4}\\) ကို ရှာပါ။"
+  },
+  "3421979d1c96": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin6x}{x^3-3x}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin6x}{x^3-3x}\\) ကို ရှာပါ။"
+  },
+  "c1a6cd97610a": {
+    "en": "<p class=\"ans\">\\(x=0\\) and \\(x=1\\)</p>",
+    "my": "<p class=\"ans\">\\(x=0\\) နှင့် \\(x=1\\)</p>"
+  },
+  "20afe7dd13f5": {
+    "en": "Differentiate \\(y=4e^x-\\dfrac{6}{\\sqrt[4]{x^3}}\\).",
+    "my": "\\(y=4e^x-\\dfrac{6}{\\sqrt[4]{x^3}}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "f618d69be45a": {
+    "en": "Differentiate \\(f(x)=\\dfrac{x^3}{2+e^x}\\).",
+    "my": "\\(f(x)=\\dfrac{x^3}{2+e^x}\\) ကို differentiate လုပ်ပါ။"
+  },
+  "5c9649808463": {
+    "en": "Quotient rule.",
+    "my": "quotient rule (စားလဒ် စည်းမျဉ်း) ။"
+  },
+  "4a996d9e72bf": {
+    "en": "Chain rule.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "cffa3e589655": {
+    "en": "Differentiate \\(f(x)=\\log_5(2+\\sin x)\\).",
+    "my": "\\(f(x)=\\log_5(2+\\sin x)\\) ကို differentiate လုပ်ပါ။"
+  },
+  "03f6a27be937": {
+    "en": "Product rule on \\(\\tan x\\cdot\\ln x\\).",
+    "my": "\\(\\tan x\\cdot\\ln x\\) တွင် product rule (မြှောက်လဒ် စည်းမျဉ်း) ။"
+  },
+  "01b22d6d37fa": {
+    "en": "Substitute.",
+    "my": "အစားသွင်းပါ။"
+  },
+  "8bdfb7da370c": {
+    "en": "Solve.",
+    "my": "ဖြေရှင်းပါ။"
+  },
+  "31d68c48dc4b": {
+    "en": "Prove that \\(\\dfrac{d}{dx}(\\csc x)=-\\csc x\\cot x\\).",
+    "my": "\\(\\dfrac{d}{dx}(\\csc x)=-\\csc x\\cot x\\) ကို သက်သေပြပါ။"
+  },
+  "b66f722cf9c0": {
+    "en": "Simplify.",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "8b3e3a448abe": {
+    "en": "Multiply by \\(y\\).",
+    "my": "\\(y\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "421614239e8a": {
+    "en": "<p class=\"ans\">Max \\(f(2)=\\tfrac14\\); min \\(f(0)=0\\)</p>",
+    "my": "<p class=\"ans\">max \\(f(2)=\\tfrac14\\)၊ min \\(f(0)=0\\)</p>"
+  },
+  "212b03305faf": {
+    "en": "Simplify the top.",
+    "my": "အပေါ်ပိုင်းကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "9be95d5effe3": {
+    "en": "Find the critical numbers of \\(g(x)=x^{1/3}(x-4)\\).",
+    "my": "\\(g(x)=x^{1/3}(x-4)\\) ၏ critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။"
+  },
+  "39aa3f57464c": {
+    "en": "Now plugging in works.",
+    "my": "ယခု အစားသွင်း၍ ရပြီ။"
+  }
+}

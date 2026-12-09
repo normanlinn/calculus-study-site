@@ -1,0 +1,234 @@
+{
+  "d1a439bddabf": {
+    "en": "Calculating Limits Using the Limit Laws",
+    "my": "limit (ကန့်သတ်တန်ဖိုး) law များကို သုံး၍ limit တွက်ခြင်း"
+  },
+  "8333df8456bd": {
+    "en": "Plug in first. If you get 0/0: factor, use a conjugate, or combine fractions. Plus the Squeeze Theorem and absolute values.",
+    "my": "အရင် အစားသွင်းပါ။ 0/0 ရလျှင်— factor ခွဲပါ၊ conjugate (တွဲဖက်ပုံစံ) သုံးပါ၊ သို့မဟုတ် အပိုင်းကိန်းများ ပေါင်းပါ။ ထို့အပြင် Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ) နှင့် absolute value (ပကတိတန်ဖိုး) များ။"
+  },
+  "f2b714e3604a": {
+    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
+    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
+  },
+  "ee723b3a48c2": {
+    "en": "<span class=\"tag\">Step 1: plug in</span><p>If the function is defined at \\(a\\) (polynomials, roots, trig, …), the limit is just \\(f(a)\\).</p>",
+    "my": "<span class=\"tag\">အဆင့် ၁— အစားသွင်းပါ</span><p>function (ဖန်ရှင်) သည် \\(a\\) တွင် သတ်မှတ်ထားလျှင် (polynomial၊ root၊ trig၊ …) limit (ကန့်သတ်တန်ဖိုး) သည် \\(f(a)\\) သာ ဖြစ်သည်။</p>"
+  },
+  "a3e08dcdb914": {
+    "en": "<span class=\"tag\">0/0: simplify</span><p><strong>Factor and cancel</strong> · <strong>multiply by the conjugate</strong> (square roots) · <strong>combine fractions</strong> (fractions inside fractions). Then plug in again.</p>",
+    "my": "<span class=\"tag\">0/0— ရိုးရှင်းအောင် လုပ်ပါ</span><p><strong>factor ခွဲ၍ ချေပါ</strong> · <strong>conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ</strong> (square root များ) · <strong>အပိုင်းကိန်းများ ပေါင်းပါ</strong> (အပိုင်းကိန်းထဲရှိ အပိုင်းကိန်း)။ ထို့နောက် ထပ်မံ အစားသွင်းပါ။</p>"
+  },
+  "d8b50b654872": {
+    "en": "<span class=\"tag\">Squeeze Theorem</span><p>If \\(g(x)\\le f(x)\\le h(x)\\) and \\(g,h\\to L\\), then \\(f\\to L\\). Use with \\(-1\\le\\sin(\\cdot),\\cos(\\cdot)\\le1\\).</p>",
+    "my": "<span class=\"tag\">Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ)</span><p>\\(g(x)\\le f(x)\\le h(x)\\) နှင့် \\(g,h\\to L\\) ဖြစ်လျှင် \\(f\\to L\\) ဖြစ်သည်။ \\(-1\\le\\sin(\\cdot),\\cos(\\cdot)\\le1\\) နှင့် တွဲသုံးပါ။</p>"
+  },
+  "bd84bdb8ff52": {
+    "en": "<span class=\"tag\">Absolute values</span><p>Split into the two sides: \\(|x-a|=x-a\\) on the right, \\(-(x-a)\\) on the left.</p>",
+    "my": "<span class=\"tag\">absolute value များ</span><p>ဘက်နှစ်ဖက် ခွဲပါ— ညာဘက်တွင် \\(|x-a|=x-a\\)၊ ဘယ်ဘက်တွင် \\(-(x-a)\\)။</p>"
+  },
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "31a7f447d619": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to2}(3x^2-x+5)\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to2}(3x^2-x+5)\\) ကို ရှာပါ။"
+  },
+  "4171790daf9d": {
+    "en": "<p>Polynomial: just plug in.</p>",
+    "my": "<p>polynomial— အစားသွင်းရုံသာ။</p>"
+  },
+  "189a570078ca": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Polynomials are continuous, so substitute.</p>\\[\\displaystyle 3(2)^2-2+5\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle =12-2+5=15\\]<p><strong>What you found:</strong></p><ul><li>\\(15\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> polynomial များသည် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်၍ အစားသွင်းပါ။</p>\\[\\displaystyle 3(2)^2-2+5\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle =12-2+5=15\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(15\\)</li></ul></div>"
+  },
+  "bb65f48dd456": {
+    "en": "Polynomials are continuous, so substitute.",
+    "my": "polynomial များသည် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်၍ အစားသွင်းပါ။"
+  },
+  "b3bdaa6a9966": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to-3}\\frac{x^2+x-6}{x+3}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to-3}\\frac{x^2+x-6}{x+3}\\) ကို ရှာပါ။"
+  },
+  "1d2f1d5a1ff4": {
+    "en": "<p>Plugging in gives \\(\\frac00\\). Factor the top.</p>",
+    "my": "<p>အစားသွင်းလျှင် \\(\\frac00\\) ရသည်။ အပေါ်ကိန်းကို factor ခွဲပါ။</p>"
+  },
+  "6096622eed21": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Indeterminate: simplify.</p>\\[\\displaystyle \\frac{9-3-6}{0}=\\frac00\\]<p><strong>Step 2.</strong> Factor and cancel.</p>\\[\\displaystyle \\frac{(x+3)(x-2)}{x+3}=x-2\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x\\to-3:\\ -3-2=-5\\]<p><strong>What you found:</strong></p><ul><li>\\(-5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> indeterminate form (အဖြေမသေချာသော ပုံစံ)— ရိုးရှင်းအောင် လုပ်ပါ။</p>\\[\\displaystyle \\frac{9-3-6}{0}=\\frac00\\]<p><strong>အဆင့် ၂။</strong> factor ခွဲ၍ ချေပါ။</p>\\[\\displaystyle \\frac{(x+3)(x-2)}{x+3}=x-2\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle x\\to-3:\\ -3-2=-5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-5\\)</li></ul></div>"
+  },
+  "e4f9ca1945a9": {
+    "en": "Indeterminate: simplify.",
+    "my": "indeterminate form (အဖြေမသေချာသော ပုံစံ)— ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "66c3da8b8c6c": {
+    "en": "Factor and cancel.",
+    "my": "factor ခွဲ၍ ချေပါ။"
+  },
+  "50a99e690189": {
+    "en": "Find \\(\\displaystyle\\lim_{h\\to0}\\frac{(3+h)^2-9}{h}\\).",
+    "my": "\\(\\displaystyle\\lim_{h\\to0}\\frac{(3+h)^2-9}{h}\\) ကို ရှာပါ။"
+  },
+  "65c58f66b06a": {
+    "en": "<p>Expand \\((3+h)^2\\) and cancel the 9s.</p>",
+    "my": "<p>\\((3+h)^2\\) ကို ဖြန့်ပြီး 9 များကို ချေပါ။</p>"
+  },
+  "71a65cb3206f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Expand.</p>\\[\\displaystyle (3+h)^2-9=9+6h+h^2-9=6h+h^2\\]<p><strong>Step 2.</strong> Factor out \\(h\\) and cancel.</p>\\[\\displaystyle \\frac{6h+h^2}{h}=6+h\\]<p><strong>Step 3.</strong> This is the derivative of \\(x^2\\) at 3 in disguise.</p>\\[\\displaystyle h\\to0:\\ 6\\]<p><strong>What you found:</strong></p><ul><li>\\(6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဖြန့်ပါ။</p>\\[\\displaystyle (3+h)^2-9=9+6h+h^2-9=6h+h^2\\]<p><strong>အဆင့် ၂။</strong> \\(h\\) ကို factor ထုတ်ပြီး ချေပါ။</p>\\[\\displaystyle \\frac{6h+h^2}{h}=6+h\\]<p><strong>အဆင့် ၃။</strong> ဤသည်မှာ 3 တွင် \\(x^2\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ဖုံးကွယ်ထားခြင်း ဖြစ်သည်။</p>\\[\\displaystyle h\\to0:\\ 6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(6\\)</li></ul></div>"
+  },
+  "1bf618fd138d": {
+    "en": "Expand.",
+    "my": "ဖြန့်ပါ။"
+  },
+  "0c4b67907dd4": {
+    "en": "Factor out \\(h\\) and cancel.",
+    "my": "\\(h\\) ကို factor ထုတ်ပြီး ချေပါ။"
+  },
+  "fbced3b576e7": {
+    "en": "This is the derivative of \\(x^2\\) at 3 in disguise.",
+    "my": "ဤသည်မှာ 3 တွင် \\(x^2\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ဖုံးကွယ်ထားခြင်း ဖြစ်သည်။"
+  },
+  "7ad5af910342": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to9}\\frac{\\sqrt x-3}{x-9}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to9}\\frac{\\sqrt x-3}{x-9}\\) ကို ရှာပါ။"
+  },
+  "58fa9a7dcd6d": {
+    "en": "<p>Multiply top and bottom by \\(\\sqrt x+3\\).</p>",
+    "my": "<p>အပေါ်နှင့် အောက်ကို \\(\\sqrt x+3\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "1d59eafb506c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Conjugate.</p>\\[\\displaystyle \\frac{\\sqrt x-3}{x-9}\\cdot\\frac{\\sqrt x+3}{\\sqrt x+3}\\]<p><strong>Step 2.</strong> Difference of squares on top, cancel.</p>\\[\\displaystyle =\\frac{x-9}{(x-9)(\\sqrt x+3)}=\\frac1{\\sqrt x+3}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle x\\to9:\\ \\frac1{3+3}=\\frac16\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac16\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> conjugate (တွဲဖက်ပုံစံ) ။</p>\\[\\displaystyle \\frac{\\sqrt x-3}{x-9}\\cdot\\frac{\\sqrt x+3}{\\sqrt x+3}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်တွင် နှစ်ထပ်ကိန်း ခြားနားချက်၊ ချေပါ။</p>\\[\\displaystyle =\\frac{x-9}{(x-9)(\\sqrt x+3)}=\\frac1{\\sqrt x+3}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle x\\to9:\\ \\frac1{3+3}=\\frac16\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac16\\)</li></ul></div>"
+  },
+  "b66c15bbaf91": {
+    "en": "<p>After the conjugate: \\(\\frac1{\\sqrt x+3}\\to\\frac16\\).</p><p class=\"ans\">\\(\\dfrac16\\)</p>",
+    "my": "<p>conjugate (တွဲဖက်ပုံစံ) ပြီးနောက်— \\(\\frac1{\\sqrt x+3}\\to\\frac16\\)။</p><p class=\"ans\">\\(\\dfrac16\\)</p>"
+  },
+  "df673d79780d": {
+    "en": "Conjugate.",
+    "my": "conjugate (တွဲဖက်ပုံစံ) ။"
+  },
+  "cfb674dd4adb": {
+    "en": "Difference of squares on top, cancel.",
+    "my": "အပေါ်တွင် နှစ်ထပ်ကိန်း ခြားနားချက်၊ ချေပါ။"
+  },
+  "29152fda8c26": {
+    "en": "Find \\(\\displaystyle\\lim_{t\\to0}\\frac{\\frac1{t+2}-\\frac12}{t}\\).",
+    "my": "\\(\\displaystyle\\lim_{t\\to0}\\frac{\\frac1{t+2}-\\frac12}{t}\\) ကို ရှာပါ။"
+  },
+  "5bb9fd3579d5": {
+    "en": "<p>Combine the two fractions on top first.</p>",
+    "my": "<p>အပေါ်ရှိ အပိုင်းကိန်း နှစ်ခုကို အရင် ပေါင်းပါ။</p>"
+  },
+  "c672c9f38b45": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Common denominator.</p>\\[\\displaystyle \\frac1{t+2}-\\frac12=\\frac{2-(t+2)}{2(t+2)}=\\frac{-t}{2(t+2)}\\]<p><strong>Step 2.</strong> Cancel \\(t\\).</p>\\[\\displaystyle \\frac{-t}{2(t+2)}\\cdot\\frac1t=\\frac{-1}{2(t+2)}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle t\\to0:\\ -\\tfrac14\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\tfrac14\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle \\frac1{t+2}-\\frac12=\\frac{2-(t+2)}{2(t+2)}=\\frac{-t}{2(t+2)}\\]<p><strong>အဆင့် ၂။</strong> \\(t\\) ကို ချေပါ။</p>\\[\\displaystyle \\frac{-t}{2(t+2)}\\cdot\\frac1t=\\frac{-1}{2(t+2)}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle t\\to0:\\ -\\tfrac14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-\\tfrac14\\)</li></ul></div>"
+  },
+  "09a688ee1803": {
+    "en": "Common denominator.",
+    "my": "ပိုင်းခြေတူ ယူပါ။"
+  },
+  "496cf20e3052": {
+    "en": "Cancel \\(t\\).",
+    "my": "\\(t\\) ကို ချေပါ။"
+  },
+  "a96ffa4e1708": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to0}x^2\\cos\\frac1x\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to0}x^2\\cos\\frac1x\\) ကို ရှာပါ။"
+  },
+  "384959ccc4bf": {
+    "en": "<p>You can't plug in. Squeeze it using \\(-1\\le\\cos(\\cdot)\\le1\\).</p>",
+    "my": "<p>အစားသွင်း၍ မရပါ။ \\(-1\\le\\cos(\\cdot)\\le1\\) ကို သုံး၍ ညှပ်ပါ (squeeze)။</p>"
+  },
+  "40da97207afb": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> True for every \\(x\\ne0\\).</p>\\[\\displaystyle -1\\le\\cos\\tfrac1x\\le1\\]<p><strong>Step 2.</strong> Multiply through by \\(x^2\\ge0\\) (inequalities keep their direction).</p>\\[\\displaystyle -x^2\\le x^2\\cos\\tfrac1x\\le x^2\\]<p><strong>Step 3.</strong> Both outside functions go to 0.</p>\\[\\displaystyle \\lim_{x\\to0}(-x^2)=0=\\lim_{x\\to0}x^2\\]<p><strong>Step 4.</strong> Squeeze Theorem.</p>\\[\\displaystyle \\lim_{x\\to0}x^2\\cos\\tfrac1x=0\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x\\ne0\\) တိုင်းအတွက် မှန်သည်။</p>\\[\\displaystyle -1\\le\\cos\\tfrac1x\\le1\\]<p><strong>အဆင့် ၂။</strong> \\(x^2\\ge0\\) ဖြင့် တစ်လျှောက်လုံး မြှောက်ပါ (မညီမျှခြင်းများ၏ ဦးတည်ရာ မပြောင်းပါ)။</p>\\[\\displaystyle -x^2\\le x^2\\cos\\tfrac1x\\le x^2\\]<p><strong>အဆင့် ၃။</strong> အပြင်ဘက် function (ဖန်ရှင်) နှစ်ခုစလုံး 0 သို့ သွားသည်။</p>\\[\\displaystyle \\lim_{x\\to0}(-x^2)=0=\\lim_{x\\to0}x^2\\]<p><strong>အဆင့် ၄။</strong> Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ) ။</p>\\[\\displaystyle \\lim_{x\\to0}x^2\\cos\\tfrac1x=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(0\\)</li></ul></div>"
+  },
+  "e8e803ddb681": {
+    "en": "<p>\\(-x^2\\le x^2\\cos\\frac1x\\le x^2\\), and both sides \\(\\to0\\), so the limit is 0.</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\(-x^2\\le x^2\\cos\\frac1x\\le x^2\\) ဖြစ်ပြီး နှစ်ဖက်စလုံး \\(\\to0\\) ဖြစ်၍ limit (ကန့်သတ်တန်ဖိုး) သည် 0 ဖြစ်သည်။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "62e5ea91999f": {
+    "en": "True for every \\(x\\ne0\\).",
+    "my": "\\(x\\ne0\\) တိုင်းအတွက် မှန်သည်။"
+  },
+  "8f5c79d821bc": {
+    "en": "Multiply through by \\(x^2\\ge0\\) (inequalities keep their direction).",
+    "my": "\\(x^2\\ge0\\) ဖြင့် တစ်လျှောက်လုံး မြှောက်ပါ (မညီမျှခြင်းများ၏ ဦးတည်ရာ မပြောင်းပါ)။"
+  },
+  "97cb7bb30f86": {
+    "en": "Both outside functions go to 0.",
+    "my": "အပြင်ဘက် function (ဖန်ရှင်) နှစ်ခုစလုံး 0 သို့ သွားသည်။"
+  },
+  "adc18e275099": {
+    "en": "Squeeze Theorem.",
+    "my": "Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ) ။"
+  },
+  "ba0837783cfa": {
+    "en": "Find \\(\\displaystyle\\lim_{x\\to4}\\frac{|x-4|}{x-4}\\).",
+    "my": "\\(\\displaystyle\\lim_{x\\to4}\\frac{|x-4|}{x-4}\\) ကို ရှာပါ။"
+  },
+  "3eba4bcbd678": {
+    "en": "<p>Do each side separately.</p>",
+    "my": "<p>ဘက်တစ်ဖက်စီကို သီးခြား တွက်ပါ။</p>"
+  },
+  "c50aa3bb82eb": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Right of 4 the inside is positive.</p>\\[\\displaystyle x\\to4^+:\\ |x-4|=x-4\\Rightarrow\\frac{x-4}{x-4}=1\\]<p><strong>Step 2.</strong> Left of 4 the inside is negative.</p>\\[\\displaystyle x\\to4^-:\\ |x-4|=-(x-4)\\Rightarrow-1\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle 1\\ne-1\\Rightarrow\\text{DNE}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{right }1,\\ \\text{left }-1\\)</li><li>\\(\\text{DNE}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> 4 ၏ ညာဘက်တွင် အတွင်းပိုင်းသည် အပေါင်း ဖြစ်သည်။</p>\\[\\displaystyle x\\to4^+:\\ |x-4|=x-4\\Rightarrow\\frac{x-4}{x-4}=1\\]<p><strong>အဆင့် ၂။</strong> 4 ၏ ဘယ်ဘက်တွင် အတွင်းပိုင်းသည် အနုတ် ဖြစ်သည်။</p>\\[\\displaystyle x\\to4^-:\\ |x-4|=-(x-4)\\Rightarrow-1\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle 1\\ne-1\\Rightarrow\\text{DNE}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{right }1,\\ \\text{left }-1\\)</li><li>\\(\\text{DNE}\\)</li></ul></div>"
+  },
+  "61205ef5f313": {
+    "en": "<p>Right side 1, left side \\(-1\\): the limit does not exist.</p><p class=\"ans\">DNE</p>",
+    "my": "<p>ညာဘက် 1၊ ဘယ်ဘက် \\(-1\\)— limit (ကန့်သတ်တန်ဖိုး) မရှိပါ။</p><p class=\"ans\">DNE (မရှိ)</p>"
+  },
+  "b8cb766eb614": {
+    "en": "Right of 4 the inside is positive.",
+    "my": "4 ၏ ညာဘက်တွင် အတွင်းပိုင်းသည် အပေါင်း ဖြစ်သည်။"
+  },
+  "04aabe957136": {
+    "en": "Left of 4 the inside is negative.",
+    "my": "4 ၏ ဘယ်ဘက်တွင် အတွင်းပိုင်းသည် အနုတ် ဖြစ်သည်။"
+  },
+  "0039ce6ef305": {
+    "en": "Find \\(\\displaystyle\\lim_{h\\to0}\\frac{\\sqrt{4+h}-2}{h}\\).",
+    "my": "\\(\\displaystyle\\lim_{h\\to0}\\frac{\\sqrt{4+h}-2}{h}\\) ကို ရှာပါ။"
+  },
+  "2b424498cc28": {
+    "en": "<p>Conjugate: multiply by \\(\\sqrt{4+h}+2\\).</p>",
+    "my": "<p>conjugate (တွဲဖက်ပုံစံ)— \\(\\sqrt{4+h}+2\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "136dfe276e32": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Top: \\((4+h)-4=h\\).</p>\\[\\displaystyle \\frac{(\\sqrt{4+h}-2)(\\sqrt{4+h}+2)}{h(\\sqrt{4+h}+2)}=\\frac{h}{h(\\sqrt{4+h}+2)}\\]<p><strong>Step 2.</strong> Cancel \\(h\\).</p>\\[\\displaystyle =\\frac1{\\sqrt{4+h}+2}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle h\\to0:\\ \\frac1{2+2}=\\frac14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac14\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပေါ်— \\((4+h)-4=h\\)။</p>\\[\\displaystyle \\frac{(\\sqrt{4+h}-2)(\\sqrt{4+h}+2)}{h(\\sqrt{4+h}+2)}=\\frac{h}{h(\\sqrt{4+h}+2)}\\]<p><strong>အဆင့် ၂။</strong> \\(h\\) ကို ချေပါ။</p>\\[\\displaystyle =\\frac1{\\sqrt{4+h}+2}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle h\\to0:\\ \\frac1{2+2}=\\frac14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac14\\)</li></ul></div>"
+  },
+  "b80e04f3bb93": {
+    "en": "Top: \\((4+h)-4=h\\).",
+    "my": "အပေါ်— \\((4+h)-4=h\\)။"
+  },
+  "8967428a51a2": {
+    "en": "Cancel \\(h\\).",
+    "my": "\\(h\\) ကို ချေပါ။"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "86c80be91190": {
+    "en": "Writing lim on every line",
+    "my": "စာကြောင်းတိုင်းတွင် lim ရေးခြင်း"
+  },
+  "ec168f72ba70": {
+    "en": "<p>Keep writing \\(\\lim_{x\\to a}\\) until the step where you actually plug in. Dropping it early costs points.</p>",
+    "my": "<p>အမှန်တကယ် အစားသွင်းသည့် အဆင့်အထိ \\(\\lim_{x\\to a}\\) ကို ဆက်ရေးပါ။ စောစော ဖြုတ်လိုက်လျှင် အမှတ် လျော့သည်။</p>"
+  },
+  "40b4cb06ed64": {
+    "en": "Cancel then plug",
+    "my": "ချေပြီးမှ အစားသွင်းပါ"
+  },
+  "464adca92abc": {
+    "en": "<p>After cancelling, you must still substitute \\(a\\). Stopping at \\(x-2\\) isn't an answer; \\(-5\\) is.</p>",
+    "my": "<p>ချေပြီးနောက် \\(a\\) ကို အစားသွင်းရဦးမည်။ \\(x-2\\) တွင် ရပ်လိုက်ခြင်းသည် အဖြေ မဟုတ်ပါ၊ \\(-5\\) က အဖြေ ဖြစ်သည်။</p>"
+  }
+}

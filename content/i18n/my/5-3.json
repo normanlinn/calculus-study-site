@@ -1,0 +1,26 @@
+{
+  "ec65ee905e8a": {
+    "en": "Practice",
+    "my": "လေ့ကျင့်ခန်း"
+  },
+  "01238c835c10": {
+    "en": "Traps",
+    "my": "သတိထားရမည့် အမှားများ"
+  },
+  "41021b8920c1": {
+    "en": "Find \\(g'(x)\\) for \\(g(x)=\\displaystyle\\int_1^x(t^2+1)^5\\,dt\\).",
+    "my": "\\(g(x)=\\displaystyle\\int_1^x(t^2+1)^5\\,dt\\) အတွက် \\(g'(x)\\) ကို ရှာပါ။"
+  },
+  "e3b51601c233": {
+    "en": "Find \\(\\dfrac{dy}{dx}\\) for \\(y=\\displaystyle\\int_0^{x^2}\\sin t\\,dt\\).",
+    "my": "\\(y=\\displaystyle\\int_0^{x^2}\\sin t\\,dt\\) အတွက် \\(\\dfrac{dy}{dx}\\) ကို ရှာပါ။"
+  },
+  "eafb40a11394": {
+    "en": "Find \\(\\dfrac{dy}{dx}\\) for \\(y=\\displaystyle\\int_x^{3}e^{t^2}\\,dt\\).",
+    "my": "\\(y=\\displaystyle\\int_x^{3}e^{t^2}\\,dt\\) အတွက် \\(\\dfrac{dy}{dx}\\) ကို ရှာပါ။"
+  },
+  "7bfda4e6999b": {
+    "en": "Find \\(\\dfrac{dy}{dx}\\) for \\(y=\\displaystyle\\int_x^{x^2}t^3\\,dt\\).",
+    "my": "\\(y=\\displaystyle\\int_x^{x^2}t^3\\,dt\\) အတွက် \\(\\dfrac{dy}{dx}\\) ကို ရှာပါ။"
+  }
+}
