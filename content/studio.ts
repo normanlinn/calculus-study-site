@@ -49,11 +49,11 @@ export const STUDIO_TABS: StudioTab[] = [
   { id: "5-3", label: "3. §5.3 FTC", slug: "5-3" },
   { id: "5-4", label: "4. §5.4 Net Change", slug: "5-4" },
   { id: "5-5", label: "5. §5.5 u-Sub", slug: "5-5" },
-  { id: "quiz5", label: "6. Quiz 5", slug: "quiz-5-practice" },
+  { id: "quiz5", label: "6. Sample quiz", slug: "quiz-5-practice" },
   { id: "quiz6", label: "7. Ch. 5 practice set", slug: "quiz-6" },
-  { id: "mt3s", label: "8. Sample Midterm 3", slug: "midterm-3-solved" },
-  { id: "mt3p", label: "9. Midterm 3 Practice", slug: "midterm-3-practice" },
-  { id: "final", label: "10. Practice Final", slug: "final-practice" }
+  { id: "mt3s", label: "8. Sample Ch. 4–5 exam", slug: "midterm-3-solved" },
+  { id: "mt3p", label: "9. Sample exam, Ch. 4–5", slug: "midterm-3-practice" },
+  { id: "final", label: "10. Sample final", slug: "final-practice" }
 ];
 
 export const STUDIO_PROBLEMS: StudioProblem[] = [
@@ -420,7 +420,7 @@ export const STUDIO_PROBLEMS: StudioProblem[] = [
     ]
   },
 
-  // 6. Quiz 5 Practice (§4.3, 4.4, 4.5, 4.7) (7)
+  // 6. Sample quiz (§4.3, 4.4, 4.5, 4.7) (7)
   {
     id: "q5p-1", tab: "quiz5", topic: "§4.3 Curve Analysis",
     question: "1. For f(x) = x³ − 6x² + 9x + 1: find intervals of increase/decrease, local max/min, concavity, and inflection point.",
@@ -559,7 +559,7 @@ export const STUDIO_PROBLEMS: StudioProblem[] = [
       { title: "Take limit as n → ∞", math: "= 4 − (8/6)(2) = 4 − 8/3 = 4/3", say: "As n goes to infinity, 8 sixths times 2 becomes 8 thirds. 4 minus 8 thirds equals 4 thirds." }
     ]
   },
-  // 8. Sample Midterm 3 (15)
+  // 8. Sample Ch. 4–5 exam (15)
   {
     id: "mt3-1a", tab: "mt3s", topic: "§4.3 Increasing / Decreasing",
     question: "1a. For f(x) = x e^(−x): find the intervals on which f is increasing or decreasing.",
@@ -711,7 +711,7 @@ export const STUDIO_PROBLEMS: StudioProblem[] = [
     ]
   },
 
-  // 9. Midterm 3 Practice (14)
+  // 9. Sample exam, Ch. 4–5 (14)
   {
     id: "m3-1", tab: "mt3p", topic: "§4.3 Graph Shape",
     question: "1. For f(x) = x³ − 3x² − 9x + 5: intervals of inc/dec, local max/min, concavity, and inflection point.",

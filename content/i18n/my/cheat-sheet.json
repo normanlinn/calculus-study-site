@@ -7,14 +7,6 @@
     "en": "One-page cheat sheet",
     "my": "စာမျက်နှာ တစ်ခုတည်း cheat sheet"
   },
-  "ce58deb9b170": {
-    "en": "Everything to memorize for Quiz 5 (§4.3–4.9), plus Quiz 3 & 4 and later sections. Tap a card to open the full explanation with examples.",
-    "my": "Quiz 5 (§4.3–4.9) အတွက် ကျက်မှတ်ရမည့် အရာအားလုံး၊ Quiz 3 & 4 နှင့် နောက်ပိုင်း အပိုင်းများ ပါဝင်သည်။ ဥပမာများပါသော ရှင်းလင်းချက် အပြည့်ကို ဖွင့်ရန် ကတ်ကို နှိပ်ပါ။"
-  },
-  "0df06034fcce": {
-    "en": "Quiz 5 · §4.3, 4.4, 4.5, 4.7",
-    "my": "Quiz 5 · §4.3၊ 4.4၊ 4.5၊ 4.7"
-  },
   "518183c91457": {
     "en": "Unit circle",
     "my": "unit circle (ယူနစ် စက်ဝိုင်း)"
@@ -94,10 +86,6 @@
   "2edbe34ef5cf": {
     "en": "<ol class='steps'><li>Draw and name the variables.</li><li><strong>Objective:</strong> what to maximize or minimize.</li><li><strong>Constraint:</strong> the fixed fact. Solve it for one variable and substitute.</li><li>Domain (closed interval? check the endpoints too).</li><li>\\(f'=0\\), then justify: \\(f''\\) sign or a first-derivative sign change.</li><li>Answer what was asked, with units.</li></ol><p><strong>Classics:</strong> sum fixed, so max product when the numbers are equal. Fence along a river, \\(2x+y=L\\): \\(x=\\frac L4\\). Rectangle in a circle: a square.</p>",
     "my": "<ol class='steps'><li>ဆွဲ၍ variable များကို နာမည်ပေးပါ။</li><li><strong>objective—</strong> အများဆုံး သို့မဟုတ် အနည်းဆုံး လုပ်ရမည့်အရာ။</li><li><strong>constraint—</strong> ပုံသေ အချက်။ variable တစ်ခုအတွက် ဖြေရှင်း၍ အစားထိုးပါ။</li><li>domain (သတ်မှတ်နယ်) (closed interval လား။ အစွန်းများကိုလည်း စစ်ပါ)။</li><li>\\(f'=0\\)၊ ထို့နောက် အကြောင်းပြပါ— \\(f''\\) လက္ခဏာ သို့မဟုတ် first-derivative လက္ခဏာ ပြောင်းခြင်း။</li><li>မေးသည်ကို ယူနစ်နှင့်အတူ ဖြေပါ။</li></ol><p><strong>ဂန္ထဝင်များ—</strong> ပေါင်းလဒ် ပုံသေ ဖြစ်လျှင် ကိန်းများ ညီသည့်အခါ မြှောက်လဒ် အများဆုံး။ မြစ်တစ်လျှောက် ခြံစည်းရိုး၊ \\(2x+y=L\\)— \\(x=\\frac L4\\)။ စက်ဝိုင်းထဲရှိ ထောင့်မှန်စတုဂံ— စတုရန်း။</p>"
-  },
-  "6888ebd37eb4": {
-    "en": "Quiz 3 & 4 · §2.8–4.1",
-    "my": "Quiz 3 & 4 · §2.8–4.1"
   },
   "659fc483598a": {
     "en": "Definition (2.8)",
@@ -207,10 +195,6 @@
     "en": "<p><strong>Extreme Value Theorem:</strong> continuous on a closed \\([a,b]\\) ⇒ an absolute max and min exist.</p><p><strong>Fermat:</strong> a local extreme at \\(c\\) with \\(f'(c)\\) existing ⇒ \\(f'(c)=0\\). But \\(f'(c)=0\\) alone doesn't guarantee an extreme (\\(x^3\\) at 0).</p><p><strong>Closed Interval Method:</strong></p><ol class='steps'><li>Find critical numbers in \\((a,b)\\).</li><li>Evaluate \\(f\\) there and at \\(a\\) and \\(b\\).</li><li>Largest = absolute max, smallest = absolute min.</li></ol><p><strong>Watch:</strong> points where \\(f'\\) is undefined only count if \\(f\\) is defined there; skip critical numbers outside the interval.</p>",
     "my": "<p><strong>Extreme Value Theorem (အစွန်းတန်ဖိုး သီအိုရီ)—</strong> closed \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ⇒ absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) နှင့် min ရှိသည်။</p><p><strong>Fermat—</strong> \\(c\\) တွင် local extreme ရှိ၍ \\(f'(c)\\) ရှိလျှင် ⇒ \\(f'(c)=0\\)။ သို့သော် \\(f'(c)=0\\) တစ်ခုတည်းက extreme ကို အာမမခံပါ (0 တွင် \\(x^3\\))။</p><p><strong>Closed Interval Method—</strong></p><ol class='steps'><li>\\((a,b)\\) အတွင်း critical number (အရေးပါသော ကိန်း) များကို ရှာပါ။</li><li>ထိုနေရာများနှင့် \\(a\\)၊ \\(b\\) တွင် \\(f\\) ကို တွက်ပါ။</li><li>အကြီးဆုံး = absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) ၊ အငယ်ဆုံး = absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) ။</li></ol><p><strong>သတိ—</strong> \\(f'\\) မသတ်မှတ်ထားသော အမှတ်များကို \\(f\\) ထိုနေရာတွင် သတ်မှတ်ထားမှသာ ထည့်တွက်ပါ၊ interval အပြင်ရှိ critical number (အရေးပါသော ကိန်း) များကို ကျော်ပါ။</p>"
   },
-  "5ebedf4bd067": {
-    "en": "Midterm 3 & final · §4.8–5.5",
-    "my": "Midterm 3 နှင့် final · §4.8–5.5"
-  },
   "fd620a6445f9": {
     "en": "Newton's method (4.8)",
     "my": "Newton's method (4.8)"
@@ -295,10 +279,6 @@
     "en": "<ol class='steps'><li>Choose \\(u\\) (under a power, root, exp, or denominator).</li><li>\\(du=u'dx\\); fix any constant.</li><li>Integrate in \\(u\\).</li><li>Back to \\(x\\), or use the new limits.</li></ol><p>\\(\\int\\tan x=\\ln|\\sec x|\\), \\(\\int e^{kx}=\\frac1ke^{kx}\\).</p>",
     "my": "<ol class='steps'><li>\\(u\\) ကို ရွေးပါ (ထပ်ကိန်း၊ root၊ exp သို့မဟုတ် ပိုင်းခြေ အောက်ရှိ)။</li><li>\\(du=u'dx\\)၊ ကိန်းသေ ရှိလျှင် ပြင်ပါ။</li><li>\\(u\\) ဖြင့် integrate လုပ်ပါ။</li><li>\\(x\\) သို့ ပြန်၊ သို့မဟုတ် limit (ကန့်သတ်တန်ဖိုး) အသစ်များကို သုံးပါ။</li></ol><p>\\(\\int\\tan x=\\ln|\\sec x|\\), \\(\\int e^{kx}=\\frac1ke^{kx}\\).</p>"
   },
-  "3de23f018264": {
-    "en": "Final · Ch. 1–2 (Midterm 1)",
-    "my": "Final · Ch. 1–2 (Midterm 1)"
-  },
   "3ec42fce1b57": {
     "en": "Algebra moves (Ch. 1)",
     "my": "algebra လှုပ်ရှားမှုများ (Ch. 1)"
@@ -370,5 +350,25 @@
   "06409f4f950b": {
     "en": "<p>Also \\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\). Tangent: \\(y-f(a)=f'(a)(x-a)\\). Velocity \\(=s'(t)\\).</p><p>Expand, subtract the whole \\(f(a)\\), cancel \\(h\\), then let \\(h\\to0\\).</p>",
     "my": "<p>\\(\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}\\) လည်း။ tangent (ထိမျဉ်း)— \\(y-f(a)=f'(a)(x-a)\\)။ အလျင် \\(=s'(t)\\)။</p><p>ဖြန့်၍ \\(f(a)\\) တစ်ခုလုံးကို နုတ်ပြီး \\(h\\) ကို ချေကာ \\(h\\to0\\) ထားပါ။</p>"
+  },
+  "1f494711490f": {
+    "en": "Everything to memorize for §4.3–4.7, plus the derivative rules and later sections. Tap a card to open the full explanation with examples.",
+    "my": "§4.3–4.7 အတွက် ကျက်မှတ်ရမည့် အရာအားလုံး၊ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စည်းမျဉ်းများနှင့် နောက်ပိုင်း အပိုင်းများ ပါဝင်သည်။ ဥပမာများပါသော ရှင်းလင်းချက် အပြည့်ကို ဖွင့်ရန် ကတ်ကို နှိပ်ပါ။"
+  },
+  "7e9742a92994": {
+    "en": "Graphs and optimization · §4.3, 4.4, 4.5, 4.7",
+    "my": "ဂရပ်များနှင့် optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း) · §4.3၊ 4.4၊ 4.5၊ 4.7"
+  },
+  "abe93d196a4f": {
+    "en": "Derivative rules and applications · §2.8–4.1",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စည်းမျဉ်းများနှင့် အသုံးချမှုများ · §2.8–4.1"
+  },
+  "81bb9dcd3c15": {
+    "en": "Integrals · §4.8–5.5",
+    "my": "integral (ဧရိယာ ပေါင်းလဒ်) များ · §4.8–5.5"
+  },
+  "3a7a18be4ad1": {
+    "en": "Algebra and limits · Ch. 1–2",
+    "my": "algebra နှင့် limit (ကန့်သတ်တန်ဖိုး) များ · Ch. 1–2"
   }
 }

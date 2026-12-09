@@ -23,14 +23,6 @@
     "en": "<strong>Check.</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\).",
     "my": "<strong>စစ်ပါ။</strong> \\(\\frac23\\cdot\\frac32(1+e^x)^{1/2}\\cdot e^x\\)။"
   },
-  "e4f5e19ec9bd": {
-    "en": "Sample Midterm 3, solved step by step",
-    "my": "နမူနာ Midterm 3၊ တစ်ဆင့်ချင်း ဖြေရှင်းထားသည်"
-  },
-  "70ccecdaf249": {
-    "en": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is fair game there too.",
-    "my": "Ch. 4–5 စာမေးပွဲ အပြည့်— အပိုင်း 14 ခု၊ တစ်ခုစီ 4 မှတ်၊ 56 မှတ်။ ပုစ္ဆာတိုင်းကို အသေးစိတ် လုပ်ပြထားသည်။ final မတိုင်မီ ပြန်ဖြေပါ— ဤအရာအားလုံး ထိုတွင်လည်း ထွက်နိုင်သည်။"
-  },
   "30fda7317216": {
     "en": "<ol class=\"steps\"><li>Redo the whole exam on paper first, without looking: about 1 hour 45 minutes.</li><li>Check each part with <strong>Full solution</strong> and tick <strong>I can do this</strong> when you got it fully right. The score bar adds up your points out of 56.</li><li>For every miss, open the <strong>Step-by-step walkthrough</strong> or <strong>Step through it like a debugger</strong> to find the exact step, then redo that part the next day.</li></ol><p class=\"callout\"><strong>Why this matters for the final:</strong> the final is comprehensive, so every skill here comes back. A strong final can make up for a weak midterm.</p>",
     "my": "<ol class=\"steps\"><li>မကြည့်ဘဲ စာမေးပွဲ တစ်ခုလုံးကို စက္ကူပေါ်တွင် အရင် ပြန်ဖြေပါ— 1 နာရီ 45 မိနစ်ခန့်။</li><li>အပိုင်းတစ်ခုစီကို <strong>Full solution</strong> ဖြင့် စစ်၍ အပြည့် မှန်လျှင် <strong>I can do this</strong> ကို အမှန်ခြစ်ပါ။ ရမှတ်ဘားက 56 အနက် သင့်အမှတ်များကို ပေါင်းပေးသည်။</li><li>လွဲသည်တိုင်းအတွက် အဆင့် အတိအကျကို ရှာရန် <strong>Step-by-step walkthrough</strong> သို့မဟုတ် <strong>Step through it like a debugger</strong> ကို ဖွင့်၍ နောက်နေ့တွင် ထိုအပိုင်းကို ပြန်လုပ်ပါ။</li></ol><p class=\"callout\"><strong>final အတွက် ဘာကြောင့် အရေးကြီးသလဲ—</strong> final သည် အကုန်ခြုံသဖြင့် ဤနေရာရှိ ကျွမ်းကျင်မှုတိုင်း ပြန်ထွက်သည်။ final ကောင်းလျှင် အားနည်းသော midterm ကို ပြန်ဖြည့်နိုင်သည်။</p>"
@@ -550,5 +542,13 @@
   "765981250fdf": {
     "en": "<strong>Sum formula.</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss).",
     "my": "<strong>sum ပုံသေနည်း။</strong> \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) (Gauss)။"
+  },
+  "aa8239a9b3bb": {
+    "en": "Sample Ch. 4–5 exam, solved step by step",
+    "my": "နမူနာ Ch. 4–5 စာမေးပွဲ၊ တစ်ဆင့်ချင်း ဖြေရှင်းထားသည်"
+  },
+  "7fa7b8a56dc6": {
+    "en": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before a cumulative final: all of it is fair game there too.",
+    "my": "Ch. 4–5 စာမေးပွဲ အပြည့်— အပိုင်း 14 ခု၊ တစ်ခုစီ 4 မှတ်၊ 56 မှတ်။ ပုစ္ဆာတိုင်းကို အသေးစိတ် လုပ်ပြထားသည်။ အကုန်ခြုံ final မတိုင်မီ ပြန်ဖြေပါ— ဤအရာအားလုံး ထိုတွင်လည်း ထွက်နိုင်သည်။"
   }
 }

@@ -27,10 +27,6 @@
     "en": "Find a root by sliding down tangent lines: one formula, repeated.",
     "my": "tangent line (ထိမျဉ်း) များတစ်လျှောက် လျှောဆင်း၍ root ကို ရှာပါ— ပုံသေနည်း တစ်ခု၊ ထပ်ခါထပ်ခါ။"
   },
-  "317735efb2e9": {
-    "en": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>",
-    "my": "<p class=\"callout\"><strong>Ch. 4–5 စာမေးပွဲနှင့် နောက်ဆုံးစာမေးပွဲတွင် ပါသည်။</strong> ၎င်း ဘယ်နေရာတွင် ကိုက်ညီသည်ကို <a href=\"/midterm-3/\">Midterm 3 အစီအစဉ်</a>တွင် ကြည့်ပါ။</p>"
-  },
   "74570f18e697": {
     "en": "<p>Start with a guess \\(x_1\\). Draw the tangent line at \\((x_1,f(x_1))\\), see where it hits the x-axis, and call that \\(x_2\\). Repeat. Each new guess is usually much closer to the root.</p>",
     "my": "<p>ခန့်မှန်းချက် \\(x_1\\) ဖြင့် စပါ။ \\((x_1,f(x_1))\\) တွင် tangent line (ထိမျဉ်း) ကို ဆွဲ၍ x-ဝင်ရိုးကို ထိသည့်နေရာကို ကြည့်ပြီး ၎င်းကို \\(x_2\\) ဟု ခေါ်ပါ။ ထပ်လုပ်ပါ။ ခန့်မှန်းချက် အသစ်တိုင်းသည် များသောအားဖြင့် root နှင့် အများကြီး ပိုနီးသည်။</p>"
@@ -322,5 +318,9 @@
   "d6ab95479528": {
     "en": "<p>Trig in degrees gives completely wrong numbers. Switch the calculator to radians.</p>",
     "my": "<p>ဒီဂရီဖြင့် trig သည် လုံးဝ မှားသော ကိန်းများ ပေးသည်။ calculator ကို radian (ရေဒီယန်) သို့ ပြောင်းပါ။</p>"
+  },
+  "839f8544f59e": {
+    "en": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Ch. 4–5 study plan</a> for where this fits.</p>",
+    "my": "<p class=\"callout\"><strong>Ch. 4–5 စာမေးပွဲနှင့် final တွင်။</strong> ဤအရာ ဘယ်နေရာတွင် ကိုက်ညီသည်ကို <a href=\"/midterm-3/\">Ch. 4–5 လေ့လာရေး အစီအစဉ်</a>တွင် ကြည့်ပါ။</p>"
   }
 }

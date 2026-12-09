@@ -1,8 +1,4 @@
 {
-  "5dbbeef8f28d": {
-    "en": "Quiz 4 study plan",
-    "my": "Quiz 4 လေ့လာရေး အစီအစဉ်"
-  },
   "48d7cbb46e79": {
     "en": "Sections 3.6, 3.9, 3.10, 3.11 and 4.1: what's assigned, what's solved here, and a day-by-day plan.",
     "my": "အပိုင်း 3.6၊ 3.9၊ 3.10၊ 3.11 နှင့် 4.1— သတ်မှတ်ထားသည်များ၊ ဤနေရာတွင် ဖြေရှင်းထားသည်များနှင့် နေ့စဉ် အစီအစဉ်။"
@@ -39,10 +35,6 @@
     "en": "Day-by-day plan",
     "my": "နေ့စဉ် အစီအစဉ်"
   },
-  "638a292695bd": {
-    "en": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Day 1</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Day 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Day 3</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Day 4</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Day 5</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to the Quiz 4 sections.</td></tr>\n<tr><th>Day 6</th><td>Test day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>",
-    "my": "<div class=\"compare\"><table><thead><tr><th>နေ့</th><th>အာရုံစိုက်ရန်</th><th>ဤအရာကို လုပ်ပါ</th></tr></thead><tbody>\n<tr><th>နေ့ 1</th><td>§3.6 log များ</td><td>သင်ခန်းစာ + lab၊ ထို့နောက် #5–21 မ။ ln နှင့် log<sub>b</sub> flashcard များကို လေ့ကျင့်ပါ။</td></tr>\n<tr><th>နေ့ 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 မ (logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation))၊ ထို့နောက် hyperbolic #1–27 မ နှင့် #35–45 မ။</td></tr>\n<tr><th>နေ့ 3</th><td>§3.9 related rates (ဆက်စပ်နှုန်းများ)</td><td>အကြီးဆုံး ခေါင်းစဉ်။ နည်းလမ်းကို လေ့လာပါ၊ လှေကား lab ကို ကစားကြည့်ပါ၊ #1–33 မ ကို လုပ်ပါ။ အကြိမ်တိုင်း ပုံဆွဲပါ။</td></tr>\n<tr><th>နေ့ 4</th><td>§3.10 + §4.1</td><td>linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) #1–37 မ။ ထို့နောက် critical number (အရေးပါသော ကိန်း) #29–47 မ။</td></tr>\n<tr><th>နေ့ 5</th><td>§4.1 + ပြန်လှန်လေ့လာခြင်း</td><td>Closed Interval Method #51–65 မ။ ထို့နောက် Quiz 4 အပိုင်းများ သတ်မှတ်ထားသော Generate စာမျက်နှာတွင် ရောနှော ပုစ္ဆာ 20။</td></tr>\n<tr><th>နေ့ 6</th><td>စာမေးပွဲ နေ့</td><td>ပေါ့ပါးစွာ ပြန်လှန်ရုံသာ— cheat sheet နှင့် flashcard တစ်ကျော့။</td></tr>\n</tbody></table></div>"
-  },
   "8105bb61554a": {
     "en": "Skills the quiz will test",
     "my": "quiz က စစ်မည့် ကျွမ်းကျင်မှုများ"
@@ -66,5 +58,13 @@
   "9a3c9d17dfc5": {
     "en": "<span class=\"tag\">§4.1</span><p>Critical numbers (\\(f'=0\\) or undefined, in the domain); Closed Interval Method with a table of candidates.</p>",
     "my": "<span class=\"tag\">§4.1</span><p>critical number (အရေးပါသော ကိန်း) များ (\\(f'=0\\) သို့မဟုတ် မသတ်မှတ်ထား၊ domain (သတ်မှတ်နယ်) အတွင်း)၊ ကိုယ်စားလှယ် ဇယားဖြင့် Closed Interval Method။</p>"
+  },
+  "b6e76fc4a22d": {
+    "en": "Study plan: logs, related rates and max/min",
+    "my": "လေ့လာရေး အစီအစဉ်— log များ၊ related rates (ဆက်စပ်နှုန်းများ) နှင့် max/min"
+  },
+  "457a2b3d147f": {
+    "en": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Day 1</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Day 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Day 3</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Day 4</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Day 5</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to these sections.</td></tr>\n<tr><th>Day 6</th><td>Test day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>",
+    "my": "<div class=\"compare\"><table><thead><tr><th>နေ့</th><th>အာရုံစိုက်ရန်</th><th>ဤအရာကို လုပ်ပါ</th></tr></thead><tbody>\n<tr><th>နေ့ 1</th><td>§3.6 log များ</td><td>သင်ခန်းစာ + lab၊ ထို့နောက် #5–21 မ။ ln နှင့် log<sub>b</sub> flashcard များကို လေ့ကျင့်ပါ။</td></tr>\n<tr><th>နေ့ 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 မ (logarithmic differentiation (လော့ဂရစ်သမ်သုံး differentiation))၊ ထို့နောက် hyperbolic #1–27 မ နှင့် #35–45 မ။</td></tr>\n<tr><th>နေ့ 3</th><td>§3.9 related rates (ဆက်စပ်နှုန်းများ)</td><td>အကြီးဆုံး ခေါင်းစဉ်။ နည်းလမ်းကို လေ့လာပါ၊ လှေကား lab ကို ကစားကြည့်ပါ၊ #1–33 မ ကို လုပ်ပါ။ အကြိမ်တိုင်း ပုံဆွဲပါ။</td></tr>\n<tr><th>နေ့ 4</th><td>§3.10 + §4.1</td><td>linearization (မျဉ်းဖြောင့် ခန့်မှန်းချက်) #1–37 မ။ ထို့နောက် critical number (အရေးပါသော ကိန်း) #29–47 မ။</td></tr>\n<tr><th>နေ့ 5</th><td>§4.1 + ပြန်လှန်လေ့လာခြင်း</td><td>Closed Interval Method #51–65 မ။ ထို့နောက် ဤအပိုင်းများအတွက် သတ်မှတ်ထားသော Generate စာမျက်နှာတွင် ရောနှောထားသည့် ပုစ္ဆာ 20 ပုဒ်။</td></tr>\n<tr><th>နေ့ 6</th><td>စာမေးပွဲ နေ့</td><td>ပေါ့ပါးစွာ ပြန်လှန်ရုံသာ— cheat sheet နှင့် flashcard တစ်ကျော့။</td></tr>\n</tbody></table></div>"
   }
 }

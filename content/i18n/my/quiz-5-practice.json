@@ -35,14 +35,6 @@
     "en": "\\(\\sin x=\\frac{1}{\\csc x}\\). Now it's \\(\\frac{-\\infty}{\\infty}\\).",
     "my": "\\(\\sin x=\\frac{1}{\\csc x}\\)။ ယခု \\(\\frac{-\\infty}{\\infty}\\) ဖြစ်ပြီ။"
   },
-  "7bfe434d54dc": {
-    "en": "Quiz 5 practice quiz",
-    "my": "Quiz 5 လေ့ကျင့်ရေး quiz"
-  },
-  "0b97d9f13636": {
-    "en": "7 problems, 10 points, shaped like your quizzes: §4.3, 4.4, 4.5 and 4.7, slightly harder than the section practice.",
-    "my": "ပုစ္ဆာ 7 ပုဒ်၊ 10 မှတ်၊ သင့် quiz များ ပုံစံအတိုင်း— §4.3၊ 4.4၊ 4.5 နှင့် 4.7၊ အပိုင်း လေ့ကျင့်ခန်းထက် အနည်းငယ် ပိုခက်သည်။"
-  },
   "a1d1c2ef4e83": {
     "en": "<ol class=\"steps\"><li>Give yourself about 30 minutes. Paper and pencil only.</li><li>Do every problem before opening any answer.</li><li>Check with <strong>Full solution</strong>. Tick <strong>I can do this</strong> on each one you got fully right and the score bar adds up your points. For a miss, use <strong>Step through it like a debugger</strong> to find the line where it went wrong.</li></ol>",
     "my": "<ol class=\"steps\"><li>ကိုယ့်ကိုယ်ကို မိနစ် 30 ခန့် ပေးပါ။ စက္ကူနှင့် ခဲတံသာ။</li><li>မည်သည့် အဖြေကိုမဆို မဖွင့်မီ ပုစ္ဆာတိုင်းကို လုပ်ပါ။</li><li><strong>Full solution</strong> ဖြင့် စစ်ပါ။ အပြည့် မှန်သော တစ်ခုစီတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်လျှင် ရမှတ်ဘားက သင့်အမှတ်များကို ပေါင်းပေးသည်။ မှားသည့်အတွက် မှားသွားသည့် စာကြောင်းကို ရှာရန် <strong>Step through it like a debugger</strong> ကို သုံးပါ။</li></ol>"
@@ -262,5 +254,13 @@
   "a67552e33d65": {
     "en": "<p class=\"callout\">Missed one? Go back to that section's page: <a href=\"/4-3/\">§4.3</a>, <a href=\"/4-4/\">§4.4</a>, <a href=\"/4-5/\">§4.5</a> and <a href=\"/4-7/\">§4.7</a>.</p>",
     "my": "<p class=\"callout\">တစ်ခု လွဲသလား။ ထိုအပိုင်း၏ စာမျက်နှာသို့ ပြန်သွားပါ— <a href=\"/4-3/\">§4.3</a>၊ <a href=\"/4-4/\">§4.4</a>၊ <a href=\"/4-5/\">§4.5</a> နှင့် <a href=\"/4-7/\">§4.7</a>။</p>"
+  },
+  "407b12d6b564": {
+    "en": "Sample quiz: graphs, l'Hospital and optimization",
+    "my": "နမူနာ quiz— ဂရပ်များ၊ l'Hospital နှင့် optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)"
+  },
+  "855061ac321f": {
+    "en": "A sample quiz: 7 problems, 10 points, on §4.3, 4.4, 4.5 and 4.7, slightly harder than the section practice.",
+    "my": "နမူနာ quiz— §4.3၊ 4.4၊ 4.5 နှင့် 4.7 အပေါ် ပုစ္ဆာ 7 ပုဒ်၊ 10 မှတ်၊ အပိုင်း လေ့ကျင့်ခန်းထက် အနည်းငယ် ပိုခက်သည်။"
   }
 }

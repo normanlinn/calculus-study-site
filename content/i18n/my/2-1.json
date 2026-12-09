@@ -7,10 +7,6 @@
     "en": "Secant slopes and average velocity, and how they close in on the tangent slope and the instantaneous velocity.",
     "my": "secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) များနှင့် ပျမ်းမျှ velocity (အလျင်) ၊ ၎င်းတို့ tangent (ထိမျဉ်း) slope နှင့် ချက်ချင်း velocity ဆီသို့ မည်သို့ ချဉ်းကပ်သည်။"
   },
-  "f2b714e3604a": {
-    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
-    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
-  },
   "59d08fe2bfa6": {
     "en": "<span class=\"tag\">Secant slope</span><p>The slope between \\((a,f(a))\\) and \\((x,f(x))\\):</p>\\[m_{PQ}=\\frac{f(x)-f(a)}{x-a}\\]",
     "my": "<span class=\"tag\">secant (ဖြတ်မျဉ်း) slope (လျှောစောက်)</span><p>\\((a,f(a))\\) နှင့် \\((x,f(x))\\) ကြား slope (လျှောစောက်)—</p>\\[m_{PQ}=\\frac{f(x)-f(a)}{x-a}\\]"
@@ -134,5 +130,9 @@
   "2187700c2c88": {
     "en": "<p>Factor or combine the secant slope first. Then every value of \\(x\\) or \\(h\\) is one quick substitution.</p>",
     "my": "<p>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို အရင် factor ခွဲ သို့မဟုတ် ပေါင်းပါ။ ထို့နောက် \\(x\\) သို့မဟုတ် \\(h\\) ၏ တန်ဖိုးတိုင်းသည် အမြန် အစားသွင်းမှု တစ်ခုသာ ဖြစ်သည်။</p>"
+  },
+  "4ef9e484fd49": {
+    "en": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>",
+    "my": "<p class=\"callout\"><strong>အကုန်ခြုံ final တွင် ပြန်ထွက်သည်။</strong> Calculus I final အများစုသည် အခန်းတိုင်းကို ခြုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များသည် များသောအားဖြင့် ပုစ္ဆာတို အနည်းငယ်အဖြစ် ပြန်ထွက်သည်။</p>"
   }
 }

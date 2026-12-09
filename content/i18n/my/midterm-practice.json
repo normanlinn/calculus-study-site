@@ -71,22 +71,6 @@
     "en": "Now plugging in works.",
     "my": "ယခု အစားသွင်း၍ ရပြီ။"
   },
-  "451c836ddfb2": {
-    "en": "Midterm 2 practice exam",
-    "my": "Midterm 2 လေ့ကျင့်ရေး စာမေးပွဲ"
-  },
-  "35c7f486632f": {
-    "en": "Shaped like the real midterm: 2 problems from Quiz 1–2, then a slightly harder twin of every Quiz 3 and Quiz 4 problem. Answers and step-through solutions included.",
-    "my": "midterm အစစ်ပုံစံ— Quiz 1–2 မှ ပုစ္ဆာ 2 ပုဒ်၊ ထို့နောက် Quiz 3 နှင့် Quiz 4 ပုစ္ဆာတိုင်း၏ အနည်းငယ် ပိုခက်သော အမြွှာ။ အဖြေများနှင့် step-through အဖြေများ ပါဝင်သည်။"
-  },
-  "ec394e11c32c": {
-    "en": "<p>Built the way your midterms are: <strong>1–2 problems from earlier quizzes</strong> (Quiz 1–2, Chapter 2), then <strong>a slightly harder twin of every Quiz 3 and Quiz 4 problem</strong>, in the same order and the same format. <strong>20 problems, 52 points, 2 hours.</strong></p>\n<ol class=\"steps\">\n<li>Set a 2-hour timer. Paper and pencil only.</li>\n<li>Do everything before opening any answer.</li>\n<li>Grade yourself with <strong>Show the answer</strong>. Tick <strong>I can do this</strong> on each problem you got fully right, and the score bar adds up your points. For each miss, <strong>Step through it like a debugger</strong> to find the line where it went wrong.</li>\n</ol>",
-    "my": "<p>သင့် midterm များ တည်ဆောက်ပုံအတိုင်း— <strong>ယခင် quiz များမှ ပုစ္ဆာ 1–2 ပုဒ်</strong> (Quiz 1–2၊ Chapter 2)၊ ထို့နောက် <strong>Quiz 3 နှင့် Quiz 4 ပုစ္ဆာတိုင်း၏ အနည်းငယ် ပိုခက်သော အမြွှာ</strong>၊ အစီအစဉ်တူ ပုံစံတူ။ <strong>ပုစ္ဆာ 20 ပုဒ်၊ 52 မှတ်၊ 2 နာရီ။</strong></p>\n<ol class=\"steps\">\n<li>2 နာရီ timer ထားပါ။ စက္ကူနှင့် ခဲတံသာ။</li>\n<li>မည်သည့် အဖြေကိုမဆို မဖွင့်မီ အားလုံးကို လုပ်ပါ။</li>\n<li><strong>Show the answer</strong> ဖြင့် ကိုယ့်ကိုယ်ကို အမှတ်ပေးပါ။ အပြည့် မှန်သော ပုစ္ဆာတိုင်းတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်လျှင် ရမှတ်ဘားက သင့်အမှတ်များကို ပေါင်းပေးသည်။ မှားသည်တိုင်းအတွက် မှားသွားသည့် စာကြောင်းကို ရှာရန် <strong>Step through it like a debugger</strong>။</li>\n</ol>"
-  },
-  "0ff532f7e9d2": {
-    "en": "Part 1 · From Quiz 1–2 (Chapter 2)",
-    "my": "အပိုင်း 1 · Quiz 1–2 မှ (Chapter 2)"
-  },
   "94d93b4bc769": {
     "en": "<p>Midterms usually bring back one or two earlier problems. These are the two most common Chapter 2 types: a 0/0 limit and making a function continuous.</p>",
     "my": "<p>midterm များသည် များသောအားဖြင့် ယခင် ပုစ္ဆာ တစ်ပုဒ် နှစ်ပုဒ်ကို ပြန်ယူလာသည်။ ဤတို့သည် အဖြစ်အများဆုံး Chapter 2 အမျိုးအစား နှစ်ခု ဖြစ်သည်— 0/0 limit (ကန့်သတ်တန်ဖိုး) နှင့် function (ဖန်ရှင်) ကို continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်အောင် လုပ်ခြင်း။</p>"
@@ -134,10 +118,6 @@
   "f0b37b3804d0": {
     "en": "Set them equal so there's no jump.",
     "my": "ခုန်ခြင်း မရှိစေရန် ညီအောင် ထားပါ။"
-  },
-  "667bbac2f0ea": {
-    "en": "Part 2 · Quiz 3 twins (§3.1–3.6)",
-    "my": "အပိုင်း 2 · Quiz 3 အမြွှာများ (§3.1–3.6)"
   },
   "c18e09093770": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\sqrt[4]{x^3}=x^{3/4}\\): the root becomes the <b>bottom</b> of the fraction. One over it is \\(x^{-3/4}\\).</p>\\[\\displaystyle y=4e^x-6x^{-3/4}\\]<p><strong>Step 2.</strong> Power rule: \\(-\\frac34-1=-\\frac74\\). \\((-6)(-\\frac34)=\\frac{18}4=\\frac92\\).</p>\\[\\displaystyle (-6x^{-3/4})'=-6\\big(-\\tfrac34\\big)x^{-7/4}=\\tfrac92x^{-7/4}\\]<p><strong>Step 3.</strong> Fourth root, because the exponent's bottom is 4.</p>\\[\\displaystyle y'=4e^x+\\frac{9}{2x^{7/4}}=4e^x+\\frac{9}{2\\sqrt[4]{x^7}}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=4e^x+\\tfrac92x^{-7/4}\\)</li></ul></div>",
@@ -303,10 +283,6 @@
     "en": "Arcsin rule.",
     "my": "arcsin စည်းမျဉ်း။"
   },
-  "317b95ad4310": {
-    "en": "Part 3 · Quiz 4 twins (§3.6–4.1)",
-    "my": "အပိုင်း 3 · Quiz 4 အမြွှာများ (§3.6–4.1)"
-  },
   "3fa4ba450eed": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Log base 5 of an inside.</p>\\[\\begin{gathered}\\displaystyle u=2+\\sin x\\\\\\displaystyle u'=\\cos x\\end{gathered}\\]<p><strong>Step 2.</strong> \\((\\log_bu)'=\\frac{u'}{u\\ln b}\\).</p>\\[\\displaystyle f'=\\frac{u'}{u\\ln5}=\\frac{\\cos x}{(2+\\sin x)\\ln5}\\]<p><strong>What you found:</strong></p><ul><li>\\(u'=\\cos x\\)</li><li>\\(f'=\\frac{\\cos x}{(2+\\sin x)\\ln5}\\)</li></ul></div>",
     "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း ပါသော base 5 log။</p>\\[\\begin{gathered}\\displaystyle u=2+\\sin x\\\\\\displaystyle u'=\\cos x\\end{gathered}\\]<p><strong>အဆင့် ၂။</strong> \\((\\log_bu)'=\\frac{u'}{u\\ln b}\\).</p>\\[\\displaystyle f'=\\frac{u'}{u\\ln5}=\\frac{\\cos x}{(2+\\sin x)\\ln5}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(u'=\\cos x\\)</li><li>\\(f'=\\frac{\\cos x}{(2+\\sin x)\\ln5}\\)</li></ul></div>"
@@ -439,8 +415,32 @@
     "en": "Both are in the domain (cube roots work everywhere).",
     "my": "နှစ်ခုစလုံး domain (သတ်မှတ်နယ်) အတွင်း ရှိသည် (cube root များသည် နေရာတိုင်းတွင် အလုပ်ဖြစ်သည်)။"
   },
-  "aaa0c0b6cb5b": {
-    "en": "<p class=\"callout\">Done? Your score is in the bar at the bottom of the screen. Then go back to the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a> for every problem type you missed.</p>",
-    "my": "<p class=\"callout\">ပြီးပြီလား။ သင့်ရမှတ်သည် မျက်နှာပြင် အောက်ခြေရှိ ဘားတွင် ရှိသည်။ ထို့နောက် လွဲခဲ့သော ပုစ္ဆာ အမျိုးအစားတိုင်းအတွက် <a href=\"/quiz-review/\">Quiz 3 &amp; 4 ပြန်လှန်ခြင်း</a>သို့ ပြန်သွားပါ။</p>"
+  "78c8c6a6b1e2": {
+    "en": "Sample exam: derivatives",
+    "my": "နမူနာ စာမေးပွဲ— derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ"
+  },
+  "43261f54543c": {
+    "en": "A sample midterm: 2 limit problems from Ch. 2, then a slightly harder twin of every problem in the two sample quizzes. Answers and step-through solutions included.",
+    "my": "နမူနာ midterm— Ch. 2 မှ limit (ကန့်သတ်တန်ဖိုး) ပုစ္ဆာ 2 ပုဒ်၊ ထို့နောက် နမူနာ quiz နှစ်ခုရှိ ပုစ္ဆာတိုင်း၏ အနည်းငယ် ပိုခက်သော အမွှာ။ အဖြေများနှင့် တစ်ဆင့်ချင်း ဖြေရှင်းချက်များ ပါဝင်သည်။"
+  },
+  "b11c2a981311": {
+    "en": "<p>Built the way many midterms are: <strong>1–2 problems from earlier material</strong> (Chapter 2), then <strong>a slightly harder twin of every problem in the <a href=\"/quiz-review/\">two sample quizzes</a></strong>, in the same order and the same format. <strong>20 problems, 52 points, 2 hours.</strong></p>\n<ol class=\"steps\">\n<li>Set a 2-hour timer. Paper and pencil only.</li>\n<li>Do everything before opening any answer.</li>\n<li>Grade yourself with <strong>Show the answer</strong>. Tick <strong>I can do this</strong> on each problem you got fully right, and the score bar adds up your points. For each miss, <strong>Step through it like a debugger</strong> to find the line where it went wrong.</li>\n</ol>",
+    "my": "<p>midterm အများအပြားကဲ့သို့ တည်ဆောက်ထားသည်— <strong>ယခင် သင်ခန်းစာမှ ပုစ္ဆာ 1–2 ပုဒ်</strong> (Chapter 2)၊ ထို့နောက် <strong><a href=\"/quiz-review/\">နမူနာ quiz နှစ်ခု</a>ရှိ ပုစ္ဆာတိုင်း၏ အနည်းငယ် ပိုခက်သော အမွှာ</strong>၊ အစီအစဉ်နှင့် ပုံစံ တူတူ။ <strong>ပုစ္ဆာ 20 ပုဒ်၊ 52 မှတ်၊ 2 နာရီ။</strong></p>\n<ol class=\"steps\">\n<li>2 နာရီ timer ထားပါ။ စက္ကူနှင့် ခဲတံသာ။</li>\n<li>မည်သည့် အဖြေကိုမဆို မဖွင့်မီ အားလုံးကို လုပ်ပါ။</li>\n<li><strong>Show the answer</strong> ဖြင့် ကိုယ့်ကိုယ်ကို အမှတ်ပေးပါ။ အပြည့် မှန်သော ပုစ္ဆာတိုင်းတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်လျှင် ရမှတ်ဘားက သင့်အမှတ်များကို ပေါင်းပေးသည်။ မှားသည်တိုင်းအတွက် မှားသွားသည့် စာကြောင်းကို ရှာရန် <strong>Step through it like a debugger</strong>။</li>\n</ol>"
+  },
+  "d6ad67e9b534": {
+    "en": "Part 1 · Earlier material (Chapter 2)",
+    "my": "အပိုင်း 1 · ယခင် သင်ခန်းစာ (Chapter 2)"
+  },
+  "063629e06e24": {
+    "en": "Part 2 · Quiz A twins (§3.1–3.6)",
+    "my": "အပိုင်း 2 · Quiz A အမွှာများ (§3.1–3.6)"
+  },
+  "62ffe333ecd0": {
+    "en": "Part 3 · Quiz B twins (§3.6–4.1)",
+    "my": "အပိုင်း 3 · Quiz B အမွှာများ (§3.6–4.1)"
+  },
+  "c96ab1c4b09e": {
+    "en": "<p class=\"callout\">Done? Your score is in the bar at the bottom of the screen. Then go back to the <a href=\"/quiz-review/\">sample quizzes</a> for every problem type you missed.</p>",
+    "my": "<p class=\"callout\">ပြီးပြီလား။ သင့်ရမှတ်သည် မျက်နှာပြင် အောက်ခြေရှိ ဘားတွင် ရှိသည်။ ထို့နောက် လွဲခဲ့သော ပုစ္ဆာ အမျိုးအစားတိုင်းအတွက် <a href=\"/quiz-review/\">နမူနာ quiz များ</a>သို့ ပြန်သွားပါ။</p>"
   }
 }

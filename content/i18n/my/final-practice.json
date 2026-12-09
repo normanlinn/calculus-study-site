@@ -95,18 +95,6 @@
     "en": "<p>Implicit: \\((xy)'=y+xy'\\).</p>",
     "my": "<p>implicit— \\((xy)'=y+xy'\\)။</p>"
   },
-  "0488c4fbbd55": {
-    "en": "Practice final exam",
-    "my": "လေ့ကျင့်ရေး final စာမေးပွဲ"
-  },
-  "30c4042abd12": {
-    "en": "25 problems, 100 points, 2 hours, no calculator. Comprehensive like the real final: Ch. 2 limits, Ch. 3 derivatives, Ch. 4 applications, Ch. 5 integrals.",
-    "my": "ပုစ္ဆာ 25 ပုဒ်၊ 100 မှတ်၊ 2 နာရီ၊ calculator မပါ။ final အစစ်ကဲ့သို့ ပြည့်စုံသည်— Ch. 2 limit (ကန့်သတ်တန်ဖိုး) များ၊ Ch. 3 derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ၊ Ch. 4 အသုံးချမှုများ၊ Ch. 5 integral (ဧရိယာ ပေါင်းလဒ်) များ။"
-  },
-  "fabbd1537d73": {
-    "en": "<ol class=\"steps\"><li>Set a <strong>2-hour</strong> timer. Closed book, no notes, <strong>no calculator</strong>, just like the real final.</li><li>Do everything before checking. Then use <strong>Full solution</strong> and tick <strong>I can do this</strong> on each problem you got fully right.</li><li>The bar shows your score out of 100. <strong>80 = B, 90 = A</strong>, the same scale as your class.</li></ol>",
-    "my": "<ol class=\"steps\"><li><strong>2 နာရီ</strong> timer ထားပါ။ final အစစ်ကဲ့သို့ပင် စာအုပ်ပိတ်၊ မှတ်စု မပါ၊ <strong>calculator မပါ</strong>။</li><li>မစစ်မီ အားလုံးကို လုပ်ပါ။ ထို့နောက် <strong>Full solution</strong> ကို သုံး၍ အပြည့် မှန်သော ပုစ္ဆာတိုင်းတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်ပါ။</li><li>ဘားက 100 မှတ်ပေါ်ရှိ သင့်ရမှတ်ကို ပြသည်။ <strong>80 = B၊ 90 = A</strong>၊ သင့်အတန်းနှင့် စကေး တူသည်။</li></ol>"
-  },
   "42ad95ace08d": {
     "en": "Part A · Limits and the derivative (Ch. 2) · 14 pts",
     "my": "အပိုင်း A · limit (ကန့်သတ်တန်ဖိုး) များနှင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (Ch. 2) · 14 မှတ်"
@@ -419,8 +407,20 @@
     "en": "Two triangles.",
     "my": "တြိဂံ နှစ်ခု။"
   },
-  "b58465abd079": {
-    "en": "<p class=\"callout\">Below 80? Find the part where you lost the most points and go to its pages: <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a> for Ch. 3, <a href=\"/quiz-5/\">Quiz 5</a> for Ch. 4, <a href=\"/5-1/\">§5.1–5.5</a> for Ch. 5.</p>",
-    "my": "<p class=\"callout\">80 အောက်လား။ အမှတ် အများဆုံး ဆုံးရှုံးသော အပိုင်းကို ရှာ၍ ၎င်း၏ စာမျက်နှာများသို့ သွားပါ— Ch. 3 အတွက် <a href=\"/quiz-review/\">Quiz 3 &amp; 4 ပြန်လှန်ခြင်း</a>၊ Ch. 4 အတွက် <a href=\"/quiz-5/\">Quiz 5</a>၊ Ch. 5 အတွက် <a href=\"/5-1/\">§5.1–5.5</a>။</p>"
+  "dc23b30265a9": {
+    "en": "Sample final exam",
+    "my": "နမူနာ final စာမေးပွဲ"
+  },
+  "c6fecc5f2a38": {
+    "en": "25 problems, 100 points, 2 hours, no calculator. Cumulative, like most Calculus I finals: Ch. 2 limits, Ch. 3 derivatives, Ch. 4 applications, Ch. 5 integrals.",
+    "my": "ပုစ္ဆာ 25 ပုဒ်၊ 100 မှတ်၊ 2 နာရီ၊ calculator မပါ။ Calculus I final အများစုကဲ့သို့ အကုန်ခြုံသည်— Ch. 2 limit (ကန့်သတ်တန်ဖိုး) များ၊ Ch. 3 derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ၊ Ch. 4 အသုံးချမှုများ၊ Ch. 5 integral (ဧရိယာ ပေါင်းလဒ်) များ။"
+  },
+  "0754517ea5b3": {
+    "en": "<ol class=\"steps\"><li>Set a <strong>2-hour</strong> timer. Closed book, no notes, <strong>no calculator</strong>, like most finals.</li><li>Do everything before checking. Then use <strong>Full solution</strong> and tick <strong>I can do this</strong> on each problem you got fully right.</li><li>The bar shows your score out of 100. <strong>80 = B, 90 = A</strong> on a typical scale.</li></ol>",
+    "my": "<ol class=\"steps\"><li><strong>2 နာရီ</strong> timer ထားပါ။ စာအုပ်ပိတ်၊ မှတ်စု မပါ၊ <strong>calculator မပါ</strong>၊ final အများစုကဲ့သို့။</li><li>မစစ်မီ အားလုံးကို လုပ်ပါ။ ထို့နောက် <strong>Full solution</strong> ကို သုံး၍ အပြည့် မှန်သော ပုစ္ဆာတိုင်းတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်ပါ။</li><li>ဘားက 100 အနက် သင့်ရမှတ်ကို ပြသည်။ ပုံမှန် စကေးအရ <strong>80 = B၊ 90 = A</strong>။</li></ol>"
+  },
+  "0512bbcc988f": {
+    "en": "<p class=\"callout\">Below 80? Find the part where you lost the most points and go to its pages: <a href=\"/quiz-review/\">sample quizzes</a> for Ch. 3, <a href=\"/quiz-5/\">§4.3–4.7 plan</a> for Ch. 4, <a href=\"/5-1/\">§5.1–5.5</a> for Ch. 5.</p>",
+    "my": "<p class=\"callout\">80 အောက်လား။ အမှတ် အများဆုံး ဆုံးရှုံးသော အပိုင်းကို ရှာ၍ ၎င်း၏ စာမျက်နှာများသို့ သွားပါ— Ch. 3 အတွက် <a href=\"/quiz-review/\">နမူနာ quiz များ</a>၊ Ch. 4 အတွက် <a href=\"/quiz-5/\">§4.3–4.7 အစီအစဉ်</a>၊ Ch. 5 အတွက် <a href=\"/5-1/\">§5.1–5.5</a>။</p>"
   }
 }

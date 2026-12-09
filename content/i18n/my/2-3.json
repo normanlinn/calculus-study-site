@@ -7,10 +7,6 @@
     "en": "Plug in first. If you get 0/0: factor, use a conjugate, or combine fractions. Plus the Squeeze Theorem and absolute values.",
     "my": "အရင် အစားသွင်းပါ။ 0/0 ရလျှင်— factor ခွဲပါ၊ conjugate (တွဲဖက်ပုံစံ) သုံးပါ၊ သို့မဟုတ် အပိုင်းကိန်းများ ပေါင်းပါ။ ထို့အပြင် Squeeze Theorem (ညှပ်ခြင်း သီအိုရီ) နှင့် absolute value (ပကတိတန်ဖိုး) များ။"
   },
-  "f2b714e3604a": {
-    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
-    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
-  },
   "ee723b3a48c2": {
     "en": "<span class=\"tag\">Step 1: plug in</span><p>If the function is defined at \\(a\\) (polynomials, roots, trig, …), the limit is just \\(f(a)\\).</p>",
     "my": "<span class=\"tag\">အဆင့် ၁— အစားသွင်းပါ</span><p>function (ဖန်ရှင်) သည် \\(a\\) တွင် သတ်မှတ်ထားလျှင် (polynomial၊ root၊ trig၊ …) limit (ကန့်သတ်တန်ဖိုး) သည် \\(f(a)\\) သာ ဖြစ်သည်။</p>"
@@ -230,5 +226,9 @@
   "464adca92abc": {
     "en": "<p>After cancelling, you must still substitute \\(a\\). Stopping at \\(x-2\\) isn't an answer; \\(-5\\) is.</p>",
     "my": "<p>ချေပြီးနောက် \\(a\\) ကို အစားသွင်းရဦးမည်။ \\(x-2\\) တွင် ရပ်လိုက်ခြင်းသည် အဖြေ မဟုတ်ပါ၊ \\(-5\\) က အဖြေ ဖြစ်သည်။</p>"
+  },
+  "4ef9e484fd49": {
+    "en": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>",
+    "my": "<p class=\"callout\"><strong>အကုန်ခြုံ final တွင် ပြန်ထွက်သည်။</strong> Calculus I final အများစုသည် အခန်းတိုင်းကို ခြုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များသည် များသောအားဖြင့် ပုစ္ဆာတို အနည်းငယ်အဖြစ် ပြန်ထွက်သည်။</p>"
   }
 }

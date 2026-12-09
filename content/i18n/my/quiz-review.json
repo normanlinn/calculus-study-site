@@ -75,22 +75,6 @@
     "en": "<p class=\"ans\">Absolute max \\(f(1)=\\tfrac12\\); absolute min \\(f(0)=0\\)</p>",
     "my": "<p class=\"ans\">absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) \\(f(1)=\\tfrac12\\)၊ absolute min (အကြွင်းမဲ့ အနိမ့်ဆုံး) \\(f(0)=0\\)</p>"
   },
-  "8ef587c1773e": {
-    "en": "Quiz 3 & 4 review",
-    "my": "Quiz 3 & 4 ပြန်လှန်ခြင်း"
-  },
-  "dab1accabea5": {
-    "en": "Every Quiz 3 and Quiz 4 problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
-    "my": "Quiz 3 နှင့် Quiz 4 ပုစ္ဆာတိုင်း— အဖြေမှန်၊ တစ်ကြောင်းချင်း walkthrough နှင့် ရှောင်ရမည့် အမှား။"
-  },
-  "4e4c32cf2222": {
-    "en": "<p>Every problem from <strong>Quiz 3</strong> (§3.1–3.6) and <strong>Quiz 4</strong> (§3.6–4.1), solved correctly. Midterms are often built from earlier quizzes, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>",
-    "my": "<p><strong>Quiz 3</strong> (§3.1–3.6) နှင့် <strong>Quiz 4</strong> (§3.6–4.1) မှ ပုစ္ဆာတိုင်းကို မှန်ကန်စွာ ဖြေရှင်းထားသည်။ midterm များကို ယခင် quiz များမှ မကြာခဏ တည်ဆောက်သဖြင့် ဤစာမျက်နှာသည် စရန် ကောင်းသော နေရာ ဖြစ်သည်။</p>\n<ol class=\"steps\">\n<li>အဖြေကို ဖုံး၍ ပုစ္ဆာကို စက္ကူပေါ်တွင် အရင် လုပ်ပါ။</li>\n<li><strong>Step through it like a debugger</strong> ကို ဖွင့်၍ တစ်ကြောင်းချင်း နှိုင်းယှဉ်ပါ။ ကွာခြားသည့် ပထမ စာကြောင်းသည် ပြင်ရမည့် အရာ ဖြစ်သည်။</li>\n<li>ထိုပုစ္ဆာတွင် လူအများ ပြုလေ့ရှိသော အမှားကို ကြည့်ရန် <strong>Common mistake</strong> ကို ဖွင့်ပါ။</li>\n</ol>\n<p class=\"callout\">ဤစာမျက်နှာ ပြီးနောက် <a href=\"/midterm-practice/\">Midterm 2 လေ့ကျင့်ရေး စာမေးပွဲ</a>ကို ဖြေပါ— 2 နာရီအတွင်း 52 မှတ်၊ ဤ quiz များနှင့် ပုံစံ တူသည်။</p>"
-  },
-  "4e77163d4a4f": {
-    "en": "Quiz 3",
-    "my": "Quiz 3"
-  },
   "caddd7cb52f4": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Rewrite the root as a power first: \\(\\sqrt[3]x=x^{1/3}\\), and 1 over it is \\(x^{-1/3}\\).</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>Step 2.</strong> \\(e^x\\) is its own derivative; the 3 just comes along.</p>\\[\\displaystyle (3e^x)'=3e^x\\]<p><strong>Step 3.</strong> Power rule: bring down \\(-\\frac13\\), then \\(-\\frac13-1=-\\frac43\\).</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot\\big(-\\tfrac13\\big)x^{-1/3-1}=-\\tfrac43x^{-4/3}\\]<p><strong>Step 4.</strong> Rewrite with a root. It's a <b>cube</b> root of \\(x^4\\) (denominator 3 in the exponent), not a square root.</p>\\[\\displaystyle y'=3e^x-\\frac{4}{3x^{4/3}}=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\]<p><strong>What you found:</strong></p><ul><li>\\(y'=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\)</li></ul></div>",
     "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> root ကို ထပ်ကိန်းအဖြစ် အရင် ပြန်ရေးပါ— \\(\\sqrt[3]x=x^{1/3}\\)၊ ၎င်း၏ ပြောင်းပြန်သည် \\(x^{-1/3}\\) ဖြစ်သည်။</p>\\[\\displaystyle y=3e^x+4x^{-1/3}\\]<p><strong>အဆင့် ၂။</strong> \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်၊ 3 သည် လိုက်ပါလာရုံသာ။</p>\\[\\displaystyle (3e^x)'=3e^x\\]<p><strong>အဆင့် ၃။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(-\\frac13\\) ကို ရှေ့ချ၍ \\(-\\frac13-1=-\\frac43\\)။</p>\\[\\displaystyle (4x^{-1/3})'=4\\cdot\\big(-\\tfrac13\\big)x^{-1/3-1}=-\\tfrac43x^{-4/3}\\]<p><strong>အဆင့် ၄။</strong> root ဖြင့် ပြန်ရေးပါ။ ၎င်းသည် \\(x^4\\) ၏ square root မဟုတ်ဘဲ <b>cube</b> root (ထပ်ကိန်းတွင် ပိုင်းခြေ 3) ဖြစ်သည်။</p>\\[\\displaystyle y'=3e^x-\\frac{4}{3x^{4/3}}=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y'=3e^x-\\frac{4}{3\\sqrt[3]{x^4}}\\)</li></ul></div>"
@@ -318,10 +302,6 @@
   "d2ef9e16abde": {
     "en": "Move \\(2\\sqrt x\\) into the denominator.",
     "my": "\\(2\\sqrt x\\) ကို ပိုင်းခြေထဲ ရွှေ့ပါ။"
-  },
-  "47770b38a620": {
-    "en": "Quiz 4",
-    "my": "Quiz 4"
   },
   "a341ed3f301f": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Log with base 10 of an inside.</p>\\[\\begin{gathered}\\displaystyle f=\\log_{10}u\\\\\\displaystyle u=1+\\cos x\\end{gathered}\\]<p><strong>Step 2.</strong> Same as \\(\\ln\\), but divide by an extra \\(\\ln b\\).</p>\\[\\displaystyle (\\log_b u)'=\\frac{u'}{u\\ln b}\\]<p><strong>Step 3.</strong> Substitute.</p>\\[\\displaystyle f'(x)=\\frac{-\\sin x}{(1+\\cos x)\\ln10}\\]<p><strong>What you found:</strong></p><ul><li>\\(u=1+\\cos x\\)</li><li>\\(u'=-\\sin x\\)</li><li>\\(f'=-\\frac{\\sin x}{(1+\\cos x)\\ln10}\\)</li></ul></div>",
@@ -558,5 +538,25 @@
   "f275a99cce88": {
     "en": "<p>For \\(y''\\) problems, the last step is often replacing \\(x^2+y^2\\) (or similar) with the constant from the original equation.</p>",
     "my": "<p>\\(y''\\) ပုစ္ဆာများအတွက် နောက်ဆုံး အဆင့်သည် များသောအားဖြင့် \\(x^2+y^2\\) (သို့မဟုတ် ဆင်တူ) ကို မူလ ညီမျှခြင်းမှ ကိန်းသေဖြင့် အစားထိုးခြင်း ဖြစ်သည်။</p>"
+  },
+  "2b852482da37": {
+    "en": "Two sample quizzes on derivatives, solved",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) အပေါ် နမူနာ quiz နှစ်ခု၊ ဖြေရှင်းထားသည်"
+  },
+  "acd4b9b1ec46": {
+    "en": "Two sample quizzes, every problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
+    "my": "နမူနာ quiz နှစ်ခု၊ ပုစ္ဆာတိုင်းကို အဖြေမှန်၊ တစ်ကြောင်းချင်း walkthrough နှင့် ရှောင်ရမည့် အမှားတို့ဖြင့်။"
+  },
+  "b214113f7186": {
+    "en": "<p>Two sample quizzes, <strong>Quiz A</strong> (§3.1–3.6) and <strong>Quiz B</strong> (§3.6–4.1), solved correctly. Midterms are often built from quiz-style problems, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">sample derivatives exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>",
+    "my": "<p>နမူနာ quiz နှစ်ခု၊ <strong>Quiz A</strong> (§3.1–3.6) နှင့် <strong>Quiz B</strong> (§3.6–4.1)၊ မှန်ကန်စွာ ဖြေရှင်းထားသည်။ midterm များကို quiz ပုံစံ ပုစ္ဆာများမှ မကြာခဏ တည်ဆောက်သဖြင့် ဤစာမျက်နှာသည် စတင်ရန် ကောင်းသည်။</p>\n<ol class=\"steps\">\n<li>အဖြေကို ဖုံး၍ ပုစ္ဆာကို စက္ကူပေါ်တွင် အရင် လုပ်ပါ။</li>\n<li><strong>Step through it like a debugger</strong> ကို ဖွင့်၍ တစ်ကြောင်းချင်း နှိုင်းယှဉ်ပါ။ ကွာခြားသည့် ပထမ စာကြောင်းသည် ပြင်ရမည့် အရာ ဖြစ်သည်။</li>\n<li>ထိုပုစ္ဆာတွင် လူအများ ပြုလေ့ရှိသော အမှားကို ကြည့်ရန် <strong>Common mistake</strong> ကို ဖွင့်ပါ။</li>\n</ol>\n<p class=\"callout\">ဤစာမျက်နှာပြီးနောက် <a href=\"/midterm-practice/\">နမူနာ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စာမေးပွဲ</a>ကို ဖြေပါ— 2 နာရီအတွင်း 52 မှတ်၊ ဤ quiz များနှင့် ပုံစံ တူသည်။</p>"
+  },
+  "c5cd031b2272": {
+    "en": "Sample quiz A · §3.1–3.6",
+    "my": "နမူနာ quiz A · §3.1–3.6"
+  },
+  "50938bf5b1dd": {
+    "en": "Sample quiz B · §3.6–4.1",
+    "my": "နမူနာ quiz B · §3.6–4.1"
   }
 }

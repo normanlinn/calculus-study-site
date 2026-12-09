@@ -4240,13 +4240,13 @@ export const sections: Section[] = [
  {
   "id": "q4",
   "slug": "quiz-4",
-  "num": "Quiz 4 · §3.6–4.1",
-  "title": "Quiz 4 study plan",
+  "num": "Study plan · §3.6–4.1",
+  "title": "Study plan: logs, related rates and max/min",
   "lede": "Sections 3.6, 3.9, 3.10, 3.11 and 4.1: what's assigned, what's solved here, and a day-by-day plan.",
   "blocks": [
    {
     "type": "countdown",
-    "label": "Quiz 4"
+    "label": "Quiz on §3.6–4.1"
    },
    {
     "type": "heading",
@@ -4287,7 +4287,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Day 1</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Day 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Day 3</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Day 4</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Day 5</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to the Quiz 4 sections.</td></tr>\n<tr><th>Day 6</th><td>Test day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>"
+    "html": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Day 1</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Day 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Day 3</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Day 4</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Day 5</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to these sections.</td></tr>\n<tr><th>Day 6</th><td>Test day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>"
    },
    {
     "type": "heading",
@@ -4423,7 +4423,7 @@ export const sections: Section[] = [
     "type": "examples",
     "items": [
      {
-      "label": "The one from your quiz: tan⁻¹(eˣ)",
+      "label": "A classic test problem: tan⁻¹(eˣ)",
       "html": "<p>Find \\(y'\\) if \\(y=\\tan^{-1}(e^x)\\).</p><ol class=\"steps\"><li><strong>Inside:</strong> \\(u=e^x\\).</li><li><strong>Its derivative:</strong> \\(u'=e^x\\) (e is lazy).</li><li><strong>Square the inside:</strong> \\(u^2=(e^x)^2=e^{2x}\\). <span class='why'>Not \\(e^{x^2}\\). Squaring \\(e^x\\) doubles the exponent: \\((e^x)^2=e^x\\cdot e^x=e^{2x}\\).</span></li><li><strong>Plug in:</strong> \\(y'=\\dfrac{u'}{1+u^2}=\\dfrac{e^x}{1+e^{2x}}\\).</li><li><strong>Check at \\(x=0\\):</strong> \\(y'(0)=\\frac{1}{1+1}=\\frac12\\). The graph of \\(\\tan^{-1}(e^x)\\) passes through \\((0,\\frac\\pi4)\\) with slope \\(\\frac12\\). ✓</li></ol><p class='ans'>\\(y'=\\dfrac{e^x}{1+e^{2x}}\\)</p>"
      },
      {
@@ -10372,45 +10372,45 @@ export const sections: Section[] = [
  {
   "id": "q5",
   "slug": "quiz-5",
-  "num": "Quiz 5 · §4.3–4.7",
+  "num": "Study plan · §4.3–4.7",
   "unit": "q5",
-  "title": "Quiz 5 study plan",
-  "lede": "Quiz 5 covers §4.3, 4.4, 4.5 and 4.7. What's typically assigned, where each skill is taught, and a study plan.",
+  "title": "Study plan: graphs, l'Hospital and optimization",
+  "lede": "A study plan for a quiz on §4.3, 4.4, 4.5 and 4.7: what's typically assigned, where each skill is taught, and the order to study it in.",
   "blocks": [
    {
     "type": "countdown",
-    "label": "Quiz 5"
+    "label": "Quiz on §4.3–4.7"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>On the quiz:</strong> §4.3, §4.4, §4.5 and §4.7. §4.2, §4.8 and §4.9 are under the <strong>Final</strong> tab. Section numbers follow Stewart's <em>Calculus: Early Transcendentals</em>, 9th edition. The practice problems match each homework range but aren't copied from the textbook, so do some of the real assigned numbers too.</p>"
+    "html": "<p class=\"callout\"><strong>Covered here:</strong> §4.3, §4.4, §4.5 and §4.7. §4.2, §4.8 and §4.9 are in the <strong>Integrals</strong> group. Check your own course's list and skip what isn't on it. Section numbers follow Stewart's <em>Calculus: Early Transcendentals</em>, 9th edition. The practice problems match the textbook's usual exercise ranges but aren't copied from it, so do some of your own assigned exercises too.</p>"
    },
    {
     "type": "heading",
-    "text": "On Quiz 5"
+    "text": "What this plan covers"
    },
    {
     "type": "rules",
     "items": [
      {
       "key": true,
-      "html": "<span class=\"tag\">§4.3 · homework 1–29 odd, 45–65 odd</span><p><strong><a href=\"/4-3/\">Shape of a graph (f′ and f″)</a></strong></p><p class=\"note\">10 practice problems, each solved line by line: <a href=\"/4-3/#p43-1\">#1</a>, <a href=\"/4-3/#p43-2\">#2</a>, <a href=\"/4-3/#p43-3\">#3</a>, <a href=\"/4-3/#p43-4\">#4</a>, <a href=\"/4-3/#p43-5\">#5</a>, <a href=\"/4-3/#p43-6\">#6</a>, <a href=\"/4-3/#p43-7\">#7</a>, <a href=\"/4-3/#p43-8\">#8</a>, <a href=\"/4-3/#p43-9\">#9</a>, <a href=\"/4-3/#p43-10\">#10</a></p>"
+      "html": "<span class=\"tag\">§4.3 · exercises 1–29 odd, 45–65 odd</span><p><strong><a href=\"/4-3/\">Shape of a graph (f′ and f″)</a></strong></p><p class=\"note\">10 practice problems, each solved line by line: <a href=\"/4-3/#p43-1\">#1</a>, <a href=\"/4-3/#p43-2\">#2</a>, <a href=\"/4-3/#p43-3\">#3</a>, <a href=\"/4-3/#p43-4\">#4</a>, <a href=\"/4-3/#p43-5\">#5</a>, <a href=\"/4-3/#p43-6\">#6</a>, <a href=\"/4-3/#p43-7\">#7</a>, <a href=\"/4-3/#p43-8\">#8</a>, <a href=\"/4-3/#p43-9\">#9</a>, <a href=\"/4-3/#p43-10\">#10</a></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">§4.4 · homework 1–69 odd</span><p><strong><a href=\"/4-4/\">l'Hospital's Rule</a></strong></p><p class=\"note\">11 practice problems, each solved line by line: <a href=\"/4-4/#p44-1\">#1</a>, <a href=\"/4-4/#p44-2\">#2</a>, <a href=\"/4-4/#p44-3\">#3</a>, <a href=\"/4-4/#p44-4\">#4</a>, <a href=\"/4-4/#p44-5\">#5</a>, <a href=\"/4-4/#p44-6\">#6</a>, <a href=\"/4-4/#p44-7\">#7</a>, <a href=\"/4-4/#p44-8\">#8</a>, <a href=\"/4-4/#p44-9\">#9</a>, <a href=\"/4-4/#p44-10\">#10</a>, <a href=\"/4-4/#p44-11\">#11</a></p>"
+      "html": "<span class=\"tag\">§4.4 · exercises 1–69 odd</span><p><strong><a href=\"/4-4/\">l'Hospital's Rule</a></strong></p><p class=\"note\">11 practice problems, each solved line by line: <a href=\"/4-4/#p44-1\">#1</a>, <a href=\"/4-4/#p44-2\">#2</a>, <a href=\"/4-4/#p44-3\">#3</a>, <a href=\"/4-4/#p44-4\">#4</a>, <a href=\"/4-4/#p44-5\">#5</a>, <a href=\"/4-4/#p44-6\">#6</a>, <a href=\"/4-4/#p44-7\">#7</a>, <a href=\"/4-4/#p44-8\">#8</a>, <a href=\"/4-4/#p44-9\">#9</a>, <a href=\"/4-4/#p44-10\">#10</a>, <a href=\"/4-4/#p44-11\">#11</a></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">§4.5 · homework 7–53 odd</span><p><strong><a href=\"/4-5/\">Curve sketching</a></strong></p><p class=\"note\">6 practice problems, each solved line by line: <a href=\"/4-5/#p45-1\">#1</a>, <a href=\"/4-5/#p45-2\">#2</a>, <a href=\"/4-5/#p45-3\">#3</a>, <a href=\"/4-5/#p45-4\">#4</a>, <a href=\"/4-5/#p45-5\">#5</a>, <a href=\"/4-5/#p45-6\">#6</a></p>"
+      "html": "<span class=\"tag\">§4.5 · exercises 7–53 odd</span><p><strong><a href=\"/4-5/\">Curve sketching</a></strong></p><p class=\"note\">6 practice problems, each solved line by line: <a href=\"/4-5/#p45-1\">#1</a>, <a href=\"/4-5/#p45-2\">#2</a>, <a href=\"/4-5/#p45-3\">#3</a>, <a href=\"/4-5/#p45-4\">#4</a>, <a href=\"/4-5/#p45-5\">#5</a>, <a href=\"/4-5/#p45-6\">#6</a></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">§4.7 · homework 3–7 odd, 25, 26, 27</span><p><strong><a href=\"/4-7/\">Optimization</a></strong></p><p class=\"note\">8 practice problems, each solved line by line: <a href=\"/4-7/#p47-1\">#1</a>, <a href=\"/4-7/#p47-2\">#2</a>, <a href=\"/4-7/#p47-3\">#3</a>, <a href=\"/4-7/#p47-4\">#4</a>, <a href=\"/4-7/#p47-5\">#5</a>, <a href=\"/4-7/#p47-6\">#6</a>, <a href=\"/4-7/#p47-7\">#7</a>, <a href=\"/4-7/#p47-8\">#8</a></p>"
+      "html": "<span class=\"tag\">§4.7 · exercises 3–7 odd, 25, 26, 27</span><p><strong><a href=\"/4-7/\">Optimization</a></strong></p><p class=\"note\">8 practice problems, each solved line by line: <a href=\"/4-7/#p47-1\">#1</a>, <a href=\"/4-7/#p47-2\">#2</a>, <a href=\"/4-7/#p47-3\">#3</a>, <a href=\"/4-7/#p47-4\">#4</a>, <a href=\"/4-7/#p47-5\">#5</a>, <a href=\"/4-7/#p47-6\">#6</a>, <a href=\"/4-7/#p47-7\">#7</a>, <a href=\"/4-7/#p47-8\">#8</a></p>"
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/quiz-5-practice/\">Quiz 5 practice quiz</a></strong>: 7 problems, 10 points, with a live score.</p>"
+      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/quiz-5-practice/\">Sample quiz on §4.3–4.7</a></strong>: 7 problems, 10 points, with a live score.</p>"
      }
     ]
    },
@@ -10420,7 +10420,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\">About 4 hours, in this order. Each block ends with a check: if you can do it without opening the solution, move on.</p><ol class=\"steps\"><li><strong>60 min · <a href=\"/4-3/\">§4.3 shape of a graph</a>.</strong> Read the 5 rules. Do #1, then #7 and #8 with the <em>Sign-map walkthrough</em> open. Then #3 on paper alone. <em>Check:</em> you can draw the number line, pick test points and write intervals, extremes and inflection points.</li><li><strong>50 min · <a href=\"/4-4/\">§4.4 l'Hospital</a>.</strong> #1–#4 (0/0 and ∞/∞), #5–#7 (rewrite first), #8–#10 (take ln, answer e^L), #11 (check the form!). <em>Check:</em> #9 on paper alone.</li><li><strong>10 min · break.</strong></li><li><strong>40 min · <a href=\"/4-5/\">§4.5 curve sketching</a>.</strong> Do #3 and #5 with the A–H checklist: domain, intercepts, symmetry, asymptotes, then the two sign maps. <em>Check:</em> you can find a slant asymptote by long division.</li><li><strong>40 min · <a href=\"/4-7/\">§4.7 optimization</a>.</strong> #1, #4, #5, #7, #8. Always: objective, constraint, one variable, derivative = 0, justify. <em>Check:</em> #5 (box) on paper alone.</li><li><strong>30 min · <a href=\"/quiz-5-practice/\">practice quiz</a></strong> (10 points), timed, closed notes. Tick what you got right and check the score bar.</li><li><strong>10 min ·</strong> read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5 cheat sheet</a> once, then rest. A clear head beats one more hour of cramming.</li></ol><p><strong>Right before the quiz (15 min):</strong> the <a href=\"/quick-quiz/\">quick quiz</a> on Quiz 5, the <a href=\"/memory-tricks/\">Quiz 5 flashcards</a>, and the 5 things to memorize below.</p>"
+    "html": "<p class=\"callout\">About 4 hours, in this order. Each block ends with a check: if you can do it without opening the solution, move on.</p><ol class=\"steps\"><li><strong>60 min · <a href=\"/4-3/\">§4.3 shape of a graph</a>.</strong> Read the 5 rules. Do #1, then #7 and #8 with the <em>Sign-map walkthrough</em> open. Then #3 on paper alone. <em>Check:</em> you can draw the number line, pick test points and write intervals, extremes and inflection points.</li><li><strong>50 min · <a href=\"/4-4/\">§4.4 l'Hospital</a>.</strong> #1–#4 (0/0 and ∞/∞), #5–#7 (rewrite first), #8–#10 (take ln, answer e^L), #11 (check the form!). <em>Check:</em> #9 on paper alone.</li><li><strong>10 min · break.</strong></li><li><strong>40 min · <a href=\"/4-5/\">§4.5 curve sketching</a>.</strong> Do #3 and #5 with the A–H checklist: domain, intercepts, symmetry, asymptotes, then the two sign maps. <em>Check:</em> you can find a slant asymptote by long division.</li><li><strong>40 min · <a href=\"/4-7/\">§4.7 optimization</a>.</strong> #1, #4, #5, #7, #8. Always: objective, constraint, one variable, derivative = 0, justify. <em>Check:</em> #5 (box) on paper alone.</li><li><strong>30 min · <a href=\"/quiz-5-practice/\">practice quiz</a></strong> (10 points), timed, closed notes. Tick what you got right and check the score bar.</li><li><strong>10 min ·</strong> read the <a href=\"/cheat-sheet/#quiz-5\">§4.3–4.7 cheat sheet</a> once, then rest. A clear head beats one more hour of cramming.</li></ol><p><strong>Right before the quiz (15 min):</strong> the <a href=\"/quick-quiz/\">quick quiz</a> on graphs, the <a href=\"/memory-tricks/\">§4.3–4.7 flashcards</a>, and the 5 things to memorize below.</p>"
    },
    {
     "type": "heading",
@@ -10463,7 +10463,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>This section turns signs into shape. The <strong>sign of \\(f'\\)</strong> tells you whether the graph goes up or down. The <strong>sign of \\(f''\\)</strong> tells you whether it bends like a cup or a cap. Almost every homework problem (#1–29 and #45–65) is the same routine: find where \\(f'\\) or \\(f''\\) is zero, then test the sign on each interval.</p>"
+    "html": "<p>This section turns signs into shape. The <strong>sign of \\(f'\\)</strong> tells you whether the graph goes up or down. The <strong>sign of \\(f''\\)</strong> tells you whether it bends like a cup or a cap. Almost every textbook exercise (#1–29 and #45–65) is the same routine: find where \\(f'\\) or \\(f''\\) is zero, then test the sign on each interval.</p>"
    },
    {
     "type": "rules",
@@ -11350,7 +11350,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>When plugging in gives \\(\\frac00\\) or \\(\\frac\\infty\\infty\\), the limit could be anything. l'Hospital's Rule says: differentiate the top and the bottom <strong>separately</strong>, then try the limit again. The homework (#1–69 odd) is mostly the same skill: recognise the form, rewrite it if needed, apply the rule (sometimes twice).</p>"
+    "html": "<p>When plugging in gives \\(\\frac00\\) or \\(\\frac\\infty\\infty\\), the limit could be anything. l'Hospital's Rule says: differentiate the top and the bottom <strong>separately</strong>, then try the limit again. The textbook exercises (#1–69 odd) are mostly the same skill: recognise the form, rewrite it if needed, apply the rule (sometimes twice).</p>"
    },
    {
     "type": "rules",
@@ -12019,7 +12019,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>§4.5 puts everything together. Homework #7–53 all say “use the guidelines to sketch the curve”. On a quiz you will be graded on the <strong>list of facts</strong> as much as the drawing, so write each step down.</p><ol class=\"steps\"><li><strong>Domain</strong></li><li><strong>Intercepts</strong>: \\(y\\)-int \\(f(0)\\); \\(x\\)-ints where \\(f=0\\)</li><li><strong>Symmetry</strong>: even \\(f(-x)=f(x)\\), odd \\(f(-x)=-f(x)\\), periodic</li><li><strong>Asymptotes</strong>: vertical (denominator 0), horizontal (\\(\\lim_{x\\to\\pm\\infty}\\)), slant (long division)</li><li><strong>Increasing/decreasing</strong> from \\(f'\\)</li><li><strong>Local max/min</strong></li><li><strong>Concavity and inflection points</strong> from \\(f''\\)</li><li><strong>Sketch</strong> using all of the above</li></ol>"
+    "html": "<p>§4.5 puts everything together. Textbook exercises #7–53 all say “use the guidelines to sketch the curve”. On a quiz you will be graded on the <strong>list of facts</strong> as much as the drawing, so write each step down.</p><ol class=\"steps\"><li><strong>Domain</strong></li><li><strong>Intercepts</strong>: \\(y\\)-int \\(f(0)\\); \\(x\\)-ints where \\(f=0\\)</li><li><strong>Symmetry</strong>: even \\(f(-x)=f(x)\\), odd \\(f(-x)=-f(x)\\), periodic</li><li><strong>Asymptotes</strong>: vertical (denominator 0), horizontal (\\(\\lim_{x\\to\\pm\\infty}\\)), slant (long division)</li><li><strong>Increasing/decreasing</strong> from \\(f'\\)</li><li><strong>Local max/min</strong></li><li><strong>Concavity and inflection points</strong> from \\(f''\\)</li><li><strong>Sketch</strong> using all of the above</li></ol>"
    },
    {
     "type": "rules",
@@ -13046,10 +13046,10 @@ export const sections: Section[] = [
  {
   "id": "q5p",
   "slug": "quiz-5-practice",
-  "num": "Quiz 5 · practice",
+  "num": "Sample quiz · §4.3–4.7",
   "unit": "q5",
-  "title": "Quiz 5 practice quiz",
-  "lede": "7 problems, 10 points, shaped like your quizzes: §4.3, 4.4, 4.5 and 4.7, slightly harder than the section practice.",
+  "title": "Sample quiz: graphs, l'Hospital and optimization",
+  "lede": "A sample quiz: 7 problems, 10 points, on §4.3, 4.4, 4.5 and 4.7, slightly harder than the section practice.",
   "blocks": [
    {
     "type": "prose",
@@ -13566,14 +13566,14 @@ export const sections: Section[] = [
  {
   "id": "m3plan",
   "slug": "midterm-3",
-  "num": "Midterm 3 · §4.3–5.5",
-  "title": "Midterm 3 study plan",
-  "lede": "Midterm 3 here covers §4.3–4.9 and Ch. 5. A 10-day plan, the sections, and a practice exam. Add your own exam date for a countdown.",
+  "num": "Study plan · §4.3–5.5",
+  "title": "Study plan: Ch. 4–5 exam",
+  "lede": "A plan for an exam on §4.3–4.9 and Ch. 5: a 10-day schedule, the sections, and a sample exam. Add your own exam date for a countdown.",
   "unit": "m3",
   "blocks": [
    {
     "type": "countdown",
-    "label": "Midterm 3"
+    "label": "Ch. 4–5 exam"
    },
    {
     "type": "prose",
@@ -13588,7 +13588,7 @@ export const sections: Section[] = [
     "items": [
      {
       "key": true,
-      "html": "<span class=\"tag\">§4.3–4.7 · Quiz 5 material</span><p><a href=\"/4-3/\">4.3 shape of a graph</a> · <a href=\"/4-4/\">4.4 l'Hospital</a> · <a href=\"/4-5/\">4.5 curve sketching</a> · <a href=\"/4-7/\">4.7 optimization</a></p>"
+      "html": "<span class=\"tag\">§4.3–4.7 · graphs and optimization</span><p><a href=\"/4-3/\">4.3 shape of a graph</a> · <a href=\"/4-4/\">4.4 l'Hospital</a> · <a href=\"/4-5/\">4.5 curve sketching</a> · <a href=\"/4-7/\">4.7 optimization</a></p>"
      },
      {
       "key": true,
@@ -13600,7 +13600,7 @@ export const sections: Section[] = [
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Ch. 5 practice set, solved</a></strong>: 6 problems with answers, step by step.</p>"
+      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Sample Ch. 4–5 exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Ch. 5 practice set, solved</a></strong>: 6 problems with answers, step by step.</p>"
      }
     ]
    },
@@ -13610,7 +13610,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Day 1 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Day 2 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Day 3 · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Day 4 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Day 5 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Day 6 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Day 7 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Day 8 · Ch. 5, again.</strong> Buffer day: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish the Ch. 5 practice set.</li><li><strong>Day 9 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Day 10 · exam day.</strong> Morning: redo the <a href=\"/quiz-6/\">Ch. 5 practice set</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">The <a href=\"/quiz-6/\">Ch. 5 practice set</a> uses the same skills, so it doubles as practice.</p>"
+    "html": "<ol class=\"steps\"><li><strong>Day 1 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Day 2 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick in the <a href=\"/quiz-5-practice/\">sample quiz</a>. Sign maps until they are automatic.</li><li><strong>Day 3 · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Day 4 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Day 5 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Day 6 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Day 7 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">§4.3–4.7</a> and <a href=\"/cheat-sheet/#later\">§4.8–5.5</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on integrals, redo anything still shaky.</li><li><strong>Day 8 · Ch. 5, again.</strong> Buffer day: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish the Ch. 5 practice set.</li><li><strong>Day 9 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Day 10 · exam day.</strong> Morning: redo the <a href=\"/quiz-6/\">Ch. 5 practice set</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">The <a href=\"/quiz-6/\">Ch. 5 practice set</a> uses the same skills, so it doubles as practice.</p>"
    },
    {
     "type": "heading",
@@ -13665,7 +13665,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>"
+    "html": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Ch. 4–5 study plan</a> for where this fits.</p>"
    },
    {
     "type": "prose",
@@ -17053,9 +17053,9 @@ export const sections: Section[] = [
  {
   "id": "m3p",
   "slug": "midterm-3-practice",
-  "num": "Midterm 3 · practice",
-  "title": "Midterm 3 practice exam",
-  "lede": "14 problems, 62 points, about 2 hours, no calculator. §4.3–4.9 and §5.1–5.5, shaped like your midterms.",
+  "num": "Sample exam · Ch. 4–5",
+  "title": "Sample exam: Ch. 4–5",
+  "lede": "A sample exam: 14 problems, 62 points, about 2 hours, no calculator. §4.3–4.9 and §5.1–5.5, shaped like a typical midterm.",
   "unit": "m3",
   "blocks": [
    {
@@ -18092,7 +18092,7 @@ export const sections: Section[] = [
   "slug": "quiz-6",
   "num": "Practice set · Ch. 5",
   "title": "Ch. 5 practice set, solved step by step",
-  "lede": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it makes a good last review before that exam.",
+  "lede": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Ch. 4–5 exam skills, so it makes a good last review before that exam.",
   "unit": "m3",
   "blocks": [
    {
@@ -18478,7 +18478,7 @@ export const sections: Section[] = [
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Midterm 3</span><p>The rest of Ch. 4 and Ch. 5 (whatever is covered after Midterm 2).</p>"
+      "html": "<span class=\"tag\">Later midterms</span><p>Usually the rest of Ch. 4 and Ch. 5. Your syllabus says exactly what each exam covers.</p>"
      },
      {
       "key": true,
@@ -18510,7 +18510,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Day 1 · redo Midterm 3:</strong> work the <a href=\"/midterm-3-solved/\">sample Midterm 3</a> again on paper, then open the walkthrough for every part you missed. Redo those parts once more before bed. Midterm 3 topics are a big part of the final.</li><li><strong>Day 1 (evening) · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Day 2 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Day 2 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Day 3 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Day 3 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Day 4 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Day 5 · exam day.</strong> Do the problems you are sure of first, then come back.</li></ol>"
+    "html": "<ol class=\"steps\"><li><strong>Day 1 · Ch. 4–5:</strong> work the <a href=\"/midterm-3-solved/\">sample Ch. 4–5 exam</a> on paper, then open the walkthrough for every part you missed. Redo those parts once more before bed. These topics are usually a big part of a final.</li><li><strong>Day 1 (evening) · Ch. 2, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Day 2 · Ch. 2, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Day 2 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Day 3 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">sample derivatives exam</a>.</li><li><strong>Day 3 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Day 4 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Day 5 · exam day.</strong> Do the problems you are sure of first, then come back.</li></ol>"
    },
    {
     "type": "heading",
@@ -18530,23 +18530,23 @@ export const sections: Section[] = [
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Ch. 2 · Limits and derivatives (Midterm 1)</span><p><a href=\"/2-1/\">2.1</a> · <a href=\"/2-2/\">2.2</a> · <a href=\"/2-3/\">2.3</a> · <a href=\"/2-4/\">2.4</a> · <a href=\"/2-5/\">2.5</a> · <a href=\"/2-6/\">2.6</a> · <a href=\"/2-7/\">2.7</a> · <a href=\"/2-8/\">2.8</a></p>"
+      "html": "<span class=\"tag\">Ch. 2 · Limits and derivatives</span><p><a href=\"/2-1/\">2.1</a> · <a href=\"/2-2/\">2.2</a> · <a href=\"/2-3/\">2.3</a> · <a href=\"/2-4/\">2.4</a> · <a href=\"/2-5/\">2.5</a> · <a href=\"/2-6/\">2.6</a> · <a href=\"/2-7/\">2.7</a> · <a href=\"/2-8/\">2.8</a></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Ch. 3 · Differentiation rules (Midterm 2)</span><p><a href=\"/3-1/\">3.1</a> · <a href=\"/3-2/\">3.2</a> · <a href=\"/3-3/\">3.3</a> · <a href=\"/3-4/\">3.4</a> · <a href=\"/3-5/\">3.5</a> · <a href=\"/3-6/\">3.6</a> · <a href=\"/3-9/\">3.9</a> · <a href=\"/3-10/\">3.10</a> · <a href=\"/3-11/\">3.11</a> <span class=\"note\">(3.7, 3.8 skipped)</span></p>"
+      "html": "<span class=\"tag\">Ch. 3 · Differentiation rules</span><p><a href=\"/3-1/\">3.1</a> · <a href=\"/3-2/\">3.2</a> · <a href=\"/3-3/\">3.3</a> · <a href=\"/3-4/\">3.4</a> · <a href=\"/3-5/\">3.5</a> · <a href=\"/3-6/\">3.6</a> · <a href=\"/3-9/\">3.9</a> · <a href=\"/3-10/\">3.10</a> · <a href=\"/3-11/\">3.11</a> <span class=\"note\">(3.7, 3.8 skipped)</span></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Ch. 4 · Applications (Midterms 2–3)</span><p><a href=\"/4-1/\">4.1</a> · <a href=\"/4-2/\">4.2</a> (read only) · <a href=\"/4-3/\">4.3</a> · <a href=\"/4-4/\">4.4</a> · <a href=\"/4-5/\">4.5</a> · <a href=\"/4-7/\">4.7</a> · <a href=\"/4-8/\">4.8</a> · <a href=\"/4-9/\">4.9</a> <span class=\"note\">(4.6 skipped)</span></p>"
+      "html": "<span class=\"tag\">Ch. 4 · Applications</span><p><a href=\"/4-1/\">4.1</a> · <a href=\"/4-2/\">4.2</a> (read only) · <a href=\"/4-3/\">4.3</a> · <a href=\"/4-4/\">4.4</a> · <a href=\"/4-5/\">4.5</a> · <a href=\"/4-7/\">4.7</a> · <a href=\"/4-8/\">4.8</a> · <a href=\"/4-9/\">4.9</a> <span class=\"note\">(4.6 skipped)</span></p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Ch. 5 · Integrals (Midterm 3)</span><p><a href=\"/5-1/\">5.1</a> · <a href=\"/5-2/\">5.2</a> · <a href=\"/5-3/\">5.3</a> · <a href=\"/5-4/\">5.4</a> · <a href=\"/5-5/\">5.5</a></p>"
+      "html": "<span class=\"tag\">Ch. 5 · Integrals</span><p><a href=\"/5-1/\">5.1</a> · <a href=\"/5-2/\">5.2</a> · <a href=\"/5-3/\">5.3</a> · <a href=\"/5-4/\">5.4</a> · <a href=\"/5-5/\">5.5</a></p>"
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Full practice tests</span><p><a href=\"/midterm-practice/\">Midterm 2 practice</a> · <a href=\"/midterm-3-practice/\">Midterm 3 practice</a> · <a href=\"/final-practice/\">Practice final</a> (100 pts)</p>"
+      "html": "<span class=\"tag\">Full practice tests</span><p><a href=\"/midterm-practice/\">Sample derivatives exam</a> · <a href=\"/midterm-3-practice/\">Sample Ch. 4–5 exam</a> · <a href=\"/final-practice/\">Sample final</a> (100 pts)</p>"
      }
     ]
    },
@@ -18588,9 +18588,9 @@ export const sections: Section[] = [
  {
   "id": "m3s",
   "slug": "midterm-3-solved",
-  "num": "Midterm 3 · sample, solved",
-  "title": "Sample Midterm 3, solved step by step",
-  "lede": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is fair game there too.",
+  "num": "Sample exam · Ch. 4–5, solved",
+  "title": "Sample Ch. 4–5 exam, solved step by step",
+  "lede": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before a cumulative final: all of it is fair game there too.",
   "unit": "later",
   "blocks": [
    {
@@ -20203,7 +20203,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -20402,7 +20402,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -20723,7 +20723,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -21104,7 +21104,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -21237,7 +21237,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -21542,7 +21542,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -21847,7 +21847,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>"
+    "html": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>"
    },
    {
     "type": "rules",
@@ -22160,7 +22160,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Not on Quiz 5.</strong> §4.2 is “read only”. Skim it once; the idea explains <em>why</em> the tests in §4.3 work.</p>"
+    "html": "<p class=\"callout\"><strong>Often read-only.</strong> Many courses treat §4.2 as “read only”. Skim it once; the idea explains <em>why</em> the tests in §4.3 work.</p>"
    },
    {
     "type": "rules",
@@ -22329,14 +22329,14 @@ export const sections: Section[] = [
  {
   "id": "fx",
   "slug": "final-practice",
-  "num": "Final · practice",
+  "num": "Sample final · cumulative",
   "unit": "later",
-  "title": "Practice final exam",
-  "lede": "25 problems, 100 points, 2 hours, no calculator. Comprehensive like the real final: Ch. 2 limits, Ch. 3 derivatives, Ch. 4 applications, Ch. 5 integrals.",
+  "title": "Sample final exam",
+  "lede": "25 problems, 100 points, 2 hours, no calculator. Cumulative, like most Calculus I finals: Ch. 2 limits, Ch. 3 derivatives, Ch. 4 applications, Ch. 5 integrals.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li>Set a <strong>2-hour</strong> timer. Closed book, no notes, <strong>no calculator</strong>, just like the real final.</li><li>Do everything before checking. Then use <strong>Full solution</strong> and tick <strong>I can do this</strong> on each problem you got fully right.</li><li>The bar shows your score out of 100. <strong>80 = B, 90 = A</strong>, the same scale as your class.</li></ol>"
+    "html": "<ol class=\"steps\"><li>Set a <strong>2-hour</strong> timer. Closed book, no notes, <strong>no calculator</strong>, like most finals.</li><li>Do everything before checking. Then use <strong>Full solution</strong> and tick <strong>I can do this</strong> on each problem you got fully right.</li><li>The bar shows your score out of 100. <strong>80 = B, 90 = A</strong> on a typical scale.</li></ol>"
    },
    {
     "type": "examscore",
@@ -22453,7 +22453,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "fx-1",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>1.</b> (4) Find \\(\\displaystyle\\lim_{x\\to3}\\frac{x^2-9}{x^2-2x-3}\\).",
       "reveals": [
@@ -22493,7 +22493,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-2",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>2.</b> (4) Find \\(a\\) so that \\(f(x)=\\begin{cases}ax+1,&x<2\\\\x^2-a,&x\\ge2\\end{cases}\\) is continuous everywhere.",
       "reveals": [
@@ -22533,7 +22533,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-3",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>3.</b> (6) Use the <em>definition</em> of the derivative to find \\(f'(x)\\) for \\(f(x)=\\dfrac{1}{x+2}\\).",
       "reveals": [
@@ -22590,7 +22590,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "fx-4",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>4.</b> (3) Differentiate \\(y=x^3e^{2x}\\).",
       "reveals": [
@@ -22620,7 +22620,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-5",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>5.</b> (3) Differentiate \\(y=\\dfrac{x^2+1}{x-1}\\).",
       "reveals": [
@@ -22654,7 +22654,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-6",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>6.</b> (3) Differentiate \\(y=\\sin^2(3x)\\).",
       "reveals": [
@@ -22688,7 +22688,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-7",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>7.</b> (3) Differentiate \\(y=\\ln(x^2+e^x)\\).",
       "reveals": [
@@ -22718,7 +22718,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-8",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>8.</b> (3) Differentiate \\(y=\\tan^{-1}(\\sqrt x)\\).",
       "reveals": [
@@ -22748,7 +22748,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-9",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>9.</b> (4) Find \\(\\dfrac{dy}{dx}\\) at \\((1,2)\\) if \\(x^2+xy+y^2=7\\).",
       "reveals": [
@@ -22788,7 +22788,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-10",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>10.</b> (3) Differentiate \\(y=x^{\\sin x}\\).",
       "reveals": [
@@ -22822,7 +22822,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-11",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>11.</b> (4) A 13-ft ladder leans against a wall. The bottom slides away at 2 ft/s. How fast is the top sliding down when the bottom is 5 ft from the wall?",
       "reveals": [
@@ -22866,7 +22866,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-12",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": null,
       "question": "<b>12.</b> (4) Use a linear approximation to estimate \\(\\sqrt{4.1}\\) (no calculator).",
       "reveals": [
@@ -22915,7 +22915,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "fx-13",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-1",
       "question": "<b>13.</b> (5) Find the absolute max and min of \\(f(x)=x^3-3x^2+1\\) on \\([-1,3]\\).",
       "reveals": [
@@ -22967,7 +22967,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-14",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-3",
       "question": "<b>14.</b> (7) For \\(f(x)=3x^5-5x^3\\): intervals of increase/decrease, local extremes, concavity, inflection points.",
       "reveals": [
@@ -23033,7 +23033,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-15",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-4",
       "question": "<b>15.</b> (3) Find \\(\\displaystyle\\lim_{x\\to0}\\frac{e^{2x}-1}{\\sin x}\\).",
       "reveals": [
@@ -23063,7 +23063,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-16",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-4",
       "question": "<b>16.</b> (4) Find \\(\\displaystyle\\lim_{x\\to\\infty}x^{1/x}\\).",
       "reveals": [
@@ -23097,7 +23097,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-17",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-7",
       "question": "<b>17.</b> (6) A rectangle has its base on the x-axis and its upper corners on \\(y=12-x^2\\). Find the largest possible area.",
       "reveals": [
@@ -23137,7 +23137,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-18",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-9",
       "question": "<b>18.</b> (3) Find \\(f\\) if \\(f'(x)=3\\sqrt x+2\\) and \\(f(1)=5\\).",
       "reveals": [
@@ -23173,7 +23173,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-19",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "4-8",
       "question": "<b>19.</b> (3) Use one step of Newton's method on \\(x^3-x-1=0\\) with \\(x_1=1\\).",
       "reveals": [
@@ -23212,7 +23212,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "fx-20",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-1",
       "question": "<b>20.</b> (4) Estimate the area under \\(f(x)=x^2+1\\) on \\([0,4]\\) with \\(R_4\\).",
       "reveals": [
@@ -23246,7 +23246,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-21",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-3",
       "question": "<b>21.</b> (4) Find \\(\\dfrac{d}{dx}\\displaystyle\\int_1^{x^3}\\sqrt{1+t^2}\\,dt\\).",
       "reveals": [
@@ -23276,7 +23276,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-22",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-3",
       "question": "<b>22.</b> (5) Evaluate \\(\\displaystyle\\int_1^2\\Big(3x^2-\\frac{2}{x^2}\\Big)dx\\).",
       "reveals": [
@@ -23310,7 +23310,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-23",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-5",
       "question": "<b>23.</b> (4) Find \\(\\displaystyle\\int x(x^2-1)^4\\,dx\\).",
       "reveals": [
@@ -23340,7 +23340,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-24",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-5",
       "question": "<b>24.</b> (4) Evaluate \\(\\displaystyle\\int_0^{\\pi/2}\\sin x\\cos^2x\\,dx\\).",
       "reveals": [
@@ -23374,7 +23374,7 @@ export const sections: Section[] = [
      },
      {
       "id": "fx-25",
-      "source": "Practice final",
+      "source": "Sample final",
       "href": "5-4",
       "question": "<b>25.</b> (4) A particle has \\(v(t)=t-2\\) on \\([0,4]\\). Find its displacement and total distance.",
       "reveals": [
@@ -23410,24 +23410,24 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\">Below 80? Find the part where you lost the most points and go to its pages: <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a> for Ch. 3, <a href=\"/quiz-5/\">Quiz 5</a> for Ch. 4, <a href=\"/5-1/\">§5.1–5.5</a> for Ch. 5.</p>"
+    "html": "<p class=\"callout\">Below 80? Find the part where you lost the most points and go to its pages: <a href=\"/quiz-review/\">sample quizzes</a> for Ch. 3, <a href=\"/quiz-5/\">§4.3–4.7 plan</a> for Ch. 4, <a href=\"/5-1/\">§5.1–5.5</a> for Ch. 5.</p>"
    }
   ]
  },
  {
   "id": "qr",
   "slug": "quiz-review",
-  "num": "Midterm 2 · from Quiz 3 + 4",
-  "title": "Quiz 3 & 4 review",
-  "lede": "Every Quiz 3 and Quiz 4 problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
+  "num": "Sample quizzes · §3.1–4.1",
+  "title": "Two sample quizzes on derivatives, solved",
+  "lede": "Two sample quizzes, every problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>Every problem from <strong>Quiz 3</strong> (§3.1–3.6) and <strong>Quiz 4</strong> (§3.6–4.1), solved correctly. Midterms are often built from earlier quizzes, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>"
+    "html": "<p>Two sample quizzes, <strong>Quiz A</strong> (§3.1–3.6) and <strong>Quiz B</strong> (§3.6–4.1), solved correctly. Midterms are often built from quiz-style problems, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">sample derivatives exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>"
    },
    {
     "type": "heading",
-    "text": "Quiz 3",
+    "text": "Sample quiz A · §3.1–3.6",
     "id": "quiz-3"
    },
    {
@@ -23435,7 +23435,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "qr3-1a",
-      "source": "Quiz 3 · #1a · §3.1",
+      "source": "Sample quiz A · #1a · §3.1",
       "href": "3-1",
       "question": "Differentiate \\(y=3e^x+\\dfrac{4}{\\sqrt[3]{x}}\\).",
       "reveals": [
@@ -23479,7 +23479,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-1b",
-      "source": "Quiz 3 · #1b · §3.2",
+      "source": "Sample quiz A · #1b · §3.2",
       "href": "3-2",
       "question": "Differentiate \\(f(x)=\\dfrac{x^2}{1+e^x}\\).",
       "reveals": [
@@ -23529,7 +23529,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-2",
-      "source": "Quiz 3 · #2 · §3.3",
+      "source": "Sample quiz A · #2 · §3.3",
       "href": "3-3",
       "question": "Differentiate \\(f(\\theta)=\\dfrac{\\sin\\theta}{1+\\cos\\theta}\\).",
       "reveals": [
@@ -23587,7 +23587,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-3",
-      "source": "Quiz 3 · #3 · §3.3",
+      "source": "Sample quiz A · #3 · §3.3",
       "href": "3-3",
       "question": "Prove that \\(\\dfrac{d}{dx}(\\cot x)=-\\csc^2x\\).",
       "reveals": [
@@ -23659,7 +23659,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-4",
-      "source": "Quiz 3 · #4 · §3.3",
+      "source": "Sample quiz A · #4 · §3.3",
       "href": "3-3",
       "question": "Find \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{5x^3-4x}\\).",
       "reveals": [
@@ -23719,7 +23719,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-5a",
-      "source": "Quiz 3 · #5a · §3.4",
+      "source": "Sample quiz A · #5a · §3.4",
       "href": "3-4",
       "question": "Differentiate \\(f(\\theta)=\\cos(\\theta^2)\\).",
       "reveals": [
@@ -23769,7 +23769,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-5b",
-      "source": "Quiz 3 · #5b · §3.4",
+      "source": "Sample quiz A · #5b · §3.4",
       "href": "3-4",
       "question": "Differentiate \\(y=e^{\\tan\\theta}\\).",
       "reveals": [
@@ -23815,7 +23815,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-5c",
-      "source": "Quiz 3 · #5c · §3.6",
+      "source": "Sample quiz A · #5c · §3.6",
       "href": "3-6",
       "question": "Differentiate \\(r(t)=10^{2\\sqrt t}\\).",
       "reveals": [
@@ -23871,7 +23871,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-6",
-      "source": "Quiz 3 · #6 · §3.5",
+      "source": "Sample quiz A · #6 · §3.5",
       "href": "3-5",
       "question": "Find \\(y''\\) by implicit differentiation if \\(x^2+y^2=1\\). Simplify completely.",
       "reveals": [
@@ -23929,7 +23929,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr3-7",
-      "source": "Quiz 3 · #7 · §3.6",
+      "source": "Sample quiz A · #7 · §3.6",
       "href": "3-6",
       "question": "Find the derivative of \\(y=\\arctan\\sqrt x\\).",
       "reveals": [
@@ -23989,7 +23989,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Quiz 4",
+    "text": "Sample quiz B · §3.6–4.1",
     "id": "quiz-4"
    },
    {
@@ -23997,7 +23997,7 @@ export const sections: Section[] = [
     "items": [
      {
       "id": "qr4-1",
-      "source": "Quiz 4 · #1 · §3.6",
+      "source": "Sample quiz B · #1 · §3.6",
       "href": "3-6",
       "question": "Differentiate \\(f(x)=\\log_{10}(1+\\cos x)\\).",
       "reveals": [
@@ -24043,7 +24043,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-2",
-      "source": "Quiz 4 · #2 · §3.6",
+      "source": "Sample quiz B · #2 · §3.6",
       "href": "3-6",
       "question": "Use logarithmic differentiation to find the derivative of \\(y=x^{e^x}\\).",
       "reveals": [
@@ -24087,7 +24087,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-3",
-      "source": "Quiz 4 · #3 · §3.9",
+      "source": "Sample quiz B · #3 · §3.9",
       "href": "3-9",
       "question": "The altitude of a triangle is increasing at 1 cm/min while the area is increasing at \\(2\\text{ cm}^2/\\text{min}\\). At what rate is the base changing when the altitude is 10 cm and the area is \\(100\\text{ cm}^2\\)?",
       "reveals": [
@@ -24159,7 +24159,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-4",
-      "source": "Quiz 4 · #4 · §3.10",
+      "source": "Sample quiz B · #4 · §3.10",
       "href": "3-10",
       "question": "Find the differential \\(dy\\) and evaluate it for \\(y=x^2+2x\\), \\(x=1\\), \\(dx=\\frac12\\).",
       "reveals": [
@@ -24197,7 +24197,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-5",
-      "source": "Quiz 4 · #5 · §3.11",
+      "source": "Sample quiz B · #5 · §3.11",
       "href": "3-11",
       "question": "Use the definition of the hyperbolic function to find \\(\\displaystyle\\lim_{x\\to\\infty}\\tanh x\\).",
       "reveals": [
@@ -24241,7 +24241,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-6",
-      "source": "Quiz 4 · #6 · §3.11",
+      "source": "Sample quiz B · #6 · §3.11",
       "href": "3-11",
       "question": "Find the derivative of \\(f(x)=\\tanh\\sqrt{x^2+4}\\).",
       "reveals": [
@@ -24297,7 +24297,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-7",
-      "source": "Quiz 4 · #7 · §4.1",
+      "source": "Sample quiz B · #7 · §4.1",
       "href": "4-1",
       "question": "Find the absolute maximum and minimum values of \\(f(x)=\\dfrac{x}{x^2+1}\\) on \\([0,2]\\).",
       "reveals": [
@@ -24383,7 +24383,7 @@ export const sections: Section[] = [
      },
      {
       "id": "qr4-8",
-      "source": "Quiz 4 · #8 · extra credit (Newton's method, §4.8)",
+      "source": "Sample quiz B · #8 · extra credit (Newton's method, §4.8)",
       "href": null,
       "question": "The sequence \\(x_1,x_2,\\dots\\) converges to \\(\\sqrt[m]{a}\\) (\\(a>0\\), \\(m\\) a counting number), where (a) \\(x_1=\\,\\)? and (b) \\(x_{n+1}=\\,\\)?",
       "reveals": [
@@ -24462,13 +24462,13 @@ export const sections: Section[] = [
  {
   "id": "mp",
   "slug": "midterm-practice",
-  "num": "Midterm 2 · 52 pts · 2 hours",
-  "title": "Midterm 2 practice exam",
-  "lede": "Shaped like the real midterm: 2 problems from Quiz 1–2, then a slightly harder twin of every Quiz 3 and Quiz 4 problem. Answers and step-through solutions included.",
+  "num": "Sample exam · §2.8–4.1",
+  "title": "Sample exam: derivatives",
+  "lede": "A sample midterm: 2 limit problems from Ch. 2, then a slightly harder twin of every problem in the two sample quizzes. Answers and step-through solutions included.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>Built the way your midterms are: <strong>1–2 problems from earlier quizzes</strong> (Quiz 1–2, Chapter 2), then <strong>a slightly harder twin of every Quiz 3 and Quiz 4 problem</strong>, in the same order and the same format. <strong>20 problems, 52 points, 2 hours.</strong></p>\n<ol class=\"steps\">\n<li>Set a 2-hour timer. Paper and pencil only.</li>\n<li>Do everything before opening any answer.</li>\n<li>Grade yourself with <strong>Show the answer</strong>. Tick <strong>I can do this</strong> on each problem you got fully right, and the score bar adds up your points. For each miss, <strong>Step through it like a debugger</strong> to find the line where it went wrong.</li>\n</ol>"
+    "html": "<p>Built the way many midterms are: <strong>1–2 problems from earlier material</strong> (Chapter 2), then <strong>a slightly harder twin of every problem in the <a href=\"/quiz-review/\">two sample quizzes</a></strong>, in the same order and the same format. <strong>20 problems, 52 points, 2 hours.</strong></p>\n<ol class=\"steps\">\n<li>Set a 2-hour timer. Paper and pencil only.</li>\n<li>Do everything before opening any answer.</li>\n<li>Grade yourself with <strong>Show the answer</strong>. Tick <strong>I can do this</strong> on each problem you got fully right, and the score bar adds up your points. For each miss, <strong>Step through it like a debugger</strong> to find the line where it went wrong.</li>\n</ol>"
    },
    {
     "type": "examscore",
@@ -24558,7 +24558,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Part 1 · From Quiz 1–2 (Chapter 2)",
+    "text": "Part 1 · Earlier material (Chapter 2)",
     "id": "part-1"
    },
    {
@@ -24672,7 +24672,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Part 2 · Quiz 3 twins (§3.1–3.6)",
+    "text": "Part 2 · Quiz A twins (§3.1–3.6)",
     "id": "part-2"
    },
    {
@@ -25116,7 +25116,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Part 3 · Quiz 4 twins (§3.6–4.1)",
+    "text": "Part 3 · Quiz B twins (§3.6–4.1)",
     "id": "part-3"
    },
    {
@@ -25482,24 +25482,24 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\">Done? Your score is in the bar at the bottom of the screen. Then go back to the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a> for every problem type you missed.</p>"
+    "html": "<p class=\"callout\">Done? Your score is in the bar at the bottom of the screen. Then go back to the <a href=\"/quiz-review/\">sample quizzes</a> for every problem type you missed.</p>"
    }
   ]
  },
  {
   "id": "cc",
   "slug": "crash-course",
-  "num": "Midterm 2 · crash course",
-  "title": "Midterm 2 crash course",
-  "lede": "Every section on Midterm 2, from §2.8 to §4.1, in 10 short lessons. Each lesson explains the idea, gives the recipe, and walks through examples one line at a time.",
+  "num": "Crash course · §2.8–4.1",
+  "title": "Derivatives crash course",
+  "lede": "Every section from §2.8 to §4.1 in 10 short lessons. Each lesson explains the idea, gives the recipe, and walks through examples one line at a time.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
+    "html": "<p class=\"callout\"><strong>Tip:</strong> midterms often reuse quiz-style problems. Study the <a href=\"/quiz-review/\">two sample quizzes</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
    },
    {
     "type": "prose",
-    "html": "<p>This page is the shortest path through every section on it, from §2.8 to §4.1. Each lesson gives you:</p>\n<ol class=\"steps\">\n<li><strong>The idea in plain words</strong>: what the section is actually about.</li>\n<li><strong>The recipe</strong>: the steps you follow on the exam, every time.</li>\n<li><strong>Worked examples</strong>. Click <strong>Step through it like a debugger</strong> under each one and press <strong>Step ▶</strong> (or →) one line at a time. Before each step, try to guess the next line yourself.</li>\n</ol>\n<p class=\"callout\"><strong>How to use it the night before:</strong> Part 1 is a fast refresh of §2.8–3.6 (about an hour). Part 2 teaches §3.9, §4.1, §3.10 and §3.11 from scratch (about 1½ hours), most points first. Then take the <a href=\"/midterm-2/#mock\">mock midterm</a>. Have paper next to you and write every example down as you step through it; writing it is what makes it stick.</p>"
+    "html": "<p>This page is the shortest path through every section on it, from §2.8 to §4.1. Each lesson gives you:</p>\n<ol class=\"steps\">\n<li><strong>The idea in plain words</strong>: what the section is actually about.</li>\n<li><strong>The recipe</strong>: the steps you follow on the exam, every time.</li>\n<li><strong>Worked examples</strong>. Click <strong>Step through it like a debugger</strong> under each one and press <strong>Step ▶</strong> (or →) one line at a time. Before each step, try to guess the next line yourself.</li>\n</ol>\n<p class=\"callout\"><strong>How to use it the night before:</strong> Part 1 is a fast refresh of §2.8–3.6 (about an hour). Part 2 teaches §3.9, §4.1, §3.10 and §3.11 from scratch (about 1½ hours), most points first. Then take the <a href=\"/midterm-2/#mock\">mock exam</a>. Have paper next to you and write every example down as you step through it; writing it is what makes it stick.</p>"
    },
    {
     "type": "heading",
@@ -26802,24 +26802,24 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\">\n<li>Take the <a href=\"/midterm-2/#mock\">11-problem mock midterm</a>, timed, on paper.</li>\n<li>For every miss, go back to that lesson above and step through its examples again.</li>\n<li>Then the <a href=\"/quick-quiz/\">quick quiz</a> in <strong>Midterm 2 · everything</strong> mode, and one round of <a href=\"/memory-tricks/\">flashcards</a>.</li>\n<li>Go to sleep. Read the <a href=\"/cheat-sheet/\">cheat sheet</a> once in the morning.</li>\n</ol>"
+    "html": "<ol class=\"steps\">\n<li>Take the <a href=\"/midterm-2/#mock\">11-problem mock exam</a>, timed, on paper.</li>\n<li>For every miss, go back to that lesson above and step through its examples again.</li>\n<li>Then the <a href=\"/quick-quiz/\">quick quiz</a> on <strong>Derivative rules</strong> and <strong>Logs, related rates, max/min</strong>, and one round of <a href=\"/memory-tricks/\">flashcards</a>.</li>\n<li>Go to sleep. Read the <a href=\"/cheat-sheet/\">cheat sheet</a> once in the morning.</li>\n</ol>"
    }
   ]
  },
  {
   "id": "mt2",
   "slug": "midterm-2",
-  "num": "Midterm 2 · §2.8–4.1",
-  "title": "Midterm 2 study plan",
-  "lede": "Midterm 2 here covers §2.8 through §4.1. A plan for the night before, a checklist for every section, and a timed mock midterm.",
+  "num": "Study plan · §2.8–4.1",
+  "title": "Study plan: derivatives exam",
+  "lede": "A plan for an exam on §2.8 through §4.1: what to do the night before, a checklist for every section, and a timed mock exam.",
   "blocks": [
    {
     "type": "countdown",
-    "label": "Midterm 2"
+    "label": "Derivatives exam"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
+    "html": "<p class=\"callout\"><strong>Tip:</strong> midterms often reuse quiz-style problems. Study the <a href=\"/quiz-review/\">two sample quizzes</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
    },
    {
     "type": "heading",
@@ -26828,7 +26828,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Feel like you don't know the material yet?</strong> Do the <a href=\"/crash-course/\">crash course</a> first (about 2½ hours): 10 short lessons, §2.8 to §4.1. Then come back here and start at step 2.</p><p>About four hours, in this order. The order matters: find out what you can't do <em>first</em>, then spend your time there instead of rereading things you already know.</p>\n<ol class=\"steps\">\n<li><strong>Formulas, 30 min.</strong> On a blank sheet, write every derivative rule from memory: power, product, quotient, chain, all 6 trig, \\(e^x\\), \\(b^x\\), \\(\\ln\\), \\(\\log_b\\), the inverse trig ones, sinh/cosh/tanh, and \\(L(x)\\). Check it against the <a href=\"/cheat-sheet/\">cheat sheet</a>. Then do one round of <a href=\"/memory-tricks/\">flashcards</a> on <strong>All cards</strong>.</li>\n<li><strong>Mock midterm, 55 min.</strong> Scroll down and start the <a href=\"#mock\">11-problem mock</a>. Timer on, paper only, no peeking. This tells you exactly which sections need work.</li>\n<li><strong>Fix the misses, 60 min.</strong> For every problem you missed, click its <strong>Review</strong> link. Open two or three of that section's problems and use <strong>Step through it like a debugger</strong>. Stop at the first line where your work and the walkthrough differ; that line is the gap.</li>\n<li><strong>Drill weak spots, 45 min.</strong> In the <a href=\"/generate/\">problem generator</a>, pick the sections you missed and do 5 fresh problems each. Make sure related rates (§3.9) and max/min (§4.1) get at least 3 each. Those are long, high-point problems.</li>\n<li><strong>Quick quiz, 20 min.</strong> <a href=\"/quick-quiz/\">Quick quiz</a> → <strong>Midterm 2 · everything</strong> (28 questions). Aim for 25+.</li>\n<li><strong>Stop and sleep.</strong> 7+ hours. Sleep is when the formulas actually get stored; an extra hour of cramming at 2 a.m. costs more points than it earns.</li>\n</ol>\n<p class=\"callout\"><strong>Only have an hour?</strong> Do step 1 (20 min), then the quick quiz in Midterm 2 mode, then read the debugger walkthrough for one related-rates problem and one closed-interval problem.</p>"
+    "html": "<p class=\"callout\"><strong>Feel like you don't know the material yet?</strong> Do the <a href=\"/crash-course/\">crash course</a> first (about 2½ hours): 10 short lessons, §2.8 to §4.1. Then come back here and start at step 2.</p><p>About four hours, in this order. The order matters: find out what you can't do <em>first</em>, then spend your time there instead of rereading things you already know.</p>\n<ol class=\"steps\">\n<li><strong>Formulas, 30 min.</strong> On a blank sheet, write every derivative rule from memory: power, product, quotient, chain, all 6 trig, \\(e^x\\), \\(b^x\\), \\(\\ln\\), \\(\\log_b\\), the inverse trig ones, sinh/cosh/tanh, and \\(L(x)\\). Check it against the <a href=\"/cheat-sheet/\">cheat sheet</a>. Then do one round of <a href=\"/memory-tricks/\">flashcards</a> on <strong>All cards</strong>.</li>\n<li><strong>Mock exam, 55 min.</strong> Scroll down and start the <a href=\"#mock\">11-problem mock</a>. Timer on, paper only, no peeking. This tells you exactly which sections need work.</li>\n<li><strong>Fix the misses, 60 min.</strong> For every problem you missed, click its <strong>Review</strong> link. Open two or three of that section's problems and use <strong>Step through it like a debugger</strong>. Stop at the first line where your work and the walkthrough differ; that line is the gap.</li>\n<li><strong>Drill weak spots, 45 min.</strong> In the <a href=\"/generate/\">problem generator</a>, pick the sections you missed and do 5 fresh problems each. Make sure related rates (§3.9) and max/min (§4.1) get at least 3 each. Those are long, high-point problems.</li>\n<li><strong>Quick quiz, 20 min.</strong> <a href=\"/quick-quiz/\">Quick quiz</a> → <strong>Derivative rules</strong>, then <strong>Logs, related rates, max/min</strong>. Aim for 9 in 10.</li>\n<li><strong>Stop and sleep.</strong> 7+ hours. Sleep is when the formulas actually get stored; an extra hour of cramming at 2 a.m. costs more points than it earns.</li>\n</ol>\n<p class=\"callout\"><strong>Only have an hour?</strong> Do step 1 (20 min), then the quick quiz on derivative rules, then read the debugger walkthrough for one related-rates problem and one closed-interval problem.</p>"
    },
    {
     "type": "heading",
@@ -26894,7 +26894,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p>Midterm 2 here covers everything after Midterm 1: the end of Chapter 2 through §4.1, skipping §3.7 and §3.8. If your course's exam covers more, check its review sheet.</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>The derivative as a function</span></a><a href=\"/3-1/\"><b>§3.1</b><span>Power rule, eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>Product & quotient rules</span></a><a href=\"/3-3/\"><b>§3.3</b><span>Trig derivatives & limits</span></a><a href=\"/3-4/\"><b>§3.4</b><span>Chain rule</span></a><a href=\"/3-5/\"><b>§3.5</b><span>Implicit differentiation</span></a><a href=\"/3-6/\"><b>§3.6</b><span>Logs & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>Related rates</span></a><a href=\"/3-10/\"><b>§3.10</b><span>Linear approximation</span></a><a href=\"/3-11/\"><b>§3.11</b><span>Hyperbolic functions</span></a><a href=\"/4-1/\"><b>§4.1</b><span>Max & min values</span></a></div><p class='callout'><strong>Closed book, closed notes, no calculator.</strong> You have to know every formula by heart and do the arithmetic by hand. That's what the Memorize page and the mock midterm below are for.</p>"
+    "html": "<p>This plan covers the end of Chapter 2 through §4.1, skipping §3.7 and §3.8. If your course's exam covers something else, check its review sheet.</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>The derivative as a function</span></a><a href=\"/3-1/\"><b>§3.1</b><span>Power rule, eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>Product & quotient rules</span></a><a href=\"/3-3/\"><b>§3.3</b><span>Trig derivatives & limits</span></a><a href=\"/3-4/\"><b>§3.4</b><span>Chain rule</span></a><a href=\"/3-5/\"><b>§3.5</b><span>Implicit differentiation</span></a><a href=\"/3-6/\"><b>§3.6</b><span>Logs & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>Related rates</span></a><a href=\"/3-10/\"><b>§3.10</b><span>Linear approximation</span></a><a href=\"/3-11/\"><b>§3.11</b><span>Hyperbolic functions</span></a><a href=\"/4-1/\"><b>§4.1</b><span>Max & min values</span></a></div><p class='callout'><strong>Closed book, closed notes, no calculator.</strong> You have to know every formula by heart and do the arithmetic by hand. That's what the Memorize page and the mock exam below are for.</p>"
    },
    {
     "type": "heading",
@@ -26952,7 +26952,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Mock midterm",
+    "text": "Mock exam",
     "id": "mock"
    },
    {
@@ -26979,9 +26979,9 @@ export const sections: Section[] = [
  {
   "id": "quiz",
   "slug": "quick-quiz",
-  "num": "Final review",
+  "num": "Review",
   "title": "Quick quiz",
-  "lede": "Fast multiple-choice questions with instant feedback. Pick the Final set, one exam or quiz, or Everything for every question.",
+  "lede": "Fast multiple-choice questions with instant feedback. Pick one topic, or Everything for every question.",
   "blocks": [
    {
     "type": "quiz",
@@ -28341,7 +28341,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p>Pick a section, or <strong>Everything, Ch. 2–5</strong> for final-exam variety. Every problem is new: the numbers are random, but the steps are the same ones you'll use on the quiz. Number answers are checked for you. For the others, open the solution and mark whether you got it.</p>"
+    "html": "<p>Pick a section, or <strong>Everything, Ch. 2–5</strong> for final-exam variety. Every problem is new: the numbers are random, but the steps are the same ones you'll use on a test. Number answers are checked for you. For the others, open the solution and mark whether you got it.</p>"
    },
    {
     "type": "generator"
@@ -28364,16 +28364,16 @@ export const sections: Section[] = [
   "slug": "memory-tricks",
   "num": "Memorize",
   "title": "Memory tricks",
-  "lede": "Quiz 4 first: tricks and phrases for §3.6–4.1 and a flashcard drill. The Quiz 3 trig tricks follow below.",
+  "lede": "Tricks and phrases for §3.6–4.1 and a flashcard drill first. The trig derivative tricks follow below.",
   "blocks": [
    {
     "type": "heading",
-    "text": "Quiz 4 · §3.6–4.1: what to memorize",
+    "text": "§3.6–4.1: what to memorize",
     "id": "quiz-4-tricks"
    },
    {
     "type": "prose",
-    "html": "<p>Everything for Quiz 4 in one place, one section at a time. Each card gives the formula and a phrase to say out loud. The flashcard drill right after this opens on the Quiz 4 cards. The Quiz 3 trig tricks are further down the page.</p>"
+    "html": "<p>Everything for §3.6–4.1 in one place, one section at a time. Each card gives the formula and a phrase to say out loud. The flashcard drill right after this has a filter for these cards. The trig derivative tricks are further down the page.</p>"
    },
    {
     "type": "heading",
@@ -28552,7 +28552,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Quiz 4 in one line each"
+    "text": "§3.6–4.1 in one line each"
    },
    {
     "type": "rules",
@@ -28589,7 +28589,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p>Tap a card to flip it. Mark <strong>Got it</strong> or <strong>Again</strong>. Cards you miss come back at the end of the round. Switch the direction to practice going from the answer back to the question. It opens on the <strong>Quiz 4</strong> cards when Quiz 4 is selected in the top bar; use the buttons to switch.</p>"
+    "html": "<p>Tap a card to flip it. Mark <strong>Got it</strong> or <strong>Again</strong>. Cards you miss come back at the end of the round. Switch the direction to practice going from the answer back to the question. Use the buttons to pick a group of cards.</p>"
    },
    {
     "type": "flashcards",
@@ -29108,7 +29108,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Quiz 3 · Trig derivatives: learn 3, get 6"
+    "text": "Trig derivatives: learn 3, get 6"
    },
    {
     "type": "prose",
@@ -29150,7 +29150,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Quiz 3 · Every rule as a phrase you can say"
+    "text": "Every derivative rule as a phrase you can say"
    },
    {
     "type": "prose",
@@ -29777,11 +29777,11 @@ export const sections: Section[] = [
   "slug": "cheat-sheet",
   "num": "Review",
   "title": "One-page cheat sheet",
-  "lede": "Everything to memorize for Quiz 5 (§4.3–4.9), plus Quiz 3 & 4 and later sections. Tap a card to open the full explanation with examples.",
+  "lede": "Everything to memorize for §4.3–4.7, plus the derivative rules and later sections. Tap a card to open the full explanation with examples.",
   "blocks": [
    {
     "type": "heading",
-    "text": "Quiz 5 · §4.3, 4.4, 4.5, 4.7",
+    "text": "Graphs and optimization · §4.3, 4.4, 4.5, 4.7",
     "id": "quiz-5"
    },
    {
@@ -29840,7 +29840,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Quiz 3 & 4 · §2.8–4.1",
+    "text": "Derivative rules and applications · §2.8–4.1",
     "id": "quiz-3-4"
    },
    {
@@ -29927,7 +29927,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Midterm 3 & final · §4.8–5.5",
+    "text": "Integrals · §4.8–5.5",
     "id": "later"
    },
    {
@@ -29986,7 +29986,7 @@ export const sections: Section[] = [
    },
    {
     "type": "heading",
-    "text": "Final · Ch. 1–2 (Midterm 1)",
+    "text": "Algebra and limits · Ch. 1–2",
     "id": "ch2"
    },
    {
@@ -30050,7 +30050,7 @@ export const sections: Section[] = [
   "slug": "studio",
   "num": "Visual + Audio",
   "title": "Integrals and exam review studio",
-  "lede": "Animated step-by-step graphs, spoken audio walkthroughs and an embedded video for every problem, in study order: §5.1–5.5, the Quiz 5 practice, the Ch. 5 practice set, Midterm 3 and the practice final.",
+  "lede": "Animated step-by-step graphs, spoken audio walkthroughs and an embedded video for every problem, in study order: §5.1–5.5, the sample quiz, the Ch. 5 practice set, the sample Ch. 4–5 exams and the sample final.",
   "unit": "later",
   "blocks": [
    {

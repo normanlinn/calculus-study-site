@@ -51,10 +51,6 @@
     "en": "Quick quiz",
     "my": "Quick quiz"
   },
-  "9e2eb681fa23": {
-    "en": "Fast multiple-choice questions with instant feedback. Pick the Final set, one exam or quiz, or Everything for every question.",
-    "my": "ချက်ချင်း တုံ့ပြန်ချက်ပါသော မြန်ဆန်သည့် multiple-choice မေးခွန်းများ။ Final အစုံ၊ စာမေးပွဲ သို့မဟုတ် quiz တစ်ခု၊ သို့မဟုတ် မေးခွန်းအားလုံးအတွက် Everything ကို ရွေးပါ။"
-  },
   "b50ebb7d0f4c": {
     "en": "Arctan chain rule \\(\\dfrac{u'}{1+u^2}\\) with \\(u=e^x\\): \\(u'=e^x\\) and \\(u^2=(e^x)^2=e^{2x}\\), not \\(e^{x^2}\\).",
     "my": "\\(u=e^x\\) ဖြင့် arctan chain rule (ကွင်းဆက် စည်းမျဉ်း) \\(\\dfrac{u'}{1+u^2}\\)— \\(u'=e^x\\) နှင့် \\(u^2=(e^x)^2=e^{2x}\\)၊ \\(e^{x^2}\\) မဟုတ်ပါ။"
@@ -490,5 +486,9 @@
   "432922b8ed1d": {
     "en": "doesn't simplify",
     "my": "မရိုးရှင်းနိုင်ပါ"
+  },
+  "6f4eadc653b7": {
+    "en": "Fast multiple-choice questions with instant feedback. Pick one topic, or Everything for every question.",
+    "my": "ချက်ချင်း တုံ့ပြန်ချက်ပါသော မြန်ဆန်သည့် multiple-choice မေးခွန်းများ။ ခေါင်းစဉ် တစ်ခု၊ သို့မဟုတ် မေးခွန်းအားလုံးအတွက် Everything ကို ရွေးပါ။"
   }
 }

@@ -47,10 +47,6 @@
     "en": "Increasing/decreasing, local max/min, concave up/down and inflection points, all read from f′ and f″.",
     "my": "တက်/ကျ၊ local max (ဒေသတွင်း အမြင့်ဆုံး)/min၊ concave up (အပေါ်သို့ ခွက်)/down နှင့် inflection point (ကွေးပြောင်း အမှတ်) များ၊ အားလုံးကို f′ နှင့် f″ မှ ဖတ်သည်။"
   },
-  "fdd70024b54f": {
-    "en": "<p>This section turns signs into shape. The <strong>sign of \\(f'\\)</strong> tells you whether the graph goes up or down. The <strong>sign of \\(f''\\)</strong> tells you whether it bends like a cup or a cap. Almost every homework problem (#1–29 and #45–65) is the same routine: find where \\(f'\\) or \\(f''\\) is zero, then test the sign on each interval.</p>",
-    "my": "<p>ဤအပိုင်းသည် လက္ခဏာများကို ပုံသဏ္ဌာန်အဖြစ် ပြောင်းပေးသည်။ <strong>\\(f'\\) ၏ လက္ခဏာ</strong>က ဂရပ် တက်သလား ကျသလား ပြောပြသည်။ <strong>\\(f''\\) ၏ လက္ခဏာ</strong>က ခွက်ပုံ သို့မဟုတ် ဦးထုပ်ပုံ ကွေးသလား ပြောပြသည်။ အိမ်စာ ပုစ္ဆာ အားလုံးနီးပါး (#1–29 နှင့် #45–65) သည် လုပ်ထုံးတူတူ ဖြစ်သည်— \\(f'\\) သို့မဟုတ် \\(f''\\) သုည ဖြစ်သည့်နေရာကို ရှာပြီး interval တစ်ခုစီတွင် လက္ခဏာကို စစ်ပါ။</p>"
-  },
   "46393c4516f8": {
     "en": "<span class=\"tag\">Increasing/Decreasing Test</span><p>\\(f'>0\\) on an interval ⇒ \\(f\\) increasing there. \\(f'<0\\) ⇒ decreasing.</p>",
     "my": "<span class=\"tag\">တက်/ကျ စစ်ဆေးမှု</span><p>interval တစ်ခုပေါ်တွင် \\(f'>0\\) ⇒ ထိုနေရာတွင် \\(f\\) တက်နေသည်။ \\(f'<0\\) ⇒ ကျနေသည်။</p>"
@@ -566,5 +562,9 @@
   "9064d2b631e3": {
     "en": "<p>\\(x^{1/3}\\) and \\(x^{2/3}\\) produce critical numbers where \\(f'\\) blows up (like \\(x=0\\) in #8).</p>",
     "my": "<p>\\(x^{1/3}\\) နှင့် \\(x^{2/3}\\) သည် \\(f'\\) အဆုံးမရှိ ကြီးသွားသည့်နေရာတွင် critical number (အရေးပါသော ကိန်း) များ ထုတ်ပေးသည် (#8 ရှိ \\(x=0\\) ကဲ့သို့)။</p>"
+  },
+  "53ea1779dc27": {
+    "en": "<p>This section turns signs into shape. The <strong>sign of \\(f'\\)</strong> tells you whether the graph goes up or down. The <strong>sign of \\(f''\\)</strong> tells you whether it bends like a cup or a cap. Almost every textbook exercise (#1–29 and #45–65) is the same routine: find where \\(f'\\) or \\(f''\\) is zero, then test the sign on each interval.</p>",
+    "my": "<p>ဤအပိုင်းသည် လက္ခဏာများကို ပုံသဏ္ဌာန်အဖြစ် ပြောင်းသည်။ <strong>\\(f'\\) ၏ လက္ခဏာ</strong>က ဂရပ် တက်သလား ဆင်းသလား ပြောသည်။ <strong>\\(f''\\) ၏ လက္ခဏာ</strong>က ခွက်ပုံ ကွေးသလား ဦးထုပ်ပုံ ကွေးသလား ပြောသည်။ ဖတ်စာအုပ် exercise အားလုံးနီးပါး (#1–29 နှင့် #45–65) သည် လုပ်ထုံး တူတူ ဖြစ်သည်— \\(f'\\) သို့မဟုတ် \\(f''\\) သုည ဖြစ်သည့်နေရာကို ရှာ၍ interval တစ်ခုစီတွင် လက္ခဏာကို စမ်းပါ။</p>"
   }
 }

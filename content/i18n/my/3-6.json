@@ -95,10 +95,6 @@
     "en": "Worked examples",
     "my": "တွက်ပြထားသော ဥပမာများ"
   },
-  "444ff306b814": {
-    "en": "The one from your quiz: tan⁻¹(eˣ)",
-    "my": "သင့် quiz မှ ပုစ္ဆာ— tan⁻¹(eˣ)"
-  },
   "01dec636cc91": {
     "en": "<p>Find \\(y'\\) if \\(y=\\tan^{-1}(e^x)\\).</p><ol class=\"steps\"><li><strong>Inside:</strong> \\(u=e^x\\).</li><li><strong>Its derivative:</strong> \\(u'=e^x\\) (e is lazy).</li><li><strong>Square the inside:</strong> \\(u^2=(e^x)^2=e^{2x}\\). <span class='why'>Not \\(e^{x^2}\\). Squaring \\(e^x\\) doubles the exponent: \\((e^x)^2=e^x\\cdot e^x=e^{2x}\\).</span></li><li><strong>Plug in:</strong> \\(y'=\\dfrac{u'}{1+u^2}=\\dfrac{e^x}{1+e^{2x}}\\).</li><li><strong>Check at \\(x=0\\):</strong> \\(y'(0)=\\frac{1}{1+1}=\\frac12\\). The graph of \\(\\tan^{-1}(e^x)\\) passes through \\((0,\\frac\\pi4)\\) with slope \\(\\frac12\\). ✓</li></ol><p class='ans'>\\(y'=\\dfrac{e^x}{1+e^{2x}}\\)</p>",
     "my": "<p>\\(y=\\tan^{-1}(e^x)\\) ဖြစ်လျှင် \\(y'\\) ကို ရှာပါ။</p><ol class=\"steps\"><li><strong>အတွင်း—</strong> \\(u=e^x\\)။</li><li><strong>၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)—</strong> \\(u'=e^x\\) (e သည် မပြောင်းလဲ)။</li><li><strong>အတွင်းကို နှစ်ထပ်တင်ပါ—</strong> \\(u^2=(e^x)^2=e^{2x}\\)။ <span class='why'>\\(e^{x^2}\\) မဟုတ်ပါ။ \\(e^x\\) ကို နှစ်ထပ်တင်လျှင် ထပ်ကိန်း နှစ်ဆ ဖြစ်သည်— \\((e^x)^2=e^x\\cdot e^x=e^{2x}\\)။</span></li><li><strong>အစားသွင်းပါ—</strong> \\(y'=\\dfrac{u'}{1+u^2}=\\dfrac{e^x}{1+e^{2x}}\\)။</li><li><strong>\\(x=0\\) တွင် စစ်ပါ—</strong> \\(y'(0)=\\frac{1}{1+1}=\\frac12\\)။ \\(\\tan^{-1}(e^x)\\) ၏ ဂရပ်သည် \\((0,\\frac\\pi4)\\) ကို slope (လျှောစောက်) \\(\\frac12\\) ဖြင့် ဖြတ်သွားသည်။ ✓</li></ol><p class='ans'>\\(y'=\\dfrac{e^x}{1+e^{2x}}\\)</p>"
@@ -1266,5 +1262,9 @@
   "6be8f89432f7": {
     "en": "<p>\\((\\log_2 x)'=\\frac{1}{x\\ln 2}\\) and \\((2^x)'=2^x\\ln 2\\). Only base \\(e\\) has no extra factor.</p>",
     "my": "<p>\\((\\log_2 x)'=\\frac{1}{x\\ln 2}\\) နှင့် \\((2^x)'=2^x\\ln 2\\)။ အခြေ \\(e\\) တစ်ခုတည်းတွင်သာ factor ပို မပါပါ။</p>"
+  },
+  "f68e5c8754d5": {
+    "en": "A classic test problem: tan⁻¹(eˣ)",
+    "my": "ဂန္ထဝင် စာမေးပွဲ ပုစ္ဆာ— tan⁻¹(eˣ)"
   }
 }

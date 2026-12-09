@@ -19,10 +19,6 @@
     "en": "Ch. 5 practice set, solved step by step",
     "my": "Ch. 5 လေ့ကျင့်ခန်း အစုံ၊ အဆင့်လိုက် ဖြေရှင်းထားသည်"
   },
-  "b6edb0354a5a": {
-    "en": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it makes a good last review before that exam.",
-    "my": "အဖြေပါ ပုစ္ဆာ ခြောက်ပုဒ်— Newton's method၊ antiderivative (ပြောင်းပြန် derivative) များ၊ FTC၊ substitution နှင့် Riemann sum (Riemann ပေါင်းလဒ်) များ၏ limit (ကန့်သတ်တန်ဖိုး) ။ အားလုံး Midterm 3 ကျွမ်းကျင်မှုများ ဖြစ်သဖြင့် ထိုစာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ရန် ကောင်းသည်။"
-  },
   "4adbff2d20b3": {
     "en": "<p class=\"callout\"><strong>Last review before an exam?</strong> Cover each answer and redo the problem on paper (about 30 minutes for all 6). Then open <strong>Full solution</strong> to check. If you miss one, use <strong>Step through it like a debugger</strong> to find the exact line where it went wrong.</p>",
     "my": "<p class=\"callout\"><strong>စာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ခြင်းလား။</strong> အဖြေတစ်ခုစီကို ဖုံးပြီး ပုစ္ဆာကို စက္ကူပေါ်တွင် ပြန်လုပ်ပါ (6 ပုဒ်လုံးအတွက် 30 မိနစ်ခန့်)။ ထို့နောက် စစ်ရန် <strong>Full solution</strong> ကို ဖွင့်ပါ။ တစ်ခု လွဲလျှင် မှားသွားသည့် စာကြောင်း အတိအကျကို ရှာရန် <strong>Step through it like a debugger</strong> ကို သုံးပါ။</p>"
@@ -270,5 +266,9 @@
   "002cedfdc4a2": {
     "en": "<p>After the sum formulas, write it in terms of \\(\\frac1n\\), then let \\(n\\to\\infty\\). Check the answer with the FTC.</p>",
     "my": "<p>ပေါင်းလဒ် ပုံသေနည်းများ ပြီးနောက် \\(\\frac1n\\) ဖြင့် ရေး၍ \\(n\\to\\infty\\) ထားပါ။ အဖြေကို FTC ဖြင့် စစ်ပါ။</p>"
+  },
+  "98e87796fd06": {
+    "en": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Ch. 4–5 exam skills, so it makes a good last review before that exam.",
+    "my": "အဖြေပါသော ပုစ္ဆာ ခြောက်ပုဒ်— Newton's method၊ antiderivative (ပြောင်းပြန် derivative) များ၊ FTC၊ substitution နှင့် Riemann sum (Riemann ပေါင်းလဒ်) များ၏ limit (ကန့်သတ်တန်ဖိုး) ။ Ch. 4–5 စာမေးပွဲ ကျွမ်းကျင်မှုများ အားလုံး ဖြစ်သဖြင့် ထိုစာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ရန် ကောင်းသည်။"
   }
 }

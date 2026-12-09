@@ -15,10 +15,6 @@
     "en": "Rolle's Theorem and the Mean Value Theorem: the ideas and the statements. Read-only for now: no practice set yet.",
     "my": "Rolle's Theorem နှင့် Mean Value Theorem (ပျမ်းမျှတန်ဖိုး သီအိုရီ)— အယူအဆများနှင့် ဖော်ပြချက်များ။ လောလောဆယ် ဖတ်ရန်သာ— လေ့ကျင့်ခန်း မရှိသေးပါ။"
   },
-  "43e1c6b8b430": {
-    "en": "<p class=\"callout\"><strong>Not on Quiz 5.</strong> §4.2 is “read only”. Skim it once; the idea explains <em>why</em> the tests in §4.3 work.</p>",
-    "my": "<p class=\"callout\"><strong>Quiz 5 တွင် မပါပါ။</strong> §4.2 သည် “ဖတ်ရန်သာ” ဖြစ်သည်။ တစ်ကြိမ် ဖတ်ကြည့်ပါ၊ ၎င်း၏ အယူအဆက §4.3 ရှိ စစ်ဆေးမှုများ <em>ဘာကြောင့်</em> အလုပ်ဖြစ်သည်ကို ရှင်းပြသည်။</p>"
-  },
   "55cc1eb464af": {
     "en": "<span class=\"tag\">Rolle's Theorem</span><p>If \\(f\\) is continuous on \\([a,b]\\), differentiable on \\((a,b)\\), and \\(f(a)=f(b)\\), then there is a \\(c\\) in \\((a,b)\\) with \\(f'(c)=0\\).</p><p class=\"note\">Same height at both ends ⇒ somewhere the tangent is flat.</p>",
     "my": "<span class=\"tag\">Rolle's Theorem</span><p>\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ၊ \\((a,b)\\) ပေါ်တွင် differentiable ဖြစ်ပြီး \\(f(a)=f(b)\\) ဖြစ်လျှင် \\(f'(c)=0\\) ဖြစ်စေသော \\(c\\) တစ်ခု \\((a,b)\\) အတွင်း ရှိသည်။</p><p class=\"note\">အစွန်း နှစ်ဖက်စလုံးတွင် အမြင့် တူ ⇒ တစ်နေရာရာတွင် tangent (ထိမျဉ်း) ပြားသည်။</p>"
@@ -114,5 +110,9 @@
   "022b1bb49956": {
     "en": "Cross-multiply.",
     "my": "ကန့်လန့်ဖြတ် မြှောက်ပါ။"
+  },
+  "2d82f6a0158a": {
+    "en": "<p class=\"callout\"><strong>Often read-only.</strong> Many courses treat §4.2 as “read only”. Skim it once; the idea explains <em>why</em> the tests in §4.3 work.</p>",
+    "my": "<p class=\"callout\"><strong>များသောအားဖြင့် ဖတ်ရုံသာ။</strong> သင်တန်း အများအပြားက §4.2 ကို “ဖတ်ရုံသာ” အဖြစ် သဘောထားသည်။ တစ်ကြိမ် ဖတ်ကြည့်ပါ— ၎င်း၏ အယူအဆက §4.3 ရှိ test များ <em>ဘာကြောင့်</em> အလုပ်ဖြစ်သည်ကို ရှင်းပြသည်။</p>"
   }
 }

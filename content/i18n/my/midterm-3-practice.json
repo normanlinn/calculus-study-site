@@ -19,14 +19,6 @@
     "en": "Let \\(x\\to\\infty\\): \\(\\frac3x\\to0\\).",
     "my": "\\(x\\to\\infty\\) ထားပါ— \\(\\frac3x\\to0\\)။"
   },
-  "e185d516bed4": {
-    "en": "Midterm 3 practice exam",
-    "my": "Midterm 3 လေ့ကျင့်ရေး စာမေးပွဲ"
-  },
-  "040fe0697ada": {
-    "en": "14 problems, 62 points, about 2 hours, no calculator. §4.3–4.9 and §5.1–5.5, shaped like your midterms.",
-    "my": "ပုစ္ဆာ 14 ပုဒ်၊ 62 မှတ်၊ 2 နာရီခန့်၊ calculator မပါ။ §4.3–4.9 နှင့် §5.1–5.5၊ သင့် midterm များ ပုံစံအတိုင်း။"
-  },
   "81e37b0bcd1b": {
     "en": "<ol class=\"steps\"><li>Clear 2 hours. Paper and pencil, no notes, no calculator.</li><li>Do every problem before opening any answer.</li><li>Check with <strong>Full solution</strong> and tick <strong>I can do this</strong> on each one you got fully right. The score bar adds up your points. For a miss, use <strong>Step through it like a debugger</strong> to find the exact line.</li></ol>",
     "my": "<ol class=\"steps\"><li>2 နာရီ အချိန်ပေးပါ။ စက္ကူနှင့် ခဲတံ၊ မှတ်စု မပါ၊ calculator မပါ။</li><li>မည်သည့် အဖြေကိုမဆို မဖွင့်မီ ပုစ္ဆာတိုင်းကို လုပ်ပါ။</li><li><strong>Full solution</strong> ဖြင့် စစ်၍ အပြည့် မှန်သော တစ်ခုစီတွင် <strong>I can do this</strong> ကို အမှန်ခြစ်ပါ။ ရမှတ်ဘားက သင့်အမှတ်များကို ပေါင်းပေးသည်။ မှားသည့်အတွက် စာကြောင်း အတိအကျကို ရှာရန် <strong>Step through it like a debugger</strong> ကို သုံးပါ။</li></ol>"
@@ -662,5 +654,13 @@
   "23744d90b3b1": {
     "en": "<p class=\"callout\">Missed one? Go back to that section: <a href=\"/4-3/\">§4.3</a>, <a href=\"/4-4/\">§4.4</a>, <a href=\"/4-5/\">§4.5</a>, <a href=\"/4-7/\">§4.7</a>, <a href=\"/4-8/\">§4.8</a>, <a href=\"/4-9/\">§4.9</a>, <a href=\"/5-1/\">§5.1</a>, <a href=\"/5-2/\">§5.2</a>, <a href=\"/5-3/\">§5.3</a>, <a href=\"/5-4/\">§5.4</a>, <a href=\"/5-5/\">§5.5</a>.</p>",
     "my": "<p class=\"callout\">တစ်ခု လွဲခဲ့သလား။ ထိုအပိုင်းသို့ ပြန်သွားပါ— <a href=\"/4-3/\">§4.3</a>၊ <a href=\"/4-4/\">§4.4</a>၊ <a href=\"/4-5/\">§4.5</a>၊ <a href=\"/4-7/\">§4.7</a>၊ <a href=\"/4-8/\">§4.8</a>၊ <a href=\"/4-9/\">§4.9</a>၊ <a href=\"/5-1/\">§5.1</a>၊ <a href=\"/5-2/\">§5.2</a>၊ <a href=\"/5-3/\">§5.3</a>၊ <a href=\"/5-4/\">§5.4</a>၊ <a href=\"/5-5/\">§5.5</a>။</p>"
+  },
+  "8158f9073f92": {
+    "en": "Sample exam: Ch. 4–5",
+    "my": "နမူနာ စာမေးပွဲ— Ch. 4–5"
+  },
+  "685f91060370": {
+    "en": "A sample exam: 14 problems, 62 points, about 2 hours, no calculator. §4.3–4.9 and §5.1–5.5, shaped like a typical midterm.",
+    "my": "နမူနာ စာမေးပွဲ— ပုစ္ဆာ 14 ပုဒ်၊ 62 မှတ်၊ 2 နာရီခန့်၊ calculator မပါ။ §4.3–4.9 နှင့် §5.1–5.5၊ ပုံမှန် midterm ပုံစံအတိုင်း။"
   }
 }

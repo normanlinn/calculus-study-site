@@ -7,10 +7,6 @@
     "en": "One-sided limits, when a limit exists, infinite limits and vertical asymptotes.",
     "my": "one-sided limit (တစ်ဖက်သတ် ကန့်သတ်တန်ဖိုး) များ၊ limit (ကန့်သတ်တန်ဖိုး) တစ်ခု ရှိသည့်အခါ၊ အဆုံးမရှိ limit များနှင့် ဒေါင်လိုက် asymptote (ချဉ်းကပ်မျဉ်း) များ။"
   },
-  "f2b714e3604a": {
-    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
-    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
-  },
   "0f8cecd27f3e": {
     "en": "<span class=\"tag\">When a limit exists</span><p>\\(\\lim_{x\\to a}f(x)=L\\) exactly when \\(\\lim_{x\\to a^-}f(x)=L\\) and \\(\\lim_{x\\to a^+}f(x)=L\\). The value \\(f(a)\\) itself doesn't matter.</p>",
     "my": "<span class=\"tag\">limit (ကန့်သတ်တန်ဖိုး) ရှိသည့်အခါ</span><p>\\(\\lim_{x\\to a^-}f(x)=L\\) နှင့် \\(\\lim_{x\\to a^+}f(x)=L\\) ဖြစ်မှသာ \\(\\lim_{x\\to a}f(x)=L\\) ဖြစ်သည်။ \\(f(a)\\) တန်ဖိုးကိုယ်တိုင်က အရေးမပါပါ။</p>"
@@ -210,5 +206,9 @@
   "692ed5291fee": {
     "en": "<p>If plugging in gives \\(\\frac00\\), the limit still exists maybe; simplify first (§2.3). If it gives \\(\\frac{\\text{nonzero}}0\\), it's \\(\\pm\\infty\\) or DNE: check each side.</p>",
     "my": "<p>အစားသွင်းလျှင် \\(\\frac00\\) ရလျှင် limit (ကန့်သတ်တန်ဖိုး) ရှိကောင်း ရှိနိုင်သေးသည်— အရင် ရိုးရှင်းအောင် လုပ်ပါ (§2.3)။ \\(\\frac{\\text{nonzero}}0\\) ရလျှင် \\(\\pm\\infty\\) သို့မဟုတ် DNE ဖြစ်သည်— ဘက်တစ်ဖက်စီကို စစ်ပါ။</p>"
+  },
+  "4ef9e484fd49": {
+    "en": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>",
+    "my": "<p class=\"callout\"><strong>အကုန်ခြုံ final တွင် ပြန်ထွက်သည်။</strong> Calculus I final အများစုသည် အခန်းတိုင်းကို ခြုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များသည် များသောအားဖြင့် ပုစ္ဆာတို အနည်းငယ်အဖြစ် ပြန်ထွက်သည်။</p>"
   }
 }

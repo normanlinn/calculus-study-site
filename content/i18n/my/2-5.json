@@ -3,10 +3,6 @@
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle f(x)=\\cos x-x\\ \\text{continuous}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle f(0)=1>0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle f(\\tfrac\\pi2)=0-\\tfrac\\pi2<0\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle \\text{IVT}\\Rightarrow f(c)=0,\\ \\cos c=c\\]<p><strong>What you found:</strong></p><ul><li>\\(f(0)>0>f(\\tfrac\\pi2)\\)</li></ul></div>",
     "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle f(x)=\\cos x-x\\ \\text{continuous}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle f(0)=1>0\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle f(\\tfrac\\pi2)=0-\\tfrac\\pi2<0\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle \\text{IVT}\\Rightarrow f(c)=0,\\ \\cos c=c\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(0)>0>f(\\tfrac\\pi2)\\)</li></ul></div>"
   },
-  "f2b714e3604a": {
-    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
-    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
-  },
   "ec65ee905e8a": {
     "en": "Practice",
     "my": "လေ့ကျင့်ခန်း"
@@ -194,5 +190,9 @@
   "2a94fcea1124": {
     "en": "<p>“Continuous” needs all three: defined, limit exists, equal. Show each one.</p>",
     "my": "<p>“continuous (ပြတ်တောက်မှုမရှိသော)” သည် သုံးခုစလုံး လိုသည်— သတ်မှတ်ထားသည်၊ limit (ကန့်သတ်တန်ဖိုး) ရှိသည်၊ ညီသည်။ တစ်ခုချင်းကို ပြပါ။</p>"
+  },
+  "4ef9e484fd49": {
+    "en": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>",
+    "my": "<p class=\"callout\"><strong>အကုန်ခြုံ final တွင် ပြန်ထွက်သည်။</strong> Calculus I final အများစုသည် အခန်းတိုင်းကို ခြုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များသည် များသောအားဖြင့် ပုစ္ဆာတို အနည်းငယ်အဖြစ် ပြန်ထွက်သည်။</p>"
   }
 }

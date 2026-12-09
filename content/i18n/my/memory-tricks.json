@@ -11,18 +11,6 @@
     "en": "Memory tricks",
     "my": "မှတ်ဉာဏ် နည်းလမ်းများ"
   },
-  "0e0a0f204bca": {
-    "en": "Quiz 4 first: tricks and phrases for §3.6–4.1 and a flashcard drill. The Quiz 3 trig tricks follow below.",
-    "my": "Quiz 4 အရင်— §3.6–4.1 အတွက် နည်းလမ်းများ၊ စကားစုများနှင့် flashcard လေ့ကျင့်ခန်း။ Quiz 3 trig နည်းလမ်းများသည် အောက်တွင် ဆက်ရှိသည်။"
-  },
-  "b75597fa8860": {
-    "en": "Quiz 4 · §3.6–4.1: what to memorize",
-    "my": "Quiz 4 · §3.6–4.1— ဘာကို ကျက်မှတ်ရမလဲ"
-  },
-  "cf4e43d0000f": {
-    "en": "<p>Everything for Quiz 4 in one place, one section at a time. Each card gives the formula and a phrase to say out loud. The flashcard drill right after this opens on the Quiz 4 cards. The Quiz 3 trig tricks are further down the page.</p>",
-    "my": "<p>Quiz 4 အတွက် အရာအားလုံးကို တစ်နေရာတည်း၊ အပိုင်း တစ်ခုချင်း။ ကတ်တစ်ခုစီက ပုံသေနည်းနှင့် အသံထွက် ရွတ်ရမည့် စကားစု ပေးသည်။ ဤနောက်တွင် ရှိသော flashcard လေ့ကျင့်ခန်းသည် Quiz 4 ကတ်များဖြင့် ဖွင့်သည်။ Quiz 3 trig နည်းလမ်းများသည် စာမျက်နှာ အောက်ပိုင်းတွင် ရှိသည်။</p>"
-  },
   "04ac6f70017b": {
     "en": "§3.6 Logs and exponentials: one idea, two directions",
     "my": "§3.6 log နှင့် exponential— အယူအဆ တစ်ခု၊ ဦးတည်ချက် နှစ်ခု"
@@ -183,10 +171,6 @@
     "en": "<p>On \\([a,b]\\) the absolute max is often at an endpoint. Always put \\(f(a)\\) and \\(f(b)\\) in your table.</p>",
     "my": "<p>\\([a,b]\\) ပေါ်တွင် absolute max (အကြွင်းမဲ့ အမြင့်ဆုံး) သည် မကြာခဏ အစွန်းတွင် ရှိသည်။ \\(f(a)\\) နှင့် \\(f(b)\\) ကို ဇယားတွင် အမြဲ ထည့်ပါ။</p>"
   },
-  "09e6e670b125": {
-    "en": "Quiz 4 in one line each",
-    "my": "Quiz 4 ကို တစ်ခုလျှင် တစ်ကြောင်းစီ"
-  },
   "c4a0bff618bc": {
     "en": "<span class=\"tag\">ln</span><p><strong>“Derivative of the inside over the inside.”</strong> \\((\\ln u)'=\\frac{u'}{u}\\). Other bases: divide by \\(\\ln b\\). Exponentials \\(b^x\\): multiply by \\(\\ln b\\).</p>",
     "my": "<span class=\"tag\">ln</span><p><strong>“အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ÷ အတွင်း။”</strong> \\((\\ln u)'=\\frac{u'}{u}\\)။ အခြား အခြေများ— \\(\\ln b\\) ဖြင့် စား။ exponential \\(b^x\\)— \\(\\ln b\\) ဖြင့် မြှောက်။</p>"
@@ -214,10 +198,6 @@
   "d76714fa91af": {
     "en": "Flashcard drill",
     "my": "flashcard လေ့ကျင့်ခန်း"
-  },
-  "390e28d0476f": {
-    "en": "<p>Tap a card to flip it. Mark <strong>Got it</strong> or <strong>Again</strong>. Cards you miss come back at the end of the round. Switch the direction to practice going from the answer back to the question. It opens on the <strong>Quiz 4</strong> cards when Quiz 4 is selected in the top bar; use the buttons to switch.</p>",
-    "my": "<p>ကတ်ကို လှန်ရန် နှိပ်ပါ။ <strong>Got it</strong> သို့မဟုတ် <strong>Again</strong> ကို မှတ်ပါ။ လွဲသော ကတ်များသည် အကျော့ အဆုံးတွင် ပြန်လာသည်။ အဖြေမှ မေးခွန်းသို့ ပြန်လေ့ကျင့်ရန် ဦးတည်ချက်ကို ပြောင်းပါ။ အပေါ်ဘားတွင် Quiz 4 ကို ရွေးထားလျှင် <strong>Quiz 4</strong> ကတ်များဖြင့် ဖွင့်သည်၊ ပြောင်းရန် ခလုတ်များကို သုံးပါ။</p>"
   },
   "7c5ed2b2b5e5": {
     "en": "Increasing / decreasing",
@@ -539,10 +519,6 @@
     "en": "\\(f'(a)\\) by definition",
     "my": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်အရ \\(f'(a)\\)"
   },
-  "b0c548dd2d5f": {
-    "en": "Quiz 3 · Trig derivatives: learn 3, get 6",
-    "my": "Quiz 3 · trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— 3 ခု သင်၍ 6 ခု ရ"
-  },
   "77974823ce6a": {
     "en": "<p>Don't memorize six separate facts. Learn the three “plain” ones, then use one rule to get the other three for free.</p><p><strong>Step 1. Learn these three:</strong></p><div class=\"compare\"><table><thead><tr><th>Function</th><th>Derivative</th></tr></thead><tbody><tr><th>\\(\\sin x\\)</th><td>\\(\\cos x\\)</td></tr><tr><th>\\(\\tan x\\)</th><td>\\(\\sec^2 x\\)</td></tr><tr><th>\\(\\sec x\\)</th><td>\\(\\sec x\\tan x\\)</td></tr></tbody></table></div>",
     "my": "<p>သီးခြား အချက် ခြောက်ခုကို မကျက်ပါနှင့်။ “ရိုးရိုး” သုံးခုကို သင်ပြီး ကျန် သုံးခုကို စည်းမျဉ်း တစ်ခုဖြင့် အခမဲ့ ရယူပါ။</p><p><strong>အဆင့် 1. ဤ သုံးခုကို သင်ပါ—</strong></p><div class=\"compare\"><table><thead><tr><th>function (ဖန်ရှင်)</th><th>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</th></tr></thead><tbody><tr><th>\\(\\sin x\\)</th><td>\\(\\cos x\\)</td></tr><tr><th>\\(\\tan x\\)</th><td>\\(\\sec^2 x\\)</td></tr><tr><th>\\(\\sec x\\)</th><td>\\(\\sec x\\tan x\\)</td></tr></tbody></table></div>"
@@ -574,10 +550,6 @@
   "6d47a4db69d6": {
     "en": "<p>You only need sin, cos and the quotient rule. Write \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\):</p><ol class=\"steps\"><li>Low d-high minus high d-low: \\(\\dfrac{\\cos x\\cdot\\cos x-\\sin x\\cdot(-\\sin x)}{\\cos^2x}\\)</li><li>Top: \\(\\cos^2x+\\sin^2x=1\\).</li><li>So \\((\\tan x)'=\\dfrac{1}{\\cos^2x}=\\sec^2x\\).</li><li class=\"why\">Same idea for sec: \\(\\sec x=\\dfrac1{\\cos x}\\) gives \\(\\dfrac{\\sin x}{\\cos^2x}=\\sec x\\tan x\\).</li></ol>",
     "my": "<p>sin၊ cos နှင့် quotient rule (စားလဒ် စည်းမျဉ်း) သာ လိုသည်။ \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) ဟု ရေးပါ—</p><ol class=\"steps\"><li>low d-high နုတ် high d-low— \\(\\dfrac{\\cos x\\cdot\\cos x-\\sin x\\cdot(-\\sin x)}{\\cos^2x}\\)</li><li>အပေါ်— \\(\\cos^2x+\\sin^2x=1\\)။</li><li>ထို့ကြောင့် \\((\\tan x)'=\\dfrac{1}{\\cos^2x}=\\sec^2x\\)။</li><li class=\"why\">sec အတွက် အယူအဆ တူ— \\(\\sec x=\\dfrac1{\\cos x}\\) က \\(\\dfrac{\\sin x}{\\cos^2x}=\\sec x\\tan x\\) ပေးသည်။</li></ol>"
-  },
-  "4595955904e7": {
-    "en": "Quiz 3 · Every rule as a phrase you can say",
-    "my": "Quiz 3 · စည်းမျဉ်းတိုင်းကို ရွတ်နိုင်သော စကားစုအဖြစ်"
   },
   "46d1d4e4090d": {
     "en": "<div class=\"compare\"><table><thead><tr><th>Rule</th><th>Formula</th><th>Say it as</th></tr></thead><tbody><tr><th>Power</th><td>\\((x^n)'=nx^{n-1}\\)</td><td>“Bring the power down, subtract one.”</td></tr><tr><th>Constant</th><td>\\((c)'=0\\)</td><td>“Flat line, zero slope.”</td></tr><tr><th>\\(e^x\\)</th><td>\\((e^x)'=e^x\\)</td><td>“e to the x is lazy: it stays the same.”</td></tr><tr><th>\\(a^x\\)</th><td>\\((a^x)'=a^x\\ln a\\)</td><td>“Same as e to the x, times ln a.”</td></tr><tr><th>Product</th><td>\\((fg)'=fg'+gf'\\)</td><td>“First d-second, plus second d-first.”</td></tr><tr><th>Quotient</th><td>\\(\\left(\\frac fg\\right)'=\\frac{gf'-fg'}{g^2}\\)</td><td>“Low d-high minus high d-low, over the square of what's below.”</td></tr><tr><th>Chain</th><td>\\(f'(g(x))\\,g'(x)\\)</td><td>“Outside derivative, inside left alone, times inside derivative.” Peel the onion.</td></tr><tr><th>Implicit</th><td>\\((y^n)'=ny^{n-1}y'\\)</td><td>“Every y gets a y′.”</td></tr></tbody></table></div><p class=\"note\">Why “low” goes first in the quotient rule: the minus sign makes order matter. Start with the bottom and you'll get the sign right.</p>",
@@ -614,5 +586,33 @@
   "283cc50c4eec": {
     "en": "<p>\\((2^x)'\\ne x\\,2^{x-1}\\). The power rule needs the variable in the base, not the exponent.</p>",
     "my": "<p>\\((2^x)'\\ne x\\,2^{x-1}\\)။ power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် variable ကို ထပ်ကိန်းတွင် မဟုတ်ဘဲ အခြေတွင် လိုသည်။</p>"
+  },
+  "0c60fd86e187": {
+    "en": "Tricks and phrases for §3.6–4.1 and a flashcard drill first. The trig derivative tricks follow below.",
+    "my": "§3.6–4.1 အတွက် နည်းလမ်းများ၊ စကားစုများနှင့် flashcard လေ့ကျင့်ခန်း အရင်။ trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နည်းလမ်းများသည် အောက်တွင် ဆက်ရှိသည်။"
+  },
+  "9deb39504a3f": {
+    "en": "§3.6–4.1: what to memorize",
+    "my": "§3.6–4.1— ဘာကို ကျက်မှတ်ရမလဲ"
+  },
+  "e2b14445b5f5": {
+    "en": "<p>Everything for §3.6–4.1 in one place, one section at a time. Each card gives the formula and a phrase to say out loud. The flashcard drill right after this has a filter for these cards. The trig derivative tricks are further down the page.</p>",
+    "my": "<p>§3.6–4.1 အတွက် အရာအားလုံးကို တစ်နေရာတည်း၊ အပိုင်း တစ်ခုချင်း။ ကတ်တစ်ခုစီက ပုံသေနည်းနှင့် အသံထွက် ရွတ်ရမည့် စကားစု ပေးသည်။ ဤနောက်ရှိ flashcard လေ့ကျင့်ခန်းတွင် ဤကတ်များအတွက် filter ရှိသည်။ trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နည်းလမ်းများသည် စာမျက်နှာ အောက်ပိုင်းတွင် ရှိသည်။</p>"
+  },
+  "d1179097cd3b": {
+    "en": "§3.6–4.1 in one line each",
+    "my": "§3.6–4.1 ကို တစ်ခုလျှင် တစ်ကြောင်းစီ"
+  },
+  "b541ea059896": {
+    "en": "<p>Tap a card to flip it. Mark <strong>Got it</strong> or <strong>Again</strong>. Cards you miss come back at the end of the round. Switch the direction to practice going from the answer back to the question. Use the buttons to pick a group of cards.</p>",
+    "my": "<p>ကတ်ကို လှန်ရန် နှိပ်ပါ။ <strong>Got it</strong> သို့မဟုတ် <strong>Again</strong> ကို မှတ်ပါ။ လွဲသော ကတ်များသည် အကျော့ အဆုံးတွင် ပြန်လာသည်။ အဖြေမှ မေးခွန်းသို့ ပြန်လေ့ကျင့်ရန် ဦးတည်ချက်ကို ပြောင်းပါ။ ကတ်အုပ်စု ရွေးရန် ခလုတ်များကို သုံးပါ။</p>"
+  },
+  "18c9545c36fb": {
+    "en": "Trig derivatives: learn 3, get 6",
+    "my": "trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ— 3 ခု သင်၍ 6 ခု ရ"
+  },
+  "5ab9264fed8f": {
+    "en": "Every derivative rule as a phrase you can say",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စည်းမျဉ်းတိုင်းကို ရွတ်နိုင်သော စကားစုအဖြစ်"
   }
 }

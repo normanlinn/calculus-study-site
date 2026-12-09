@@ -7,10 +7,6 @@
     "en": "ε–δ: how close x must be to a so that f(x) is within ε of L. Know the linear case.",
     "my": "ε–δ— f(x) သည် L မှ ε အတွင်း ရှိစေရန် x သည် a နှင့် မည်မျှ နီးရမည်နည်း။ မျဉ်းဖြောင့် (linear) ဖြစ်ရပ်ကို သိထားပါ။"
   },
-  "f2b714e3604a": {
-    "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
-    "my": "<p class=\"callout\"><strong>Midterm 1 အကြောင်းအရာ၊ နောက်ဆုံးစာမေးပွဲတွင် ပြန်ပါမည်။</strong> နောက်ဆုံးစာမေးပွဲသည် အားလုံးကို ခြုံငုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များ ပြန်ပါတတ်သည်။ များသောအားဖြင့် ပုစ္ဆာတို ၂–၄ ပုဒ်၊ စာမေးပွဲ၏ ၁၅% ခန့် ဖြစ်သည်။</p>"
-  },
   "f6a5b6d459dd": {
     "en": "<span class=\"tag\">Definition</span><p>\\(\\lim_{x\\to a}f(x)=L\\) means: for every \\(\\varepsilon>0\\) there is a \\(\\delta>0\\) such that \\(0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon\\).</p>",
     "my": "<span class=\"tag\">အဓိပ္ပာယ်ဖွင့်ဆိုချက်</span><p>\\(\\lim_{x\\to a}f(x)=L\\) ၏ အဓိပ္ပာယ်— \\(\\varepsilon>0\\) တိုင်းအတွက် \\(0<|x-a|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon\\) ဖြစ်စေသော \\(\\delta>0\\) တစ်ခု ရှိသည်။</p>"
@@ -90,5 +86,9 @@
   "66b399d64187": {
     "en": "<p>Scratch work goes from \\(\\varepsilon\\) to \\(\\delta\\); the written proof starts with “Let \\(\\varepsilon>0\\), choose \\(\\delta=\\dots\\)” and ends with “\\(<\\varepsilon\\)”.</p>",
     "my": "<p>ကြမ်းတွက်သည် \\(\\varepsilon\\) မှ \\(\\delta\\) သို့ သွားသည်၊ ရေးသားသော သက်သေပြချက်ကမူ “\\(\\varepsilon>0\\) ဟု ထားပါ၊ \\(\\delta=\\dots\\) ကို ရွေးပါ” ဖြင့် စပြီး “\\(<\\varepsilon\\)” ဖြင့် ဆုံးသည်။</p>"
+  },
+  "4ef9e484fd49": {
+    "en": "<p class=\"callout\"><strong>Back again on a cumulative final.</strong> Most Calculus I finals cover every chapter, so these limits usually come back as a few short problems.</p>",
+    "my": "<p class=\"callout\"><strong>အကုန်ခြုံ final တွင် ပြန်ထွက်သည်။</strong> Calculus I final အများစုသည် အခန်းတိုင်းကို ခြုံသဖြင့် ဤ limit (ကန့်သတ်တန်ဖိုး) များသည် များသောအားဖြင့် ပုစ္ဆာတို အနည်းငယ်အဖြစ် ပြန်ထွက်သည်။</p>"
   }
 }

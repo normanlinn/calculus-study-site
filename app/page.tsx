@@ -42,8 +42,8 @@ const CHAPTERS: { title: string; note: string; slugs: string[] }[] = [
 
 // Exam prep, grouped the way a typical one-semester course runs.
 const EXAMS: { title: string; note: string; slugs: string[] }[] = [
-  { title: "Derivatives", note: "§2.8–4.1 · Quizzes 3–4, Midterm 2", slugs: ["practice-quiz", "quiz-4", "quiz-review", "crash-course", "midterm-2", "midterm-practice"] },
-  { title: "Graphs, optimization and integrals", note: "§4.3–5.5 · Quiz 5, Midterm 3", slugs: ["quiz-5", "quiz-5-practice", "midterm-3", "quiz-6", "midterm-3-practice", "midterm-3-solved"] },
+  { title: "Derivatives", note: "§2.8–4.1 · sample quizzes, a sample exam and a study plan", slugs: ["practice-quiz", "quiz-4", "quiz-review", "crash-course", "midterm-2", "midterm-practice"] },
+  { title: "Graphs, optimization and integrals", note: "§4.3–5.5 · a sample quiz, sample exams and study plans", slugs: ["quiz-5", "quiz-5-practice", "midterm-3", "quiz-6", "midterm-3-practice", "midterm-3-solved"] },
   { title: "Cumulative final", note: "Ch. 2–5", slugs: ["final", "final-practice"] },
 ];
 

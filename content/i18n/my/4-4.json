@@ -67,10 +67,6 @@
     "en": "0/0 and ∞/∞ limits by differentiating top and bottom, plus how to rewrite 0·∞, ∞−∞, 1^∞, 0⁰ and ∞⁰ first.",
     "my": "အပေါ်နှင့် အောက်ကို differentiate လုပ်၍ 0/0 နှင့် ∞/∞ limit (ကန့်သတ်တန်ဖိုး) များ၊ ထို့အပြင် 0·∞၊ ∞−∞၊ 1^∞၊ 0⁰ နှင့် ∞⁰ ကို အရင် ပြန်ရေးနည်း။"
   },
-  "b00d164af82d": {
-    "en": "<p>When plugging in gives \\(\\frac00\\) or \\(\\frac\\infty\\infty\\), the limit could be anything. l'Hospital's Rule says: differentiate the top and the bottom <strong>separately</strong>, then try the limit again. The homework (#1–69 odd) is mostly the same skill: recognise the form, rewrite it if needed, apply the rule (sometimes twice).</p>",
-    "my": "<p>အစားသွင်းလျှင် \\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\) ရလျှင် limit (ကန့်သတ်တန်ဖိုး) သည် မည်သည့်တန်ဖိုးမဆို ဖြစ်နိုင်သည်။ l'Hospital's Rule က ဆိုသည်— အပေါ်နှင့် အောက်ကို <strong>သီးခြားစီ</strong> differentiate လုပ်ပြီး limit ကို ထပ်ကြိုးစားပါ။ အိမ်စာ (#1–69 မ) သည် အများအားဖြင့် ကျွမ်းကျင်မှု တစ်ခုတည်း ဖြစ်သည်— form ကို မှတ်မိပါ၊ လိုအပ်လျှင် ပြန်ရေးပါ၊ စည်းမျဉ်းကို သုံးပါ (တစ်ခါတစ်ရံ နှစ်ကြိမ်)။</p>"
-  },
   "e7aac1f606c0": {
     "en": "<span class=\"tag\">l'Hospital's Rule</span><p>If \\(\\lim\\frac{f(x)}{g(x)}\\) is \\(\\frac00\\) or \\(\\frac{\\pm\\infty}{\\pm\\infty}\\), then</p>\\[\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}.\\]<p class=\"note\">Top' over bottom'. NOT the quotient rule.</p>",
     "my": "<span class=\"tag\">l'Hospital's Rule</span><p>\\(\\lim\\frac{f(x)}{g(x)}\\) သည် \\(\\frac00\\) သို့မဟုတ် \\(\\frac{\\pm\\infty}{\\pm\\infty}\\) ဖြစ်လျှင်</p>\\[\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}.\\]<p class=\"note\">အပေါ်' ÷ အောက်'။ quotient rule (စားလဒ် စည်းမျဉ်း) မဟုတ်ပါ။</p>"
@@ -386,5 +382,9 @@
   "74a7710a6847": {
     "en": "<p>It's indeterminate. \\((1+\\frac3x)^x\\to e^3\\), not 1.</p>",
     "my": "<p>၎င်းသည် indeterminate ဖြစ်သည်။ \\((1+\\frac3x)^x\\to e^3\\)၊ 1 မဟုတ်ပါ။</p>"
+  },
+  "61617c3986e8": {
+    "en": "<p>When plugging in gives \\(\\frac00\\) or \\(\\frac\\infty\\infty\\), the limit could be anything. l'Hospital's Rule says: differentiate the top and the bottom <strong>separately</strong>, then try the limit again. The textbook exercises (#1–69 odd) are mostly the same skill: recognise the form, rewrite it if needed, apply the rule (sometimes twice).</p>",
+    "my": "<p>အစားသွင်းလျှင် \\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\) ရပါက limit (ကန့်သတ်တန်ဖိုး) သည် မည်သည့်တန်ဖိုးမဆို ဖြစ်နိုင်သည်။ l'Hospital's Rule က ဆိုသည်— အပေါ်နှင့် အောက်ကို <strong>သီးခြားစီ</strong> differentiate လုပ်၍ limit ကို ထပ်ကြိုးစားပါ။ ဖတ်စာအုပ် exercise များ (#1–69 မ) သည် အများအားဖြင့် ကျွမ်းကျင်မှု တူတူ ဖြစ်သည်— form ကို မှတ်မိ၊ လိုလျှင် ပြန်ရေး၍ စည်းမျဉ်းကို သုံးပါ (တခါတရံ နှစ်ကြိမ်)။</p>"
   }
 }
