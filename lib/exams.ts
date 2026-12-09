@@ -1,5 +1,5 @@
 "use client";
-import { useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 // The visitor's own exams and quiz dates, kept in this browser only.
 export const EXAMS_KEY = "study-app-exams";
@@ -32,8 +32,13 @@ const subscribe = (l: () => void) => {
   return () => { listeners.delete(l); window.removeEventListener("storage", onStorage); };
 };
 
-/** null until the browser has loaded, so the first render matches the static page. */
-export const useExams = () => useSyncExternalStore(subscribe, readExams, () => null as Exam[] | null) ?? (typeof window === "undefined" ? null : EMPTY);
+/** null until after hydration, so the first client render matches the static page exactly. */
+export function useExams(): Exam[] | null {
+  const exams = useSyncExternalStore(subscribe, readExams, () => EMPTY);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  return mounted ? exams : null;
+}
 
 /** Whole days from today to `date` (YYYY-MM-DD), in local time. */
 export function daysUntil(date: string): number {
