@@ -1,11 +1,11 @@
 {
   "97e32bc935e9": {
     "en": "The Tangent and Velocity Problems",
-    "my": "tangent (ထိမျဉ်း) နှင့် အလျင် ပုစ္ဆာများ"
+    "my": "tangent (ထိမျဉ်း) နှင့် velocity (အလျင်) ပုစ္ဆာများ"
   },
   "0a9ac8ffca1c": {
     "en": "Secant slopes and average velocity, and how they close in on the tangent slope and the instantaneous velocity.",
-    "my": "secant (ဖြတ်မျဉ်း) ၏ slope (လျှောစောက်) နှင့် average velocity (ပျမ်းမျှ အလျင်) ၊ ၎င်းတို့သည် tangent (ထိမျဉ်း) ၏ slope နှင့် instantaneous velocity (ချက်ချင်း အလျင်) သို့ မည်သို့ ချဉ်းကပ်သွားပုံ။"
+    "my": "secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) များနှင့် ပျမ်းမျှ velocity (အလျင်) ၊ ၎င်းတို့ tangent (ထိမျဉ်း) slope နှင့် ချက်ချင်း velocity ဆီသို့ မည်သို့ ချဉ်းကပ်သည်။"
   },
   "f2b714e3604a": {
     "en": "<p class=\"callout\"><strong>Midterm 1 material, back on the final.</strong> The final is comprehensive, so these limits show up again, usually as 2–4 short problems worth about 15% of the test.</p>",
@@ -13,15 +13,15 @@
   },
   "59d08fe2bfa6": {
     "en": "<span class=\"tag\">Secant slope</span><p>The slope between \\((a,f(a))\\) and \\((x,f(x))\\):</p>\\[m_{PQ}=\\frac{f(x)-f(a)}{x-a}\\]",
-    "my": "<span class=\"tag\">secant (ဖြတ်မျဉ်း) ၏ slope (လျှောစောက်)</span><p>\\((a,f(a))\\) နှင့် \\((x,f(x))\\) ကြား slope (လျှောစောက်)—</p>\\[m_{PQ}=\\frac{f(x)-f(a)}{x-a}\\]"
+    "my": "<span class=\"tag\">secant (ဖြတ်မျဉ်း) slope (လျှောစောက်)</span><p>\\((a,f(a))\\) နှင့် \\((x,f(x))\\) ကြား slope (လျှောစောက်)—</p>\\[m_{PQ}=\\frac{f(x)-f(a)}{x-a}\\]"
   },
   "5f0fbe672f45": {
     "en": "<span class=\"tag\">Tangent slope</span><p>Let \\(x\\to a\\): the secant slopes approach the tangent slope. That limit is the derivative (§2.7).</p>",
-    "my": "<span class=\"tag\">tangent (ထိမျဉ်း) ၏ slope (လျှောစောက်)</span><p>\\(x\\to a\\) ဖြစ်စေပါ— secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) များသည် tangent (ထိမျဉ်း) slope သို့ ချဉ်းကပ်သွားသည်။ ထို limit (ကန့်သတ်တန်ဖိုး) သည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (§2.7) ဖြစ်သည်။</p>"
+    "my": "<span class=\"tag\">tangent (ထိမျဉ်း) slope (လျှောစောက်)</span><p>\\(x\\to a\\) ထားပါ— secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) များသည် tangent (ထိမျဉ်း) slope ဆီ ချဉ်းကပ်သည်။ ထို limit (ကန့်သတ်တန်ဖိုး) သည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (§2.7) ဖြစ်သည်။</p>"
   },
   "8de6a3d8ac9c": {
     "en": "<span class=\"tag\">Average velocity</span><p>On \\([a,a+h]\\): \\(\\dfrac{s(a+h)-s(a)}{h}\\). Let \\(h\\to0\\) to get the instantaneous velocity.</p>",
-    "my": "<span class=\"tag\">average velocity (ပျမ်းမျှ အလျင်)</span><p>\\([a,a+h]\\) ပေါ်တွင်— \\(\\dfrac{s(a+h)-s(a)}{h}\\)။ \\(h\\to0\\) ဖြစ်စေလျှင် instantaneous velocity (ချက်ချင်း အလျင်) ကို ရသည်။</p>"
+    "my": "<span class=\"tag\">ပျမ်းမျှ velocity (အလျင်)</span><p>\\([a,a+h]\\) ပေါ်တွင်— \\(\\dfrac{s(a+h)-s(a)}{h}\\)။ ချက်ချင်း velocity (အလျင်) ရရန် \\(h\\to0\\) ထားပါ။</p>"
   },
   "ec65ee905e8a": {
     "en": "Practice",
@@ -29,31 +29,31 @@
   },
   "c8426f2ef78f": {
     "en": "The point \\(P(1,3)\\) is on \\(y=x^2+2\\). Find the slope of the secant line \\(PQ\\) for \\(Q\\) at \\(x=2,\\ 1.5,\\ 1.1,\\ 1.01\\), guess the tangent slope at \\(P\\), and write the tangent line.",
-    "my": "အမှတ် \\(P(1,3)\\) သည် \\(y=x^2+2\\) ပေါ်တွင် ရှိသည်။ \\(x=2,\\ 1.5,\\ 1.1,\\ 1.01\\) ရှိ \\(Q\\) အတွက် secant (ဖြတ်မျဉ်း) \\(PQ\\) ၏ slope (လျှောစောက်) ကို ရှာပါ၊ \\(P\\) ရှိ tangent (ထိမျဉ်း) slope ကို ခန့်မှန်းပါ၊ tangent ညီမျှခြင်းကို ရေးပါ။"
+    "my": "အမှတ် \\(P(1,3)\\) သည် \\(y=x^2+2\\) ပေါ်တွင် ရှိသည်။ \\(x=2,\\ 1.5,\\ 1.1,\\ 1.01\\) တွင် \\(Q\\) အတွက် secant line (ဖြတ်မျဉ်း) \\(PQ\\) ၏ slope (လျှောစောက်) ကို ရှာပါ၊ \\(P\\) တွင် tangent (ထိမျဉ်း) slope ကို ခန့်မှန်းပြီး tangent line ကို ရေးပါ။"
   },
   "2755619c7205": {
     "en": "<p>Simplify the secant slope first: \\(\\frac{(x^2+2)-3}{x-1}\\) factors.</p>",
-    "my": "<p>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို အရင် ရိုးရှင်းအောင် လုပ်ပါ— \\(\\frac{(x^2+2)-3}{x-1}\\) ကို ဆခွဲ (factor) နိုင်သည်။</p>"
+    "my": "<p>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို အရင် ရိုးရှင်းအောင် လုပ်ပါ— \\(\\frac{(x^2+2)-3}{x-1}\\) factor ခွဲ၍ ရသည်။</p>"
   },
   "d7ab63f8bee6": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Simplifying once saves four separate calculations.</p>\\[\\displaystyle m_{PQ}=\\frac{x^2+2-3}{x-1}=\\frac{(x-1)(x+1)}{x-1}=x+1\\]<p><strong>Step 2.</strong> Plug each \\(x\\) into \\(x+1\\).</p>\\[\\displaystyle x=2,1.5,1.1,1.01:\\ m=3,\\ 2.5,\\ 2.1,\\ 2.01\\]<p><strong>Step 3.</strong> The slopes close in on 2 as \\(x\\to1\\).</p>\\[\\displaystyle m_{\\tan}=2\\]<p><strong>Step 4.</strong> Point-slope form.</p>\\[\\displaystyle y-3=2(x-1)\\Rightarrow y=2x+1\\]<p><strong>What you found:</strong></p><ul><li>\\(m_{PQ}=3,\\ 2.5,\\ 2.1,\\ 2.01\\)</li><li>\\(m_{\\tan}=2\\)</li><li>\\(y=2x+1\\)</li></ul></div>",
-    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> တစ်ကြိမ် ရိုးရှင်းအောင် လုပ်ထားလျှင် သီးခြား တွက်ချက်မှု လေးခု သက်သာသည်။</p>\\[\\displaystyle m_{PQ}=\\frac{x^2+2-3}{x-1}=\\frac{(x-1)(x+1)}{x-1}=x+1\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) တစ်ခုချင်းကို \\(x+1\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle x=2,1.5,1.1,1.01:\\ m=3,\\ 2.5,\\ 2.1,\\ 2.01\\]<p><strong>အဆင့် ၃။</strong> \\(x\\to1\\) ဖြစ်လာသည်နှင့်အမျှ slope (လျှောစောက်) များ 2 သို့ ချဉ်းကပ်သည်။</p>\\[\\displaystyle m_{\\tan}=2\\]<p><strong>အဆင့် ၄။</strong> အမှတ်-slope (လျှောစောက်) ပုံစံ (point-slope form)။</p>\\[\\displaystyle y-3=2(x-1)\\Rightarrow y=2x+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m_{PQ}=3,\\ 2.5,\\ 2.1,\\ 2.01\\)</li><li>\\(m_{\\tan}=2\\)</li><li>\\(y=2x+1\\)</li></ul></div>"
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> တစ်ကြိမ် ရိုးရှင်းအောင် လုပ်ခြင်းက သီးခြား တွက်ချက်မှု လေးခုကို သက်သာစေသည်။</p>\\[\\displaystyle m_{PQ}=\\frac{x^2+2-3}{x-1}=\\frac{(x-1)(x+1)}{x-1}=x+1\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) တစ်ခုစီကို \\(x+1\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle x=2,1.5,1.1,1.01:\\ m=3,\\ 2.5,\\ 2.1,\\ 2.01\\]<p><strong>အဆင့် ၃။</strong> \\(x\\to1\\) ဖြစ်လာသည်နှင့်အမျှ slope (လျှောစောက်) များ 2 ဆီသို့ ချဉ်းကပ်သည်။</p>\\[\\displaystyle m_{\\tan}=2\\]<p><strong>အဆင့် ၄။</strong> point-slope ပုံစံ။</p>\\[\\displaystyle y-3=2(x-1)\\Rightarrow y=2x+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(m_{PQ}=3,\\ 2.5,\\ 2.1,\\ 2.01\\)</li><li>\\(m_{\\tan}=2\\)</li><li>\\(y=2x+1\\)</li></ul></div>"
   },
   "09b67367f914": {
     "en": "<p>\\(m_{PQ}=x+1\\): \\(3, 2.5, 2.1, 2.01\\). Tangent slope 2, so \\(y=2x+1\\).</p><p class=\"ans\">Slope 2; tangent \\(y=2x+1\\)</p>",
-    "my": "<p>\\(m_{PQ}=x+1\\)— \\(3, 2.5, 2.1, 2.01\\)။ tangent (ထိမျဉ်း) slope (လျှောစောက်) 2 ဖြစ်၍ \\(y=2x+1\\)။</p><p class=\"ans\">slope (လျှောစောက်) 2၊ tangent (ထိမျဉ်း) \\(y=2x+1\\)</p>"
+    "my": "<p>\\(m_{PQ}=x+1\\)— \\(3, 2.5, 2.1, 2.01\\)။ tangent (ထိမျဉ်း) slope (လျှောစောက်) 2၊ ထို့ကြောင့် \\(y=2x+1\\)။</p><p class=\"ans\">slope (လျှောစောက်) 2၊ tangent (ထိမျဉ်း) \\(y=2x+1\\)</p>"
   },
   "23cb8fe85ff8": {
     "en": "Simplifying once saves four separate calculations.",
-    "my": "တစ်ကြိမ် ရိုးရှင်းအောင် လုပ်ထားလျှင် သီးခြား တွက်ချက်မှု လေးခု သက်သာသည်။"
+    "my": "တစ်ကြိမ် ရိုးရှင်းအောင် လုပ်ခြင်းက သီးခြား တွက်ချက်မှု လေးခုကို သက်သာစေသည်။"
   },
   "ec3e8378542c": {
     "en": "Plug each \\(x\\) into \\(x+1\\).",
-    "my": "\\(x\\) တစ်ခုချင်းကို \\(x+1\\) ထဲ အစားသွင်းပါ။"
+    "my": "\\(x\\) တစ်ခုစီကို \\(x+1\\) ထဲ အစားသွင်းပါ။"
   },
   "adc809d10cc6": {
     "en": "The slopes close in on 2 as \\(x\\to1\\).",
-    "my": "\\(x\\to1\\) ဖြစ်လာသည်နှင့်အမျှ slope (လျှောစောက်) များ 2 သို့ ချဉ်းကပ်သည်။"
+    "my": "\\(x\\to1\\) ဖြစ်လာသည်နှင့်အမျှ slope (လျှောစောက်) များ 2 ဆီသို့ ချဉ်းကပ်သည်။"
   },
   "83cd2d176dae": {
     "en": "Point-slope form.",
@@ -61,19 +61,19 @@
   },
   "50c1a7d7b379": {
     "en": "A ball's height is \\(s(t)=40t-16t^2\\) ft. Find the average velocity on \\([2,2+h]\\) for \\(h=0.5,\\ 0.1,\\ 0.01\\), and estimate the velocity at \\(t=2\\).",
-    "my": "ဘောလုံးတစ်လုံး၏ အမြင့်မှာ \\(s(t)=40t-16t^2\\) ပေ ဖြစ်သည်။ \\(h=0.5,\\ 0.1,\\ 0.01\\) အတွက် \\([2,2+h]\\) ပေါ်ရှိ average velocity (ပျမ်းမျှ အလျင်) ကို ရှာပြီး \\(t=2\\) ရှိ အလျင်ကို ခန့်မှန်းပါ။"
+    "my": "ဘောလုံးတစ်လုံး၏ အမြင့်သည် \\(s(t)=40t-16t^2\\) ft ဖြစ်သည်။ \\(h=0.5,\\ 0.1,\\ 0.01\\) အတွက် \\([2,2+h]\\) ပေါ်ရှိ ပျမ်းမျှ velocity (အလျင်) ကို ရှာပြီး \\(t=2\\) တွင် velocity ကို ခန့်မှန်းပါ။"
   },
   "5d1ad22f6ff2": {
     "en": "<p>Work out \\(\\frac{s(2+h)-s(2)}{h}\\) in general first, then plug in each \\(h\\).</p>",
-    "my": "<p>\\(\\frac{s(2+h)-s(2)}{h}\\) ကို ယေဘုယျပုံစံဖြင့် အရင် တွက်ပြီးမှ \\(h\\) တစ်ခုချင်းကို အစားသွင်းပါ။</p>"
+    "my": "<p>\\(\\frac{s(2+h)-s(2)}{h}\\) ကို ယေဘုယျအားဖြင့် အရင် တွက်ပြီး \\(h\\) တစ်ခုစီကို အစားသွင်းပါ။</p>"
   },
   "15c6d608c23f": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong></p>\\[\\displaystyle s(2)=80-64=16\\]<p><strong>Step 2.</strong> Expand \\((2+h)^2\\) carefully.</p>\\[\\displaystyle \\begin{aligned}s(2+h)&=80+40h-16(4+4h+h^2)\\\\&=16-24h-16h^2\\end{aligned}\\]<p><strong>Step 3.</strong> The \\(16\\)s cancel, then divide by \\(h\\).</p>\\[\\displaystyle \\frac{s(2+h)-s(2)}{h}=\\frac{-24h-16h^2}{h}=-24-16h\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle h=0.5,0.1,0.01:\\ -32,\\ -25.6,\\ -24.16\\]<p><strong>Step 5.</strong> As \\(h\\to0\\), \\(-24-16h\\to-24\\). Negative means falling.</p>\\[\\displaystyle v(2)=-24\\text{ ft/s}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{averages }-32,\\ -25.6,\\ -24.16\\)</li><li>\\(v(2)=-24\\text{ ft/s}\\)</li></ul></div>",
-    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle s(2)=80-64=16\\]<p><strong>အဆင့် ၂။</strong> \\((2+h)^2\\) ကို ဂရုတစိုက် ဖြန့်ပါ။</p>\\[\\displaystyle \\begin{aligned}s(2+h)&=80+40h-16(4+4h+h^2)\\\\&=16-24h-16h^2\\end{aligned}\\]<p><strong>အဆင့် ၃။</strong> \\(16\\) များ ချေဖျက်သွားပြီး \\(h\\) ဖြင့် စားပါ။</p>\\[\\displaystyle \\frac{s(2+h)-s(2)}{h}=\\frac{-24h-16h^2}{h}=-24-16h\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle h=0.5,0.1,0.01:\\ -32,\\ -25.6,\\ -24.16\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်လာလျှင် \\(-24-16h\\to-24\\)။ အနုတ် ဆိုသည်မှာ ကျဆင်းနေခြင်း ဖြစ်သည်။</p>\\[\\displaystyle v(2)=-24\\text{ ft/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{averages }-32,\\ -25.6,\\ -24.16\\)</li><li>\\(v(2)=-24\\text{ ft/s}\\)</li></ul></div>"
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong></p>\\[\\displaystyle s(2)=80-64=16\\]<p><strong>အဆင့် ၂။</strong> \\((2+h)^2\\) ကို ဂရုတစိုက် ဖြန့်ပါ။</p>\\[\\displaystyle \\begin{aligned}s(2+h)&=80+40h-16(4+4h+h^2)\\\\&=16-24h-16h^2\\end{aligned}\\]<p><strong>အဆင့် ၃။</strong> \\(16\\) များ ချေပျက်ပြီး \\(h\\) ဖြင့် စားပါ။</p>\\[\\displaystyle \\frac{s(2+h)-s(2)}{h}=\\frac{-24h-16h^2}{h}=-24-16h\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle h=0.5,0.1,0.01:\\ -32,\\ -25.6,\\ -24.16\\]<p><strong>အဆင့် ၅။</strong> \\(h\\to0\\) ဖြစ်လာသည်နှင့်အမျှ \\(-24-16h\\to-24\\)။ အနုတ် ဆိုသည်မှာ ကျနေခြင်း ဖြစ်သည်။</p>\\[\\displaystyle v(2)=-24\\text{ ft/s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{averages }-32,\\ -25.6,\\ -24.16\\)</li><li>\\(v(2)=-24\\text{ ft/s}\\)</li></ul></div>"
   },
   "890d112ae04f": {
     "en": "<p>Average velocity \\(=-24-16h\\): \\(-32, -25.6, -24.16\\) ft/s. Instantaneous: \\(-24\\) ft/s.</p><p class=\"ans\">\\(v(2)=-24\\) ft/s</p>",
-    "my": "<p>average velocity (ပျမ်းမျှ အလျင်) \\(=-24-16h\\)— \\(-32, -25.6, -24.16\\) ft/s။ instantaneous velocity (ချက်ချင်း အလျင်)— \\(-24\\) ft/s။</p><p class=\"ans\">\\(v(2)=-24\\) ft/s</p>"
+    "my": "<p>ပျမ်းမျှ velocity (အလျင်) \\(=-24-16h\\)— \\(-32, -25.6, -24.16\\) ft/s။ ချက်ချင်း— \\(-24\\) ft/s။</p><p class=\"ans\">\\(v(2)=-24\\) ft/s</p>"
   },
   "f4ed96357870": {
     "en": "Expand \\((2+h)^2\\) carefully.",
@@ -81,19 +81,19 @@
   },
   "0ed4bfbf13c5": {
     "en": "The \\(16\\)s cancel, then divide by \\(h\\).",
-    "my": "\\(16\\) များ ချေဖျက်သွားပြီး \\(h\\) ဖြင့် စားပါ။"
+    "my": "\\(16\\) များ ချေပျက်ပြီး \\(h\\) ဖြင့် စားပါ။"
   },
   "8968374bc031": {
     "en": "As \\(h\\to0\\), \\(-24-16h\\to-24\\). Negative means falling.",
-    "my": "\\(h\\to0\\) ဖြစ်လာလျှင် \\(-24-16h\\to-24\\)။ အနုတ် ဆိုသည်မှာ ကျဆင်းနေခြင်း ဖြစ်သည်။"
+    "my": "\\(h\\to0\\) ဖြစ်လာသည်နှင့်အမျှ \\(-24-16h\\to-24\\)။ အနုတ် ဆိုသည်မှာ ကျနေခြင်း ဖြစ်သည်။"
   },
   "56055d95439a": {
     "en": "For \\(f(x)=\\dfrac1x\\), simplify the secant slope from \\(x=2\\) to \\(x=2+h\\), then find the tangent slope at \\(x=2\\).",
-    "my": "\\(f(x)=\\dfrac1x\\) အတွက် \\(x=2\\) မှ \\(x=2+h\\) အထိ secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို ရိုးရှင်းအောင် လုပ်ပြီး \\(x=2\\) ရှိ tangent (ထိမျဉ်း) slope ကို ရှာပါ။"
+    "my": "\\(f(x)=\\dfrac1x\\) အတွက် \\(x=2\\) မှ \\(x=2+h\\) သို့ secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို ရိုးရှင်းအောင် လုပ်ပြီး \\(x=2\\) တွင် tangent (ထိမျဉ်း) slope ကို ရှာပါ။"
   },
   "aaaac8470a62": {
     "en": "<p>Combine \\(\\frac1{2+h}-\\frac12\\) over the common denominator \\(2(2+h)\\).</p>",
-    "my": "<p>\\(\\frac1{2+h}-\\frac12\\) ကို ပိုင်းခြေတူ (common denominator (ပိုင်းခြေ)) \\(2(2+h)\\) ဖြင့် ပေါင်းပါ။</p>"
+    "my": "<p>\\(\\frac1{2+h}-\\frac12\\) ကို ဘုံ ပိုင်းခြေ \\(2(2+h)\\) ပေါ်တွင် ပေါင်းပါ။</p>"
   },
   "8474c7530668": {
     "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Secant slope.</p>\\[\\displaystyle \\frac{\\frac1{2+h}-\\frac12}{h}\\]<p><strong>Step 2.</strong> Common denominator.</p>\\[\\displaystyle \\frac1{2+h}-\\frac12=\\frac{2-(2+h)}{2(2+h)}=\\frac{-h}{2(2+h)}\\]<p><strong>Step 3.</strong> Cancel \\(h\\).</p>\\[\\displaystyle \\frac{-h}{2(2+h)}\\cdot\\frac1h=\\frac{-1}{2(2+h)}\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle h\\to0:\\ -\\tfrac14\\]<p><strong>What you found:</strong></p><ul><li>\\(m_{\\tan}=-\\tfrac14\\)</li></ul></div>",
@@ -125,7 +125,7 @@
   },
   "8bca9ebcfb9f": {
     "en": "<p>Keep the same order on top and bottom: \\(\\frac{f(x)-f(a)}{x-a}\\), never \\(\\frac{f(x)-f(a)}{a-x}\\).</p>",
-    "my": "<p>အပေါ်နှင့် အောက်တွင် အစီအစဉ် တူညီအောင် ထားပါ— \\(\\frac{f(x)-f(a)}{x-a}\\)၊ \\(\\frac{f(x)-f(a)}{a-x}\\) ဟု ဘယ်တော့မှ မရေးပါနှင့်။</p>"
+    "my": "<p>အပေါ်နှင့် အောက်တွင် အစီအစဉ် တူတူ ထားပါ— \\(\\frac{f(x)-f(a)}{x-a}\\)၊ \\(\\frac{f(x)-f(a)}{a-x}\\) ဘယ်တော့မှ မဟုတ်ပါ။</p>"
   },
   "9984a15be855": {
     "en": "Simplify before plugging in",
@@ -133,6 +133,6 @@
   },
   "2187700c2c88": {
     "en": "<p>Factor or combine the secant slope first. Then every value of \\(x\\) or \\(h\\) is one quick substitution.</p>",
-    "my": "<p>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို အရင် ဆခွဲ သို့မဟုတ် ပေါင်းစည်းပါ။ ထို့နောက် \\(x\\) သို့မဟုတ် \\(h\\) တန်ဖိုးတိုင်းသည် အလွယ်တကူ အစားသွင်းရုံသာ ဖြစ်သည်။</p>"
+    "my": "<p>secant (ဖြတ်မျဉ်း) slope (လျှောစောက်) ကို အရင် factor ခွဲ သို့မဟုတ် ပေါင်းပါ။ ထို့နောက် \\(x\\) သို့မဟုတ် \\(h\\) ၏ တန်ဖိုးတိုင်းသည် အမြန် အစားသွင်းမှု တစ်ခုသာ ဖြစ်သည်။</p>"
   }
 }

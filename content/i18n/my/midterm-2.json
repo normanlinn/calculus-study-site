@@ -1,0 +1,130 @@
+{
+  "444900ab0497": {
+    "en": "Midterm 2 study plan",
+    "my": "Midterm 2 လေ့လာရေး အစီအစဉ်"
+  },
+  "6eca48892745": {
+    "en": "Midterm 2 here covers §2.8 through §4.1. A plan for the night before, a checklist for every section, and a timed mock midterm.",
+    "my": "ဤနေရာရှိ Midterm 2 တွင် §2.8 မှ §4.1 အထိ ပါဝင်သည်။ စာမေးပွဲ မတိုင်မီ ညအတွက် အစီအစဉ်၊ အပိုင်းတိုင်း၏ စစ်ဆေးစာရင်းနှင့် အချိန်မှတ် mock midterm။"
+  },
+  "0264789c3272": {
+    "en": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>",
+    "my": "<p class=\"callout\"><strong>အကြံပြုချက်—</strong> Midterm 2 သည် Quiz 3 နှင့် Quiz 4 ပုစ္ဆာများကို မကြာခဏ ပြန်သုံးသည်။ <a href=\"/quiz-review/\">Quiz 3 &amp; 4 ပြန်လှန်ခြင်း</a>ကို လေ့လာပြီး <a href=\"/midterm-practice/\">လေ့ကျင့်ရေး စာမေးပွဲ</a> (52 မှတ်၊ 2 နာရီ) ကို ဖြေပါ။</p>"
+  },
+  "b0873f113ef5": {
+    "en": "The night-before plan",
+    "my": "စာမေးပွဲ မတိုင်မီ ည အစီအစဉ်"
+  },
+  "a5cc1787c497": {
+    "en": "<p class=\"callout\"><strong>Feel like you don't know the material yet?</strong> Do the <a href=\"/crash-course/\">crash course</a> first (about 2½ hours): 10 short lessons, §2.8 to §4.1. Then come back here and start at step 2.</p><p>About four hours, in this order. The order matters: find out what you can't do <em>first</em>, then spend your time there instead of rereading things you already know.</p>\n<ol class=\"steps\">\n<li><strong>Formulas, 30 min.</strong> On a blank sheet, write every derivative rule from memory: power, product, quotient, chain, all 6 trig, \\(e^x\\), \\(b^x\\), \\(\\ln\\), \\(\\log_b\\), the inverse trig ones, sinh/cosh/tanh, and \\(L(x)\\). Check it against the <a href=\"/cheat-sheet/\">cheat sheet</a>. Then do one round of <a href=\"/memory-tricks/\">flashcards</a> on <strong>All cards</strong>.</li>\n<li><strong>Mock midterm, 55 min.</strong> Scroll down and start the <a href=\"#mock\">11-problem mock</a>. Timer on, paper only, no peeking. This tells you exactly which sections need work.</li>\n<li><strong>Fix the misses, 60 min.</strong> For every problem you missed, click its <strong>Review</strong> link. Open two or three of that section's problems and use <strong>Step through it like a debugger</strong>. Stop at the first line where your work and the walkthrough differ; that line is the gap.</li>\n<li><strong>Drill weak spots, 45 min.</strong> In the <a href=\"/generate/\">problem generator</a>, pick the sections you missed and do 5 fresh problems each. Make sure related rates (§3.9) and max/min (§4.1) get at least 3 each. Those are long, high-point problems.</li>\n<li><strong>Quick quiz, 20 min.</strong> <a href=\"/quick-quiz/\">Quick quiz</a> → <strong>Midterm 2 · everything</strong> (28 questions). Aim for 25+.</li>\n<li><strong>Stop and sleep.</strong> 7+ hours. Sleep is when the formulas actually get stored; an extra hour of cramming at 2 a.m. costs more points than it earns.</li>\n</ol>\n<p class=\"callout\"><strong>Only have an hour?</strong> Do step 1 (20 min), then the quick quiz in Midterm 2 mode, then read the debugger walkthrough for one related-rates problem and one closed-interval problem.</p>",
+    "my": "<p class=\"callout\"><strong>အကြောင်းအရာကို မသိသေးဘူးဟု ခံစားရသလား။</strong> <a href=\"/crash-course/\">crash course</a> ကို အရင် လုပ်ပါ (2½ နာရီခန့်)— သင်ခန်းစာတို 10 ခု၊ §2.8 မှ §4.1။ ထို့နောက် ဤနေရာသို့ ပြန်လာ၍ အဆင့် 2 မှ စပါ။</p><p>ဤအစီအစဉ်အတိုင်း လေးနာရီခန့်။ အစီအစဉ် အရေးကြီးသည်— မလုပ်နိုင်သည်ကို <em>အရင်</em> ရှာပြီး သိပြီးသားကို ပြန်ဖတ်မည့်အစား ထိုနေရာတွင် အချိန်သုံးပါ။</p>\n<ol class=\"steps\">\n<li><strong>ပုံသေနည်းများ၊ 30 မိနစ်။</strong> စာရွက်အလွတ်ပေါ်တွင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စည်းမျဉ်းတိုင်းကို မှတ်ဉာဏ်ဖြင့် ရေးပါ— power၊ product၊ quotient၊ chain၊ trig 6 ခုလုံး၊ \\(e^x\\)၊ \\(b^x\\)၊ \\(\\ln\\)၊ \\(\\log_b\\)၊ inverse trig များ၊ sinh/cosh/tanh နှင့် \\(L(x)\\)။ <a href=\"/cheat-sheet/\">cheat sheet</a> နှင့် တိုက်စစ်ပါ။ ထို့နောက် <strong>All cards</strong> တွင် <a href=\"/memory-tricks/\">flashcard</a> တစ်ကျော့ လုပ်ပါ။</li>\n<li><strong>mock midterm၊ 55 မိနစ်။</strong> အောက်သို့ ဆင်း၍ <a href=\"#mock\">ပုစ္ဆာ 11 ပုဒ် mock</a> ကို စပါ။ timer ဖွင့်၊ စက္ကူသာ၊ မချောင်းကြည့်ပါနှင့်။ ၎င်းက မည်သည့် အပိုင်းများ လုပ်ရန် လိုသည်ကို အတိအကျ ပြောပြသည်။</li>\n<li><strong>မှားသည်များကို ပြင်ပါ၊ 60 မိနစ်။</strong> လွဲသော ပုစ္ဆာတိုင်းအတွက် ၎င်း၏ <strong>Review</strong> link ကို နှိပ်ပါ။ ထိုအပိုင်း၏ ပုစ္ဆာ နှစ်ခု သုံးခုကို ဖွင့်၍ <strong>Step through it like a debugger</strong> ကို သုံးပါ။ သင့်အလုပ်နှင့် walkthrough ကွာခြားသည့် ပထမ စာကြောင်းတွင် ရပ်ပါ၊ ထိုစာကြောင်းသည် ကွက်လပ် ဖြစ်သည်။</li>\n<li><strong>အားနည်းချက်များကို လေ့ကျင့်ပါ၊ 45 မိနစ်။</strong> <a href=\"/generate/\">ပုစ္ဆာ ထုတ်ပေးစက်</a>တွင် လွဲခဲ့သော အပိုင်းများကို ရွေး၍ တစ်ခုစီ ပုစ္ဆာ အသစ် 5 ပုဒ် လုပ်ပါ။ related rates (ဆက်စပ်နှုန်းများ) (§3.9) နှင့် max/min (§4.1) ကို အနည်းဆုံး 3 ပုဒ်စီ ရစေပါ။ ၎င်းတို့သည် ရှည်ပြီး အမှတ်များသော ပုစ္ဆာများ ဖြစ်သည်။</li>\n<li><strong>quick quiz၊ 20 မိနစ်။</strong> <a href=\"/quick-quiz/\">Quick quiz</a> → <strong>Midterm 2 · everything</strong> (မေးခွန်း 28)။ 25+ ကို ရည်မှန်းပါ။</li>\n<li><strong>ရပ်၍ အိပ်ပါ။</strong> 7+ နာရီ။ အိပ်ချိန်တွင် ပုံသေနည်းများ အမှန်တကယ် မှတ်ဉာဏ်ထဲ သိမ်းဆည်းသည်၊ မနက် 2 နာရီတွင် အပို တစ်နာရီ အလွတ်ကျက်ခြင်းက ရသည်ထက် အမှတ် ပိုဆုံးရှုံးစေသည်။</li>\n</ol>\n<p class=\"callout\"><strong>တစ်နာရီသာ ရှိသလား။</strong> အဆင့် 1 (20 မိနစ်)၊ ထို့နောက် Midterm 2 mode ဖြင့် quick quiz၊ ထို့နောက် related-rates ပုစ္ဆာ တစ်ပုဒ်နှင့် closed-interval ပုစ္ဆာ တစ်ပုဒ်အတွက် debugger walkthrough ကို ဖတ်ပါ။</p>"
+  },
+  "2dcecadbef21": {
+    "en": "Can you do each of these?",
+    "my": "ဤတစ်ခုစီကို လုပ်နိုင်သလား"
+  },
+  "157ebd0c52d7": {
+    "en": "<p>Go through the list. Anything you can't do in about 3 minutes goes into step 4 of tonight's plan. The ones with a blue border are worth the most time.</p>",
+    "my": "<p>စာရင်းကို ဖြတ်သွားပါ။ 3 မိနစ်ခန့်အတွင်း မလုပ်နိုင်သည့် အရာမှန်သမျှ ယနေ့ည အစီအစဉ်၏ အဆင့် 4 ထဲ ရောက်သည်။ အပြာရောင် ဘောင်ပါသည်များသည် အချိန် အများဆုံး ပေးထိုက်သည်။</p>"
+  },
+  "c0ad8cd9f6c3": {
+    "en": "<span class=\"tag\">§2.8</span><p>Find \\(f'(x)\\) from the <strong>limit definition</strong> \\(\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\), including \\(\\sqrt{x}\\) (multiply by the conjugate) and \\(\\frac1x\\) (common denominator). <a href=\"/2-8/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§2.8</span><p>\\(\\sqrt{x}\\) (conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်) နှင့် \\(\\frac1x\\) (ဘုံ ပိုင်းခြေ) အပါအဝင် <strong>limit (ကန့်သတ်တန်ဖိုး) အဓိပ္ပာယ်ဖွင့်ဆိုချက်</strong> \\(\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\) မှ \\(f'(x)\\) ကို ရှာပါ။ <a href=\"/2-8/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "b0b522ba38d6": {
+    "en": "<span class=\"tag\">§3.1</span><p>Rewrite roots and fractions as powers, then use the power rule. Tangent line at a point. <a href=\"/3-1/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.1</span><p>root များနှင့် အပိုင်းကိန်းများကို ထပ်ကိန်းများအဖြစ် ပြန်ရေး၍ power rule (ထပ်ကိန်း စည်းမျဉ်း) ကို သုံးပါ။ အမှတ်တစ်ခုတွင် tangent line (ထိမျဉ်း) ။ <a href=\"/3-1/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "787c895e4d76": {
+    "en": "<span class=\"tag\">§3.2</span><p>Product and quotient rules without mixing up the order: “low d-high minus high d-low, over low squared.” <a href=\"/3-2/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.2</span><p>အစီအစဉ် မရောဘဲ product နှင့် quotient စည်းမျဉ်းများ— “အောက် × d(အပေါ်) နုတ် အပေါ် × d(အောက်)၊ အောက်² ဖြင့် စား။” <a href=\"/3-2/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "b04de66e3766": {
+    "en": "<span class=\"tag\">§3.3</span><p>All 6 trig derivatives, \\(\\lim\\frac{\\sin\\theta}{\\theta}=1\\), and proving \\((\\cot x)'=-\\csc^2x\\) with the quotient rule. <a href=\"/3-3/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.3</span><p>trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 6 ခုလုံး၊ \\(\\lim\\frac{\\sin\\theta}{\\theta}=1\\) နှင့် quotient rule (စားလဒ် စည်းမျဉ်း) ဖြင့် \\((\\cot x)'=-\\csc^2x\\) ကို သက်သေပြခြင်း။ <a href=\"/3-3/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "8e89fcf7d756": {
+    "en": "<span class=\"tag\">§3.4</span><p>Chain rule with 2–3 layers: outside′ (inside unchanged) × inside′. <a href=\"/3-4/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.4</span><p>အလွှာ 2–3 ထပ် ပါသော chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်′ (အတွင်း မပြောင်း) × အတွင်း′။ <a href=\"/3-4/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "37d89e8ec661": {
+    "en": "<span class=\"tag\">§3.5</span><p>Implicit differentiation: every \\(y\\) term gets \\(y'\\); collect \\(y'\\) terms, factor, divide. Tangent line to a curve. <a href=\"/3-5/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.5</span><p>implicit differentiation (သွယ်ဝိုက် differentiation)— \\(y\\) term တိုင်း \\(y'\\) ရသည်၊ \\(y'\\) term များကို စု၍ factor ထုတ်ပြီး စားပါ။ မျဉ်းကွေးသို့ tangent line (ထိမျဉ်း) ။ <a href=\"/3-5/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "e5832ba42560": {
+    "en": "<span class=\"tag\">§3.6</span><p>\\(\\frac{u'}{u}\\), \\(\\log_b\\), \\(b^x\\), log differentiation for \\(x^x\\), and inverse trig with an inside \\(u\\). <a href=\"/3-6/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.6</span><p>\\(\\frac{u'}{u}\\)၊ \\(\\log_b\\)၊ \\(b^x\\)၊ \\(x^x\\) အတွက် log differentiation နှင့် အတွင်း \\(u\\) ပါသော inverse trig။ <a href=\"/3-6/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "21f26ab201a5": {
+    "en": "<span class=\"tag\">§3.9</span><p>Related rates from scratch: draw, equation, differentiate in \\(t\\), plug in last. Ladders, cones, shadows, two cars. <a href=\"/3-9/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.9</span><p>အစမှ related rates (ဆက်စပ်နှုန်းများ)— ပုံဆွဲ၊ ညီမျှခြင်း၊ \\(t\\) ဖြင့် differentiate၊ နောက်ဆုံးမှ အစားသွင်း။ လှေကားများ၊ cone များ၊ အရိပ်များ၊ ကား နှစ်စီး။ <a href=\"/3-9/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "803849350019": {
+    "en": "<span class=\"tag\">§3.10</span><p>\\(L(x)=f(a)+f'(a)(x-a)\\) to estimate \\(\\sqrt{4.02}\\), \\((1.999)^4\\), \\(e^{0.1}\\); \\(dy\\) vs \\(\\Delta y\\). <a href=\"/3-10/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.10</span><p>\\(\\sqrt{4.02}\\)၊ \\((1.999)^4\\)၊ \\(e^{0.1}\\) ကို ခန့်မှန်းရန် \\(L(x)=f(a)+f'(a)(x-a)\\)၊ \\(dy\\) နှင့် \\(\\Delta y\\)။ <a href=\"/3-10/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "d706c1cdcabb": {
+    "en": "<span class=\"tag\">§3.11</span><p>sinh/cosh definitions, values like \\(\\cosh(\\ln 5)\\), derivatives (cosh has no minus), \\(\\cosh^2-\\sinh^2=1\\). <a href=\"/3-11/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§3.11</span><p>sinh/cosh အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ၊ \\(\\cosh(\\ln 5)\\) ကဲ့သို့ တန်ဖိုးများ၊ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ (cosh တွင် အနုတ် မပါ)၊ \\(\\cosh^2-\\sinh^2=1\\)။ <a href=\"/3-11/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "af680e484947": {
+    "en": "<span class=\"tag\">§4.1</span><p>Critical numbers (top = 0, bottom = 0, must be in the domain) and the Closed Interval Method table. <a href=\"/4-1/\">Practice →</a></p>",
+    "my": "<span class=\"tag\">§4.1</span><p>critical number (အရေးပါသော ကိန်း) များ (အပေါ် = 0၊ အောက် = 0၊ domain (သတ်မှတ်နယ်) အတွင်း ရှိရမည်) နှင့် Closed Interval Method ဇယား။ <a href=\"/4-1/\">လေ့ကျင့်ရန် →</a></p>"
+  },
+  "a9d0700d335e": {
+    "en": "What's likely on it",
+    "my": "ဘာတွေ ပါနိုင်သလဲ"
+  },
+  "528e994f78f8": {
+    "en": "<p>Midterm 2 here covers everything after Midterm 1: the end of Chapter 2 through §4.1, skipping §3.7 and §3.8. If your course's exam covers more, check its review sheet.</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>The derivative as a function</span></a><a href=\"/3-1/\"><b>§3.1</b><span>Power rule, eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>Product & quotient rules</span></a><a href=\"/3-3/\"><b>§3.3</b><span>Trig derivatives & limits</span></a><a href=\"/3-4/\"><b>§3.4</b><span>Chain rule</span></a><a href=\"/3-5/\"><b>§3.5</b><span>Implicit differentiation</span></a><a href=\"/3-6/\"><b>§3.6</b><span>Logs & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>Related rates</span></a><a href=\"/3-10/\"><b>§3.10</b><span>Linear approximation</span></a><a href=\"/3-11/\"><b>§3.11</b><span>Hyperbolic functions</span></a><a href=\"/4-1/\"><b>§4.1</b><span>Max & min values</span></a></div><p class='callout'><strong>Closed book, closed notes, no calculator.</strong> You have to know every formula by heart and do the arithmetic by hand. That's what the Memorize page and the mock midterm below are for.</p>",
+    "my": "<p>ဤနေရာရှိ Midterm 2 တွင် Midterm 1 ပြီးနောက် အားလုံး ပါဝင်သည်— Chapter 2 ၏ အဆုံးမှ §4.1 အထိ၊ §3.7 နှင့် §3.8 ကို ကျော်၍။ သင့်သင်တန်း၏ စာမေးပွဲတွင် ပိုပါလျှင် ၎င်း၏ review sheet ကို စစ်ပါ။</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>function (ဖန်ရှင်) အဖြစ် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</span></a><a href=\"/3-1/\"><b>§3.1</b><span>power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>product & quotient စည်းမျဉ်းများ</span></a><a href=\"/3-3/\"><b>§3.3</b><span>trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ & limit (ကန့်သတ်တန်ဖိုး) များ</span></a><a href=\"/3-4/\"><b>§3.4</b><span>chain rule (ကွင်းဆက် စည်းမျဉ်း)</span></a><a href=\"/3-5/\"><b>§3.5</b><span>implicit differentiation (သွယ်ဝိုက် differentiation)</span></a><a href=\"/3-6/\"><b>§3.6</b><span>log များ & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>related rates (ဆက်စပ်နှုန်းများ)</span></a><a href=\"/3-10/\"><b>§3.10</b><span>linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်)</span></a><a href=\"/3-11/\"><b>§3.11</b><span>hyperbolic function (ဖန်ရှင်) များ</span></a><a href=\"/4-1/\"><b>§4.1</b><span>max & min တန်ဖိုးများ</span></a></div><p class='callout'><strong>စာအုပ်ပိတ်၊ မှတ်စုပိတ်၊ calculator မပါ။</strong> ပုံသေနည်းတိုင်းကို အလွတ် သိရမည်ဖြစ်ပြီး ဂဏန်းတွက်ခြင်းကို လက်ဖြင့် လုပ်ရမည်။ အလွတ်ကျက် စာမျက်နှာနှင့် အောက်ပါ mock midterm သည် ထိုအတွက် ဖြစ်သည်။</p>"
+  },
+  "da0515fae00d": {
+    "en": "Tomorrow morning",
+    "my": "မနက်ဖြန် မနက်"
+  },
+  "42c34b66f070": {
+    "en": "<span class=\"tag\">Morning, 15 min</span><p>One round of flashcards and a read of the <a href=\"/cheat-sheet/\">cheat sheet</a>. <strong>Nothing new.</strong> Don't start a hard problem you can't finish.</p>",
+    "my": "<span class=\"tag\">မနက်၊ 15 မိနစ်</span><p>flashcard တစ်ကျော့နှင့် <a href=\"/cheat-sheet/\">cheat sheet</a> ကို တစ်ကြိမ် ဖတ်ပါ။ <strong>အသစ် ဘာမှ မလုပ်ပါနှင့်။</strong> မပြီးနိုင်သော ခက်ခဲသည့် ပုစ္ဆာကို မစပါနှင့်။</p>"
+  },
+  "eed8d5ef50c8": {
+    "en": "<span class=\"tag\">Before you start</span><p>Write the formulas you're most afraid of forgetting in the margin of the exam as soon as you get it (arcsin, arctan, sec/csc, sinh/cosh).</p>",
+    "my": "<span class=\"tag\">မစမီ</span><p>စာမေးပွဲ စာရွက် ရသည်နှင့် မေ့မည်ဟု အကြောက်ဆုံး ပုံသေနည်းများကို ဘေးမျဉ်းတွင် ရေးထားပါ (arcsin၊ arctan၊ sec/csc၊ sinh/cosh)။</p>"
+  },
+  "d1e3c31a87b5": {
+    "en": "<span class=\"tag\">Bring</span><p>Pencils, eraser, ID. No calculator, so practice arithmetic by hand tonight.</p>",
+    "my": "<span class=\"tag\">ယူလာရန်</span><p>ခဲတံများ၊ ခဲဖျက်၊ ID။ calculator မပါသဖြင့် ယနေ့ည လက်ဖြင့် ဂဏန်းတွက် လေ့ကျင့်ပါ။</p>"
+  },
+  "2f8e14e23b77": {
+    "en": "Exam-day strategy",
+    "my": "စာမေးပွဲ နေ့ နည်းဗျူဟာ"
+  },
+  "573d9c112d34": {
+    "en": "<span class=\"tag\">First pass</span><p>Do every problem you're sure of first. Mark the rest and come back. Don't spend 15 minutes stuck on one.</p>",
+    "my": "<span class=\"tag\">ပထမ အကျော့</span><p>သေချာသော ပုစ္ဆာတိုင်းကို အရင် လုပ်ပါ။ ကျန်သည်များကို မှတ်ထား၍ ပြန်လာပါ။ တစ်ပုဒ်တည်းတွင် 15 မိနစ် မပိတ်မိပါစေနှင့်။</p>"
+  },
+  "054f9ad5dda9": {
+    "en": "<span class=\"tag\">Show the setup</span><p>Write the rule you're using (“chain rule: outside′·inside′”). Partial credit lives in the setup.</p>",
+    "my": "<span class=\"tag\">တည်ဆောက်ပုံကို ပြပါ</span><p>သုံးနေသော စည်းမျဉ်းကို ရေးပါ (“chain rule (ကွင်းဆက် စည်းမျဉ်း)— အပြင်′·အတွင်း′”)။ တစ်စိတ်တစ်ပိုင်း အမှတ်သည် တည်ဆောက်ပုံတွင် ရှိသည်။</p>"
+  },
+  "8f50c7aa3058": {
+    "en": "<span class=\"tag\">Related rates</span><p>Picture → equation → differentiate in \\(t\\) → plug in. Units in the answer.</p>",
+    "my": "<span class=\"tag\">related rates (ဆက်စပ်နှုန်းများ)</span><p>ပုံ → ညီမျှခြင်း → \\(t\\) ဖြင့် differentiate → အစားသွင်း။ အဖြေတွင် ယူနစ်များ။</p>"
+  },
+  "e9789273d34b": {
+    "en": "<span class=\"tag\">Max/min</span><p>Always make the table: critical numbers inside the interval plus both endpoints.</p>",
+    "my": "<span class=\"tag\">max/min</span><p>ဇယားကို အမြဲ လုပ်ပါ— interval အတွင်းရှိ critical number (အရေးပါသော ကိန်း) များနှင့် အစွန်း နှစ်ခုစလုံး။</p>"
+  },
+  "2b1f010b65e7": {
+    "en": "<span class=\"tag\">Check</span><p>Plug a simple \\(x\\) into your derivative and see if the slope makes sense. Check every sign when you distribute a minus.</p>",
+    "my": "<span class=\"tag\">စစ်ပါ</span><p>ရိုးရှင်းသော \\(x\\) ကို သင့် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ထဲ အစားသွင်း၍ slope (လျှောစောက်) သည် အဓိပ္ပာယ်ရှိမရှိ ကြည့်ပါ။ အနုတ်ကို ဖြန့်တိုင်း လက္ခဏာတိုင်းကို စစ်ပါ။</p>"
+  },
+  "87fe6cdfa950": {
+    "en": "<span class=\"tag\">No calculator</span><p>Leave answers exact (\\(\\frac{8}{9\\pi}\\), \\(\\sqrt5\\), \\(\\ln3\\)) unless asked for a decimal.</p>",
+    "my": "<span class=\"tag\">calculator မပါ</span><p>ဒသမ မတောင်းလျှင် အဖြေများကို အတိအကျ (\\(\\frac{8}{9\\pi}\\)၊ \\(\\sqrt5\\)၊ \\(\\ln3\\)) ထားပါ။</p>"
+  },
+  "2f412df33dea": {
+    "en": "Mock midterm",
+    "my": "mock midterm"
+  }
+}

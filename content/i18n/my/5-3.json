@@ -22,5 +22,249 @@
   "7bfda4e6999b": {
     "en": "Find \\(\\dfrac{dy}{dx}\\) for \\(y=\\displaystyle\\int_x^{x^2}t^3\\,dt\\).",
     "my": "\\(y=\\displaystyle\\int_x^{x^2}t^3\\,dt\\) အတွက် \\(\\dfrac{dy}{dx}\\) ကို ရှာပါ။"
+  },
+  "71c38598aadc": {
+    "en": "The Fundamental Theorem of Calculus",
+    "my": "Fundamental Theorem of Calculus (Calculus ၏ အခြေခံ သီအိုရီ)"
+  },
+  "4b875db63f89": {
+    "en": "Derivatives undo integrals (Part 1), and antiderivatives evaluate integrals (Part 2).",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များက integral (ဧရိယာ ပေါင်းလဒ်) များကို ပြန်ဖြေသည် (Part 1)၊ antiderivative (ပြောင်းပြန် derivative) များက integral များကို တွက်ပေးသည် (Part 2)။"
+  },
+  "3664bd55bcb3": {
+    "en": "<span class=\"tag\">FTC Part 1</span>\\[\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)\\]<p class=\"note\">Plug the upper limit into the integrand.</p>",
+    "my": "<span class=\"tag\">FTC Part 1</span>\\[\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)\\]<p class=\"note\">အပေါ် limit (ကန့်သတ်တန်ဖိုး) ကို integrand ထဲ အစားသွင်းပါ။</p>"
+  },
+  "5217db09afb7": {
+    "en": "<span class=\"tag\">Part 1 with the chain rule</span>\\[\\frac{d}{dx}\\int_a^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)\\]<p class=\"note\">Variable in the lower limit? Flip the limits and add a minus sign.</p>",
+    "my": "<span class=\"tag\">chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါသော Part 1</span>\\[\\frac{d}{dx}\\int_a^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)\\]<p class=\"note\">variable သည် အောက် limit (ကန့်သတ်တန်ဖိုး) တွင် ရှိသလား။ limit များကို လှန်၍ အနုတ် လက္ခဏာ ထည့်ပါ။</p>"
+  },
+  "ccec4b5c3e5a": {
+    "en": "<span class=\"tag\">FTC Part 2</span>\\[\\int_a^bf(x)\\,dx=F(b)-F(a),\\quad F'=f\\]<p class=\"note\">No \\(+C\\) needed: it cancels.</p>",
+    "my": "<span class=\"tag\">FTC Part 2</span>\\[\\int_a^bf(x)\\,dx=F(b)-F(a),\\quad F'=f\\]<p class=\"note\">\\(+C\\) မလိုပါ— ချေပျက်သည်။</p>"
+  },
+  "1590ffdab83e": {
+    "en": "<span class=\"tag\">Needs continuity</span><p>\\(f\\) must be continuous on \\([a,b]\\). \\(\\int_{-1}^1\\frac1{x^2}dx\\) can't be done with FTC.</p>",
+    "my": "<span class=\"tag\">continuity (ပြတ်တောက်မှုမရှိခြင်း) လိုသည်</span><p>\\(f\\) သည် \\([a,b]\\) ပေါ်တွင် continuous (ပြတ်တောက်မှုမရှိသော) ဖြစ်ရမည်။ \\(\\int_{-1}^1\\frac1{x^2}dx\\) ကို FTC ဖြင့် မလုပ်နိုင်ပါ။</p>"
+  },
+  "138cef3d0933": {
+    "en": "Watch the thin slice of height \\(f(x)\\) add area at rate \\(g'(x)=f(x)\\) (Part 1, plus the chain rule for \\(u(x)\\)), and connect it to \\(\\int_a^b f(x)\\,dx = F(b)-F(a)\\) (Part 2).",
+    "my": "အမြင့် \\(f(x)\\) ရှိ အချပ်ပါးက ဧရိယာကို နှုန်း \\(g'(x)=f(x)\\) ဖြင့် ထည့်ပေါင်းသည်ကို ကြည့်ပြီး (Part 1၊ \\(u(x)\\) အတွက် chain rule (ကွင်းဆက် စည်းမျဉ်း) ပါ) \\(\\int_a^b f(x)\\,dx = F(b)-F(a)\\) (Part 2) နှင့် ချိတ်ဆက်ပါ။"
+  },
+  "73901b4685cb": {
+    "en": "<p>FTC part 1: replace \\(t\\) with \\(x\\). The lower limit 1 doesn't matter.</p>",
+    "my": "<p>FTC part 1— \\(t\\) ကို \\(x\\) ဖြင့် အစားထိုးပါ။ အောက် limit (ကန့်သတ်တန်ဖိုး) 1 သည် အရေးမကြီးပါ။</p>"
+  },
+  "bac7cd124f8d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate.</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>Step 2. Identify \\(f\\).</strong> The function inside, in terms of \\(t\\).</p>\\[\\displaystyle f(t)=(t^2+1)^5\\]<p><strong>Step 3. Plug in the top limit.</strong> The top is just \\(x\\) (derivative 1), so no chain rule.</p>\\[\\displaystyle g'(x)=f(x)=(x^2+1)^5\\]<p><strong>Step 4. Why the lower limit doesn't matter.</strong> Changing 1 to another constant only adds a constant to \\(g\\), and constants have derivative 0.</p>\\[\\displaystyle g(x)=F(x)-F(1)\\ \\Rightarrow\\ g'(x)=F'(x)-0=f(x)\\]<p><strong>What you found:</strong></p><ul><li>\\(g'(x)=(x^2+1)^5\\)</li></ul><p><strong>Common mistakes:</strong> trying to expand \\((t^2+1)^5\\) and integrate (way too much work). Leaving the answer in \\(t\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. FTC part 1။</strong> \\(x\\) ကို အပေါ် limit (ကန့်သတ်တန်ဖိုး) အဖြစ် ထားသော integral (ဧရိယာ ပေါင်းလဒ်) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)— အပေါ် limit ကို function (ဖန်ရှင်) ထဲ အစားသွင်းရုံသာ။ integrate မလုပ်ပါနှင့်။</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>အဆင့် 2. \\(f\\) ကို ဖော်ထုတ်ပါ။</strong> \\(t\\) ဖြင့် ရေးထားသော အတွင်းရှိ function (ဖန်ရှင်) ။</p>\\[\\displaystyle f(t)=(t^2+1)^5\\]<p><strong>အဆင့် 3. အပေါ် limit (ကန့်သတ်တန်ဖိုး) ကို အစားသွင်းပါ။</strong> အပေါ်သည် \\(x\\) သာ (derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 1) ဖြစ်သဖြင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) မလိုပါ။</p>\\[\\displaystyle g'(x)=f(x)=(x^2+1)^5\\]<p><strong>အဆင့် 4. အောက် limit (ကန့်သတ်တန်ဖိုး) ဘာကြောင့် အရေးမကြီးသနည်း။</strong> 1 ကို အခြား ကိန်းသေ သို့ ပြောင်းလျှင် \\(g\\) ကို ကိန်းသေ တစ်ခု ထပ်ပေါင်းရုံသာ ဖြစ်ပြီး ကိန်းသေများ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။</p>\\[\\displaystyle g(x)=F(x)-F(1)\\ \\Rightarrow\\ g'(x)=F'(x)-0=f(x)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(g'(x)=(x^2+1)^5\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\((t^2+1)^5\\) ကို ဖြန့်၍ integrate လုပ်ရန် ကြိုးစားခြင်း (အလုပ် အလွန်များ)။ အဖြေကို \\(t\\) ဖြင့် ထားခြင်း။</p></div>"
+  },
+  "9d89cd5c6aaf": {
+    "en": "<strong>FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate.",
+    "my": "<strong>FTC part 1။</strong> \\(x\\) ကို အပေါ် limit (ကန့်သတ်တန်ဖိုး) အဖြစ် ထားသော integral (ဧရိယာ ပေါင်းလဒ်) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)— အပေါ် limit ကို function (ဖန်ရှင်) ထဲ အစားသွင်းရုံသာ။ integrate မလုပ်ပါနှင့်။"
+  },
+  "b880853a3853": {
+    "en": "<strong>Identify \\(f\\).</strong> The function inside, in terms of \\(t\\).",
+    "my": "<strong>\\(f\\) ကို ဖော်ထုတ်ပါ။</strong> \\(t\\) ဖြင့် ရေးထားသော အတွင်းရှိ function (ဖန်ရှင်) ။"
+  },
+  "78b4af9eab91": {
+    "en": "<strong>Plug in the top limit.</strong> The top is just \\(x\\) (derivative 1), so no chain rule.",
+    "my": "<strong>အပေါ် limit (ကန့်သတ်တန်ဖိုး) ကို အစားသွင်းပါ။</strong> အပေါ်သည် \\(x\\) သာ (derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 1) ဖြစ်သဖြင့် chain rule (ကွင်းဆက် စည်းမျဉ်း) မလိုပါ။"
+  },
+  "03ce53d53347": {
+    "en": "<strong>Why the lower limit doesn't matter.</strong> Changing 1 to another constant only adds a constant to \\(g\\), and constants have derivative 0.",
+    "my": "<strong>အောက် limit (ကန့်သတ်တန်ဖိုး) ဘာကြောင့် အရေးမကြီးသနည်း။</strong> 1 ကို အခြား ကိန်းသေ သို့ ပြောင်းလျှင် \\(g\\) ကို ကိန်းသေ တစ်ခု ထပ်ပေါင်းရုံသာ ဖြစ်ပြီး ကိန်းသေများ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သည်။"
+  },
+  "1d92e42a0ce8": {
+    "en": "<p>The top limit is \\(x^2\\), so plug \\(x^2\\) in for \\(t\\) and multiply by \\((x^2)'=2x\\).</p>",
+    "my": "<p>အပေါ် limit (ကန့်သတ်တန်ဖိုး) သည် \\(x^2\\) ဖြစ်သဖြင့် \\(t\\) နေရာတွင် \\(x^2\\) ကို အစားသွင်း၍ \\((x^2)'=2x\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "b468295eabd5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears.</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>Step 2. Pieces.</strong> </p>\\[\\displaystyle f(t)=\\sin t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad\\text{bottom }0\\text{ (constant)}\\]<p><strong>Step 3. Top in, times top′.</strong> </p>\\[\\displaystyle \\sin(x^2)\\cdot2x\\]<p><strong>Step 4. Bottom part.</strong> The bottom is the constant 0, so its derivative is 0: nothing to subtract.</p>\\[\\displaystyle -\\sin(0)\\cdot0=0\\]<p><strong>Step 5. Answer.</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x\\sin(x^2)\\]<p><strong>Step 6. Check the long way.</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\). Differentiate with the chain rule.</p>\\[\\displaystyle \\big(-\\cos(x^2)+1\\big)'=\\sin(x^2)\\cdot2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(2x\\sin(x^2)\\)</li></ul><p><strong>Common mistake:</strong> forgetting the \\(2x\\) (chain rule).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. limit (ကန့်သတ်တန်ဖိုး) သည် function (ဖန်ရှင်) ဖြစ်လျှင်— chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</strong> <em>အပေါ်ကို ထည့် × အပေါ်′၊ နုတ် အောက်ကို ထည့် × အောက်′။</em> ကိန်းသေ limit ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သဖြင့် ၎င်း၏ အပိုင်း ပျောက်သွားသည်။</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>အဆင့် 2. အစိတ်အပိုင်းများ။</strong> </p>\\[\\displaystyle f(t)=\\sin t,\\qquad g(x)=x^2,\\ g'(x)=2x,\\qquad\\text{bottom }0\\text{ (constant)}\\]<p><strong>အဆင့် 3. အပေါ်ကို ထည့် × အပေါ်′။</strong> </p>\\[\\displaystyle \\sin(x^2)\\cdot2x\\]<p><strong>အဆင့် 4. အောက် အပိုင်း။</strong> အောက်သည် ကိန်းသေ 0 ဖြစ်သဖြင့် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0— နုတ်စရာ မရှိပါ။</p>\\[\\displaystyle -\\sin(0)\\cdot0=0\\]<p><strong>အဆင့် 5. အဖြေ။</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x\\sin(x^2)\\]<p><strong>အဆင့် 6. ရှည်သောနည်းဖြင့် စစ်ပါ။</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြင့် differentiate လုပ်ပါ။</p>\\[\\displaystyle \\big(-\\cos(x^2)+1\\big)'=\\sin(x^2)\\cdot2x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(2x\\sin(x^2)\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(2x\\) (chain rule (ကွင်းဆက် စည်းမျဉ်း)) ကို မေ့ခြင်း။</p></div>"
+  },
+  "d90df4af919b": {
+    "en": "<strong>With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears.",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) သည် function (ဖန်ရှင်) ဖြစ်လျှင်— chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</strong> <em>အပေါ်ကို ထည့် × အပေါ်′၊ နုတ် အောက်ကို ထည့် × အောက်′။</em> ကိန်းသေ limit ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သဖြင့် ၎င်း၏ အပိုင်း ပျောက်သွားသည်။"
+  },
+  "88d9b2552edd": {
+    "en": "<strong>Pieces.</strong> ",
+    "my": "<strong>အစိတ်အပိုင်းများ။</strong> "
+  },
+  "43ffbe457c4c": {
+    "en": "<strong>Top in, times top′.</strong> ",
+    "my": "<strong>အပေါ်ကို ထည့် × အပေါ်′။</strong> "
+  },
+  "17c7f32615aa": {
+    "en": "<strong>Bottom part.</strong> The bottom is the constant 0, so its derivative is 0: nothing to subtract.",
+    "my": "<strong>အောက် အပိုင်း။</strong> အောက်သည် ကိန်းသေ 0 ဖြစ်သဖြင့် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0— နုတ်စရာ မရှိပါ။"
+  },
+  "3689c246ea5f": {
+    "en": "<strong>Answer.</strong> ",
+    "my": "<strong>အဖြေ။</strong> "
+  },
+  "2e278413d16d": {
+    "en": "<strong>Check the long way.</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\). Differentiate with the chain rule.",
+    "my": "<strong>ရှည်သောနည်းဖြင့် စစ်ပါ။</strong> \\(\\int_0^{x^2}\\sin t\\,dt=-\\cos(x^2)+1\\)။ chain rule (ကွင်းဆက် စည်းမျဉ်း) ဖြင့် differentiate လုပ်ပါ။"
+  },
+  "8b298538e67c": {
+    "en": "<p>\\(x\\) is on the <em>bottom</em>. Flip the limits (which flips the sign), then use FTC part 1.</p>",
+    "my": "<p>\\(x\\) သည် <em>အောက်</em>တွင် ရှိသည်။ limit (ကန့်သတ်တန်ဖိုး) များကို လှန်ပြီး (လက္ခဏာ ပြောင်းသည်) FTC part 1 ကို သုံးပါ။</p>"
+  },
+  "70baebd60d12": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Problem: \\(x\\) is the bottom limit.</strong> FTC part 1 is stated with \\(x\\) on top.</p>\\[\\displaystyle y=\\int_x^3e^{t^2}\\,dt\\]<p><strong>Step 2. Flip the limits.</strong> Swapping the limits changes the sign.</p>\\[\\displaystyle y=-\\int_3^xe^{t^2}\\,dt\\]<p><strong>Step 3. FTC part 1.</strong> The derivative of an integral with \\(x\\) as the top limit: just plug the top limit into the function. Don't integrate.</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>Step 4. Differentiate.</strong> Plug \\(x\\) in for \\(t\\); keep the minus.</p>\\[\\displaystyle \\frac{dy}{dx}=-e^{x^2}\\]<p><strong>Step 5. Same answer from the general rule.</strong> Top is the constant 3 (derivative 0); bottom is \\(x\\) (derivative 1).</p>\\[\\displaystyle e^{9}\\cdot0-e^{x^2}\\cdot1=-e^{x^2}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(-e^{x^2}\\)</li></ul><p><strong>Note:</strong> \\(e^{t^2}\\) has no elementary antiderivative, so FTC part 1 is the <em>only</em> way to do this.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ပြဿနာ— \\(x\\) သည် အောက် limit (ကန့်သတ်တန်ဖိုး) ဖြစ်သည်။</strong> FTC part 1 ကို \\(x\\) အပေါ်တွင် ရှိသည့်ပုံစံဖြင့် ဖော်ပြထားသည်။</p>\\[\\displaystyle y=\\int_x^3e^{t^2}\\,dt\\]<p><strong>အဆင့် 2. limit (ကန့်သတ်တန်ဖိုး) များကို လှန်ပါ။</strong> limit များကို လဲလှယ်လျှင် လက္ခဏာ ပြောင်းသည်။</p>\\[\\displaystyle y=-\\int_3^xe^{t^2}\\,dt\\]<p><strong>အဆင့် 3. FTC part 1။</strong> \\(x\\) ကို အပေါ် limit (ကန့်သတ်တန်ဖိုး) အဖြစ် ထားသော integral (ဧရိယာ ပေါင်းလဒ်) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)— အပေါ် limit ကို function (ဖန်ရှင်) ထဲ အစားသွင်းရုံသာ။ integrate မလုပ်ပါနှင့်။</p>\\[\\displaystyle \\frac{d}{dx}\\int_a^{x}f(t)\\,dt=f(x)\\]<p><strong>အဆင့် 4. differentiate လုပ်ပါ။</strong> \\(t\\) နေရာတွင် \\(x\\) ကို အစားသွင်းပါ၊ အနုတ်ကို ထားပါ။</p>\\[\\displaystyle \\frac{dy}{dx}=-e^{x^2}\\]<p><strong>အဆင့် 5. ယေဘုယျ စည်းမျဉ်းမှ အဖြေ တူ။</strong> အပေါ်သည် ကိန်းသေ 3 (derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0)၊ အောက်သည် \\(x\\) (derivative 1)။</p>\\[\\displaystyle e^{9}\\cdot0-e^{x^2}\\cdot1=-e^{x^2}\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-e^{x^2}\\)</li></ul><p><strong>မှတ်ချက်—</strong> \\(e^{t^2}\\) တွင် elementary antiderivative (ပြောင်းပြန် derivative) မရှိသဖြင့် FTC part 1 သည် ဤပုစ္ဆာကို လုပ်နိုင်သော <em>တစ်ခုတည်းသော</em> နည်း ဖြစ်သည်။</p></div>"
+  },
+  "f6d7a996d0da": {
+    "en": "<strong>Problem: \\(x\\) is the bottom limit.</strong> FTC part 1 is stated with \\(x\\) on top.",
+    "my": "<strong>ပြဿနာ— \\(x\\) သည် အောက် limit (ကန့်သတ်တန်ဖိုး) ဖြစ်သည်။</strong> FTC part 1 ကို \\(x\\) အပေါ်တွင် ရှိသည့်ပုံစံဖြင့် ဖော်ပြထားသည်။"
+  },
+  "e9ee06eb8ce7": {
+    "en": "<strong>Flip the limits.</strong> Swapping the limits changes the sign.",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) များကို လှန်ပါ။</strong> limit များကို လဲလှယ်လျှင် လက္ခဏာ ပြောင်းသည်။"
+  },
+  "d0b2b40f4d67": {
+    "en": "<strong>Differentiate.</strong> Plug \\(x\\) in for \\(t\\); keep the minus.",
+    "my": "<strong>differentiate လုပ်ပါ။</strong> \\(t\\) နေရာတွင် \\(x\\) ကို အစားသွင်းပါ၊ အနုတ်ကို ထားပါ။"
+  },
+  "82f1752eb09f": {
+    "en": "<strong>Same answer from the general rule.</strong> Top is the constant 3 (derivative 0); bottom is \\(x\\) (derivative 1).",
+    "my": "<strong>ယေဘုယျ စည်းမျဉ်းမှ အဖြေ တူ။</strong> အပေါ်သည် ကိန်းသေ 3 (derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) 0)၊ အောက်သည် \\(x\\) (derivative 1)။"
+  },
+  "b1c9051f0c05": {
+    "en": "<p>Both limits depend on \\(x\\): top in \\(\\times\\) top′ minus bottom in \\(\\times\\) bottom′.</p>",
+    "my": "<p>limit (ကန့်သတ်တန်ဖိုး) နှစ်ခုစလုံး \\(x\\) ပေါ် မူတည်သည်— အပေါ်ကို ထည့် \\(\\times\\) အပေါ်′ နုတ် အောက်ကို ထည့် \\(\\times\\) အောက်′။</p>"
+  },
+  "26c77dc05521": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. With a function as the limit: chain rule.</strong> <em>Top in, times top′, minus bottom in, times bottom′.</em> A constant limit has derivative 0, so its part disappears.</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>Step 2. Pieces.</strong> </p>\\[\\displaystyle f(t)=t^3,\\qquad g(x)=x^2,\\ g'=2x,\\qquad h(x)=x,\\ h'=1\\]<p><strong>Step 3. Top part.</strong> Plug \\(x^2\\) into \\(t^3\\): \\((x^2)^3=x^6\\). Times \\(2x\\).</p>\\[\\displaystyle (x^2)^3\\cdot2x=x^6\\cdot2x=2x^7\\]<p><strong>Step 4. Bottom part.</strong> </p>\\[\\displaystyle x^3\\cdot1=x^3\\]<p><strong>Step 5. Top minus bottom.</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x^7-x^3\\]<p><strong>Step 6. Check the long way.</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\). Its derivative is \\(2x^7-x^3\\ \\checkmark\\).</p>\\[\\displaystyle \\Big(\\tfrac{x^8}4-\\tfrac{x^4}4\\Big)'=2x^7-x^3\\]<p><strong>What you found:</strong></p><ul><li>\\(2x^7-x^3\\)</li></ul><p><strong>Common mistakes:</strong> \\((x^2)^3=x^6\\), not \\(x^5\\). Forgetting the bottom part when the bottom isn't a constant.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. limit (ကန့်သတ်တန်ဖိုး) သည် function (ဖန်ရှင်) ဖြစ်လျှင်— chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</strong> <em>အပေါ်ကို ထည့် × အပေါ်′၊ နုတ် အောက်ကို ထည့် × အောက်′။</em> ကိန်းသေ limit ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သဖြင့် ၎င်း၏ အပိုင်း ပျောက်သွားသည်။</p>\\[\\displaystyle \\frac{d}{dx}\\int_{h(x)}^{g(x)}f(t)\\,dt=f(g(x))\\,g'(x)-f(h(x))\\,h'(x)\\]<p><strong>အဆင့် 2. အစိတ်အပိုင်းများ။</strong> </p>\\[\\displaystyle f(t)=t^3,\\qquad g(x)=x^2,\\ g'=2x,\\qquad h(x)=x,\\ h'=1\\]<p><strong>အဆင့် 3. အပေါ် အပိုင်း။</strong> \\(x^2\\) ကို \\(t^3\\) ထဲ အစားသွင်းပါ— \\((x^2)^3=x^6\\)။ \\(2x\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle (x^2)^3\\cdot2x=x^6\\cdot2x=2x^7\\]<p><strong>အဆင့် 4. အောက် အပိုင်း။</strong> </p>\\[\\displaystyle x^3\\cdot1=x^3\\]<p><strong>အဆင့် 5. အပေါ် နုတ် အောက်။</strong> </p>\\[\\displaystyle \\frac{dy}{dx}=2x^7-x^3\\]<p><strong>အဆင့် 6. ရှည်သောနည်းဖြင့် စစ်ပါ။</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\)။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(2x^7-x^3\\ \\checkmark\\) ဖြစ်သည်။</p>\\[\\displaystyle \\Big(\\tfrac{x^8}4-\\tfrac{x^4}4\\Big)'=2x^7-x^3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(2x^7-x^3\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\((x^2)^3=x^6\\)၊ \\(x^5\\) မဟုတ်ပါ။ အောက်သည် ကိန်းသေ မဟုတ်သည့်အခါ အောက် အပိုင်းကို မေ့ခြင်း။</p></div>"
+  },
+  "89444216511f": {
+    "en": "<strong>Top part.</strong> Plug \\(x^2\\) into \\(t^3\\): \\((x^2)^3=x^6\\). Times \\(2x\\).",
+    "my": "<strong>အပေါ် အပိုင်း။</strong> \\(x^2\\) ကို \\(t^3\\) ထဲ အစားသွင်းပါ— \\((x^2)^3=x^6\\)။ \\(2x\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "b285c254efb3": {
+    "en": "<strong>Bottom part.</strong> ",
+    "my": "<strong>အောက် အပိုင်း။</strong> "
+  },
+  "173ccac2e046": {
+    "en": "<strong>Top minus bottom.</strong> ",
+    "my": "<strong>အပေါ် နုတ် အောက်။</strong> "
+  },
+  "d39007d051e7": {
+    "en": "<strong>Check the long way.</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\). Its derivative is \\(2x^7-x^3\\ \\checkmark\\).",
+    "my": "<strong>ရှည်သောနည်းဖြင့် စစ်ပါ။</strong> \\(\\int_x^{x^2}t^3\\,dt=\\frac{x^8}4-\\frac{x^4}4\\)။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(2x^7-x^3\\ \\checkmark\\) ဖြစ်သည်။"
+  },
+  "565d7fd6f756": {
+    "en": "Evaluate \\(\\displaystyle\\int_1^3(x^2-2x)\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_1^3(x^2-2x)\\,dx\\) ကို တွက်ပါ။"
+  },
+  "5a5811fe4c93": {
+    "en": "<p>Antiderivative \\(\\frac{x^3}3-x^2\\). Then \\(F(3)-F(1)\\).</p>",
+    "my": "<p>antiderivative (ပြောင်းပြန် derivative) \\(\\frac{x^3}3-x^2\\)။ ထို့နောက် \\(F(3)-F(1)\\)။</p>"
+  },
+  "1b1f9a1ced5c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> Power rule backwards on each term.</p>\\[\\displaystyle F(x)=\\frac{x^3}3-x^2\\]<p><strong>Step 3. Top: \\(x=3\\).</strong> </p>\\[\\displaystyle F(3)=\\frac{27}3-9=9-9=0\\]<p><strong>Step 4. Bottom: \\(x=1\\).</strong> </p>\\[\\displaystyle F(1)=\\frac13-1=-\\frac23\\]<p><strong>Step 5. Top minus bottom.</strong> Minus a negative is plus.</p>\\[\\displaystyle 0-\\Big(-\\frac23\\Big)=\\frac23\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac23\\)</li></ul><p><strong>Common mistake:</strong> \\(0-(-\\frac23)\\) is \\(+\\frac23\\). Use brackets around \\(F(1)\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. FTC part 2။</strong> မည်သည့် antiderivative (ပြောင်းပြန် derivative) \\(F\\) ကိုမဆို ရှာပြီး အပေါ် နုတ် အောက်။ \\(+C\\) မလိုပါ— ချေပျက်မည်။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>အဆင့် 2. antiderivative (ပြောင်းပြန် derivative) ။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်။</p>\\[\\displaystyle F(x)=\\frac{x^3}3-x^2\\]<p><strong>အဆင့် 3. အပေါ်— \\(x=3\\)။</strong> </p>\\[\\displaystyle F(3)=\\frac{27}3-9=9-9=0\\]<p><strong>အဆင့် 4. အောက်— \\(x=1\\)။</strong> </p>\\[\\displaystyle F(1)=\\frac13-1=-\\frac23\\]<p><strong>အဆင့် 5. အပေါ် နုတ် အောက်။</strong> အနုတ်ကို နုတ်လျှင် အပေါင်း ဖြစ်သည်။</p>\\[\\displaystyle 0-\\Big(-\\frac23\\Big)=\\frac23\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac23\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(0-(-\\frac23)\\) သည် \\(+\\frac23\\) ဖြစ်သည်။ \\(F(1)\\) ပတ်လည်တွင် ကွင်း သုံးပါ။</p></div>"
+  },
+  "494215c8852c": {
+    "en": "<strong>FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.",
+    "my": "<strong>FTC part 2။</strong> မည်သည့် antiderivative (ပြောင်းပြန် derivative) \\(F\\) ကိုမဆို ရှာပြီး အပေါ် နုတ် အောက်။ \\(+C\\) မလိုပါ— ချေပျက်မည်။"
+  },
+  "792ccdcad79e": {
+    "en": "<strong>Antiderivative.</strong> Power rule backwards on each term.",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်။"
+  },
+  "f0450b4449c9": {
+    "en": "<strong>Top: \\(x=3\\).</strong> ",
+    "my": "<strong>အပေါ်— \\(x=3\\)။</strong> "
+  },
+  "e4f961b61b8b": {
+    "en": "<strong>Bottom: \\(x=1\\).</strong> ",
+    "my": "<strong>အောက်— \\(x=1\\)။</strong> "
+  },
+  "7035d0aed1d0": {
+    "en": "<strong>Top minus bottom.</strong> Minus a negative is plus.",
+    "my": "<strong>အပေါ် နုတ် အောက်။</strong> အနုတ်ကို နုတ်လျှင် အပေါင်း ဖြစ်သည်။"
+  },
+  "5e4701c1da84": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx\\) ကို တွက်ပါ။"
+  },
+  "11387f69d791": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> \\((\\sin x)'=\\cos x\\).</p>\\[\\displaystyle F(x)=\\sin x\\]<p><strong>Step 3. Top and bottom.</strong> From the unit circle.</p>\\[\\displaystyle \\sin\\tfrac\\pi2=1,\\qquad\\sin0=0\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle 1-0=1\\]<p><strong>Step 5. Meaning.</strong> The area under one hump-quarter of \\(\\cos x\\) from 0 to \\(\\frac\\pi2\\) is exactly 1.</p>\\[\\displaystyle \\int_0^{\\pi/2}\\cos x\\,dx=1\\]<p><strong>What you found:</strong></p><ul><li>\\(1\\)</li></ul><p><strong>Common mistake:</strong> using \\(-\\sin x\\) (that's the <em>derivative</em> of \\(\\cos x\\), not its antiderivative).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. FTC part 2။</strong> မည်သည့် antiderivative (ပြောင်းပြန် derivative) \\(F\\) ကိုမဆို ရှာပြီး အပေါ် နုတ် အောက်။ \\(+C\\) မလိုပါ— ချေပျက်မည်။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>အဆင့် 2. antiderivative (ပြောင်းပြန် derivative) ။</strong> \\((\\sin x)'=\\cos x\\)။</p>\\[\\displaystyle F(x)=\\sin x\\]<p><strong>အဆင့် 3. အပေါ်နှင့် အောက်။</strong> unit circle (ယူနစ် စက်ဝိုင်း) မှ။</p>\\[\\displaystyle \\sin\\tfrac\\pi2=1,\\qquad\\sin0=0\\]<p><strong>အဆင့် 4. အပေါ် နုတ် အောက်။</strong> </p>\\[\\displaystyle 1-0=1\\]<p><strong>အဆင့် 5. အဓိပ္ပာယ်။</strong> 0 မှ \\(\\frac\\pi2\\) အထိ \\(\\cos x\\) ၏ အဖုလေးပုံတစ်ပုံ အောက်ရှိ ဧရိယာသည် 1 အတိအကျ ဖြစ်သည်။</p>\\[\\displaystyle \\int_0^{\\pi/2}\\cos x\\,dx=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(1\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(-\\sin x\\) ကို သုံးခြင်း (၎င်းသည် \\(\\cos x\\) ၏ antiderivative (ပြောင်းပြန် derivative) မဟုတ်ဘဲ <em>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်)</em> ဖြစ်သည်)။</p></div>"
+  },
+  "4e78e1d002e3": {
+    "en": "<strong>Antiderivative.</strong> \\((\\sin x)'=\\cos x\\).",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> \\((\\sin x)'=\\cos x\\)။"
+  },
+  "d99aa33cb211": {
+    "en": "<strong>Top and bottom.</strong> From the unit circle.",
+    "my": "<strong>အပေါ်နှင့် အောက်။</strong> unit circle (ယူနစ် စက်ဝိုင်း) မှ။"
+  },
+  "1f15dc0bbbbe": {
+    "en": "<strong>Meaning.</strong> The area under one hump-quarter of \\(\\cos x\\) from 0 to \\(\\frac\\pi2\\) is exactly 1.",
+    "my": "<strong>အဓိပ္ပာယ်။</strong> 0 မှ \\(\\frac\\pi2\\) အထိ \\(\\cos x\\) ၏ အဖုလေးပုံတစ်ပုံ အောက်ရှိ ဧရိယာသည် 1 အတိအကျ ဖြစ်သည်။"
+  },
+  "8d8953d64f81": {
+    "en": "Evaluate \\(\\displaystyle\\int_1^4\\frac{1}{\\sqrt x}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_1^4\\frac{1}{\\sqrt x}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "c35ac33ee9e7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Rewrite as a power.</strong> Root on the bottom: exponent \\(-\\frac12\\).</p>\\[\\displaystyle \\frac1{\\sqrt x}=x^{-1/2}\\]<p><strong>Step 3. Antiderivative.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2.</p>\\[\\displaystyle F(x)=\\frac{x^{1/2}}{1/2}=2x^{1/2}=2\\sqrt x\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle 2\\sqrt4-2\\sqrt1=4-2=2\\]<p><strong>What you found:</strong></p><ul><li>\\(2\\)</li></ul><p><strong>Common mistake:</strong> \\(-\\frac12+1=\\frac12\\), not \\(-\\frac32\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. FTC part 2။</strong> မည်သည့် antiderivative (ပြောင်းပြန် derivative) \\(F\\) ကိုမဆို ရှာပြီး အပေါ် နုတ် အောက်။ \\(+C\\) မလိုပါ— ချေပျက်မည်။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>အဆင့် 2. ထပ်ကိန်းအဖြစ် ပြန်ရေးပါ။</strong> root သည် အောက်တွင်— ထပ်ကိန်း \\(-\\frac12\\)။</p>\\[\\displaystyle \\frac1{\\sqrt x}=x^{-1/2}\\]<p><strong>အဆင့် 3. antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(-\\frac12+1=\\frac12\\)။ \\(\\frac12\\) ဖြင့် စားခြင်းသည် 2 ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။</p>\\[\\displaystyle F(x)=\\frac{x^{1/2}}{1/2}=2x^{1/2}=2\\sqrt x\\]<p><strong>အဆင့် 4. အပေါ် နုတ် အောက်။</strong> </p>\\[\\displaystyle 2\\sqrt4-2\\sqrt1=4-2=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(2\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(-\\frac12+1=\\frac12\\)၊ \\(-\\frac32\\) မဟုတ်ပါ။</p></div>"
+  },
+  "afe0f0171f1e": {
+    "en": "<strong>Rewrite as a power.</strong> Root on the bottom: exponent \\(-\\frac12\\).",
+    "my": "<strong>ထပ်ကိန်းအဖြစ် ပြန်ရေးပါ။</strong> root သည် အောက်တွင်— ထပ်ကိန်း \\(-\\frac12\\)။"
+  },
+  "cec5394c785f": {
+    "en": "<strong>Antiderivative.</strong> \\(-\\frac12+1=\\frac12\\). Dividing by \\(\\frac12\\) is multiplying by 2.",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(-\\frac12+1=\\frac12\\)။ \\(\\frac12\\) ဖြင့် စားခြင်းသည် 2 ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။"
+  },
+  "1cae6d6dc1f6": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^1\\Big(e^x+\\frac{1}{1+x^2}\\Big)dx\\).",
+    "my": "\\(\\displaystyle\\int_0^1\\Big(e^x+\\frac{1}{1+x^2}\\Big)dx\\) ကို တွက်ပါ။"
+  },
+  "22b9339e3cfe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. FTC part 2.</strong> Find any antiderivative \\(F\\), then top minus bottom. No \\(+C\\): it would cancel.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>Step 2. Antiderivative.</strong> Two table rules.</p>\\[\\displaystyle F(x)=e^x+\\tan^{-1}x\\]<p><strong>Step 3. Top: \\(x=1\\).</strong> \\(\\tan^{-1}1\\) asks: which angle has tangent 1? That's \\(\\frac\\pi4\\) (45°).</p>\\[\\displaystyle F(1)=e+\\tan^{-1}1=e+\\frac\\pi4\\]<p><strong>Step 4. Bottom: \\(x=0\\).</strong> \\(e^0=1\\) and \\(\\tan^{-1}0=0\\).</p>\\[\\displaystyle F(0)=1+0=1\\]<p><strong>Step 5. Top minus bottom.</strong> </p>\\[\\displaystyle e+\\frac\\pi4-1=e-1+\\frac\\pi4\\approx2.50\\]<p><strong>What you found:</strong></p><ul><li>\\(e-1+\\tfrac\\pi4\\)</li></ul><p><strong>Common mistakes:</strong> \\(e^0=1\\), not 0. \\(\\tan^{-1}1=\\frac\\pi4\\), not 1 or 45 (use radians).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. FTC part 2။</strong> မည်သည့် antiderivative (ပြောင်းပြန် derivative) \\(F\\) ကိုမဆို ရှာပြီး အပေါ် နုတ် အောက်။ \\(+C\\) မလိုပါ— ချေပျက်မည်။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=F(b)-F(a)\\]<p><strong>အဆင့် 2. antiderivative (ပြောင်းပြန် derivative) ။</strong> ဇယား စည်းမျဉ်း နှစ်ခု။</p>\\[\\displaystyle F(x)=e^x+\\tan^{-1}x\\]<p><strong>အဆင့် 3. အပေါ်— \\(x=1\\)။</strong> \\(\\tan^{-1}1\\) က မေးသည်— tangent (ထိမျဉ်း) 1 ရှိသော ထောင့်သည် ဘယ်ဟာလဲ။ ၎င်းသည် \\(\\frac\\pi4\\) (45°) ဖြစ်သည်။</p>\\[\\displaystyle F(1)=e+\\tan^{-1}1=e+\\frac\\pi4\\]<p><strong>အဆင့် 4. အောက်— \\(x=0\\)။</strong> \\(e^0=1\\) နှင့် \\(\\tan^{-1}0=0\\)။</p>\\[\\displaystyle F(0)=1+0=1\\]<p><strong>အဆင့် 5. အပေါ် နုတ် အောက်။</strong> </p>\\[\\displaystyle e+\\frac\\pi4-1=e-1+\\frac\\pi4\\approx2.50\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(e-1+\\tfrac\\pi4\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(e^0=1\\)၊ 0 မဟုတ်ပါ။ \\(\\tan^{-1}1=\\frac\\pi4\\)၊ 1 သို့မဟုတ် 45 မဟုတ်ပါ (radian (ရေဒီယန်) ကို သုံးပါ)။</p></div>"
+  },
+  "20dd0852a9f0": {
+    "en": "<strong>Antiderivative.</strong> Two table rules.",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> ဇယား စည်းမျဉ်း နှစ်ခု။"
+  },
+  "a77c680faef0": {
+    "en": "<strong>Top: \\(x=1\\).</strong> \\(\\tan^{-1}1\\) asks: which angle has tangent 1? That's \\(\\frac\\pi4\\) (45°).",
+    "my": "<strong>အပေါ်— \\(x=1\\)။</strong> \\(\\tan^{-1}1\\) က မေးသည်— tangent (ထိမျဉ်း) 1 ရှိသော ထောင့်သည် ဘယ်ဟာလဲ။ ၎င်းသည် \\(\\frac\\pi4\\) (45°) ဖြစ်သည်။"
+  },
+  "d3d512856482": {
+    "en": "<strong>Bottom: \\(x=0\\).</strong> \\(e^0=1\\) and \\(\\tan^{-1}0=0\\).",
+    "my": "<strong>အောက်— \\(x=0\\)။</strong> \\(e^0=1\\) နှင့် \\(\\tan^{-1}0=0\\)။"
+  },
+  "b06e0fcfdb84": {
+    "en": "Forgetting the chain rule in Part 1",
+    "my": "Part 1 တွင် chain rule (ကွင်းဆက် စည်းမျဉ်း) ကို မေ့ခြင်း"
+  },
+  "31e5847bf8d5": {
+    "en": "<p>Upper limit \\(x^2\\)? Multiply by \\(2x\\).</p>",
+    "my": "<p>အပေါ် limit (ကန့်သတ်တန်ဖိုး) \\(x^2\\) လား။ \\(2x\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "19285a59657f": {
+    "en": "Bottom minus top",
+    "my": "အောက် နုတ် အပေါ်"
+  },
+  "ae35414bedcc": {
+    "en": "<p>It's \\(F(b)-F(a)\\): upper limit first.</p>",
+    "my": "<p>၎င်းသည် \\(F(b)-F(a)\\) ဖြစ်သည်— အပေါ် limit (ကန့်သတ်တန်ဖိုး) ကို အရင်။</p>"
+  },
+  "0e4875561379": {
+    "en": "Discontinuous integrand",
+    "my": "မပြတ်မတောက် မဖြစ်သော integrand"
+  },
+  "af07273fe52c": {
+    "en": "<p>\\(\\int_{-1}^1\\frac{dx}{x^2}\\) is not \\(-2\\). FTC doesn't apply across \\(x=0\\).</p>",
+    "my": "<p>\\(\\int_{-1}^1\\frac{dx}{x^2}\\) သည် \\(-2\\) မဟုတ်ပါ။ FTC သည် \\(x=0\\) ကို ဖြတ်၍ မသက်ဆိုင်ပါ။</p>"
   }
 }

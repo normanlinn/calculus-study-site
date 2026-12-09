@@ -18,5 +18,245 @@
   "01238c835c10": {
     "en": "Traps",
     "my": "သတိထားရမည့် အမှားများ"
+  },
+  "9a605bae9e1c": {
+    "en": "Indefinite Integrals and the Net Change Theorem",
+    "my": "indefinite integral (အပိုင်းအခြားမသတ်မှတ်သော integral) များနှင့် Net Change Theorem"
+  },
+  "3d676432ddbc": {
+    "en": "The ∫ notation for antiderivatives, and integrating a rate to get a total change.",
+    "my": "antiderivative (ပြောင်းပြန် derivative) များအတွက် ∫ သင်္ကေတ နှင့် စုစုပေါင်း ပြောင်းလဲမှု ရရန် နှုန်းကို integrate လုပ်ခြင်း။"
+  },
+  "1f271ce81dc0": {
+    "en": "<span class=\"tag\">Indefinite integral</span><p>\\(\\int f(x)\\,dx=F(x)+C\\) means \\(F'=f\\). It's a family of functions, not a number.</p>",
+    "my": "<span class=\"tag\">indefinite integral (အပိုင်းအခြားမသတ်မှတ်သော integral)</span><p>\\(\\int f(x)\\,dx=F(x)+C\\) ဆိုသည်မှာ \\(F'=f\\) ဖြစ်သည်။ ၎င်းသည် ကိန်း တစ်ခု မဟုတ်ဘဲ function (ဖန်ရှင်) မိသားစု ဖြစ်သည်။</p>"
+  },
+  "d8aa28fa9acb": {
+    "en": "<span class=\"tag\">Net Change Theorem</span>\\[\\int_a^bF'(x)\\,dx=F(b)-F(a)\\]<p class=\"note\">Integrating a rate gives the total change.</p>",
+    "my": "<span class=\"tag\">Net Change Theorem</span>\\[\\int_a^bF'(x)\\,dx=F(b)-F(a)\\]<p class=\"note\">နှုန်းကို integrate လုပ်လျှင် စုစုပေါင်း ပြောင်းလဲမှု ရသည်။</p>"
+  },
+  "3ce8192684c6": {
+    "en": "<span class=\"tag\">Displacement vs distance</span><p>Displacement \\(=\\int_a^bv\\,dt\\). Total distance \\(=\\int_a^b|v|\\,dt\\): split where \\(v=0\\).</p>",
+    "my": "<span class=\"tag\">displacement နှင့် အကွာအဝေး</span><p>displacement \\(=\\int_a^bv\\,dt\\)။ စုစုပေါင်း အကွာအဝေး \\(=\\int_a^b|v|\\,dt\\)— \\(v=0\\) ဖြစ်သည့်နေရာတွင် ခွဲပါ။</p>"
+  },
+  "90c589a7bcb5": {
+    "en": "<span class=\"tag\">Table</span><p>Same as §4.9: \\(x^n\\), \\(\\frac1x\\), \\(e^x\\), \\(\\sin\\), \\(\\cos\\), \\(\\sec^2\\), \\(\\sec\\tan\\), \\(\\frac1{1+x^2}\\), \\(\\frac1{\\sqrt{1-x^2}}\\).</p>",
+    "my": "<span class=\"tag\">ဇယား</span><p>§4.9 အတိုင်း— \\(x^n\\)၊ \\(\\frac1x\\)၊ \\(e^x\\)၊ \\(\\sin\\)၊ \\(\\cos\\)၊ \\(\\sec^2\\)၊ \\(\\sec\\tan\\)၊ \\(\\frac1{1+x^2}\\)၊ \\(\\frac1{\\sqrt{1-x^2}}\\)။</p>"
+  },
+  "1d842946e307": {
+    "en": "Follow a particle with velocity \\(v(t)=2-t\\) moving \\(+2\\) m forward then \\(-2\\) m back: displacement is \\(\\int_0^4 v\\,dt=0\\) m, while total distance is \\(\\int_0^4 |v|\\,dt=4\\) m.",
+    "my": "velocity (အလျင်) \\(v(t)=2-t\\) ဖြင့် \\(+2\\) m ရှေ့သို့ သွားပြီး \\(-2\\) m နောက်ပြန် ဆုတ်သော အမှုန်ကို လိုက်ကြည့်ပါ— displacement သည် \\(\\int_0^4 v\\,dt=0\\) m၊ စုစုပေါင်း အကွာအဝေးသည် \\(\\int_0^4 |v|\\,dt=4\\) m ဖြစ်သည်။"
+  },
+  "801aad6fb89e": {
+    "en": "<p>Term by term: power rule, \\(\\int\\frac1x=\\ln|x|\\), \\(\\int\\sec^2x=\\tan x\\).</p>",
+    "my": "<p>term တစ်ခုချင်း— power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ \\(\\int\\frac1x=\\ln|x|\\)၊ \\(\\int\\sec^2x=\\tan x\\)။</p>"
+  },
+  "3aa18be2f3d7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Indefinite integral.</strong> No limits means: find the general antiderivative, with \\(+C\\). Work term by term.</p>\\[\\displaystyle \\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx\\]<p><strong>Step 2. First term.</strong> Power rule: \\(3+1=4\\), divide by 4.</p>\\[\\displaystyle \\int x^3\\,dx=\\frac{x^4}4\\]<p><strong>Step 3. Second term.</strong> \\(\\frac1x\\) is the power-rule exception: it gives \\(\\ln|x|\\). Keep the \\(-4\\).</p>\\[\\displaystyle \\int-\\frac4x\\,dx=-4\\ln|x|\\]<p><strong>Step 4. Third term.</strong> \\((\\tan x)'=\\sec^2x\\).</p>\\[\\displaystyle \\int\\sec^2x\\,dx=\\tan x\\]<p><strong>Step 5. Together.</strong> </p>\\[\\displaystyle \\frac{x^4}4-4\\ln|x|+\\tan x+C\\]<p><strong>Step 6. Check.</strong> Differentiate: \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\).</p>\\[\\displaystyle \\Big(\\tfrac{x^4}4-4\\ln|x|+\\tan x\\Big)'=x^3-\\tfrac4x+\\sec^2x\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{x^4}{4}-4\\ln|x|+\\tan x+C\\)</li></ul><p><strong>Common mistake:</strong> writing \\(\\frac{x^0}0\\) or \\(-4x^{-2}\\) for \\(\\int\\frac4x\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. indefinite integral (အပိုင်းအခြားမသတ်မှတ်သော integral) ။</strong> limit (ကန့်သတ်တန်ဖိုး) မရှိခြင်း ဆိုသည်မှာ \\(+C\\) ပါသော ယေဘုယျ antiderivative (ပြောင်းပြန် derivative) ကို ရှာရန် ဖြစ်သည်။ term တစ်ခုချင်း လုပ်ပါ။</p>\\[\\displaystyle \\int\\Big(x^3-\\frac4x+\\sec^2x\\Big)dx\\]<p><strong>အဆင့် 2. ပထမ term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(3+1=4\\)၊ 4 ဖြင့် စားပါ။</p>\\[\\displaystyle \\int x^3\\,dx=\\frac{x^4}4\\]<p><strong>အဆင့် 3. ဒုတိယ term။</strong> \\(\\frac1x\\) သည် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၏ ခြွင်းချက် ဖြစ်သည်— \\(\\ln|x|\\) ကို ပေးသည်။ \\(-4\\) ကို ထားပါ။</p>\\[\\displaystyle \\int-\\frac4x\\,dx=-4\\ln|x|\\]<p><strong>အဆင့် 4. တတိယ term။</strong> \\((\\tan x)'=\\sec^2x\\)။</p>\\[\\displaystyle \\int\\sec^2x\\,dx=\\tan x\\]<p><strong>အဆင့် 5. ပေါင်းပါ။</strong> </p>\\[\\displaystyle \\frac{x^4}4-4\\ln|x|+\\tan x+C\\]<p><strong>အဆင့် 6. စစ်ပါ။</strong> differentiate လုပ်ပါ— \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\)။</p>\\[\\displaystyle \\Big(\\tfrac{x^4}4-4\\ln|x|+\\tan x\\Big)'=x^3-\\tfrac4x+\\sec^2x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac{x^4}{4}-4\\ln|x|+\\tan x+C\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(\\int\\frac4x\\) အတွက် \\(\\frac{x^0}0\\) သို့မဟုတ် \\(-4x^{-2}\\) ဟု ရေးခြင်း။</p></div>"
+  },
+  "4e5ab0b25bf8": {
+    "en": "<strong>Indefinite integral.</strong> No limits means: find the general antiderivative, with \\(+C\\). Work term by term.",
+    "my": "<strong>indefinite integral (အပိုင်းအခြားမသတ်မှတ်သော integral) ။</strong> limit (ကန့်သတ်တန်ဖိုး) မရှိခြင်း ဆိုသည်မှာ \\(+C\\) ပါသော ယေဘုယျ antiderivative (ပြောင်းပြန် derivative) ကို ရှာရန် ဖြစ်သည်။ term တစ်ခုချင်း လုပ်ပါ။"
+  },
+  "952cc7e635a2": {
+    "en": "<strong>First term.</strong> Power rule: \\(3+1=4\\), divide by 4.",
+    "my": "<strong>ပထမ term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(3+1=4\\)၊ 4 ဖြင့် စားပါ။"
+  },
+  "1978d3f443ef": {
+    "en": "<strong>Second term.</strong> \\(\\frac1x\\) is the power-rule exception: it gives \\(\\ln|x|\\). Keep the \\(-4\\).",
+    "my": "<strong>ဒုတိယ term။</strong> \\(\\frac1x\\) သည် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၏ ခြွင်းချက် ဖြစ်သည်— \\(\\ln|x|\\) ကို ပေးသည်။ \\(-4\\) ကို ထားပါ။"
+  },
+  "7d58681788e4": {
+    "en": "<strong>Third term.</strong> \\((\\tan x)'=\\sec^2x\\).",
+    "my": "<strong>တတိယ term။</strong> \\((\\tan x)'=\\sec^2x\\)။"
+  },
+  "c71ae1fae2f4": {
+    "en": "<strong>Together.</strong> ",
+    "my": "<strong>ပေါင်းပါ။</strong> "
+  },
+  "5ea150043da7": {
+    "en": "<strong>Check.</strong> Differentiate: \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\).",
+    "my": "<strong>စစ်ပါ။</strong> differentiate လုပ်ပါ— \\(x^3-\\frac4x+\\sec^2x\\ \\checkmark\\)။"
+  },
+  "7e911dd7a915": {
+    "en": "<p>Expand first: \\((1+\\sqrt x)^2=1+2\\sqrt x+x\\). Then integrate term by term.</p>",
+    "my": "<p>အရင် ဖြန့်ပါ— \\((1+\\sqrt x)^2=1+2\\sqrt x+x\\)။ ထို့နောက် term တစ်ခုချင်း integrate လုပ်ပါ။</p>"
+  },
+  "276124d72398": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Expand the square.</strong> \\((a+b)^2=a^2+2ab+b^2\\), and \\((\\sqrt x)^2=x\\). There's no \"chain rule backwards\" shortcut here, so multiply it out.</p>\\[\\displaystyle (1+\\sqrt x)^2=1+2\\sqrt x+x\\]<p><strong>Step 2. Rewrite as powers.</strong> </p>\\[\\displaystyle 1+2x^{1/2}+x\\]<p><strong>Step 3. Term by term.</strong> \\(1\\to x\\). \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\). \\(x\\to\\frac{x^2}2\\).</p>\\[\\displaystyle \\int(1+2x^{1/2}+x)\\,dx=x+\\frac43x^{3/2}+\\frac{x^2}2\\]<p><strong>Step 4. Add \\(+C\\).</strong> </p>\\[\\displaystyle x+\\frac43x^{3/2}+\\frac{x^2}{2}+C\\]<p><strong>Step 5. Check.</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\).</p>\\[\\displaystyle 1+2\\sqrt x+x=(1+\\sqrt x)^2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(x+\\tfrac43x^{3/2}+\\tfrac{x^2}{2}+C\\)</li></ul><p><strong>Common mistakes:</strong> \\((1+\\sqrt x)^2\\ne1+x\\) (don't forget the middle term \\(2\\sqrt x\\)). Writing \\(\\frac{(1+\\sqrt x)^3}3\\): that only works if the inside's derivative is there (substitution).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. နှစ်ထပ်ကိန်းကို ဖြန့်ပါ။</strong> \\((a+b)^2=a^2+2ab+b^2\\) နှင့် \\((\\sqrt x)^2=x\\)။ ဤနေရာတွင် \"chain rule (ကွင်းဆက် စည်းမျဉ်း) ပြောင်းပြန်\" အတိုကောက် မရှိသဖြင့် မြှောက်ဖြန့်ပါ။</p>\\[\\displaystyle (1+\\sqrt x)^2=1+2\\sqrt x+x\\]<p><strong>အဆင့် 2. ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle 1+2x^{1/2}+x\\]<p><strong>အဆင့် 3. term တစ်ခုချင်း။</strong> \\(1\\to x\\)။ \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\)။ \\(x\\to\\frac{x^2}2\\)။</p>\\[\\displaystyle \\int(1+2x^{1/2}+x)\\,dx=x+\\frac43x^{3/2}+\\frac{x^2}2\\]<p><strong>အဆင့် 4. \\(+C\\) ပေါင်းပါ။</strong> </p>\\[\\displaystyle x+\\frac43x^{3/2}+\\frac{x^2}{2}+C\\]<p><strong>အဆင့် 5. စစ်ပါ။</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\)။</p>\\[\\displaystyle 1+2\\sqrt x+x=(1+\\sqrt x)^2\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x+\\tfrac43x^{3/2}+\\tfrac{x^2}{2}+C\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\((1+\\sqrt x)^2\\ne1+x\\) (အလယ် term \\(2\\sqrt x\\) ကို မမေ့ပါနှင့်)။ \\(\\frac{(1+\\sqrt x)^3}3\\) ဟု ရေးခြင်း— ၎င်းသည် အတွင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ပါမှသာ အလုပ်ဖြစ်သည် (substitution)။</p></div>"
+  },
+  "e8ccf7ec887b": {
+    "en": "<strong>Expand the square.</strong> \\((a+b)^2=a^2+2ab+b^2\\), and \\((\\sqrt x)^2=x\\). There's no \"chain rule backwards\" shortcut here, so multiply it out.",
+    "my": "<strong>နှစ်ထပ်ကိန်းကို ဖြန့်ပါ။</strong> \\((a+b)^2=a^2+2ab+b^2\\) နှင့် \\((\\sqrt x)^2=x\\)။ ဤနေရာတွင် \"chain rule (ကွင်းဆက် စည်းမျဉ်း) ပြောင်းပြန်\" အတိုကောက် မရှိသဖြင့် မြှောက်ဖြန့်ပါ။"
+  },
+  "e1d283164688": {
+    "en": "<strong>Rewrite as powers.</strong> ",
+    "my": "<strong>ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> "
+  },
+  "a7ade064b4c7": {
+    "en": "<strong>Term by term.</strong> \\(1\\to x\\). \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\). \\(x\\to\\frac{x^2}2\\).",
+    "my": "<strong>term တစ်ခုချင်း။</strong> \\(1\\to x\\)။ \\(2x^{1/2}\\to2\\cdot\\frac{x^{3/2}}{3/2}=\\frac43x^{3/2}\\)။ \\(x\\to\\frac{x^2}2\\)။"
+  },
+  "16e8f8e45337": {
+    "en": "<strong>Add \\(+C\\).</strong> ",
+    "my": "<strong>\\(+C\\) ပေါင်းပါ။</strong> "
+  },
+  "bc5d55a43bb8": {
+    "en": "<strong>Check.</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\).",
+    "my": "<strong>စစ်ပါ။</strong> \\((\\tfrac43x^{3/2})'=\\tfrac43\\cdot\\tfrac32x^{1/2}=2\\sqrt x\\)။"
+  },
+  "f4491ba5c249": {
+    "en": "<p>Split \\(\\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac1{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\).</p>",
+    "my": "<p>\\(\\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac1{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\) ကို ခွဲပါ။</p>"
+  },
+  "15650b2962bd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Rewrite with trig identities.</strong> Split \\(\\cos^2\\theta\\) into \\(\\cos\\theta\\cdot\\cos\\theta\\) and pair each with something.</p>\\[\\displaystyle \\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac{1}{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}\\]<p><strong>Step 2. Name the pieces.</strong> \\(\\frac1{\\cos}=\\sec\\) and \\(\\frac{\\sin}{\\cos}=\\tan\\).</p>\\[\\displaystyle =\\sec\\theta\\tan\\theta\\]<p><strong>Step 3. Recognize a derivative.</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\), so read it backwards.</p>\\[\\displaystyle \\int\\sec\\theta\\tan\\theta\\,d\\theta=\\sec\\theta+C\\]<p><strong>Step 4. Other way: substitution.</strong> \\(u=\\cos\\theta\\), \\(du=-\\sin\\theta\\,d\\theta\\): \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\).</p>\\[\\displaystyle -\\int u^{-2}\\,du=\\frac1u+C=\\sec\\theta+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\sec\\theta+C\\)</li></ul><p><strong>Trig derivatives to read backwards:</strong> \\((\\sec)'=\\sec\\tan\\), \\((\\tan)'=\\sec^2\\), \\((\\csc)'=-\\csc\\cot\\), \\((\\cot)'=-\\csc^2\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. trig identity များဖြင့် ပြန်ရေးပါ။</strong> \\(\\cos^2\\theta\\) ကို \\(\\cos\\theta\\cdot\\cos\\theta\\) အဖြစ် ခွဲ၍ တစ်ခုစီကို တစ်ခုခုနှင့် တွဲပါ။</p>\\[\\displaystyle \\frac{\\sin\\theta}{\\cos^2\\theta}=\\frac{1}{\\cos\\theta}\\cdot\\frac{\\sin\\theta}{\\cos\\theta}\\]<p><strong>အဆင့် 2. အပိုင်းများကို နာမည်တပ်ပါ။</strong> \\(\\frac1{\\cos}=\\sec\\) နှင့် \\(\\frac{\\sin}{\\cos}=\\tan\\)။</p>\\[\\displaystyle =\\sec\\theta\\tan\\theta\\]<p><strong>အဆင့် 3. derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ခုကို မှတ်မိပါ။</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\)၊ ထို့ကြောင့် ပြောင်းပြန် ဖတ်ပါ။</p>\\[\\displaystyle \\int\\sec\\theta\\tan\\theta\\,d\\theta=\\sec\\theta+C\\]<p><strong>အဆင့် 4. အခြားနည်း— substitution။</strong> \\(u=\\cos\\theta\\)၊ \\(du=-\\sin\\theta\\,d\\theta\\)— \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\)။</p>\\[\\displaystyle -\\int u^{-2}\\,du=\\frac1u+C=\\sec\\theta+C\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\sec\\theta+C\\)</li></ul><p><strong>ပြောင်းပြန် ဖတ်ရမည့် trig derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) များ—</strong> \\((\\sec)'=\\sec\\tan\\)၊ \\((\\tan)'=\\sec^2\\)၊ \\((\\csc)'=-\\csc\\cot\\)၊ \\((\\cot)'=-\\csc^2\\)။</p></div>"
+  },
+  "07480a8586c5": {
+    "en": "<strong>Rewrite with trig identities.</strong> Split \\(\\cos^2\\theta\\) into \\(\\cos\\theta\\cdot\\cos\\theta\\) and pair each with something.",
+    "my": "<strong>trig identity များဖြင့် ပြန်ရေးပါ။</strong> \\(\\cos^2\\theta\\) ကို \\(\\cos\\theta\\cdot\\cos\\theta\\) အဖြစ် ခွဲ၍ တစ်ခုစီကို တစ်ခုခုနှင့် တွဲပါ။"
+  },
+  "f3d53bf57554": {
+    "en": "<strong>Name the pieces.</strong> \\(\\frac1{\\cos}=\\sec\\) and \\(\\frac{\\sin}{\\cos}=\\tan\\).",
+    "my": "<strong>အပိုင်းများကို နာမည်တပ်ပါ။</strong> \\(\\frac1{\\cos}=\\sec\\) နှင့် \\(\\frac{\\sin}{\\cos}=\\tan\\)။"
+  },
+  "8729cb360b8f": {
+    "en": "<strong>Recognize a derivative.</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\), so read it backwards.",
+    "my": "<strong>derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ခုကို မှတ်မိပါ။</strong> \\((\\sec\\theta)'=\\sec\\theta\\tan\\theta\\)၊ ထို့ကြောင့် ပြောင်းပြန် ဖတ်ပါ။"
+  },
+  "8e61bb4262e1": {
+    "en": "<strong>Other way: substitution.</strong> \\(u=\\cos\\theta\\), \\(du=-\\sin\\theta\\,d\\theta\\): \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\).",
+    "my": "<strong>အခြားနည်း— substitution။</strong> \\(u=\\cos\\theta\\)၊ \\(du=-\\sin\\theta\\,d\\theta\\)— \\(-\\int u^{-2}du=u^{-1}=\\frac1{\\cos\\theta}=\\sec\\theta\\ \\checkmark\\)။"
+  },
+  "1a5ead02f3d2": {
+    "en": "Evaluate \\(\\displaystyle\\int_{-1}^{2}|x|\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_{-1}^{2}|x|\\,dx\\) ကို တွက်ပါ။"
+  },
+  "17d40e56f70c": {
+    "en": "<p>\\(|x|=-x\\) for \\(x<0\\) and \\(x\\) for \\(x\\ge0\\). Split at 0.</p>",
+    "my": "<p>\\(x<0\\) အတွက် \\(|x|=-x\\) နှင့် \\(x\\ge0\\) အတွက် \\(x\\)။ 0 တွင် ခွဲပါ။</p>"
+  },
+  "413d5c433e3b": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. What \\(|x|\\) means.</strong> It makes negatives positive. So it's two different formulas, switching at 0.</p>\\[\\displaystyle |x|=\\begin{cases}-x,&x<0\\\\ x,&x\\ge0\\end{cases}\\]<p><strong>Step 2. Split at 0.</strong> Use the right formula on each piece.</p>\\[\\displaystyle \\int_{-1}^2|x|\\,dx=\\int_{-1}^0(-x)\\,dx+\\int_0^2x\\,dx\\]<p><strong>Step 3. Left piece.</strong> \\(\\int-x=-\\frac{x^2}2\\). Top minus bottom.</p>\\[\\displaystyle \\Big[-\\tfrac{x^2}2\\Big]_{-1}^0=0-\\Big(-\\tfrac12\\Big)=\\tfrac12\\]<p><strong>Step 4. Right piece.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2\\Big]_0^2=2-0=2\\]<p><strong>Step 5. Add.</strong> </p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\]<p><strong>Step 6. Check with geometry.</strong> \\(y=|x|\\) is a V: two triangles above the axis, \\(\\frac12\\cdot1\\cdot1\\) and \\(\\frac12\\cdot2\\cdot2\\).</p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>Common mistake:</strong> \\(\\int|x|\\,dx=\\frac{|x|^2}2\\) evaluated straight across happens to work here, but split at 0 to be safe; for other absolute values it doesn't.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(|x|\\) ၏ အဓိပ္ပာယ်။</strong> ၎င်းသည် အနုတ်များကို အပေါင်း ဖြစ်စေသည်။ ထို့ကြောင့် 0 တွင် ပြောင်းသော ပုံသေနည်း နှစ်ခု ဖြစ်သည်။</p>\\[\\displaystyle |x|=\\begin{cases}-x,&x<0\\\\ x,&x\\ge0\\end{cases}\\]<p><strong>အဆင့် 2. 0 တွင် ခွဲပါ။</strong> အပိုင်းတစ်ခုစီတွင် မှန်ကန်သော ပုံသေနည်းကို သုံးပါ။</p>\\[\\displaystyle \\int_{-1}^2|x|\\,dx=\\int_{-1}^0(-x)\\,dx+\\int_0^2x\\,dx\\]<p><strong>အဆင့် 3. ဘယ် အပိုင်း။</strong> \\(\\int-x=-\\frac{x^2}2\\)။ အပေါ် နုတ် အောက်။</p>\\[\\displaystyle \\Big[-\\tfrac{x^2}2\\Big]_{-1}^0=0-\\Big(-\\tfrac12\\Big)=\\tfrac12\\]<p><strong>အဆင့် 4. ညာ အပိုင်း။</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2\\Big]_0^2=2-0=2\\]<p><strong>အဆင့် 5. ပေါင်းပါ။</strong> </p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\]<p><strong>အဆင့် 6. ဂျီသြမေတြီဖြင့် စစ်ပါ။</strong> \\(y=|x|\\) သည် V ပုံ ဖြစ်သည်— ဝင်ရိုးအထက်ရှိ တြိဂံ နှစ်ခု \\(\\frac12\\cdot1\\cdot1\\) နှင့် \\(\\frac12\\cdot2\\cdot2\\)။</p>\\[\\displaystyle \\tfrac12+2=\\tfrac52\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac52\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(\\int|x|\\,dx=\\frac{|x|^2}2\\) ကို တိုက်ရိုက် တွက်ခြင်းသည် ဤနေရာတွင် အမှတ်တမဲ့ အလုပ်ဖြစ်သော်လည်း ဘေးကင်းစေရန် 0 တွင် ခွဲပါ၊ အခြား absolute value များအတွက် အလုပ်မဖြစ်ပါ။</p></div>"
+  },
+  "381a4342c3a1": {
+    "en": "<strong>What \\(|x|\\) means.</strong> It makes negatives positive. So it's two different formulas, switching at 0.",
+    "my": "<strong>\\(|x|\\) ၏ အဓိပ္ပာယ်။</strong> ၎င်းသည် အနုတ်များကို အပေါင်း ဖြစ်စေသည်။ ထို့ကြောင့် 0 တွင် ပြောင်းသော ပုံသေနည်း နှစ်ခု ဖြစ်သည်။"
+  },
+  "a38ac0b57d3c": {
+    "en": "<strong>Split at 0.</strong> Use the right formula on each piece.",
+    "my": "<strong>0 တွင် ခွဲပါ။</strong> အပိုင်းတစ်ခုစီတွင် မှန်ကန်သော ပုံသေနည်းကို သုံးပါ။"
+  },
+  "56427a4c9ea7": {
+    "en": "<strong>Left piece.</strong> \\(\\int-x=-\\frac{x^2}2\\). Top minus bottom.",
+    "my": "<strong>ဘယ် အပိုင်း။</strong> \\(\\int-x=-\\frac{x^2}2\\)။ အပေါ် နုတ် အောက်။"
+  },
+  "3b88fc68e2fc": {
+    "en": "<strong>Right piece.</strong> ",
+    "my": "<strong>ညာ အပိုင်း။</strong> "
+  },
+  "f50a8ff1e163": {
+    "en": "<strong>Add.</strong> ",
+    "my": "<strong>ပေါင်းပါ။</strong> "
+  },
+  "062ab563b5a0": {
+    "en": "<strong>Check with geometry.</strong> \\(y=|x|\\) is a V: two triangles above the axis, \\(\\frac12\\cdot1\\cdot1\\) and \\(\\frac12\\cdot2\\cdot2\\).",
+    "my": "<strong>ဂျီသြမေတြီဖြင့် စစ်ပါ။</strong> \\(y=|x|\\) သည် V ပုံ ဖြစ်သည်— ဝင်ရိုးအထက်ရှိ တြိဂံ နှစ်ခု \\(\\frac12\\cdot1\\cdot1\\) နှင့် \\(\\frac12\\cdot2\\cdot2\\)။"
+  },
+  "76cff0a74ece": {
+    "en": "A particle moves with \\(v(t)=t^2-2t-3\\) m/s. Find (a) the displacement and (b) the total distance travelled on \\(2\\le t\\le4\\).",
+    "my": "အမှုန်တစ်ခုသည် \\(v(t)=t^2-2t-3\\) m/s ဖြင့် ရွေ့လျားသည်။ \\(2\\le t\\le4\\) ပေါ်တွင် (a) displacement နှင့် (b) သွားခဲ့သော စုစုပေါင်း အကွာအဝေးကို ရှာပါ။"
+  },
+  "7fd2ffefc0d9": {
+    "en": "<p>(a) \\(\\int_2^4v\\). (b) \\(v=(t-3)(t+1)\\) changes sign at \\(t=3\\): split there and add absolute values.</p>",
+    "my": "<p>(a) \\(\\int_2^4v\\)။ (b) \\(v=(t-3)(t+1)\\) သည် \\(t=3\\) တွင် လက္ခဏာ ပြောင်းသည်— ထိုနေရာတွင် ခွဲ၍ absolute value များကို ပေါင်းပါ။</p>"
+  },
+  "6f88c47d08f2": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Two questions.</strong> Displacement: net change in position (backwards cancels forwards). Distance: odometer (everything counts).</p>\\[\\displaystyle \\text{disp.}=\\int_2^4v\\,dt,\\qquad\\text{dist.}=\\int_2^4|v|\\,dt\\]<p><strong>Step 2. Antiderivative.</strong> </p>\\[\\displaystyle s(t)=\\frac{t^3}3-t^2-3t\\]<p><strong>Step 3. Values you'll need.</strong> Compute \\(s\\) at 2, 3 and 4.</p>\\[\\displaystyle s(2)=\\tfrac83-4-6=-\\tfrac{22}3,\\quad s(3)=9-9-9=-9,\\quad s(4)=\\tfrac{64}3-16-12=-\\tfrac{20}3\\]<p><strong>Step 4. (a) Displacement.</strong> </p>\\[\\displaystyle s(4)-s(2)=-\\tfrac{20}3-\\Big(-\\tfrac{22}3\\Big)=\\tfrac23\\text{ m}\\]<p><strong>Step 5. Where does it turn around?</strong> Factor: numbers multiplying to \\(-3\\), adding to \\(-2\\). Only \\(t=3\\) is in \\([2,4]\\).</p>\\[\\displaystyle v=t^2-2t-3=(t-3)(t+1)=0\\ \\Rightarrow\\ t=3\\]<p><strong>Step 6. Sign of \\(v\\).</strong> Test \\(t=2.5\\): \\((-)(+)=-\\), backward. Test \\(t=3.5\\): \\((+)(+)=+\\), forward.</p>\\[\\displaystyle v<0\\text{ on }(2,3),\\qquad v>0\\text{ on }(3,4)\\]<p><strong>Step 7. Each piece.</strong> </p>\\[\\displaystyle \\int_2^3v=s(3)-s(2)=-9+\\tfrac{22}3=-\\tfrac53,\\qquad\\int_3^4v=s(4)-s(3)=-\\tfrac{20}3+9=\\tfrac73\\]<p><strong>Step 8. (b) Distance.</strong> Make each piece positive and add.</p>\\[\\displaystyle \\tfrac53+\\tfrac73=\\tfrac{12}3=4\\text{ m}\\]<p><strong>Step 9. Check.</strong> With signs, the pieces give the displacement.</p>\\[\\displaystyle -\\tfrac53+\\tfrac73=\\tfrac23\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{(a) }\\tfrac23\\text{ m}\\)</li><li>\\(\\text{(b) }4\\text{ m}\\)</li></ul><p><strong>The story:</strong> it moves back \\(\\frac53\\) m, then forward \\(\\frac73\\) m: net \\(\\frac23\\) m forward, 4 m total.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. မေးခွန်း နှစ်ခု။</strong> displacement— တည်နေရာ၏ net ပြောင်းလဲမှု (နောက်ပြန်သည် ရှေ့သွားကို ချေသည်)။ အကွာအဝေး— odometer (အားလုံး ထည့်တွက်သည်)။</p>\\[\\displaystyle \\text{disp.}=\\int_2^4v\\,dt,\\qquad\\text{dist.}=\\int_2^4|v|\\,dt\\]<p><strong>အဆင့် 2. antiderivative (ပြောင်းပြန် derivative) ။</strong> </p>\\[\\displaystyle s(t)=\\frac{t^3}3-t^2-3t\\]<p><strong>အဆင့် 3. လိုအပ်မည့် တန်ဖိုးများ။</strong> 2၊ 3 နှင့် 4 တွင် \\(s\\) ကို တွက်ပါ။</p>\\[\\displaystyle s(2)=\\tfrac83-4-6=-\\tfrac{22}3,\\quad s(3)=9-9-9=-9,\\quad s(4)=\\tfrac{64}3-16-12=-\\tfrac{20}3\\]<p><strong>အဆင့် 4. (a) displacement။</strong> </p>\\[\\displaystyle s(4)-s(2)=-\\tfrac{20}3-\\Big(-\\tfrac{22}3\\Big)=\\tfrac23\\text{ m}\\]<p><strong>အဆင့် 5. ဘယ်မှာ လှည့်ပြန်သလဲ။</strong> factor ခွဲပါ— မြှောက်လျှင် \\(-3\\)၊ ပေါင်းလျှင် \\(-2\\) ရသော ကိန်းများ။ \\(t=3\\) တစ်ခုတည်းသာ \\([2,4]\\) အတွင်း ရှိသည်။</p>\\[\\displaystyle v=t^2-2t-3=(t-3)(t+1)=0\\ \\Rightarrow\\ t=3\\]<p><strong>အဆင့် 6. \\(v\\) ၏ လက္ခဏာ။</strong> \\(t=2.5\\) ကို စမ်းပါ— \\((-)(+)=-\\)၊ နောက်ပြန်။ \\(t=3.5\\) ကို စမ်းပါ— \\((+)(+)=+\\)၊ ရှေ့သို့။</p>\\[\\displaystyle v<0\\text{ on }(2,3),\\qquad v>0\\text{ on }(3,4)\\]<p><strong>အဆင့် 7. အပိုင်းတစ်ခုစီ။</strong> </p>\\[\\displaystyle \\int_2^3v=s(3)-s(2)=-9+\\tfrac{22}3=-\\tfrac53,\\qquad\\int_3^4v=s(4)-s(3)=-\\tfrac{20}3+9=\\tfrac73\\]<p><strong>အဆင့် 8. (b) အကွာအဝေး။</strong> အပိုင်းတစ်ခုစီကို အပေါင်း ဖြစ်စေ၍ ပေါင်းပါ။</p>\\[\\displaystyle \\tfrac53+\\tfrac73=\\tfrac{12}3=4\\text{ m}\\]<p><strong>အဆင့် 9. စစ်ပါ။</strong> လက္ခဏာများဖြင့် အပိုင်းများက displacement ကို ပေးသည်။</p>\\[\\displaystyle -\\tfrac53+\\tfrac73=\\tfrac23\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{(a) }\\tfrac23\\text{ m}\\)</li><li>\\(\\text{(b) }4\\text{ m}\\)</li></ul><p><strong>ဇာတ်လမ်း—</strong> \\(\\frac53\\) m နောက်ပြန် ရွေ့ပြီး \\(\\frac73\\) m ရှေ့သို့ ရွေ့သည်— net \\(\\frac23\\) m ရှေ့သို့၊ စုစုပေါင်း 4 m။</p></div>"
+  },
+  "893cbe6caec3": {
+    "en": "<p>\\(F=\\frac{t^3}3-t^2-3t\\). Displacement \\(F(4)-F(2)=\\frac23\\). \\(\\int_2^3v=-\\frac53\\), \\(\\int_3^4v=\\frac73\\), so the distance is \\(\\frac53+\\frac73=4\\).</p><p class=\"ans\">(a) \\(\\tfrac23\\) m (b) \\(4\\) m</p>",
+    "my": "<p>\\(F=\\frac{t^3}3-t^2-3t\\)။ displacement \\(F(4)-F(2)=\\frac23\\)။ \\(\\int_2^3v=-\\frac53\\)၊ \\(\\int_3^4v=\\frac73\\)၊ ထို့ကြောင့် အကွာအဝေးသည် \\(\\frac53+\\frac73=4\\) ဖြစ်သည်။</p><p class=\"ans\">(a) \\(\\tfrac23\\) m (b) \\(4\\) m</p>"
+  },
+  "324d8e9d5839": {
+    "en": "<strong>Two questions.</strong> Displacement: net change in position (backwards cancels forwards). Distance: odometer (everything counts).",
+    "my": "<strong>မေးခွန်း နှစ်ခု။</strong> displacement— တည်နေရာ၏ net ပြောင်းလဲမှု (နောက်ပြန်သည် ရှေ့သွားကို ချေသည်)။ အကွာအဝေး— odometer (အားလုံး ထည့်တွက်သည်)။"
+  },
+  "9923d99fc44c": {
+    "en": "<strong>Antiderivative.</strong> ",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> "
+  },
+  "08947592f07f": {
+    "en": "<strong>Values you'll need.</strong> Compute \\(s\\) at 2, 3 and 4.",
+    "my": "<strong>လိုအပ်မည့် တန်ဖိုးများ။</strong> 2၊ 3 နှင့် 4 တွင် \\(s\\) ကို တွက်ပါ။"
+  },
+  "1bf8bebbdd20": {
+    "en": "<strong>(a) Displacement.</strong> ",
+    "my": "<strong>(a) displacement။</strong> "
+  },
+  "119cfb46c133": {
+    "en": "<strong>Where does it turn around?</strong> Factor: numbers multiplying to \\(-3\\), adding to \\(-2\\). Only \\(t=3\\) is in \\([2,4]\\).",
+    "my": "<strong>ဘယ်မှာ လှည့်ပြန်သလဲ။</strong> factor ခွဲပါ— မြှောက်လျှင် \\(-3\\)၊ ပေါင်းလျှင် \\(-2\\) ရသော ကိန်းများ။ \\(t=3\\) တစ်ခုတည်းသာ \\([2,4]\\) အတွင်း ရှိသည်။"
+  },
+  "365eeb1446a9": {
+    "en": "<strong>Sign of \\(v\\).</strong> Test \\(t=2.5\\): \\((-)(+)=-\\), backward. Test \\(t=3.5\\): \\((+)(+)=+\\), forward.",
+    "my": "<strong>\\(v\\) ၏ လက္ခဏာ။</strong> \\(t=2.5\\) ကို စမ်းပါ— \\((-)(+)=-\\)၊ နောက်ပြန်။ \\(t=3.5\\) ကို စမ်းပါ— \\((+)(+)=+\\)၊ ရှေ့သို့။"
+  },
+  "c661fd9d88c5": {
+    "en": "<strong>Each piece.</strong> ",
+    "my": "<strong>အပိုင်းတစ်ခုစီ။</strong> "
+  },
+  "e6192efc8862": {
+    "en": "<strong>(b) Distance.</strong> Make each piece positive and add.",
+    "my": "<strong>(b) အကွာအဝေး။</strong> အပိုင်းတစ်ခုစီကို အပေါင်း ဖြစ်စေ၍ ပေါင်းပါ။"
+  },
+  "80ba7bad21bf": {
+    "en": "<strong>Check.</strong> With signs, the pieces give the displacement.",
+    "my": "<strong>စစ်ပါ။</strong> လက္ခဏာများဖြင့် အပိုင်းများက displacement ကို ပေးသည်။"
+  },
+  "077e1074dd21": {
+    "en": "Water flows into a tank at \\(r(t)=100-4t\\) liters per minute for \\(0\\le t\\le10\\). How much water enters the tank?",
+    "my": "ရေသည် \\(0\\le t\\le10\\) အတွင်း တစ်မိနစ်လျှင် \\(r(t)=100-4t\\) လီတာ နှုန်းဖြင့် ကန်ထဲသို့ စီးဝင်သည်။ ကန်ထဲသို့ ရေ ဘယ်လောက် ဝင်သနည်း။"
+  },
+  "fb4cc768af24": {
+    "en": "<p>Net change theorem: the integral of a rate is the total change. \\(\\int_0^{10}(100-4t)\\,dt\\).</p>",
+    "my": "<p>net change theorem— နှုန်း၏ integral (ဧရိယာ ပေါင်းလဒ်) သည် စုစုပေါင်း ပြောင်းလဲမှု ဖြစ်သည်။ \\(\\int_0^{10}(100-4t)\\,dt\\)။</p>"
+  },
+  "f7af0e5e442a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Net change theorem.</strong> If \\(r(t)\\) is a rate (liters per minute), integrating it over time gives the total amount (liters).</p>\\[\\displaystyle \\text{amount}=\\int_a^br(t)\\,dt\\]<p><strong>Step 2. Units check.</strong> L/min times min = L.</p>\\[\\displaystyle \\frac{\\text{L}}{\\text{min}}\\cdot\\text{min}=\\text{L}\\]<p><strong>Step 3. Antiderivative.</strong> \\(100\\to100t\\), \\(-4t\\to-2t^2\\).</p>\\[\\displaystyle \\int(100-4t)\\,dt=100t-2t^2\\]<p><strong>Step 4. Top minus bottom.</strong> </p>\\[\\displaystyle \\Big[100t-2t^2\\Big]_0^{10}=(1000-200)-0=800\\]<p><strong>Step 5. Answer.</strong> The rate is positive the whole time (\\(100-4t\\ge60\\)), so water only flows in.</p>\\[\\displaystyle 800\\text{ L}\\]<p><strong>What you found:</strong></p><ul><li>\\(800\\text{ L}\\)</li></ul><p><strong>Check with geometry:</strong> the rate graph is a trapezoid with sides 100 and 60, width 10: \\(\\frac{100+60}2\\cdot10=800\\ \\checkmark\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. net change theorem။</strong> \\(r(t)\\) သည် နှုန်း (တစ်မိနစ်လျှင် လီတာ) ဖြစ်လျှင် အချိန်ပေါ်တွင် integrate လုပ်ခြင်းက စုစုပေါင်း ပမာဏ (လီတာ) ကို ပေးသည်။</p>\\[\\displaystyle \\text{amount}=\\int_a^br(t)\\,dt\\]<p><strong>အဆင့် 2. ယူနစ် စစ်ဆေးချက်။</strong> L/min × min = L။</p>\\[\\displaystyle \\frac{\\text{L}}{\\text{min}}\\cdot\\text{min}=\\text{L}\\]<p><strong>အဆင့် 3. antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(100\\to100t\\)၊ \\(-4t\\to-2t^2\\)။</p>\\[\\displaystyle \\int(100-4t)\\,dt=100t-2t^2\\]<p><strong>အဆင့် 4. အပေါ် နုတ် အောက်။</strong> </p>\\[\\displaystyle \\Big[100t-2t^2\\Big]_0^{10}=(1000-200)-0=800\\]<p><strong>အဆင့် 5. အဖြေ။</strong> နှုန်းသည် အချိန်တိုင်း အပေါင်း (\\(100-4t\\ge60\\)) ဖြစ်သဖြင့် ရေသည် ဝင်ရုံသာ။</p>\\[\\displaystyle 800\\text{ L}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(800\\text{ L}\\)</li></ul><p><strong>ဂျီသြမေတြီဖြင့် စစ်ပါ—</strong> နှုန်း ဂရပ်သည် အနား 100 နှင့် 60၊ အနံ 10 ရှိသော trapezoid ဖြစ်သည်— \\(\\frac{100+60}2\\cdot10=800\\ \\checkmark\\)။</p></div>"
+  },
+  "e1ddeac9fdc9": {
+    "en": "<strong>Net change theorem.</strong> If \\(r(t)\\) is a rate (liters per minute), integrating it over time gives the total amount (liters).",
+    "my": "<strong>net change theorem။</strong> \\(r(t)\\) သည် နှုန်း (တစ်မိနစ်လျှင် လီတာ) ဖြစ်လျှင် အချိန်ပေါ်တွင် integrate လုပ်ခြင်းက စုစုပေါင်း ပမာဏ (လီတာ) ကို ပေးသည်။"
+  },
+  "f40405b948ad": {
+    "en": "<strong>Units check.</strong> L/min times min = L.",
+    "my": "<strong>ယူနစ် စစ်ဆေးချက်။</strong> L/min × min = L။"
+  },
+  "dbb3f86137a4": {
+    "en": "<strong>Antiderivative.</strong> \\(100\\to100t\\), \\(-4t\\to-2t^2\\).",
+    "my": "<strong>antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(100\\to100t\\)၊ \\(-4t\\to-2t^2\\)။"
+  },
+  "173ccac2e046": {
+    "en": "<strong>Top minus bottom.</strong> ",
+    "my": "<strong>အပေါ် နုတ် အောက်။</strong> "
+  },
+  "0efc2020aaee": {
+    "en": "<strong>Answer.</strong> The rate is positive the whole time (\\(100-4t\\ge60\\)), so water only flows in.",
+    "my": "<strong>အဖြေ။</strong> နှုန်းသည် အချိန်တိုင်း အပေါင်း (\\(100-4t\\ge60\\)) ဖြစ်သဖြင့် ရေသည် ဝင်ရုံသာ။"
+  },
+  "9ca32a801511": {
+    "en": "Distance = displacement",
+    "my": "အကွာအဝေး = displacement"
+  },
+  "76c178d12b78": {
+    "en": "<p>Only when \\(v\\) never changes sign. Find where \\(v=0\\) first.</p>",
+    "my": "<p>\\(v\\) သည် လက္ခဏာ ဘယ်တော့မှ မပြောင်းမှသာ။ \\(v=0\\) ဖြစ်သည့်နေရာကို အရင် ရှာပါ။</p>"
   }
 }

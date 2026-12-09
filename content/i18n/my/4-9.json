@@ -6,5 +6,417 @@
   "01238c835c10": {
     "en": "Traps",
     "my": "သတိထားရမည့် အမှားများ"
+  },
+  "a1d40e41e289": {
+    "en": "Antiderivatives",
+    "my": "antiderivative (ပြောင်းပြန် derivative) များ"
+  },
+  "bfaf5855caf0": {
+    "en": "Run the derivative rules backwards, add +C, and use initial conditions to find C.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) စည်းမျဉ်းများကို ပြောင်းပြန် လုပ်၍ +C ထည့်ပြီး C ကို ရှာရန် initial condition များကို သုံးပါ။"
+  },
+  "a6fbf2e51111": {
+    "en": "<p>An <strong>antiderivative</strong> of \\(f\\) is a function \\(F\\) with \\(F'=f\\). There are infinitely many, all differing by a constant, so the <em>general</em> antiderivative always ends in \\(+C\\). Check every answer by differentiating it.</p>",
+    "my": "<p>\\(f\\) ၏ <strong>antiderivative (ပြောင်းပြန် derivative)</strong> ဆိုသည်မှာ \\(F'=f\\) ဖြစ်သော function (ဖန်ရှင်) \\(F\\) ဖြစ်သည်။ အကန့်အသတ်မရှိ များပြားပြီး အားလုံး ကိန်းသေ တစ်ခုစီ ကွာသဖြင့် <em>ယေဘုယျ</em> antiderivative သည် \\(+C\\) ဖြင့် အမြဲ ဆုံးသည်။ အဖြေတိုင်းကို differentiate လုပ်၍ စစ်ပါ။</p>"
+  },
+  "77384e7c3ad4": {
+    "en": "<span class=\"tag\">Power rule backwards</span>\\[\\int x^n\\,dx\\to\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p class=\"note\">Add 1 to the power, divide by the new power.</p>",
+    "my": "<span class=\"tag\">power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်</span>\\[\\int x^n\\,dx\\to\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p class=\"note\">ထပ်ကိန်းကို 1 ပေါင်းပြီး ထပ်ကိန်း အသစ်ဖြင့် စားပါ။</p>"
+  },
+  "f4be9598d651": {
+    "en": "<span class=\"tag\">The \\(n=-1\\) case</span><p>\\(\\frac1x\\to\\ln|x|+C\\)</p>",
+    "my": "<span class=\"tag\">\\(n=-1\\) အခြေအနေ</span><p>\\(\\frac1x\\to\\ln|x|+C\\)</p>"
+  },
+  "366274d3bcfc": {
+    "en": "<span class=\"tag\">Exponentials and trig</span><p>\\(e^x\\to e^x\\) · \\(\\cos x\\to\\sin x\\) · \\(\\sin x\\to-\\cos x\\) · \\(\\sec^2x\\to\\tan x\\) · \\(\\sec x\\tan x\\to\\sec x\\)</p>",
+    "my": "<span class=\"tag\">exponential နှင့် trig</span><p>\\(e^x\\to e^x\\) · \\(\\cos x\\to\\sin x\\) · \\(\\sin x\\to-\\cos x\\) · \\(\\sec^2x\\to\\tan x\\) · \\(\\sec x\\tan x\\to\\sec x\\)</p>"
+  },
+  "c6ce9e563884": {
+    "en": "<span class=\"tag\">Inverse trig and hyperbolic</span><p>\\(\\frac1{1+x^2}\\to\\tan^{-1}x\\) · \\(\\frac1{\\sqrt{1-x^2}}\\to\\sin^{-1}x\\) · \\(\\cosh x\\to\\sinh x\\) · \\(\\sinh x\\to\\cosh x\\)</p>",
+    "my": "<span class=\"tag\">inverse trig နှင့် hyperbolic</span><p>\\(\\frac1{1+x^2}\\to\\tan^{-1}x\\) · \\(\\frac1{\\sqrt{1-x^2}}\\to\\sin^{-1}x\\) · \\(\\cosh x\\to\\sinh x\\) · \\(\\sinh x\\to\\cosh x\\)</p>"
+  },
+  "1016e4cfda9b": {
+    "en": "<span class=\"tag\">Initial value problem</span><p>Find the general antiderivative with \\(+C\\), then plug in the given point to solve for \\(C\\). Given \\(f''\\)? Antidifferentiate twice: you get \\(C\\) and \\(D\\).</p>",
+    "my": "<span class=\"tag\">initial value problem</span><p>\\(+C\\) ပါသော ယေဘုယျ antiderivative (ပြောင်းပြန် derivative) ကို ရှာပြီး \\(C\\) ကို ဖြေရှင်းရန် ပေးထားသော အမှတ်ကို အစားသွင်းပါ။ \\(f''\\) ပေးထားသလား။ နှစ်ကြိမ် antidifferentiate လုပ်ပါ— \\(C\\) နှင့် \\(D\\) ရမည်။</p>"
+  },
+  "ca7ad7550f67": {
+    "en": "<span class=\"tag\">Motion</span><p>\\(a(t)\\to v(t)\\to s(t)\\). Use \\(v(0)\\) for the first constant and \\(s(0)\\) for the second.</p>",
+    "my": "<span class=\"tag\">ရွေ့လျားမှု</span><p>\\(a(t)\\to v(t)\\to s(t)\\)။ ပထမ ကိန်းသေအတွက် \\(v(0)\\) နှင့် ဒုတိယအတွက် \\(s(0)\\) ကို သုံးပါ။</p>"
+  },
+  "53cb8a6c1109": {
+    "en": "Every curve \\(F(x)=0.6x^2+C\\) shares the exact same tangent slope at any \\(x\\); an initial condition like \\(F(0)=2\\) pins down the single curve \\(C=2\\).",
+    "my": "မျဉ်းကွေး \\(F(x)=0.6x^2+C\\) တိုင်းသည် မည်သည့် \\(x\\) တွင်မဆို tangent (ထိမျဉ်း) slope (လျှောစောက်) အတိအကျ တူသည်။ \\(F(0)=2\\) ကဲ့သို့ initial condition က မျဉ်းကွေး တစ်ခုတည်း \\(C=2\\) ကို သတ်မှတ်ပေးသည်။"
+  },
+  "5bc846b2caf3": {
+    "en": "Find the most general antiderivative of \\(f(x)=4x^3-6x+2\\).",
+    "my": "\\(f(x)=4x^3-6x+2\\) ၏ အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "616689715e6f": {
+    "en": "<p>Power rule backwards on each term: add 1 to the exponent, divide by the new exponent. A constant \\(k\\) becomes \\(kx\\).</p>",
+    "my": "<p>term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်— ထပ်ကိန်းကို 1 ပေါင်းပြီး ထပ်ကိန်း အသစ်ဖြင့် စားပါ။ ကိန်းသေ \\(k\\) သည် \\(kx\\) ဖြစ်လာသည်။</p>"
+  },
+  "13d786672d2e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> An antiderivative \\(F\\) is a function whose derivative is \\(f\\). Work one term at a time.</p>\\[\\displaystyle F'(x)=f(x)=4x^3-6x+2\\]<p><strong>Step 2. Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\".</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>Step 3. First term.</strong> \\(3+1=4\\); divide by 4. The 4s cancel.</p>\\[\\displaystyle \\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4\\]<p><strong>Step 4. Second term.</strong> \\(x=x^1\\): \\(1+1=2\\); divide by 2.</p>\\[\\displaystyle \\int-6x\\,dx=-6\\cdot\\frac{x^2}{2}=-3x^2\\]<p><strong>Step 5. Constant term.</strong> A constant is \\(2x^0\\): \\(0+1=1\\), so it becomes \\(2x\\). (Check: \\((2x)'=2\\).)</p>\\[\\displaystyle \\int2\\,dx=2x\\]<p><strong>Step 6. Put it together with \\(+C\\).</strong> One \\(+C\\) for the whole thing.</p>\\[\\displaystyle F(x)=x^4-3x^2+2x+C\\]<p><strong>Step 7. Check by differentiating.</strong> You should get \\(f\\) back.</p>\\[\\displaystyle F'(x)=4x^3-6x+2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=x^4-3x^2+2x+C\\)</li></ul><p><strong>\"Most general\"</strong> means: include \\(+C\\). Every constant has derivative 0, so \\(F+C\\) works for every \\(C\\).</p><p><strong>Common mistakes:</strong> \\(\\int2\\,dx=2x\\), not 0 or 2. Forgetting \\(+C\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> antiderivative (ပြောင်းပြန် derivative) \\(F\\) ဆိုသည်မှာ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(f\\) ဖြစ်သော function (ဖန်ရှင်) ဖြစ်သည်။ term တစ်ခုချင်း လုပ်ပါ။</p>\\[\\displaystyle F'(x)=f(x)=4x^3-6x+2\\]<p><strong>အဆင့် 2. power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်။</strong> <em>ထပ်ကိန်းကို 1 ပေါင်းပြီး ထပ်ကိန်း အသစ်ဖြင့် စားပါ။</em> ၎င်းသည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၏ \"ရှေ့ချ၍ 1 နုတ်\" ကို ပြန်ဖြေသည်။</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>အဆင့် 3. ပထမ term။</strong> \\(3+1=4\\)၊ 4 ဖြင့် စားပါ။ 4 များ ချေပျက်သည်။</p>\\[\\displaystyle \\int4x^3\\,dx=4\\cdot\\frac{x^4}{4}=x^4\\]<p><strong>အဆင့် 4. ဒုတိယ term။</strong> \\(x=x^1\\)— \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။</p>\\[\\displaystyle \\int-6x\\,dx=-6\\cdot\\frac{x^2}{2}=-3x^2\\]<p><strong>အဆင့် 5. ကိန်းသေ term။</strong> ကိန်းသေသည် \\(2x^0\\) ဖြစ်သည်— \\(0+1=1\\)၊ ထို့ကြောင့် \\(2x\\) ဖြစ်လာသည်။ (စစ်ပါ— \\((2x)'=2\\)။)</p>\\[\\displaystyle \\int2\\,dx=2x\\]<p><strong>အဆင့် 6. \\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> တစ်ခုလုံးအတွက် \\(+C\\) တစ်ခု။</p>\\[\\displaystyle F(x)=x^4-3x^2+2x+C\\]<p><strong>အဆင့် 7. differentiate လုပ်၍ စစ်ပါ။</strong> \\(f\\) ပြန်ရသင့်သည်။</p>\\[\\displaystyle F'(x)=4x^3-6x+2\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F(x)=x^4-3x^2+2x+C\\)</li></ul><p><strong>\"အယေဘုယျဆုံး\"</strong> ဆိုသည်မှာ \\(+C\\) ထည့်ရန် ဖြစ်သည်။ ကိန်းသေတိုင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သဖြင့် \\(F+C\\) သည် \\(C\\) တိုင်းအတွက် အလုပ်ဖြစ်သည်။</p><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\int2\\,dx=2x\\)၊ 0 သို့မဟုတ် 2 မဟုတ်ပါ။ \\(+C\\) ကို မေ့ခြင်း။</p></div>"
+  },
+  "432dc59625aa": {
+    "en": "<strong>The idea.</strong> An antiderivative \\(F\\) is a function whose derivative is \\(f\\). Work one term at a time.",
+    "my": "<strong>အယူအဆ။</strong> antiderivative (ပြောင်းပြန် derivative) \\(F\\) ဆိုသည်မှာ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် \\(f\\) ဖြစ်သော function (ဖန်ရှင်) ဖြစ်သည်။ term တစ်ခုချင်း လုပ်ပါ။"
+  },
+  "0e4a85bb4d47": {
+    "en": "<strong>Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\".",
+    "my": "<strong>power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်။</strong> <em>ထပ်ကိန်းကို 1 ပေါင်းပြီး ထပ်ကိန်း အသစ်ဖြင့် စားပါ။</em> ၎င်းသည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၏ \"ရှေ့ချ၍ 1 နုတ်\" ကို ပြန်ဖြေသည်။"
+  },
+  "6ba822a84034": {
+    "en": "<strong>First term.</strong> \\(3+1=4\\); divide by 4. The 4s cancel.",
+    "my": "<strong>ပထမ term။</strong> \\(3+1=4\\)၊ 4 ဖြင့် စားပါ။ 4 များ ချေပျက်သည်။"
+  },
+  "cb83340b2d6a": {
+    "en": "<strong>Second term.</strong> \\(x=x^1\\): \\(1+1=2\\); divide by 2.",
+    "my": "<strong>ဒုတိယ term။</strong> \\(x=x^1\\)— \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။"
+  },
+  "685f9b04fcfa": {
+    "en": "<strong>Constant term.</strong> A constant is \\(2x^0\\): \\(0+1=1\\), so it becomes \\(2x\\). (Check: \\((2x)'=2\\).)",
+    "my": "<strong>ကိန်းသေ term။</strong> ကိန်းသေသည် \\(2x^0\\) ဖြစ်သည်— \\(0+1=1\\)၊ ထို့ကြောင့် \\(2x\\) ဖြစ်လာသည်။ (စစ်ပါ— \\((2x)'=2\\)။)"
+  },
+  "948b019d4806": {
+    "en": "<strong>Put it together with \\(+C\\).</strong> One \\(+C\\) for the whole thing.",
+    "my": "<strong>\\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> တစ်ခုလုံးအတွက် \\(+C\\) တစ်ခု။"
+  },
+  "b12e1c56e391": {
+    "en": "<strong>Check by differentiating.</strong> You should get \\(f\\) back.",
+    "my": "<strong>differentiate လုပ်၍ စစ်ပါ။</strong> \\(f\\) ပြန်ရသင့်သည်။"
+  },
+  "5aca2aaba356": {
+    "en": "Find the most general antiderivative of \\(f(x)=\\sqrt x+\\dfrac1x\\).",
+    "my": "\\(f(x)=\\sqrt x+\\dfrac1x\\) ၏ အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "8c419a6d00ec": {
+    "en": "<p>\\(\\sqrt x=x^{1/2}\\): power rule. \\(\\frac1x\\) is the one exception: its antiderivative is \\(\\ln|x|\\).</p>",
+    "my": "<p>\\(\\sqrt x=x^{1/2}\\)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ \\(\\frac1x\\) သည် တစ်ခုတည်းသော ခြွင်းချက် ဖြစ်သည်— ၎င်း၏ antiderivative (ပြောင်းပြန် derivative) သည် \\(\\ln|x|\\) ဖြစ်သည်။</p>"
+  },
+  "2e1f2a122d38": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\) and \\(\\frac1x=x^{-1}\\).</p>\\[\\displaystyle f(x)=x^{1/2}+x^{-1}\\]<p><strong>Step 2. Power rule backwards.</strong> <em>Add 1 to the exponent, divide by the new exponent.</em> It undoes the derivative's \"bring down, subtract 1\".</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>Step 3. First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).</p>\\[\\displaystyle \\int x^{1/2}\\,dx=\\frac{x^{3/2}}{3/2}=\\frac23x^{3/2}\\]<p><strong>Step 4. Second term: the exception.</strong> For \\(x^{-1}\\), adding 1 gives \\(x^0\\) and you'd divide by 0. So \\(\\frac1x\\) has its own rule, because \\((\\ln|x|)'=\\frac1x\\). The absolute value lets it work for negative \\(x\\) too.</p>\\[\\displaystyle \\int\\frac1x\\,dx=\\ln|x|\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\]<p><strong>Step 6. Check by differentiating.</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\).</p>\\[\\displaystyle F'(x)=x^{1/2}+\\frac1x=\\sqrt x+\\frac1x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\)</li></ul><p><strong>\"Most general\"</strong> means: include \\(+C\\). Every constant has derivative 0, so \\(F+C\\) works for every \\(C\\).</p><p><strong>Common mistakes:</strong> using the power rule on \\(\\frac1x\\) (you'd get \\(\\frac{x^0}0\\)). Writing \\(\\frac32x^{3/2}\\): you divide by \\(\\frac32\\), which gives \\(\\frac23\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> \\(\\sqrt x=x^{1/2}\\) နှင့် \\(\\frac1x=x^{-1}\\)။</p>\\[\\displaystyle f(x)=x^{1/2}+x^{-1}\\]<p><strong>အဆင့် 2. power rule (ထပ်ကိန်း စည်းမျဉ်း) ပြောင်းပြန်။</strong> <em>ထပ်ကိန်းကို 1 ပေါင်းပြီး ထပ်ကိန်း အသစ်ဖြင့် စားပါ။</em> ၎င်းသည် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၏ \"ရှေ့ချ၍ 1 နုတ်\" ကို ပြန်ဖြေသည်။</p>\\[\\displaystyle \\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\quad(n\\ne-1)\\]<p><strong>အဆင့် 3. ပထမ term။</strong> \\(\\frac12+1=\\frac32\\)။ \\(\\frac32\\) ဖြင့် စားခြင်းသည် \\(\\frac23\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။</p>\\[\\displaystyle \\int x^{1/2}\\,dx=\\frac{x^{3/2}}{3/2}=\\frac23x^{3/2}\\]<p><strong>အဆင့် 4. ဒုတိယ term— ခြွင်းချက်။</strong> \\(x^{-1}\\) အတွက် 1 ပေါင်းလျှင် \\(x^0\\) ရပြီး 0 ဖြင့် စားရမည်။ ထို့ကြောင့် \\((\\ln|x|)'=\\frac1x\\) ဖြစ်သောကြောင့် \\(\\frac1x\\) တွင် ကိုယ်ပိုင် စည်းမျဉ်း ရှိသည်။ absolute value က အနုတ် \\(x\\) အတွက်ပါ အလုပ်ဖြစ်စေသည်။</p>\\[\\displaystyle \\int\\frac1x\\,dx=\\ln|x|\\]<p><strong>အဆင့် 5. \\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> </p>\\[\\displaystyle F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\]<p><strong>အဆင့် 6. differentiate လုပ်၍ စစ်ပါ။</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\)။</p>\\[\\displaystyle F'(x)=x^{1/2}+\\frac1x=\\sqrt x+\\frac1x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\)</li></ul><p><strong>\"အယေဘုယျဆုံး\"</strong> ဆိုသည်မှာ \\(+C\\) ထည့်ရန် ဖြစ်သည်။ ကိန်းသေတိုင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည် 0 ဖြစ်သဖြင့် \\(F+C\\) သည် \\(C\\) တိုင်းအတွက် အလုပ်ဖြစ်သည်။</p><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\frac1x\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ကို သုံးခြင်း (\\(\\frac{x^0}0\\) ရမည်)။ \\(\\frac32x^{3/2}\\) ဟု ရေးခြင်း— \\(\\frac32\\) ဖြင့် စားရပြီး \\(\\frac23\\) ရသည်။</p></div>"
+  },
+  "216c37f7a471": {
+    "en": "<p>\\(x^{1/2}\\to\\frac{x^{3/2}}{3/2}=\\tfrac23x^{3/2}\\), and \\(\\frac1x\\to\\ln|x|\\).</p><p class=\"ans\">\\(F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\)</p>",
+    "my": "<p>\\(x^{1/2}\\to\\frac{x^{3/2}}{3/2}=\\tfrac23x^{3/2}\\) နှင့် \\(\\frac1x\\to\\ln|x|\\)။</p><p class=\"ans\">\\(F(x)=\\tfrac23x^{3/2}+\\ln|x|+C\\)</p>"
+  },
+  "1a9274ea0099": {
+    "en": "<strong>Rewrite as powers.</strong> \\(\\sqrt x=x^{1/2}\\) and \\(\\frac1x=x^{-1}\\).",
+    "my": "<strong>ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> \\(\\sqrt x=x^{1/2}\\) နှင့် \\(\\frac1x=x^{-1}\\)။"
+  },
+  "c415555cf2fc": {
+    "en": "<strong>First term.</strong> \\(\\frac12+1=\\frac32\\). Dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).",
+    "my": "<strong>ပထမ term။</strong> \\(\\frac12+1=\\frac32\\)။ \\(\\frac32\\) ဖြင့် စားခြင်းသည် \\(\\frac23\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။"
+  },
+  "e85acb49b73c": {
+    "en": "<strong>Second term: the exception.</strong> For \\(x^{-1}\\), adding 1 gives \\(x^0\\) and you'd divide by 0. So \\(\\frac1x\\) has its own rule, because \\((\\ln|x|)'=\\frac1x\\). The absolute value lets it work for negative \\(x\\) too.",
+    "my": "<strong>ဒုတိယ term— ခြွင်းချက်။</strong> \\(x^{-1}\\) အတွက် 1 ပေါင်းလျှင် \\(x^0\\) ရပြီး 0 ဖြင့် စားရမည်။ ထို့ကြောင့် \\((\\ln|x|)'=\\frac1x\\) ဖြစ်သောကြောင့် \\(\\frac1x\\) တွင် ကိုယ်ပိုင် စည်းမျဉ်း ရှိသည်။ absolute value က အနုတ် \\(x\\) အတွက်ပါ အလုပ်ဖြစ်စေသည်။"
+  },
+  "92847c03a0e5": {
+    "en": "<strong>Put it together with \\(+C\\).</strong> ",
+    "my": "<strong>\\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> "
+  },
+  "753db83e9cb9": {
+    "en": "<strong>Check by differentiating.</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\).",
+    "my": "<strong>differentiate လုပ်၍ စစ်ပါ။</strong> \\(\\tfrac23\\cdot\\tfrac32x^{1/2}=x^{1/2}\\)။"
+  },
+  "77583e0f0dd6": {
+    "en": "Find the most general antiderivative of \\(f(x)=\\dfrac{3}{x^2}-5\\sec^2x\\).",
+    "my": "\\(f(x)=\\dfrac{3}{x^2}-5\\sec^2x\\) ၏ အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "6389d7e3b98b": {
+    "en": "<p>\\(\\frac3{x^2}=3x^{-2}\\): power rule. \\(\\sec^2x\\) is the derivative of \\(\\tan x\\).</p>",
+    "my": "<p>\\(\\frac3{x^2}=3x^{-2}\\)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ။ \\(\\sec^2x\\) သည် \\(\\tan x\\) ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သည်။</p>"
+  },
+  "5c1cb71511d8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Rewrite as powers.</strong> Move \\(x^2\\) up from the bottom: the exponent flips sign.</p>\\[\\displaystyle \\frac3{x^2}=3x^{-2}\\]<p><strong>Step 2. First term.</strong> \\(-2+1=-1\\) (not \\(-3\\)). Divide by \\(-1\\): two negatives... here only one, so the result is negative.</p>\\[\\displaystyle \\int3x^{-2}\\,dx=3\\cdot\\frac{x^{-1}}{-1}=-3x^{-1}=-\\frac3x\\]<p><strong>Step 3. Second term: a trig rule.</strong> Run the derivative table backwards: \\((\\tan x)'=\\sec^2x\\), so \\(\\int\\sec^2x\\,dx=\\tan x\\). Keep the \\(-5\\) in front.</p>\\[\\displaystyle \\int-5\\sec^2x\\,dx=-5\\tan x\\]<p><strong>Step 4. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=-\\frac3x-5\\tan x+C\\]<p><strong>Step 5. Check by differentiating.</strong> \\((-3x^{-1})'=3x^{-2}\\) and \\((-5\\tan x)'=-5\\sec^2x\\).</p>\\[\\displaystyle F'(x)=\\frac3{x^2}-5\\sec^2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=-\\dfrac3x-5\\tan x+C\\)</li></ul><p><strong>Trig antiderivatives to know:</strong> \\(\\int\\cos x=\\sin x\\), \\(\\int\\sin x=-\\cos x\\), \\(\\int\\sec^2x=\\tan x\\), \\(\\int\\sec x\\tan x=\\sec x\\).</p><p><strong>Common mistakes:</strong> \\(-2+1=-1\\), not \\(-3\\). Forgetting that dividing by \\(-1\\) makes the term negative.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> \\(x^2\\) ကို အောက်မှ အပေါ်သို့ ရွှေ့ပါ— ထပ်ကိန်း၏ လက္ခဏာ ပြောင်းသည်။</p>\\[\\displaystyle \\frac3{x^2}=3x^{-2}\\]<p><strong>အဆင့် 2. ပထမ term။</strong> \\(-2+1=-1\\) (\\(-3\\) မဟုတ်)။ \\(-1\\) ဖြင့် စားပါ— ဤနေရာတွင် အနုတ် တစ်ခုတည်း ရှိသဖြင့် ရလဒ်သည် အနုတ် ဖြစ်သည်။</p>\\[\\displaystyle \\int3x^{-2}\\,dx=3\\cdot\\frac{x^{-1}}{-1}=-3x^{-1}=-\\frac3x\\]<p><strong>အဆင့် 3. ဒုတိယ term— trig စည်းမျဉ်း။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဇယားကို ပြောင်းပြန် ဖတ်ပါ— \\((\\tan x)'=\\sec^2x\\)၊ ထို့ကြောင့် \\(\\int\\sec^2x\\,dx=\\tan x\\)။ \\(-5\\) ကို ရှေ့တွင် ထားပါ။</p>\\[\\displaystyle \\int-5\\sec^2x\\,dx=-5\\tan x\\]<p><strong>အဆင့် 4. \\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> </p>\\[\\displaystyle F(x)=-\\frac3x-5\\tan x+C\\]<p><strong>အဆင့် 5. differentiate လုပ်၍ စစ်ပါ။</strong> \\((-3x^{-1})'=3x^{-2}\\) နှင့် \\((-5\\tan x)'=-5\\sec^2x\\)။</p>\\[\\displaystyle F'(x)=\\frac3{x^2}-5\\sec^2x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F(x)=-\\dfrac3x-5\\tan x+C\\)</li></ul><p><strong>သိထားရမည့် trig antiderivative (ပြောင်းပြန် derivative) များ—</strong> \\(\\int\\cos x=\\sin x\\)၊ \\(\\int\\sin x=-\\cos x\\)၊ \\(\\int\\sec^2x=\\tan x\\)၊ \\(\\int\\sec x\\tan x=\\sec x\\)။</p><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(-2+1=-1\\)၊ \\(-3\\) မဟုတ်ပါ။ \\(-1\\) ဖြင့် စားလျှင် term သည် အနုတ် ဖြစ်သွားကြောင်း မေ့ခြင်း။</p></div>"
+  },
+  "5054cc429f09": {
+    "en": "<strong>Rewrite as powers.</strong> Move \\(x^2\\) up from the bottom: the exponent flips sign.",
+    "my": "<strong>ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</strong> \\(x^2\\) ကို အောက်မှ အပေါ်သို့ ရွှေ့ပါ— ထပ်ကိန်း၏ လက္ခဏာ ပြောင်းသည်။"
+  },
+  "c91bd7c8bcd7": {
+    "en": "<strong>First term.</strong> \\(-2+1=-1\\) (not \\(-3\\)). Divide by \\(-1\\): two negatives... here only one, so the result is negative.",
+    "my": "<strong>ပထမ term။</strong> \\(-2+1=-1\\) (\\(-3\\) မဟုတ်)။ \\(-1\\) ဖြင့် စားပါ— ဤနေရာတွင် အနုတ် တစ်ခုတည်း ရှိသဖြင့် ရလဒ်သည် အနုတ် ဖြစ်သည်။"
+  },
+  "2f831f1c5231": {
+    "en": "<strong>Second term: a trig rule.</strong> Run the derivative table backwards: \\((\\tan x)'=\\sec^2x\\), so \\(\\int\\sec^2x\\,dx=\\tan x\\). Keep the \\(-5\\) in front.",
+    "my": "<strong>ဒုတိယ term— trig စည်းမျဉ်း။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဇယားကို ပြောင်းပြန် ဖတ်ပါ— \\((\\tan x)'=\\sec^2x\\)၊ ထို့ကြောင့် \\(\\int\\sec^2x\\,dx=\\tan x\\)။ \\(-5\\) ကို ရှေ့တွင် ထားပါ။"
+  },
+  "04b026f508f5": {
+    "en": "<strong>Check by differentiating.</strong> \\((-3x^{-1})'=3x^{-2}\\) and \\((-5\\tan x)'=-5\\sec^2x\\).",
+    "my": "<strong>differentiate လုပ်၍ စစ်ပါ။</strong> \\((-3x^{-1})'=3x^{-2}\\) နှင့် \\((-5\\tan x)'=-5\\sec^2x\\)။"
+  },
+  "d1bdca3be4ec": {
+    "en": "Find the most general antiderivative of \\(f(x)=\\dfrac{x^2+3x-1}{x}\\).",
+    "my": "\\(f(x)=\\dfrac{x^2+3x-1}{x}\\) ၏ အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "fcebb6bf1e04": {
+    "en": "<p>There's no quotient rule for antiderivatives. Divide each term on top by \\(x\\) first.</p>",
+    "my": "<p>antiderivative (ပြောင်းပြန် derivative) အတွက် quotient rule (စားလဒ် စည်းမျဉ်း) မရှိပါ။ အပေါ်ရှိ term တစ်ခုစီကို \\(x\\) ဖြင့် အရင် စားပါ။</p>"
+  },
+  "bcfe76e1af17": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Split the fraction.</strong> Divide every term on top by the bottom \\(x\\).</p>\\[\\displaystyle \\frac{x^2+3x-1}{x}=\\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x\\]<p><strong>Step 2. First term.</strong> Power rule: \\(1+1=2\\), divide by 2.</p>\\[\\displaystyle \\int x\\,dx=\\frac{x^2}2\\]<p><strong>Step 3. Second term.</strong> A constant \\(k\\) becomes \\(kx\\).</p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>Step 4. Third term: the \\(\\frac1x\\) exception.</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\), with the minus sign kept.</p>\\[\\displaystyle \\int-\\frac1x\\,dx=-\\ln|x|\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=\\frac{x^2}{2}+3x-\\ln|x|+C\\]<p><strong>Step 6. Check by differentiating.</strong> </p>\\[\\displaystyle F'(x)=x+3-\\frac1x=\\frac{x^2+3x-1}{x}\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=\\tfrac{x^2}{2}+3x-\\ln|x|+C\\)</li></ul><p><strong>Common mistakes:</strong> integrating top and bottom separately (not allowed). Using the power rule on \\(\\frac1x\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အပိုင်းကိန်းကို ခွဲပါ။</strong> အပေါ်ရှိ term တိုင်းကို အောက်ပိုင်း \\(x\\) ဖြင့် စားပါ။</p>\\[\\displaystyle \\frac{x^2+3x-1}{x}=\\frac{x^2}{x}+\\frac{3x}{x}-\\frac1x=x+3-\\frac1x\\]<p><strong>အဆင့် 2. ပထမ term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။</p>\\[\\displaystyle \\int x\\,dx=\\frac{x^2}2\\]<p><strong>အဆင့် 3. ဒုတိယ term။</strong> ကိန်းသေ \\(k\\) သည် \\(kx\\) ဖြစ်လာသည်။</p>\\[\\displaystyle \\int3\\,dx=3x\\]<p><strong>အဆင့် 4. တတိယ term— \\(\\frac1x\\) ခြွင်းချက်။</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\)၊ အနုတ် လက္ခဏာကို ထားပါ။</p>\\[\\displaystyle \\int-\\frac1x\\,dx=-\\ln|x|\\]<p><strong>အဆင့် 5. \\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> </p>\\[\\displaystyle F(x)=\\frac{x^2}{2}+3x-\\ln|x|+C\\]<p><strong>အဆင့် 6. differentiate လုပ်၍ စစ်ပါ။</strong> </p>\\[\\displaystyle F'(x)=x+3-\\frac1x=\\frac{x^2+3x-1}{x}\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F(x)=\\tfrac{x^2}{2}+3x-\\ln|x|+C\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> အပေါ်နှင့် အောက်ကို သီးခြားစီ integrate လုပ်ခြင်း (ခွင့်မပြုပါ)။ \\(\\frac1x\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ကို သုံးခြင်း။</p></div>"
+  },
+  "b857aee58e08": {
+    "en": "<strong>Split the fraction.</strong> Divide every term on top by the bottom \\(x\\).",
+    "my": "<strong>အပိုင်းကိန်းကို ခွဲပါ။</strong> အပေါ်ရှိ term တိုင်းကို အောက်ပိုင်း \\(x\\) ဖြင့် စားပါ။"
+  },
+  "e60f31346bdb": {
+    "en": "<strong>First term.</strong> Power rule: \\(1+1=2\\), divide by 2.",
+    "my": "<strong>ပထမ term။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။"
+  },
+  "e385611d3d51": {
+    "en": "<strong>Second term.</strong> A constant \\(k\\) becomes \\(kx\\).",
+    "my": "<strong>ဒုတိယ term။</strong> ကိန်းသေ \\(k\\) သည် \\(kx\\) ဖြစ်လာသည်။"
+  },
+  "19416efb007c": {
+    "en": "<strong>Third term: the \\(\\frac1x\\) exception.</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\), with the minus sign kept.",
+    "my": "<strong>တတိယ term— \\(\\frac1x\\) ခြွင်းချက်။</strong> \\(\\int\\frac1x\\,dx=\\ln|x|\\)၊ အနုတ် လက္ခဏာကို ထားပါ။"
+  },
+  "f2e7fa968782": {
+    "en": "<strong>Check by differentiating.</strong> ",
+    "my": "<strong>differentiate လုပ်၍ စစ်ပါ။</strong> "
+  },
+  "c5abc29aa073": {
+    "en": "Find the most general antiderivative of \\(f(x)=2e^x+\\dfrac{4}{1+x^2}-\\sin x\\).",
+    "my": "\\(f(x)=2e^x+\\dfrac{4}{1+x^2}-\\sin x\\) ၏ အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative) ကို ရှာပါ။"
+  },
+  "14f34724af52": {
+    "en": "<p>Three table rules: \\(\\int e^x=e^x\\), \\(\\int\\frac1{1+x^2}=\\tan^{-1}x\\), \\(\\int\\sin x=-\\cos x\\).</p>",
+    "my": "<p>ဇယား စည်းမျဉ်း သုံးခု— \\(\\int e^x=e^x\\)၊ \\(\\int\\frac1{1+x^2}=\\tan^{-1}x\\)၊ \\(\\int\\sin x=-\\cos x\\)။</p>"
+  },
+  "ac3ebe7db875": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Work term by term.</strong> Each term matches a derivative you already know, read backwards.</p>\\[\\displaystyle f(x)=2e^x+\\frac{4}{1+x^2}-\\sin x\\]<p><strong>Step 2. First term.</strong> \\(e^x\\) is its own derivative, so it's its own antiderivative. Keep the 2.</p>\\[\\displaystyle \\int2e^x\\,dx=2e^x\\]<p><strong>Step 3. Second term.</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\), so the antiderivative is \\(\\tan^{-1}x\\) (arctan). Keep the 4.</p>\\[\\displaystyle \\int\\frac4{1+x^2}\\,dx=4\\tan^{-1}x\\]<p><strong>Step 4. Third term.</strong> \\((\\cos x)'=-\\sin x\\), so \\(\\int-\\sin x\\,dx=\\cos x\\). The minus signs cancel.</p>\\[\\displaystyle \\int-\\sin x\\,dx=\\cos x\\]<p><strong>Step 5. Put it together with \\(+C\\).</strong> </p>\\[\\displaystyle F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\]<p><strong>Step 6. Check by differentiating.</strong> </p>\\[\\displaystyle F'(x)=2e^x+\\frac4{1+x^2}-\\sin x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\)</li></ul><p><strong>Common mistakes:</strong> \\(\\int\\sin x=-\\cos x\\) (negative!), so \\(\\int-\\sin x=+\\cos x\\). Writing \\(\\frac{e^{x+1}}{x+1}\\) for \\(e^x\\): the power rule is for \\(x^n\\), not \\(e^x\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. term တစ်ခုချင်း လုပ်ပါ။</strong> term တစ်ခုစီသည် သင်သိပြီးသား derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ခုကို ပြောင်းပြန် ဖတ်ထားခြင်းနှင့် ကိုက်ညီသည်။</p>\\[\\displaystyle f(x)=2e^x+\\frac{4}{1+x^2}-\\sin x\\]<p><strong>အဆင့် 2. ပထမ term။</strong> \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သဖြင့် ကိုယ်ပိုင် antiderivative (ပြောင်းပြန် derivative) လည်း ဖြစ်သည်။ 2 ကို ထားပါ။</p>\\[\\displaystyle \\int2e^x\\,dx=2e^x\\]<p><strong>အဆင့် 3. ဒုတိယ term။</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\)၊ ထို့ကြောင့် antiderivative (ပြောင်းပြန် derivative) သည် \\(\\tan^{-1}x\\) (arctan) ဖြစ်သည်။ 4 ကို ထားပါ။</p>\\[\\displaystyle \\int\\frac4{1+x^2}\\,dx=4\\tan^{-1}x\\]<p><strong>အဆင့် 4. တတိယ term။</strong> \\((\\cos x)'=-\\sin x\\)၊ ထို့ကြောင့် \\(\\int-\\sin x\\,dx=\\cos x\\)။ အနုတ် လက္ခဏာများ ချေပျက်သည်။</p>\\[\\displaystyle \\int-\\sin x\\,dx=\\cos x\\]<p><strong>အဆင့် 5. \\(+C\\) နှင့်အတူ ပေါင်းပါ။</strong> </p>\\[\\displaystyle F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\]<p><strong>အဆင့် 6. differentiate လုပ်၍ စစ်ပါ။</strong> </p>\\[\\displaystyle F'(x)=2e^x+\\frac4{1+x^2}-\\sin x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(F(x)=2e^x+4\\tan^{-1}x+\\cos x+C\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\int\\sin x=-\\cos x\\) (အနုတ်!)၊ ထို့ကြောင့် \\(\\int-\\sin x=+\\cos x\\)။ \\(e^x\\) အတွက် \\(\\frac{e^{x+1}}{x+1}\\) ဟု ရေးခြင်း— power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် \\(e^x\\) အတွက် မဟုတ်ဘဲ \\(x^n\\) အတွက် ဖြစ်သည်။</p></div>"
+  },
+  "7f2c3aaafdb4": {
+    "en": "<strong>Work term by term.</strong> Each term matches a derivative you already know, read backwards.",
+    "my": "<strong>term တစ်ခုချင်း လုပ်ပါ။</strong> term တစ်ခုစီသည် သင်သိပြီးသား derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) တစ်ခုကို ပြောင်းပြန် ဖတ်ထားခြင်းနှင့် ကိုက်ညီသည်။"
+  },
+  "0770976b5ffc": {
+    "en": "<strong>First term.</strong> \\(e^x\\) is its own derivative, so it's its own antiderivative. Keep the 2.",
+    "my": "<strong>ပထမ term။</strong> \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ဖြစ်သဖြင့် ကိုယ်ပိုင် antiderivative (ပြောင်းပြန် derivative) လည်း ဖြစ်သည်။ 2 ကို ထားပါ။"
+  },
+  "e1bf49a6734b": {
+    "en": "<strong>Second term.</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\), so the antiderivative is \\(\\tan^{-1}x\\) (arctan). Keep the 4.",
+    "my": "<strong>ဒုတိယ term။</strong> \\((\\tan^{-1}x)'=\\frac1{1+x^2}\\)၊ ထို့ကြောင့် antiderivative (ပြောင်းပြန် derivative) သည် \\(\\tan^{-1}x\\) (arctan) ဖြစ်သည်။ 4 ကို ထားပါ။"
+  },
+  "e601796bd08d": {
+    "en": "<strong>Third term.</strong> \\((\\cos x)'=-\\sin x\\), so \\(\\int-\\sin x\\,dx=\\cos x\\). The minus signs cancel.",
+    "my": "<strong>တတိယ term။</strong> \\((\\cos x)'=-\\sin x\\)၊ ထို့ကြောင့် \\(\\int-\\sin x\\,dx=\\cos x\\)။ အနုတ် လက္ခဏာများ ချေပျက်သည်။"
+  },
+  "317ee383d551": {
+    "en": "Find \\(f\\) given \\(f'(x)=6x^2-4x\\) and \\(f(1)=5\\).",
+    "my": "\\(f'(x)=6x^2-4x\\) နှင့် \\(f(1)=5\\) ပေးထားလျှင် \\(f\\) ကို ရှာပါ။"
+  },
+  "0db6d52a23b7": {
+    "en": "<p>Antidifferentiate to get \\(f=2x^3-2x^2+C\\), then plug in \\(x=1\\) and set it equal to 5.</p>",
+    "my": "<p>\\(f=2x^3-2x^2+C\\) ရရန် antidifferentiate လုပ်ပြီး \\(x=1\\) ကို အစားသွင်း၍ 5 နှင့် ညီအောင် ထားပါ။</p>"
+  },
+  "2385b2d33c00": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> You know the slope \\(f'\\) and one point. Antidifferentiate (gets a \\(+C\\)), then the point picks \\(C\\).</p>\\[\\displaystyle f'(x)=6x^2-4x,\\quad f(1)=5\\]<p><strong>Step 2. First term.</strong> \\(2+1=3\\); divide by 3.</p>\\[\\displaystyle \\int6x^2\\,dx=6\\cdot\\frac{x^3}3=2x^3\\]<p><strong>Step 3. Second term.</strong> \\(1+1=2\\); divide by 2.</p>\\[\\displaystyle \\int-4x\\,dx=-4\\cdot\\frac{x^2}2=-2x^2\\]<p><strong>Step 4. General answer.</strong> Don't forget \\(C\\): you need it next.</p>\\[\\displaystyle f(x)=2x^3-2x^2+C\\]<p><strong>Step 5. Use the point.</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\)).</p>\\[\\displaystyle f(1)=2-2+C=C=5\\]<p><strong>Step 6. Final answer.</strong> Check: \\(f(1)=2-2+5=5\\ \\checkmark\\).</p>\\[\\displaystyle f(x)=2x^3-2x^2+5\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=2x^3-2x^2+5\\)</li></ul><p><strong>Why +C matters:</strong> \\(f'\\) only gives the shape. All curves \\(2x^3-2x^2+C\\) are the same shape shifted up or down; the point \\((1,5)\\) picks one.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> slope (လျှောစောက်) \\(f'\\) နှင့် အမှတ် တစ်ခုကို သိသည်။ antidifferentiate လုပ်ပါ (\\(+C\\) ရသည်)၊ ထို့နောက် အမှတ်က \\(C\\) ကို ရွေးပေးသည်။</p>\\[\\displaystyle f'(x)=6x^2-4x,\\quad f(1)=5\\]<p><strong>အဆင့် 2. ပထမ term။</strong> \\(2+1=3\\)၊ 3 ဖြင့် စားပါ။</p>\\[\\displaystyle \\int6x^2\\,dx=6\\cdot\\frac{x^3}3=2x^3\\]<p><strong>အဆင့် 3. ဒုတိယ term။</strong> \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။</p>\\[\\displaystyle \\int-4x\\,dx=-4\\cdot\\frac{x^2}2=-2x^2\\]<p><strong>အဆင့် 4. ယေဘုယျ အဖြေ။</strong> \\(C\\) ကို မမေ့ပါနှင့်— နောက်တစ်ဆင့်တွင် လိုသည်။</p>\\[\\displaystyle f(x)=2x^3-2x^2+C\\]<p><strong>အဆင့် 5. အမှတ်ကို သုံးပါ။</strong> \\(x=1\\) ကို \\(f\\) ထဲ အစားသွင်းပါ (\\(f'\\) ထဲ မဟုတ်)။</p>\\[\\displaystyle f(1)=2-2+C=C=5\\]<p><strong>အဆင့် 6. နောက်ဆုံး အဖြေ။</strong> စစ်ပါ— \\(f(1)=2-2+5=5\\ \\checkmark\\)။</p>\\[\\displaystyle f(x)=2x^3-2x^2+5\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x)=2x^3-2x^2+5\\)</li></ul><p><strong>+C ဘာကြောင့် အရေးကြီးသနည်း—</strong> \\(f'\\) သည် ပုံသဏ္ဌာန်ကိုသာ ပေးသည်။ မျဉ်းကွေး \\(2x^3-2x^2+C\\) အားလုံးသည် အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ထားသော ပုံသဏ္ဌာန် တူတူ ဖြစ်သည်၊ အမှတ် \\((1,5)\\) က တစ်ခုကို ရွေးပေးသည်။</p></div>"
+  },
+  "7fccef775ea5": {
+    "en": "<strong>The idea.</strong> You know the slope \\(f'\\) and one point. Antidifferentiate (gets a \\(+C\\)), then the point picks \\(C\\).",
+    "my": "<strong>အယူအဆ။</strong> slope (လျှောစောက်) \\(f'\\) နှင့် အမှတ် တစ်ခုကို သိသည်။ antidifferentiate လုပ်ပါ (\\(+C\\) ရသည်)၊ ထို့နောက် အမှတ်က \\(C\\) ကို ရွေးပေးသည်။"
+  },
+  "07cc3005a8bd": {
+    "en": "<strong>First term.</strong> \\(2+1=3\\); divide by 3.",
+    "my": "<strong>ပထမ term။</strong> \\(2+1=3\\)၊ 3 ဖြင့် စားပါ။"
+  },
+  "4ef06544b304": {
+    "en": "<strong>Second term.</strong> \\(1+1=2\\); divide by 2.",
+    "my": "<strong>ဒုတိယ term။</strong> \\(1+1=2\\)၊ 2 ဖြင့် စားပါ။"
+  },
+  "a3d89dbc0e0b": {
+    "en": "<strong>General answer.</strong> Don't forget \\(C\\): you need it next.",
+    "my": "<strong>ယေဘုယျ အဖြေ။</strong> \\(C\\) ကို မမေ့ပါနှင့်— နောက်တစ်ဆင့်တွင် လိုသည်။"
+  },
+  "f8fc62bec1b8": {
+    "en": "<strong>Use the point.</strong> Plug \\(x=1\\) into \\(f\\) (not \\(f'\\)).",
+    "my": "<strong>အမှတ်ကို သုံးပါ။</strong> \\(x=1\\) ကို \\(f\\) ထဲ အစားသွင်းပါ (\\(f'\\) ထဲ မဟုတ်)။"
+  },
+  "892381f2ac3d": {
+    "en": "<strong>Final answer.</strong> Check: \\(f(1)=2-2+5=5\\ \\checkmark\\).",
+    "my": "<strong>နောက်ဆုံး အဖြေ။</strong> စစ်ပါ— \\(f(1)=2-2+5=5\\ \\checkmark\\)။"
+  },
+  "178690ff6c16": {
+    "en": "Find \\(f\\) given \\(f''(x)=12x^2+6x\\), \\(f'(0)=1\\) and \\(f(0)=3\\).",
+    "my": "\\(f''(x)=12x^2+6x\\)၊ \\(f'(0)=1\\) နှင့် \\(f(0)=3\\) ပေးထားလျှင် \\(f\\) ကို ရှာပါ။"
+  },
+  "1d4360f99ab7": {
+    "en": "<p>Two steps back: \\(f''\\to f'\\) (constant \\(C\\), use \\(f'(0)=1\\)), then \\(f'\\to f\\) (constant \\(D\\), use \\(f(0)=3\\)).</p>",
+    "my": "<p>နှစ်ဆင့် နောက်ပြန်— \\(f''\\to f'\\) (ကိန်းသေ \\(C\\)၊ \\(f'(0)=1\\) ကို သုံး)၊ ထို့နောက် \\(f'\\to f\\) (ကိန်းသေ \\(D\\)၊ \\(f(0)=3\\) ကို သုံး)။</p>"
+  },
+  "480a81cdbcd6": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The plan.</strong> Going back twice gives two constants, so you need two conditions. Use each one as soon as its constant appears.</p>\\[\\displaystyle f''\\ \\xrightarrow{\\ \\int\\ }\\ f'\\ \\xrightarrow{\\ \\int\\ }\\ f\\]<p><strong>Step 2. First antiderivative.</strong> Power rule on each term.</p>\\[\\displaystyle f'(x)=\\int(12x^2+6x)\\,dx=4x^3+3x^2+C\\]<p><strong>Step 3. Use \\(f'(0)=1\\).</strong> Plug \\(x=0\\) into \\(f'\\): the \\(x\\)-terms vanish.</p>\\[\\displaystyle f'(0)=0+0+C=1\\ \\Rightarrow\\ C=1\\]<p><strong>Step 4. Second antiderivative.</strong> Antidifferentiate \\(f'=4x^3+3x^2+1\\). The constant 1 becomes \\(x\\).</p>\\[\\displaystyle f(x)=x^4+x^3+x+D\\]<p><strong>Step 5. Use \\(f(0)=3\\).</strong> Plug \\(x=0\\) into \\(f\\).</p>\\[\\displaystyle f(0)=0+0+0+D=3\\ \\Rightarrow\\ D=3\\]<p><strong>Step 6. Final answer.</strong> </p>\\[\\displaystyle f(x)=x^4+x^3+x+3\\]<p><strong>Step 7. Check.</strong> Differentiate twice: \\(f'=4x^3+3x^2+1\\), \\(f''=12x^2+6x\\ \\checkmark\\). \\(f'(0)=1\\), \\(f(0)=3\\ \\checkmark\\).</p>\\[\\displaystyle f''(x)=12x^2+6x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=x^4+x^3+x+3\\)</li></ul><p><strong>Common mistakes:</strong> using one \\(C\\) for both steps. Forgetting that \\(C=1\\) becomes \\(x\\) in the second step. Plugging \\(f'(0)\\) into \\(f\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အစီအစဉ်။</strong> နှစ်ကြိမ် နောက်ပြန်သွားလျှင် ကိန်းသေ နှစ်ခု ရသဖြင့် condition နှစ်ခု လိုသည်။ ကိန်းသေ ပေါ်လာသည်နှင့် ချက်ချင်း condition တစ်ခုစီကို သုံးပါ။</p>\\[\\displaystyle f''\\ \\xrightarrow{\\ \\int\\ }\\ f'\\ \\xrightarrow{\\ \\int\\ }\\ f\\]<p><strong>အဆင့် 2. ပထမ antiderivative (ပြောင်းပြန် derivative) ။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle f'(x)=\\int(12x^2+6x)\\,dx=4x^3+3x^2+C\\]<p><strong>အဆင့် 3. \\(f'(0)=1\\) ကို သုံးပါ။</strong> \\(x=0\\) ကို \\(f'\\) ထဲ အစားသွင်းပါ— \\(x\\)-term များ ပျောက်သွားသည်။</p>\\[\\displaystyle f'(0)=0+0+C=1\\ \\Rightarrow\\ C=1\\]<p><strong>အဆင့် 4. ဒုတိယ antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(f'=4x^3+3x^2+1\\) ကို antidifferentiate လုပ်ပါ။ ကိန်းသေ 1 သည် \\(x\\) ဖြစ်လာသည်။</p>\\[\\displaystyle f(x)=x^4+x^3+x+D\\]<p><strong>အဆင့် 5. \\(f(0)=3\\) ကို သုံးပါ။</strong> \\(x=0\\) ကို \\(f\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle f(0)=0+0+0+D=3\\ \\Rightarrow\\ D=3\\]<p><strong>အဆင့် 6. နောက်ဆုံး အဖြေ။</strong> </p>\\[\\displaystyle f(x)=x^4+x^3+x+3\\]<p><strong>အဆင့် 7. စစ်ပါ။</strong> နှစ်ကြိမ် differentiate လုပ်ပါ— \\(f'=4x^3+3x^2+1\\)၊ \\(f''=12x^2+6x\\ \\checkmark\\)။ \\(f'(0)=1\\)၊ \\(f(0)=3\\ \\checkmark\\)။</p>\\[\\displaystyle f''(x)=12x^2+6x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x)=x^4+x^3+x+3\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> အဆင့် နှစ်ဆင့်စလုံးအတွက် \\(C\\) တစ်ခုတည်း သုံးခြင်း။ ဒုတိယ အဆင့်တွင် \\(C=1\\) သည် \\(x\\) ဖြစ်လာကြောင်း မေ့ခြင်း။ \\(f'(0)\\) ကို \\(f\\) ထဲ အစားသွင်းခြင်း။</p></div>"
+  },
+  "0fb9a85c6e28": {
+    "en": "<strong>The plan.</strong> Going back twice gives two constants, so you need two conditions. Use each one as soon as its constant appears.",
+    "my": "<strong>အစီအစဉ်။</strong> နှစ်ကြိမ် နောက်ပြန်သွားလျှင် ကိန်းသေ နှစ်ခု ရသဖြင့် condition နှစ်ခု လိုသည်။ ကိန်းသေ ပေါ်လာသည်နှင့် ချက်ချင်း condition တစ်ခုစီကို သုံးပါ။"
+  },
+  "7ec53716c5e5": {
+    "en": "<strong>First antiderivative.</strong> Power rule on each term.",
+    "my": "<strong>ပထမ antiderivative (ပြောင်းပြန် derivative) ။</strong> term တစ်ခုစီတွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "b853a0ab3153": {
+    "en": "<strong>Use \\(f'(0)=1\\).</strong> Plug \\(x=0\\) into \\(f'\\): the \\(x\\)-terms vanish.",
+    "my": "<strong>\\(f'(0)=1\\) ကို သုံးပါ။</strong> \\(x=0\\) ကို \\(f'\\) ထဲ အစားသွင်းပါ— \\(x\\)-term များ ပျောက်သွားသည်။"
+  },
+  "e406fcfa14e4": {
+    "en": "<strong>Second antiderivative.</strong> Antidifferentiate \\(f'=4x^3+3x^2+1\\). The constant 1 becomes \\(x\\).",
+    "my": "<strong>ဒုတိယ antiderivative (ပြောင်းပြန် derivative) ။</strong> \\(f'=4x^3+3x^2+1\\) ကို antidifferentiate လုပ်ပါ။ ကိန်းသေ 1 သည် \\(x\\) ဖြစ်လာသည်။"
+  },
+  "2600e4987299": {
+    "en": "<strong>Use \\(f(0)=3\\).</strong> Plug \\(x=0\\) into \\(f\\).",
+    "my": "<strong>\\(f(0)=3\\) ကို သုံးပါ။</strong> \\(x=0\\) ကို \\(f\\) ထဲ အစားသွင်းပါ။"
+  },
+  "3002dc968480": {
+    "en": "<strong>Final answer.</strong> ",
+    "my": "<strong>နောက်ဆုံး အဖြေ။</strong> "
+  },
+  "ac17a27d3c53": {
+    "en": "<strong>Check.</strong> Differentiate twice: \\(f'=4x^3+3x^2+1\\), \\(f''=12x^2+6x\\ \\checkmark\\). \\(f'(0)=1\\), \\(f(0)=3\\ \\checkmark\\).",
+    "my": "<strong>စစ်ပါ။</strong> နှစ်ကြိမ် differentiate လုပ်ပါ— \\(f'=4x^3+3x^2+1\\)၊ \\(f''=12x^2+6x\\ \\checkmark\\)။ \\(f'(0)=1\\)၊ \\(f(0)=3\\ \\checkmark\\)။"
+  },
+  "a2c67bf0a364": {
+    "en": "Find \\(f\\) given \\(f'(x)=2\\cos x+\\sec^2x\\) on \\(-\\frac\\pi2<x<\\frac\\pi2\\), and \\(f(\\frac\\pi3)=4\\).",
+    "my": "\\(-\\frac\\pi2<x<\\frac\\pi2\\) ပေါ်တွင် \\(f'(x)=2\\cos x+\\sec^2x\\) နှင့် \\(f(\\frac\\pi3)=4\\) ပေးထားလျှင် \\(f\\) ကို ရှာပါ။"
+  },
+  "e821d39d5ac9": {
+    "en": "<p>\\(\\int\\cos x=\\sin x\\), \\(\\int\\sec^2x=\\tan x\\). Then use \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\) and \\(\\tan\\frac\\pi3=\\sqrt3\\).</p>",
+    "my": "<p>\\(\\int\\cos x=\\sin x\\)၊ \\(\\int\\sec^2x=\\tan x\\)။ ထို့နောက် \\(\\sin\\frac\\pi3=\\frac{\\sqrt3}2\\) နှင့် \\(\\tan\\frac\\pi3=\\sqrt3\\) ကို သုံးပါ။</p>"
+  },
+  "cdc382f61950": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Antidifferentiate each term.</strong> \\((\\sin x)'=\\cos x\\) and \\((\\tan x)'=\\sec^2x\\), read backwards.</p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+C\\]<p><strong>Step 2. Why only one \\(C\\)?</strong> The interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) is one piece where \\(\\tan x\\) is defined (no asymptote inside), so a single \\(C\\) works.</p>\\[\\displaystyle -\\tfrac\\pi2<x<\\tfrac\\pi2\\]<p><strong>Step 3. Exact trig values at \\(\\frac\\pi3\\) (60°).</strong> From the unit circle.</p>\\[\\displaystyle \\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}2,\\qquad \\tan\\tfrac\\pi3=\\frac{\\sin}{\\cos}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\]<p><strong>Step 4. Use the point.</strong> Plug \\(x=\\frac\\pi3\\) into \\(f\\) and set it equal to 4.</p>\\[\\displaystyle f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}2+\\sqrt3+C=\\sqrt3+\\sqrt3+C=2\\sqrt3+C=4\\]<p><strong>Step 5. Solve for \\(C\\).</strong> </p>\\[\\displaystyle C=4-2\\sqrt3\\]<p><strong>Step 6. Final answer.</strong> </p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\)</li></ul><p><strong>Common mistakes:</strong> \\(\\int\\cos x=\\sin x\\) (positive). \\(\\tan\\frac\\pi3=\\sqrt3\\), not \\(\\frac{\\sqrt3}3\\) (that's \\(\\tan\\frac\\pi6\\)). Leaving \\(C\\) as a decimal: keep it exact.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. term တစ်ခုစီကို antidifferentiate လုပ်ပါ။</strong> \\((\\sin x)'=\\cos x\\) နှင့် \\((\\tan x)'=\\sec^2x\\)၊ ပြောင်းပြန် ဖတ်ပါ။</p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+C\\]<p><strong>အဆင့် 2. \\(C\\) ဘာကြောင့် တစ်ခုတည်းလဲ။</strong> interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) သည် \\(\\tan x\\) သတ်မှတ်ထားသော အပိုင်း တစ်ခုတည်း (အတွင်း၌ asymptote (ချဉ်းကပ်မျဉ်း) မရှိ) ဖြစ်သဖြင့် \\(C\\) တစ်ခုတည်း အလုပ်ဖြစ်သည်။</p>\\[\\displaystyle -\\tfrac\\pi2<x<\\tfrac\\pi2\\]<p><strong>အဆင့် 3. \\(\\frac\\pi3\\) (60°) တွင် trig တန်ဖိုး အတိအကျများ။</strong> unit circle (ယူနစ် စက်ဝိုင်း) မှ။</p>\\[\\displaystyle \\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}2,\\qquad \\tan\\tfrac\\pi3=\\frac{\\sin}{\\cos}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\]<p><strong>အဆင့် 4. အမှတ်ကို သုံးပါ။</strong> \\(x=\\frac\\pi3\\) ကို \\(f\\) ထဲ အစားသွင်း၍ 4 နှင့် ညီအောင် ထားပါ။</p>\\[\\displaystyle f(\\tfrac\\pi3)=2\\cdot\\tfrac{\\sqrt3}2+\\sqrt3+C=\\sqrt3+\\sqrt3+C=2\\sqrt3+C=4\\]<p><strong>အဆင့် 5. \\(C\\) ကို ဖြေရှင်းပါ။</strong> </p>\\[\\displaystyle C=4-2\\sqrt3\\]<p><strong>အဆင့် 6. နောက်ဆုံး အဖြေ။</strong> </p>\\[\\displaystyle f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x)=2\\sin x+\\tan x+4-2\\sqrt3\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\int\\cos x=\\sin x\\) (အပေါင်း)။ \\(\\tan\\frac\\pi3=\\sqrt3\\)၊ \\(\\frac{\\sqrt3}3\\) မဟုတ်ပါ (၎င်းသည် \\(\\tan\\frac\\pi6\\))။ \\(C\\) ကို ဒသမအဖြစ် ထားခြင်း— အတိအကျ ထားပါ။</p></div>"
+  },
+  "062d71a700dd": {
+    "en": "<strong>Antidifferentiate each term.</strong> \\((\\sin x)'=\\cos x\\) and \\((\\tan x)'=\\sec^2x\\), read backwards.",
+    "my": "<strong>term တစ်ခုစီကို antidifferentiate လုပ်ပါ။</strong> \\((\\sin x)'=\\cos x\\) နှင့် \\((\\tan x)'=\\sec^2x\\)၊ ပြောင်းပြန် ဖတ်ပါ။"
+  },
+  "4889ea98ccd4": {
+    "en": "<strong>Why only one \\(C\\)?</strong> The interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) is one piece where \\(\\tan x\\) is defined (no asymptote inside), so a single \\(C\\) works.",
+    "my": "<strong>\\(C\\) ဘာကြောင့် တစ်ခုတည်းလဲ။</strong> interval \\(-\\frac\\pi2<x<\\frac\\pi2\\) သည် \\(\\tan x\\) သတ်မှတ်ထားသော အပိုင်း တစ်ခုတည်း (အတွင်း၌ asymptote (ချဉ်းကပ်မျဉ်း) မရှိ) ဖြစ်သဖြင့် \\(C\\) တစ်ခုတည်း အလုပ်ဖြစ်သည်။"
+  },
+  "ed9c47dfb43f": {
+    "en": "<strong>Exact trig values at \\(\\frac\\pi3\\) (60°).</strong> From the unit circle.",
+    "my": "<strong>\\(\\frac\\pi3\\) (60°) တွင် trig တန်ဖိုး အတိအကျများ။</strong> unit circle (ယူနစ် စက်ဝိုင်း) မှ။"
+  },
+  "7a3106f2f475": {
+    "en": "<strong>Use the point.</strong> Plug \\(x=\\frac\\pi3\\) into \\(f\\) and set it equal to 4.",
+    "my": "<strong>အမှတ်ကို သုံးပါ။</strong> \\(x=\\frac\\pi3\\) ကို \\(f\\) ထဲ အစားသွင်း၍ 4 နှင့် ညီအောင် ထားပါ။"
+  },
+  "e428409e348f": {
+    "en": "<strong>Solve for \\(C\\).</strong> ",
+    "my": "<strong>\\(C\\) ကို ဖြေရှင်းပါ။</strong> "
+  },
+  "9b2d96876eb3": {
+    "en": "A particle has acceleration \\(a(t)=6t+2\\), with \\(v(0)=-3\\) and \\(s(0)=1\\). Find its position \\(s(t)\\).",
+    "my": "အမှုန်တစ်ခုတွင် acceleration (အရှိန်) \\(a(t)=6t+2\\)၊ \\(v(0)=-3\\) နှင့် \\(s(0)=1\\) ရှိသည်။ ၎င်း၏ position \\(s(t)\\) ကို ရှာပါ။"
+  },
+  "e2d257cc2742": {
+    "en": "<p>\\(a\\to v\\to s\\): antidifferentiate twice. Use \\(v(0)=-3\\) after the first step, \\(s(0)=1\\) after the second.</p>",
+    "my": "<p>\\(a\\to v\\to s\\)— နှစ်ကြိမ် antidifferentiate လုပ်ပါ။ ပထမ အဆင့်ပြီးနောက် \\(v(0)=-3\\)၊ ဒုတိယ အဆင့်ပြီးနောက် \\(s(0)=1\\) ကို သုံးပါ။</p>"
+  },
+  "0db3873b50dd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The chain.</strong> Velocity is the derivative of position, acceleration is the derivative of velocity. So go backwards twice.</p>\\[\\displaystyle s'(t)=v(t),\\quad v'(t)=a(t)\\qquad a\\ \\xrightarrow{\\int}\\ v\\ \\xrightarrow{\\int}\\ s\\]<p><strong>Step 2. Velocity.</strong> Antidifferentiate \\(a=6t+2\\).</p>\\[\\displaystyle v(t)=\\int(6t+2)\\,dt=3t^2+2t+C\\]<p><strong>Step 3. Use \\(v(0)=-3\\).</strong> The initial velocity is the constant.</p>\\[\\displaystyle v(0)=C=-3\\ \\Rightarrow\\ v(t)=3t^2+2t-3\\]<p><strong>Step 4. Position.</strong> Antidifferentiate \\(v\\).</p>\\[\\displaystyle s(t)=\\int(3t^2+2t-3)\\,dt=t^3+t^2-3t+D\\]<p><strong>Step 5. Use \\(s(0)=1\\).</strong> The initial position is the constant.</p>\\[\\displaystyle s(0)=D=1\\]<p><strong>Step 6. Final answer.</strong> Check: \\(s'=3t^2+2t-3=v\\), \\(v'=6t+2=a\\ \\checkmark\\).</p>\\[\\displaystyle s(t)=t^3+t^2-3t+1\\]<p><strong>What you found:</strong></p><ul><li>\\(s(t)=t^3+t^2-3t+1\\)</li></ul><p><strong>Pattern:</strong> when the conditions are at \\(t=0\\), each constant is just the given value: \\(C=v(0)\\), \\(D=s(0)\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ကွင်းဆက်။</strong> velocity (အလျင်) သည် position ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ acceleration (အရှိန်) သည် velocity ၏ derivative ဖြစ်သည်။ ထို့ကြောင့် နှစ်ကြိမ် နောက်ပြန်သွားပါ။</p>\\[\\displaystyle s'(t)=v(t),\\quad v'(t)=a(t)\\qquad a\\ \\xrightarrow{\\int}\\ v\\ \\xrightarrow{\\int}\\ s\\]<p><strong>အဆင့် 2. velocity (အလျင်) ။</strong> \\(a=6t+2\\) ကို antidifferentiate လုပ်ပါ။</p>\\[\\displaystyle v(t)=\\int(6t+2)\\,dt=3t^2+2t+C\\]<p><strong>အဆင့် 3. \\(v(0)=-3\\) ကို သုံးပါ။</strong> ကနဦး velocity (အလျင်) သည် ကိန်းသေ ဖြစ်သည်။</p>\\[\\displaystyle v(0)=C=-3\\ \\Rightarrow\\ v(t)=3t^2+2t-3\\]<p><strong>အဆင့် 4. position။</strong> \\(v\\) ကို antidifferentiate လုပ်ပါ။</p>\\[\\displaystyle s(t)=\\int(3t^2+2t-3)\\,dt=t^3+t^2-3t+D\\]<p><strong>အဆင့် 5. \\(s(0)=1\\) ကို သုံးပါ။</strong> ကနဦး position သည် ကိန်းသေ ဖြစ်သည်။</p>\\[\\displaystyle s(0)=D=1\\]<p><strong>အဆင့် 6. နောက်ဆုံး အဖြေ။</strong> စစ်ပါ— \\(s'=3t^2+2t-3=v\\)၊ \\(v'=6t+2=a\\ \\checkmark\\)။</p>\\[\\displaystyle s(t)=t^3+t^2-3t+1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(s(t)=t^3+t^2-3t+1\\)</li></ul><p><strong>ပုံစံ—</strong> condition များသည် \\(t=0\\) တွင် ရှိလျှင် ကိန်းသေ တစ်ခုစီသည် ပေးထားသော တန်ဖိုး သာ ဖြစ်သည်— \\(C=v(0)\\)၊ \\(D=s(0)\\)။</p></div>"
+  },
+  "a9b41ac7399d": {
+    "en": "<strong>The chain.</strong> Velocity is the derivative of position, acceleration is the derivative of velocity. So go backwards twice.",
+    "my": "<strong>ကွင်းဆက်။</strong> velocity (အလျင်) သည် position ၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ၊ acceleration (အရှိန်) သည် velocity ၏ derivative ဖြစ်သည်။ ထို့ကြောင့် နှစ်ကြိမ် နောက်ပြန်သွားပါ။"
+  },
+  "0d920ca3fd1d": {
+    "en": "<strong>Velocity.</strong> Antidifferentiate \\(a=6t+2\\).",
+    "my": "<strong>velocity (အလျင်) ။</strong> \\(a=6t+2\\) ကို antidifferentiate လုပ်ပါ။"
+  },
+  "7dec5f7f4f08": {
+    "en": "<strong>Use \\(v(0)=-3\\).</strong> The initial velocity is the constant.",
+    "my": "<strong>\\(v(0)=-3\\) ကို သုံးပါ။</strong> ကနဦး velocity (အလျင်) သည် ကိန်းသေ ဖြစ်သည်။"
+  },
+  "425295a4612f": {
+    "en": "<strong>Position.</strong> Antidifferentiate \\(v\\).",
+    "my": "<strong>position။</strong> \\(v\\) ကို antidifferentiate လုပ်ပါ။"
+  },
+  "feaa2b1741ab": {
+    "en": "<strong>Use \\(s(0)=1\\).</strong> The initial position is the constant.",
+    "my": "<strong>\\(s(0)=1\\) ကို သုံးပါ။</strong> ကနဦး position သည် ကိန်းသေ ဖြစ်သည်။"
+  },
+  "680c8b781ec1": {
+    "en": "<strong>Final answer.</strong> Check: \\(s'=3t^2+2t-3=v\\), \\(v'=6t+2=a\\ \\checkmark\\).",
+    "my": "<strong>နောက်ဆုံး အဖြေ။</strong> စစ်ပါ— \\(s'=3t^2+2t-3=v\\)၊ \\(v'=6t+2=a\\ \\checkmark\\)။"
+  },
+  "cb811c1b3fc6": {
+    "en": "A stone is dropped from a 450 m cliff. Using \\(a=-9.8\\) m/s², find its height \\(s(t)\\) and when it hits the ground.",
+    "my": "ကျောက်ခဲတစ်လုံးကို 450 m ချောက်ကမ်းပါးမှ လွှတ်ချသည်။ \\(a=-9.8\\) m/s² ကို သုံး၍ ၎င်း၏ အမြင့် \\(s(t)\\) နှင့် မြေကို ထိချိန်ကို ရှာပါ။"
+  },
+  "eddbe72a0376": {
+    "en": "<p>\\(a=-9.8\\). Dropped means \\(v(0)=0\\); the cliff gives \\(s(0)=450\\). It hits the ground when \\(s(t)=0\\).</p>",
+    "my": "<p>\\(a=-9.8\\)။ လွှတ်ချသည် ဆိုသည်မှာ \\(v(0)=0\\)၊ ချောက်ကမ်းပါးက \\(s(0)=450\\) ကို ပေးသည်။ \\(s(t)=0\\) ဖြစ်သည့်အခါ မြေကို ထိသည်။</p>"
+  },
+  "4af69071164c": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Read the setup.</strong> Up is positive, so gravity is \\(-9.8\\). <em>Dropped</em> (not thrown) means it starts at rest. It starts at the top of the cliff.</p>\\[\\displaystyle a(t)=-9.8,\\qquad v(0)=0,\\qquad s(0)=450\\]<p><strong>Step 2. Velocity.</strong> The antiderivative of a constant \\(k\\) is \\(kt\\).</p>\\[\\displaystyle v(t)=\\int-9.8\\,dt=-9.8t+C,\\quad v(0)=C=0\\ \\Rightarrow\\ v(t)=-9.8t\\]<p><strong>Step 3. Position.</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\).</p>\\[\\displaystyle s(t)=\\int-9.8t\\,dt=-4.9t^2+D,\\quad s(0)=D=450\\]<p><strong>Step 4. Height formula.</strong> </p>\\[\\displaystyle s(t)=450-4.9t^2\\]<p><strong>Step 5. Hits the ground: height 0.</strong> Set \\(s(t)=0\\) and solve for \\(t\\).</p>\\[\\displaystyle 450-4.9t^2=0\\ \\Rightarrow\\ t^2=\\frac{450}{4.9}\\approx91.84\\]<p><strong>Step 6. Take the positive root.</strong> Time can't be negative.</p>\\[\\displaystyle t=\\sqrt{91.84}\\approx9.58\\ \\text{s}\\]<p><strong>What you found:</strong></p><ul><li>\\(s(t)=450-4.9t^2\\)</li><li>\\(t\\approx9.58\\text{ s}\\)</li></ul><p><strong>Common mistakes:</strong> using \\(+9.8\\) when up is positive. Forgetting \\(s(0)=450\\). Setting \\(v=0\\) instead of \\(s=0\\) for hitting the ground.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အခြေအနေကို ဖတ်ပါ။</strong> အပေါ်ဘက်သည် အပေါင်း ဖြစ်သဖြင့် ဆွဲအားသည် \\(-9.8\\) ဖြစ်သည်။ <em>လွှတ်ချသည်</em> (ပစ်သည် မဟုတ်) ဆိုသည်မှာ ငြိမ်နေရာမှ စသည်။ ချောက်ကမ်းပါး ထိပ်မှ စသည်။</p>\\[\\displaystyle a(t)=-9.8,\\qquad v(0)=0,\\qquad s(0)=450\\]<p><strong>အဆင့် 2. velocity (အလျင်) ။</strong> ကိန်းသေ \\(k\\) ၏ antiderivative (ပြောင်းပြန် derivative) သည် \\(kt\\) ဖြစ်သည်။</p>\\[\\displaystyle v(t)=\\int-9.8\\,dt=-9.8t+C,\\quad v(0)=C=0\\ \\Rightarrow\\ v(t)=-9.8t\\]<p><strong>အဆင့် 3. position။</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\)။</p>\\[\\displaystyle s(t)=\\int-9.8t\\,dt=-4.9t^2+D,\\quad s(0)=D=450\\]<p><strong>အဆင့် 4. အမြင့် ပုံသေနည်း။</strong> </p>\\[\\displaystyle s(t)=450-4.9t^2\\]<p><strong>အဆင့် 5. မြေကို ထိခြင်း— အမြင့် 0။</strong> \\(s(t)=0\\) ထား၍ \\(t\\) ကို ဖြေရှင်းပါ။</p>\\[\\displaystyle 450-4.9t^2=0\\ \\Rightarrow\\ t^2=\\frac{450}{4.9}\\approx91.84\\]<p><strong>အဆင့် 6. အပေါင်း root ကို ယူပါ။</strong> အချိန်သည် အနုတ် မဖြစ်နိုင်ပါ။</p>\\[\\displaystyle t=\\sqrt{91.84}\\approx9.58\\ \\text{s}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(s(t)=450-4.9t^2\\)</li><li>\\(t\\approx9.58\\text{ s}\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> အပေါ်ဘက် အပေါင်း ဖြစ်လျက် \\(+9.8\\) ကို သုံးခြင်း။ \\(s(0)=450\\) ကို မေ့ခြင်း။ မြေကို ထိရန် \\(s=0\\) အစား \\(v=0\\) ထားခြင်း။</p></div>"
+  },
+  "144fc1a7d5d9": {
+    "en": "<p>\\(v=-9.8t\\), \\(s=-4.9t^2+450\\). Ground: \\(4.9t^2=450\\Rightarrow t=\\sqrt{450/4.9}\\approx9.58\\) s.</p><p class=\"ans\">\\(s(t)=450-4.9t^2\\); hits the ground at \\(t\\approx9.58\\) s</p>",
+    "my": "<p>\\(v=-9.8t\\)၊ \\(s=-4.9t^2+450\\)။ မြေ— \\(4.9t^2=450\\Rightarrow t=\\sqrt{450/4.9}\\approx9.58\\) s။</p><p class=\"ans\">\\(s(t)=450-4.9t^2\\)၊ \\(t\\approx9.58\\) s တွင် မြေကို ထိသည်</p>"
+  },
+  "6646b6025cec": {
+    "en": "<strong>Read the setup.</strong> Up is positive, so gravity is \\(-9.8\\). <em>Dropped</em> (not thrown) means it starts at rest. It starts at the top of the cliff.",
+    "my": "<strong>အခြေအနေကို ဖတ်ပါ။</strong> အပေါ်ဘက်သည် အပေါင်း ဖြစ်သဖြင့် ဆွဲအားသည် \\(-9.8\\) ဖြစ်သည်။ <em>လွှတ်ချသည်</em> (ပစ်သည် မဟုတ်) ဆိုသည်မှာ ငြိမ်နေရာမှ စသည်။ ချောက်ကမ်းပါး ထိပ်မှ စသည်။"
+  },
+  "d790103d3577": {
+    "en": "<strong>Velocity.</strong> The antiderivative of a constant \\(k\\) is \\(kt\\).",
+    "my": "<strong>velocity (အလျင်) ။</strong> ကိန်းသေ \\(k\\) ၏ antiderivative (ပြောင်းပြန် derivative) သည် \\(kt\\) ဖြစ်သည်။"
+  },
+  "b1bd5887c57e": {
+    "en": "<strong>Position.</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\).",
+    "my": "<strong>position။</strong> \\(-9.8\\cdot\\frac{t^2}2=-4.9t^2\\)။"
+  },
+  "498226af4db9": {
+    "en": "<strong>Height formula.</strong> ",
+    "my": "<strong>အမြင့် ပုံသေနည်း။</strong> "
+  },
+  "a516f0b35edd": {
+    "en": "<strong>Hits the ground: height 0.</strong> Set \\(s(t)=0\\) and solve for \\(t\\).",
+    "my": "<strong>မြေကို ထိခြင်း— အမြင့် 0။</strong> \\(s(t)=0\\) ထား၍ \\(t\\) ကို ဖြေရှင်းပါ။"
+  },
+  "be3dd34b0f60": {
+    "en": "<strong>Take the positive root.</strong> Time can't be negative.",
+    "my": "<strong>အပေါင်း root ကို ယူပါ။</strong> အချိန်သည် အနုတ် မဖြစ်နိုင်ပါ။"
+  },
+  "286b2451279a": {
+    "en": "Forgetting \\(+C\\)",
+    "my": "\\(+C\\) ကို မေ့ခြင်း"
+  },
+  "d4570d76d78c": {
+    "en": "<p>“Most general antiderivative” without \\(+C\\) loses marks.</p>",
+    "my": "<p>\\(+C\\) မပါသော “အယေဘုယျဆုံး antiderivative (ပြောင်းပြန် derivative)” သည် အမှတ် ဆုံးရှုံးသည်။</p>"
+  },
+  "8397309b4cb9": {
+    "en": "Antiderivative of a product or quotient",
+    "my": "မြှောက်လဒ် သို့မဟုတ် စားလဒ်၏ antiderivative (ပြောင်းပြန် derivative)"
+  },
+  "0bf34e5f5a74": {
+    "en": "<p>There's no product rule backwards. Expand or split first (#4).</p>",
+    "my": "<p>product rule (မြှောက်လဒ် စည်းမျဉ်း) ပြောင်းပြန် မရှိပါ။ အရင် ဖြန့် သို့မဟုတ် ခွဲပါ (#4)။</p>"
+  },
+  "a0e2739dbb71": {
+    "en": "\\(\\sin\\) / \\(\\cos\\) signs",
+    "my": "\\(\\sin\\) / \\(\\cos\\) လက္ခဏာများ"
+  },
+  "d12b032756d3": {
+    "en": "<p>\\(\\int\\sin x=-\\cos x\\) and \\(\\int\\cos x=+\\sin x\\). Differentiate your answer to check.</p>",
+    "my": "<p>\\(\\int\\sin x=-\\cos x\\) နှင့် \\(\\int\\cos x=+\\sin x\\)။ စစ်ရန် သင့်အဖြေကို differentiate လုပ်ပါ။</p>"
   }
 }

@@ -14,5 +14,257 @@
   "01238c835c10": {
     "en": "Traps",
     "my": "သတိထားရမည့် အမှားများ"
+  },
+  "2a84f48c00cf": {
+    "en": "The Definite Integral",
+    "my": "definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral)"
+  },
+  "4c04b320927a": {
+    "en": "The exact area as a limit of Riemann sums, net signed area, and the properties of integrals.",
+    "my": "Riemann sum (Riemann ပေါင်းလဒ်) များ၏ limit (ကန့်သတ်တန်ဖိုး) အဖြစ် ဧရိယာ အတိအကျ၊ net signed area နှင့် integral (ဧရိယာ ပေါင်းလဒ်) များ၏ ဂုဏ်သတ္တိများ။"
+  },
+  "3c478ed6daa6": {
+    "en": "<span class=\"tag\">Net signed area</span><p>Area above the x-axis counts \\(+\\); area below counts \\(-\\).</p>",
+    "my": "<span class=\"tag\">net signed area</span><p>x-ဝင်ရိုး အထက်ရှိ ဧရိယာကို \\(+\\) အဖြစ် ရေတွက်သည်၊ အောက်ရှိ ဧရိယာကို \\(-\\) အဖြစ် ရေတွက်သည်။</p>"
+  },
+  "b924c06d3b53": {
+    "en": "<span class=\"tag\">Sum formulas</span>\\[\\sum_{i=1}^n i=\\frac{n(n+1)}2,\\quad\\sum_{i=1}^n i^2=\\frac{n(n+1)(2n+1)}6\\]<p class=\"note\">\\(\\sum_{i=1}^n c=cn\\), and \\(\\sum i^3=\\big[\\frac{n(n+1)}2\\big]^2\\).</p>",
+    "my": "<span class=\"tag\">ပေါင်းလဒ် ပုံသေနည်းများ</span>\\[\\sum_{i=1}^n i=\\frac{n(n+1)}2,\\quad\\sum_{i=1}^n i^2=\\frac{n(n+1)(2n+1)}6\\]<p class=\"note\">\\(\\sum_{i=1}^n c=cn\\) နှင့် \\(\\sum i^3=\\big[\\frac{n(n+1)}2\\big]^2\\)။</p>"
+  },
+  "2e193ee61a7a": {
+    "en": "<span class=\"tag\">Properties</span><p>\\(\\int_a^b[f\\pm g]=\\int_a^bf\\pm\\int_a^bg\\) · \\(\\int_a^bcf=c\\int_a^bf\\) · \\(\\int_b^a=-\\int_a^b\\) · \\(\\int_a^a=0\\) · \\(\\int_a^c+\\int_c^b=\\int_a^b\\)</p>",
+    "my": "<span class=\"tag\">ဂုဏ်သတ္တိများ</span><p>\\(\\int_a^b[f\\pm g]=\\int_a^bf\\pm\\int_a^bg\\) · \\(\\int_a^bcf=c\\int_a^bf\\) · \\(\\int_b^a=-\\int_a^b\\) · \\(\\int_a^a=0\\) · \\(\\int_a^c+\\int_c^b=\\int_a^b\\)</p>"
+  },
+  "6aff966402a9": {
+    "en": "<span class=\"tag\">Geometry shortcut</span><p>Lines and semicircles: use triangle, rectangle, trapezoid or circle area formulas directly.</p>",
+    "my": "<span class=\"tag\">ဂျီသြမေတြီ အတိုကောက်</span><p>မျဉ်းဖြောင့်များနှင့် စက်ဝိုင်းခြမ်းများ— တြိဂံ၊ ထောင့်မှန်စတုဂံ၊ trapezoid သို့မဟုတ် စက်ဝိုင်း ဧရိယာ ပုံသေနည်းများကို တိုက်ရိုက် သုံးပါ။</p>"
+  },
+  "5e23de8936f1": {
+    "en": "See why a definite integral subtracts area below the \\(x\\)-axis from area above it using \\(\\int_0^3 (2-x)\\,dx = (+2)+(-0.5)=1.5\\), plus the limit-swap and split-interval rules.",
+    "my": "\\(\\int_0^3 (2-x)\\,dx = (+2)+(-0.5)=1.5\\) ကို သုံး၍ definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) က \\(x\\)-ဝင်ရိုး အောက်ရှိ ဧရိယာကို အထက်ရှိ ဧရိယာမှ ဘာကြောင့် နုတ်သည်ကို ကြည့်ပါ၊ ထို့အပြင် limit (ကန့်သတ်တန်ဖိုး) လဲလှယ်ခြင်းနှင့် interval ခွဲခြင်း စည်းမျဉ်းများ။"
+  },
+  "21674eb5f91f": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^3(2x+1)\\,dx\\) by interpreting it as an area.",
+    "my": "\\(\\displaystyle\\int_0^3(2x+1)\\,dx\\) ကို ဧရိယာအဖြစ် အဓိပ္ပာယ်ဖွင့်၍ တွက်ပါ။"
+  },
+  "4f775ed4bda0": {
+    "en": "<p>Sketch \\(y=2x+1\\) from 0 to 3. It's a trapezoid (or a rectangle plus a triangle).</p>",
+    "my": "<p>0 မှ 3 အထိ \\(y=2x+1\\) ကို ပုံကြမ်းဆွဲပါ။ ၎င်းသည် trapezoid (သို့မဟုတ် ထောင့်မှန်စတုဂံ + တြိဂံ) ဖြစ်သည်။</p>"
+  },
+  "febb256473a7": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. Sketch it.</strong> \\(y=2x+1\\) is a straight line. Find its height at both ends.</p>\\[\\displaystyle f(0)=1,\\qquad f(3)=2(3)+1=7\\]<p><strong>Step 3. Name the shape.</strong> Under a straight line, above the axis, between \\(x=0\\) and \\(x=3\\): a trapezoid with parallel sides 1 and 7 and width 3.</p>\\[\\displaystyle \\text{trapezoid: sides }1,\\ 7;\\ \\text{width }3\\]<p><strong>Step 4. Trapezoid area.</strong> Average of the two parallel sides, times the width.</p>\\[\\displaystyle \\frac{1+7}{2}\\cdot3=4\\cdot3=12\\]<p><strong>Step 5. Same thing another way.</strong> Rectangle \\(3\\times1\\) plus triangle with base 3, height 6.</p>\\[\\displaystyle 3\\cdot1+\\tfrac12\\cdot3\\cdot6=3+9=12\\ \\checkmark\\]<p><strong>Step 6. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[x^2+x\\Big]_0^3=9+3=12\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(12\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) သည် ဂရပ်နှင့် \\(x\\)-ဝင်ရိုးကြားရှိ <em>လက္ခဏာပါ</em> ဧရိယာ ဖြစ်သည်— အထက်ရှိ ဧရိယာကို \\(+\\)၊ အောက်ရှိ ဧရိယာကို \\(-\\) အဖြစ် ရေတွက်သည်။ ပုံသည် တြိဂံ၊ ထောင့်မှန်စတုဂံ၊ trapezoid သို့မဟုတ် စက်ဝိုင်း ဖြစ်လျှင် calculus အစား ဂျီသြမေတြီကို သုံးပါ။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>အဆင့် 2. ပုံကြမ်းဆွဲပါ။</strong> \\(y=2x+1\\) သည် မျဉ်းဖြောင့် ဖြစ်သည်။ အစွန်း နှစ်ဖက်တွင် ၎င်း၏ အမြင့်ကို ရှာပါ။</p>\\[\\displaystyle f(0)=1,\\qquad f(3)=2(3)+1=7\\]<p><strong>အဆင့် 3. ပုံကို နာမည်တပ်ပါ။</strong> မျဉ်းဖြောင့်အောက်၊ ဝင်ရိုးအထက်၊ \\(x=0\\) နှင့် \\(x=3\\) ကြား— အပြိုင်အနား 1 နှင့် 7 ရှိပြီး အနံ 3 ရှိသော trapezoid။</p>\\[\\displaystyle \\text{trapezoid: sides }1,\\ 7;\\ \\text{width }3\\]<p><strong>အဆင့် 4. trapezoid ဧရိယာ။</strong> အပြိုင်အနား နှစ်ခု၏ ပျမ်းမျှ × အနံ။</p>\\[\\displaystyle \\frac{1+7}{2}\\cdot3=4\\cdot3=12\\]<p><strong>အဆင့် 5. အခြားနည်းဖြင့် အတူတူ။</strong> ထောင့်မှန်စတုဂံ \\(3\\times1\\) + အခြေ 3၊ အမြင့် 6 ရှိသော တြိဂံ။</p>\\[\\displaystyle 3\\cdot1+\\tfrac12\\cdot3\\cdot6=3+9=12\\ \\checkmark\\]<p><strong>အဆင့် 6. FTC ဖြင့် စစ်ပါ။</strong> </p>\\[\\displaystyle \\Big[x^2+x\\Big]_0^3=9+3=12\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(12\\)</li></ul></div>"
+  },
+  "1456c0588cfd": {
+    "en": "<p>Heights \\(f(0)=1\\) and \\(f(3)=7\\), width 3: \\(\\frac{1+7}{2}\\cdot3=12\\).</p><p class=\"ans\">\\(12\\)</p>",
+    "my": "<p>အမြင့် \\(f(0)=1\\) နှင့် \\(f(3)=7\\)၊ အနံ 3— \\(\\frac{1+7}{2}\\cdot3=12\\)။</p><p class=\"ans\">\\(12\\)</p>"
+  },
+  "99a4c7006e4d": {
+    "en": "<strong>The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.",
+    "my": "<strong>အယူအဆ။</strong> definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) သည် ဂရပ်နှင့် \\(x\\)-ဝင်ရိုးကြားရှိ <em>လက္ခဏာပါ</em> ဧရိယာ ဖြစ်သည်— အထက်ရှိ ဧရိယာကို \\(+\\)၊ အောက်ရှိ ဧရိယာကို \\(-\\) အဖြစ် ရေတွက်သည်။ ပုံသည် တြိဂံ၊ ထောင့်မှန်စတုဂံ၊ trapezoid သို့မဟုတ် စက်ဝိုင်း ဖြစ်လျှင် calculus အစား ဂျီသြမေတြီကို သုံးပါ။"
+  },
+  "564730af2b54": {
+    "en": "<strong>Sketch it.</strong> \\(y=2x+1\\) is a straight line. Find its height at both ends.",
+    "my": "<strong>ပုံကြမ်းဆွဲပါ။</strong> \\(y=2x+1\\) သည် မျဉ်းဖြောင့် ဖြစ်သည်။ အစွန်း နှစ်ဖက်တွင် ၎င်း၏ အမြင့်ကို ရှာပါ။"
+  },
+  "8c00afd01cd1": {
+    "en": "<strong>Name the shape.</strong> Under a straight line, above the axis, between \\(x=0\\) and \\(x=3\\): a trapezoid with parallel sides 1 and 7 and width 3.",
+    "my": "<strong>ပုံကို နာမည်တပ်ပါ။</strong> မျဉ်းဖြောင့်အောက်၊ ဝင်ရိုးအထက်၊ \\(x=0\\) နှင့် \\(x=3\\) ကြား— အပြိုင်အနား 1 နှင့် 7 ရှိပြီး အနံ 3 ရှိသော trapezoid။"
+  },
+  "d3fd3f184c41": {
+    "en": "<strong>Trapezoid area.</strong> Average of the two parallel sides, times the width.",
+    "my": "<strong>trapezoid ဧရိယာ။</strong> အပြိုင်အနား နှစ်ခု၏ ပျမ်းမျှ × အနံ။"
+  },
+  "58061839717b": {
+    "en": "<strong>Same thing another way.</strong> Rectangle \\(3\\times1\\) plus triangle with base 3, height 6.",
+    "my": "<strong>အခြားနည်းဖြင့် အတူတူ။</strong> ထောင့်မှန်စတုဂံ \\(3\\times1\\) + အခြေ 3၊ အမြင့် 6 ရှိသော တြိဂံ။"
+  },
+  "2cd410403d3e": {
+    "en": "<strong>Check with the FTC.</strong> ",
+    "my": "<strong>FTC ဖြင့် စစ်ပါ။</strong> "
+  },
+  "c5066a304460": {
+    "en": "Evaluate \\(\\displaystyle\\int_{-2}^{2}\\sqrt{4-x^2}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_{-2}^{2}\\sqrt{4-x^2}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "e67cd69a1b21": {
+    "en": "<p>\\(y=\\sqrt{4-x^2}\\) is the top half of the circle \\(x^2+y^2=4\\) (radius 2).</p>",
+    "my": "<p>\\(y=\\sqrt{4-x^2}\\) သည် စက်ဝိုင်း \\(x^2+y^2=4\\) (အချင်းဝက် 2) ၏ အပေါ်တစ်ဝက် ဖြစ်သည်။</p>"
+  },
+  "6a37ed3d3ac0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. What curve is it?</strong> Square both sides and rearrange. Since \\(y=\\sqrt{\\ \\ }\\ge0\\), it's only the <em>top</em> half.</p>\\[\\displaystyle y=\\sqrt{4-x^2}\\ \\Rightarrow\\ y^2=4-x^2\\ \\Rightarrow\\ x^2+y^2=4\\]<p><strong>Step 3. Radius.</strong> \\(x^2+y^2=r^2\\) with \\(r^2=4\\).</p>\\[\\displaystyle r=2\\]<p><strong>Step 4. The limits.</strong> From \\(-2\\) to \\(2\\) is the whole width of the circle, so you get the whole top half.</p>\\[\\displaystyle [-2,2]=\\text{full diameter}\\]<p><strong>Step 5. Area of a half circle.</strong> Half of \\(\\pi r^2\\).</p>\\[\\displaystyle \\tfrac12\\pi r^2=\\tfrac12\\pi(2)^2=\\tfrac12\\cdot4\\pi=2\\pi\\]<p><strong>What you found:</strong></p><ul><li>\\(2\\pi\\)</li></ul><p><strong>Pattern:</strong> \\(\\int_{-r}^{r}\\sqrt{r^2-x^2}\\,dx=\\frac12\\pi r^2\\) and \\(\\int_0^r\\sqrt{r^2-x^2}\\,dx=\\frac14\\pi r^2\\) (a quarter circle). You can't do these with the power rule, so recognizing the circle is the whole trick.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) သည် ဂရပ်နှင့် \\(x\\)-ဝင်ရိုးကြားရှိ <em>လက္ခဏာပါ</em> ဧရိယာ ဖြစ်သည်— အထက်ရှိ ဧရိယာကို \\(+\\)၊ အောက်ရှိ ဧရိယာကို \\(-\\) အဖြစ် ရေတွက်သည်။ ပုံသည် တြိဂံ၊ ထောင့်မှန်စတုဂံ၊ trapezoid သို့မဟုတ် စက်ဝိုင်း ဖြစ်လျှင် calculus အစား ဂျီသြမေတြီကို သုံးပါ။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>အဆင့် 2. ဘယ် မျဉ်းကွေးလဲ။</strong> ဘက်နှစ်ဖက်စလုံးကို နှစ်ထပ်တင်ပြီး ပြန်စီပါ။ \\(y=\\sqrt{\\ \\ }\\ge0\\) ဖြစ်သဖြင့် <em>အပေါ်</em>တစ်ဝက်သာ ဖြစ်သည်။</p>\\[\\displaystyle y=\\sqrt{4-x^2}\\ \\Rightarrow\\ y^2=4-x^2\\ \\Rightarrow\\ x^2+y^2=4\\]<p><strong>အဆင့် 3. အချင်းဝက်။</strong> \\(r^2=4\\) ဖြင့် \\(x^2+y^2=r^2\\)။</p>\\[\\displaystyle r=2\\]<p><strong>အဆင့် 4. limit (ကန့်သတ်တန်ဖိုး) များ။</strong> \\(-2\\) မှ \\(2\\) သည် စက်ဝိုင်း၏ အနံ တစ်ခုလုံး ဖြစ်သဖြင့် အပေါ်တစ်ဝက် တစ်ခုလုံး ရသည်။</p>\\[\\displaystyle [-2,2]=\\text{full diameter}\\]<p><strong>အဆင့် 5. စက်ဝိုင်းခြမ်း၏ ဧရိယာ။</strong> \\(\\pi r^2\\) ၏ တစ်ဝက်။</p>\\[\\displaystyle \\tfrac12\\pi r^2=\\tfrac12\\pi(2)^2=\\tfrac12\\cdot4\\pi=2\\pi\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(2\\pi\\)</li></ul><p><strong>ပုံစံ—</strong> \\(\\int_{-r}^{r}\\sqrt{r^2-x^2}\\,dx=\\frac12\\pi r^2\\) နှင့် \\(\\int_0^r\\sqrt{r^2-x^2}\\,dx=\\frac14\\pi r^2\\) (စက်ဝိုင်း လေးပုံတစ်ပုံ)။ ၎င်းတို့ကို power rule (ထပ်ကိန်း စည်းမျဉ်း) ဖြင့် မလုပ်နိုင်သဖြင့် စက်ဝိုင်းကို မှတ်မိခြင်းသည် နည်းလမ်း တစ်ခုလုံး ဖြစ်သည်။</p></div>"
+  },
+  "bffca55fe3d3": {
+    "en": "<p>Half of \\(\\pi r^2=4\\pi\\), so the integral is \\(2\\pi\\).</p><p class=\"ans\">\\(2\\pi\\)</p>",
+    "my": "<p>\\(\\pi r^2=4\\pi\\) ၏ တစ်ဝက်၊ ထို့ကြောင့် integral (ဧရိယာ ပေါင်းလဒ်) သည် \\(2\\pi\\) ဖြစ်သည်။</p><p class=\"ans\">\\(2\\pi\\)</p>"
+  },
+  "b6ee663f5947": {
+    "en": "<strong>What curve is it?</strong> Square both sides and rearrange. Since \\(y=\\sqrt{\\ \\ }\\ge0\\), it's only the <em>top</em> half.",
+    "my": "<strong>ဘယ် မျဉ်းကွေးလဲ။</strong> ဘက်နှစ်ဖက်စလုံးကို နှစ်ထပ်တင်ပြီး ပြန်စီပါ။ \\(y=\\sqrt{\\ \\ }\\ge0\\) ဖြစ်သဖြင့် <em>အပေါ်</em>တစ်ဝက်သာ ဖြစ်သည်။"
+  },
+  "83971a00f7b8": {
+    "en": "<strong>Radius.</strong> \\(x^2+y^2=r^2\\) with \\(r^2=4\\).",
+    "my": "<strong>အချင်းဝက်။</strong> \\(r^2=4\\) ဖြင့် \\(x^2+y^2=r^2\\)။"
+  },
+  "d9efa20cecff": {
+    "en": "<strong>The limits.</strong> From \\(-2\\) to \\(2\\) is the whole width of the circle, so you get the whole top half.",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) များ။</strong> \\(-2\\) မှ \\(2\\) သည် စက်ဝိုင်း၏ အနံ တစ်ခုလုံး ဖြစ်သဖြင့် အပေါ်တစ်ဝက် တစ်ခုလုံး ရသည်။"
+  },
+  "53685f44d5b0": {
+    "en": "<strong>Area of a half circle.</strong> Half of \\(\\pi r^2\\).",
+    "my": "<strong>စက်ဝိုင်းခြမ်း၏ ဧရိယာ။</strong> \\(\\pi r^2\\) ၏ တစ်ဝက်။"
+  },
+  "37abeb16fd2f": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^4(x-2)\\,dx\\) using areas.",
+    "my": "ဧရိယာများကို သုံး၍ \\(\\displaystyle\\int_0^4(x-2)\\,dx\\) ကို တွက်ပါ။"
+  },
+  "be66350b1f2b": {
+    "en": "<p>\\(y=x-2\\) crosses the axis at \\(x=2\\): a triangle below on \\([0,2]\\) and one above on \\([2,4]\\).</p>",
+    "my": "<p>\\(y=x-2\\) သည် \\(x=2\\) တွင် ဝင်ရိုးကို ဖြတ်သည်— \\([0,2]\\) ပေါ်တွင် အောက်ရှိ တြိဂံ နှင့် \\([2,4]\\) ပေါ်တွင် အထက်ရှိ တြိဂံ။</p>"
+  },
+  "1fadfb262602": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> A definite integral is the <em>signed</em> area between the graph and the \\(x\\)-axis: area above counts \\(+\\), area below counts \\(-\\). If the shape is a triangle, rectangle, trapezoid or circle, use geometry instead of calculus.</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>Step 2. Where does it cross the axis?</strong> Set \\(x-2=0\\).</p>\\[\\displaystyle x=2\\]<p><strong>Step 3. Triangle below, \\([0,2]\\).</strong> At \\(x=0\\), \\(y=-2\\). Base 2, height 2. Below the axis, so it counts negative.</p>\\[\\displaystyle -\\tfrac12\\cdot2\\cdot2=-2\\]<p><strong>Step 4. Triangle above, \\([2,4]\\).</strong> At \\(x=4\\), \\(y=2\\). Base 2, height 2. Above, so positive.</p>\\[\\displaystyle +\\tfrac12\\cdot2\\cdot2=+2\\]<p><strong>Step 5. Add the signed areas.</strong> They cancel.</p>\\[\\displaystyle \\int_0^4(x-2)\\,dx=-2+2=0\\]<p><strong>Step 6. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2-2x\\Big]_0^4=(8-8)-0=0\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul><p><strong>Note:</strong> 0 is the <em>net</em> (signed) area. The total area of the two triangles is \\(2+2=4\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) သည် ဂရပ်နှင့် \\(x\\)-ဝင်ရိုးကြားရှိ <em>လက္ခဏာပါ</em> ဧရိယာ ဖြစ်သည်— အထက်ရှိ ဧရိယာကို \\(+\\)၊ အောက်ရှိ ဧရိယာကို \\(-\\) အဖြစ် ရေတွက်သည်။ ပုံသည် တြိဂံ၊ ထောင့်မှန်စတုဂံ၊ trapezoid သို့မဟုတ် စက်ဝိုင်း ဖြစ်လျှင် calculus အစား ဂျီသြမေတြီကို သုံးပါ။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=(\\text{area above})-(\\text{area below})\\]<p><strong>အဆင့် 2. ဝင်ရိုးကို ဘယ်မှာ ဖြတ်သလဲ။</strong> \\(x-2=0\\) ထားပါ။</p>\\[\\displaystyle x=2\\]<p><strong>အဆင့် 3. အောက်ရှိ တြိဂံ \\([0,2]\\)။</strong> \\(x=0\\) တွင် \\(y=-2\\)။ အခြေ 2၊ အမြင့် 2။ ဝင်ရိုးအောက်တွင် ရှိသဖြင့် အနုတ်အဖြစ် ရေတွက်သည်။</p>\\[\\displaystyle -\\tfrac12\\cdot2\\cdot2=-2\\]<p><strong>အဆင့် 4. အထက်ရှိ တြိဂံ \\([2,4]\\)။</strong> \\(x=4\\) တွင် \\(y=2\\)။ အခြေ 2၊ အမြင့် 2။ အထက်တွင် ရှိသဖြင့် အပေါင်း။</p>\\[\\displaystyle +\\tfrac12\\cdot2\\cdot2=+2\\]<p><strong>အဆင့် 5. လက္ခဏာပါ ဧရိယာများကို ပေါင်းပါ။</strong> ၎င်းတို့ ချေပျက်သည်။</p>\\[\\displaystyle \\int_0^4(x-2)\\,dx=-2+2=0\\]<p><strong>အဆင့် 6. FTC ဖြင့် စစ်ပါ။</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^2}2-2x\\Big]_0^4=(8-8)-0=0\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(0\\)</li></ul><p><strong>မှတ်ချက်—</strong> 0 သည် <em>net</em> (လက္ခဏာပါ) ဧရိယာ ဖြစ်သည်။ တြိဂံ နှစ်ခု၏ စုစုပေါင်း ဧရိယာသည် \\(2+2=4\\) ဖြစ်သည်။</p></div>"
+  },
+  "c2938aa9cc6c": {
+    "en": "<p>Triangle below the axis on \\([0,2]\\) with area 2 (counts \\(-2\\)); triangle above on \\([2,4]\\) with area 2. Net \\(0\\).</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\([0,2]\\) ပေါ်တွင် ဝင်ရိုးအောက်ရှိ ဧရိယာ 2 ရှိ တြိဂံ (\\(-2\\) အဖြစ် ရေတွက်)၊ \\([2,4]\\) ပေါ်တွင် အထက်ရှိ ဧရိယာ 2 ရှိ တြိဂံ။ net \\(0\\)။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "e183127fc0f6": {
+    "en": "<strong>Where does it cross the axis?</strong> Set \\(x-2=0\\).",
+    "my": "<strong>ဝင်ရိုးကို ဘယ်မှာ ဖြတ်သလဲ။</strong> \\(x-2=0\\) ထားပါ။"
+  },
+  "b4202cca4b49": {
+    "en": "<strong>Triangle below, \\([0,2]\\).</strong> At \\(x=0\\), \\(y=-2\\). Base 2, height 2. Below the axis, so it counts negative.",
+    "my": "<strong>အောက်ရှိ တြိဂံ \\([0,2]\\)။</strong> \\(x=0\\) တွင် \\(y=-2\\)။ အခြေ 2၊ အမြင့် 2။ ဝင်ရိုးအောက်တွင် ရှိသဖြင့် အနုတ်အဖြစ် ရေတွက်သည်။"
+  },
+  "b7caa39483a6": {
+    "en": "<strong>Triangle above, \\([2,4]\\).</strong> At \\(x=4\\), \\(y=2\\). Base 2, height 2. Above, so positive.",
+    "my": "<strong>အထက်ရှိ တြိဂံ \\([2,4]\\)။</strong> \\(x=4\\) တွင် \\(y=2\\)။ အခြေ 2၊ အမြင့် 2။ အထက်တွင် ရှိသဖြင့် အပေါင်း။"
+  },
+  "baa531609779": {
+    "en": "<strong>Add the signed areas.</strong> They cancel.",
+    "my": "<strong>လက္ခဏာပါ ဧရိယာများကို ပေါင်းပါ။</strong> ၎င်းတို့ ချေပျက်သည်။"
+  },
+  "d2752c58d928": {
+    "en": "Use the limit definition (right endpoints) to evaluate \\(\\displaystyle\\int_0^2x^2\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_0^2x^2\\,dx\\) ကို တွက်ရန် limit (ကန့်သတ်တန်ဖိုး) အဓိပ္ပာယ်ဖွင့်ဆိုချက် (ညာအစွန်းများ) ကို သုံးပါ။"
+  },
+  "6b4541e6608b": {
+    "en": "<p>\\(\\Delta x=\\frac2n\\), \\(x_i=\\frac{2i}n\\). You need \\(\\sum_{i=1}^ni^2=\\frac{n(n+1)(2n+1)}6\\).</p>",
+    "my": "<p>\\(\\Delta x=\\frac2n\\)၊ \\(x_i=\\frac{2i}n\\)။ \\(\\sum_{i=1}^ni^2=\\frac{n(n+1)(2n+1)}6\\) လိုသည်။</p>"
+  },
+  "471fc7e8ead4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The definition.</strong> Right endpoints, then let \\(n\\to\\infty\\).</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>Step 2. Width and endpoints.</strong> \\(a=0\\), \\(b=2\\).</p>\\[\\displaystyle \\Delta x=\\frac{2-0}n=\\frac2n,\\qquad x_i=0+i\\cdot\\frac2n=\\frac{2i}n\\]<p><strong>Step 3. Heights.</strong> Square \\(x_i\\): square the top and the bottom.</p>\\[\\displaystyle f(x_i)=\\Big(\\frac{2i}n\\Big)^2=\\frac{4i^2}{n^2}\\]<p><strong>Step 4. Height times width.</strong> Multiply the fractions.</p>\\[\\displaystyle f(x_i)\\,\\Delta x=\\frac{4i^2}{n^2}\\cdot\\frac2n=\\frac{8i^2}{n^3}\\]<p><strong>Step 5. Pull out what doesn't depend on \\(i\\).</strong> \\(n\\) is fixed inside the sum, so \\(\\frac8{n^3}\\) comes out front.</p>\\[\\displaystyle \\sum_{i=1}^n\\frac{8i^2}{n^3}=\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>Step 6. Use the sum formula.</strong> Memorize: \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p>\\[\\displaystyle \\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>Step 7. Simplify for the limit.</strong> Give one \\(n\\) to each factor on top: \\(\\frac nn=1\\), \\(\\frac{n+1}n=1+\\frac1n\\), \\(\\frac{2n+1}n=2+\\frac1n\\).</p>\\[\\displaystyle \\frac86\\cdot\\frac{n}{n}\\cdot\\frac{n+1}{n}\\cdot\\frac{2n+1}{n}=\\frac43\\Big(1+\\frac1n\\Big)\\Big(2+\\frac1n\\Big)\\]<p><strong>Step 8. Take the limit.</strong> \\(\\frac1n\\to0\\).</p>\\[\\displaystyle \\frac43(1)(2)=\\frac83\\]<p><strong>Step 9. Check with the FTC.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^3}3\\Big]_0^2=\\tfrac83\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac83\\)</li></ul><p><strong>Common mistakes:</strong> squaring only the top of \\(\\frac{2i}n\\). Leaving \\(n\\) inside the sum. Forgetting the limit at the end (an answer with \\(n\\) in it isn't finished).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အဓိပ္ပာယ်ဖွင့်ဆိုချက်။</strong> ညာအစွန်းများ၊ ထို့နောက် \\(n\\to\\infty\\) ထားပါ။</p>\\[\\displaystyle \\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>အဆင့် 2. အနံနှင့် အစွန်းများ။</strong> \\(a=0\\)၊ \\(b=2\\)။</p>\\[\\displaystyle \\Delta x=\\frac{2-0}n=\\frac2n,\\qquad x_i=0+i\\cdot\\frac2n=\\frac{2i}n\\]<p><strong>အဆင့် 3. အမြင့်များ။</strong> \\(x_i\\) ကို နှစ်ထပ်တင်ပါ— အပေါ်နှင့် အောက်ကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle f(x_i)=\\Big(\\frac{2i}n\\Big)^2=\\frac{4i^2}{n^2}\\]<p><strong>အဆင့် 4. အမြင့် × အနံ။</strong> အပိုင်းကိန်းများကို မြှောက်ပါ။</p>\\[\\displaystyle f(x_i)\\,\\Delta x=\\frac{4i^2}{n^2}\\cdot\\frac2n=\\frac{8i^2}{n^3}\\]<p><strong>အဆင့် 5. \\(i\\) ပေါ် မမူတည်သည်ကို ထုတ်ပါ။</strong> \\(n\\) သည် ပေါင်းလဒ်အတွင်း ပုံသေ ဖြစ်သဖြင့် \\(\\frac8{n^3}\\) သည် ရှေ့သို့ ထွက်လာသည်။</p>\\[\\displaystyle \\sum_{i=1}^n\\frac{8i^2}{n^3}=\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>အဆင့် 6. ပေါင်းလဒ် ပုံသေနည်းကို သုံးပါ။</strong> အလွတ်ကျက်ပါ— \\(\\sum i=\\frac{n(n+1)}2\\)၊ \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\)။</p>\\[\\displaystyle \\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>အဆင့် 7. limit (ကန့်သတ်တန်ဖိုး) အတွက် ရိုးရှင်းအောင် လုပ်ပါ။</strong> အပေါ်ရှိ factor တစ်ခုစီကို \\(n\\) တစ်ခုစီ ပေးပါ— \\(\\frac nn=1\\)၊ \\(\\frac{n+1}n=1+\\frac1n\\)၊ \\(\\frac{2n+1}n=2+\\frac1n\\)။</p>\\[\\displaystyle \\frac86\\cdot\\frac{n}{n}\\cdot\\frac{n+1}{n}\\cdot\\frac{2n+1}{n}=\\frac43\\Big(1+\\frac1n\\Big)\\Big(2+\\frac1n\\Big)\\]<p><strong>အဆင့် 8. limit (ကန့်သတ်တန်ဖိုး) ယူပါ။</strong> \\(\\frac1n\\to0\\)။</p>\\[\\displaystyle \\frac43(1)(2)=\\frac83\\]<p><strong>အဆင့် 9. FTC ဖြင့် စစ်ပါ။</strong> </p>\\[\\displaystyle \\Big[\\tfrac{x^3}3\\Big]_0^2=\\tfrac83\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac83\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(\\frac{2i}n\\) ၏ အပေါ်ကိုသာ နှစ်ထပ်တင်ခြင်း။ \\(n\\) ကို ပေါင်းလဒ်အတွင်း ထားခြင်း။ အဆုံးတွင် limit (ကန့်သတ်တန်ဖိုး) ကို မေ့ခြင်း (\\(n\\) ပါသော အဖြေသည် မပြီးသေးပါ)။</p></div>"
+  },
+  "32ffb8d077a7": {
+    "en": "<strong>The definition.</strong> Right endpoints, then let \\(n\\to\\infty\\).",
+    "my": "<strong>အဓိပ္ပာယ်ဖွင့်ဆိုချက်။</strong> ညာအစွန်းများ၊ ထို့နောက် \\(n\\to\\infty\\) ထားပါ။"
+  },
+  "dff718aa419a": {
+    "en": "<strong>Width and endpoints.</strong> \\(a=0\\), \\(b=2\\).",
+    "my": "<strong>အနံနှင့် အစွန်းများ။</strong> \\(a=0\\)၊ \\(b=2\\)။"
+  },
+  "2618785cec6e": {
+    "en": "<strong>Heights.</strong> Square \\(x_i\\): square the top and the bottom.",
+    "my": "<strong>အမြင့်များ။</strong> \\(x_i\\) ကို နှစ်ထပ်တင်ပါ— အပေါ်နှင့် အောက်ကို နှစ်ထပ်တင်ပါ။"
+  },
+  "715b951327f8": {
+    "en": "<strong>Height times width.</strong> Multiply the fractions.",
+    "my": "<strong>အမြင့် × အနံ။</strong> အပိုင်းကိန်းများကို မြှောက်ပါ။"
+  },
+  "84d76e3ffcf5": {
+    "en": "<strong>Pull out what doesn't depend on \\(i\\).</strong> \\(n\\) is fixed inside the sum, so \\(\\frac8{n^3}\\) comes out front.",
+    "my": "<strong>\\(i\\) ပေါ် မမူတည်သည်ကို ထုတ်ပါ။</strong> \\(n\\) သည် ပေါင်းလဒ်အတွင်း ပုံသေ ဖြစ်သဖြင့် \\(\\frac8{n^3}\\) သည် ရှေ့သို့ ထွက်လာသည်။"
+  },
+  "308a0c549197": {
+    "en": "<strong>Use the sum formula.</strong> Memorize: \\(\\sum i=\\frac{n(n+1)}2\\), \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).",
+    "my": "<strong>ပေါင်းလဒ် ပုံသေနည်းကို သုံးပါ။</strong> အလွတ်ကျက်ပါ— \\(\\sum i=\\frac{n(n+1)}2\\)၊ \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\)။"
+  },
+  "9f551d2bcdf6": {
+    "en": "<strong>Simplify for the limit.</strong> Give one \\(n\\) to each factor on top: \\(\\frac nn=1\\), \\(\\frac{n+1}n=1+\\frac1n\\), \\(\\frac{2n+1}n=2+\\frac1n\\).",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) အတွက် ရိုးရှင်းအောင် လုပ်ပါ။</strong> အပေါ်ရှိ factor တစ်ခုစီကို \\(n\\) တစ်ခုစီ ပေးပါ— \\(\\frac nn=1\\)၊ \\(\\frac{n+1}n=1+\\frac1n\\)၊ \\(\\frac{2n+1}n=2+\\frac1n\\)။"
+  },
+  "68bababa07e7": {
+    "en": "<strong>Take the limit.</strong> \\(\\frac1n\\to0\\).",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) ယူပါ။</strong> \\(\\frac1n\\to0\\)။"
+  },
+  "c9dd8e7e0564": {
+    "en": "If \\(\\int_0^5f(x)\\,dx=10\\) and \\(\\int_0^2f(x)\\,dx=3\\), find \\(\\int_2^5f(x)\\,dx\\) and \\(\\int_5^2 2f(x)\\,dx\\).",
+    "my": "\\(\\int_0^5f(x)\\,dx=10\\) နှင့် \\(\\int_0^2f(x)\\,dx=3\\) ဖြစ်လျှင် \\(\\int_2^5f(x)\\,dx\\) နှင့် \\(\\int_5^2 2f(x)\\,dx\\) ကို ရှာပါ။"
+  },
+  "11fb47ba01f3": {
+    "en": "<p>Split \\([0,5]\\) at 2: \\(\\int_0^5=\\int_0^2+\\int_2^5\\). Flipping the limits flips the sign.</p>",
+    "my": "<p>\\([0,5]\\) ကို 2 တွင် ခွဲပါ— \\(\\int_0^5=\\int_0^2+\\int_2^5\\)။ limit (ကန့်သတ်တန်ဖိုး) များကို လှန်လျှင် လက္ခဏာ ပြောင်းသည်။</p>"
+  },
+  "a8a953dec1ca": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Splitting rule.</strong> Area from 0 to 5 = area from 0 to 2 plus area from 2 to 5.</p>\\[\\displaystyle \\int_0^5f=\\int_0^2f+\\int_2^5f\\]<p><strong>Step 2. Plug in what you know.</strong> </p>\\[\\displaystyle 10=3+\\int_2^5f\\]<p><strong>Step 3. Solve.</strong> </p>\\[\\displaystyle \\int_2^5f=10-3=7\\]<p><strong>Step 4. Second one: flip the limits.</strong> Going backwards (from 5 down to 2) flips the sign.</p>\\[\\displaystyle \\int_5^2f=-\\int_2^5f=-7\\]<p><strong>Step 5. Constants come out.</strong> A constant multiple can be pulled in front.</p>\\[\\displaystyle \\int_5^2 2f=2\\int_5^2f=2(-7)=-14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_2^5f=7\\)</li><li>\\(\\int_5^22f=-14\\)</li></ul><p><strong>Properties to know:</strong> \\(\\int_a^bf=-\\int_b^af\\); \\(\\int_a^af=0\\); \\(\\int_a^bcf=c\\int_a^bf\\); \\(\\int_a^b(f\\pm g)=\\int f\\pm\\int g\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ခွဲခြင်း စည်းမျဉ်း။</strong> 0 မှ 5 ဧရိယာ = 0 မှ 2 ဧရိယာ + 2 မှ 5 ဧရိယာ။</p>\\[\\displaystyle \\int_0^5f=\\int_0^2f+\\int_2^5f\\]<p><strong>အဆင့် 2. သိထားသည်ကို အစားသွင်းပါ။</strong> </p>\\[\\displaystyle 10=3+\\int_2^5f\\]<p><strong>အဆင့် 3. ဖြေရှင်းပါ။</strong> </p>\\[\\displaystyle \\int_2^5f=10-3=7\\]<p><strong>အဆင့် 4. ဒုတိယ တစ်ခု— limit (ကန့်သတ်တန်ဖိုး) များကို လှန်ပါ။</strong> နောက်ပြန် (5 မှ 2 သို့) သွားလျှင် လက္ခဏာ ပြောင်းသည်။</p>\\[\\displaystyle \\int_5^2f=-\\int_2^5f=-7\\]<p><strong>အဆင့် 5. ကိန်းသေများ ထွက်လာသည်။</strong> ကိန်းသေ မြှောက်ကိန်းကို ရှေ့သို့ ဆွဲထုတ်နိုင်သည်။</p>\\[\\displaystyle \\int_5^2 2f=2\\int_5^2f=2(-7)=-14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\int_2^5f=7\\)</li><li>\\(\\int_5^22f=-14\\)</li></ul><p><strong>သိထားရမည့် ဂုဏ်သတ္တိများ—</strong> \\(\\int_a^bf=-\\int_b^af\\)၊ \\(\\int_a^af=0\\)၊ \\(\\int_a^bcf=c\\int_a^bf\\)၊ \\(\\int_a^b(f\\pm g)=\\int f\\pm\\int g\\)။</p></div>"
+  },
+  "5773e671f80b": {
+    "en": "<strong>Splitting rule.</strong> Area from 0 to 5 = area from 0 to 2 plus area from 2 to 5.",
+    "my": "<strong>ခွဲခြင်း စည်းမျဉ်း။</strong> 0 မှ 5 ဧရိယာ = 0 မှ 2 ဧရိယာ + 2 မှ 5 ဧရိယာ။"
+  },
+  "37bc7841baad": {
+    "en": "<strong>Plug in what you know.</strong> ",
+    "my": "<strong>သိထားသည်ကို အစားသွင်းပါ။</strong> "
+  },
+  "f30569bd03bc": {
+    "en": "<strong>Solve.</strong> ",
+    "my": "<strong>ဖြေရှင်းပါ။</strong> "
+  },
+  "09086f7b001d": {
+    "en": "<strong>Second one: flip the limits.</strong> Going backwards (from 5 down to 2) flips the sign.",
+    "my": "<strong>ဒုတိယ တစ်ခု— limit (ကန့်သတ်တန်ဖိုး) များကို လှန်ပါ။</strong> နောက်ပြန် (5 မှ 2 သို့) သွားလျှင် လက္ခဏာ ပြောင်းသည်။"
+  },
+  "2438fdc5fee8": {
+    "en": "<strong>Constants come out.</strong> A constant multiple can be pulled in front.",
+    "my": "<strong>ကိန်းသေများ ထွက်လာသည်။</strong> ကိန်းသေ မြှောက်ကိန်းကို ရှေ့သို့ ဆွဲထုတ်နိုင်သည်။"
+  },
+  "6058533b9a91": {
+    "en": "Write \\(\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^n\\frac1n\\Big(\\frac in\\Big)^3\\) as a definite integral and evaluate it.",
+    "my": "\\(\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^n\\frac1n\\Big(\\frac in\\Big)^3\\) ကို definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) အဖြစ် ရေး၍ တွက်ပါ။"
+  },
+  "cb28abb92824": {
+    "en": "<p>Match \\(\\sum f(x_i)\\Delta x\\): \\(\\Delta x=\\frac1n\\), \\(x_i=\\frac in\\) (so \\(a=0\\), \\(b=1\\)), \\(f(x)=x^3\\).</p>",
+    "my": "<p>\\(\\sum f(x_i)\\Delta x\\) နှင့် ကိုက်ညီအောင် လုပ်ပါ— \\(\\Delta x=\\frac1n\\)၊ \\(x_i=\\frac in\\) (ထို့ကြောင့် \\(a=0\\)၊ \\(b=1\\))၊ \\(f(x)=x^3\\)။</p>"
+  },
+  "921703a8b0a8": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The pattern to match.</strong> Read off \\(\\Delta x\\), \\(a\\), \\(b\\), \\(f\\).</p>\\[\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\quad\\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\Delta x\\]<p><strong>Step 2. \\(\\Delta x\\).</strong> The factor with \\(n\\) on the bottom and no \\(i\\).</p>\\[\\displaystyle \\Delta x=\\frac1n\\]<p><strong>Step 3. \\(x_i\\) and \\(a\\).</strong> \\(\\frac in=0+i\\cdot\\frac1n\\), so \\(a=0\\).</p>\\[\\displaystyle x_i=\\frac in\\ \\Rightarrow\\ a=0\\]<p><strong>Step 4. \\(b\\).</strong> \\(b-a=1\\).</p>\\[\\displaystyle b=1\\]<p><strong>Step 5. \\(f\\).</strong> \\(x_i\\) is cubed.</p>\\[\\displaystyle f(x)=x^3\\]<p><strong>Step 6. Write and evaluate.</strong> Power rule: \\(x^3\\to\\frac{x^4}4\\).</p>\\[\\displaystyle \\int_0^1x^3\\,dx=\\Big[\\frac{x^4}4\\Big]_0^1=\\frac14\\]<p><strong>What you found:</strong></p><ul><li>\\(\\int_0^1x^3\\,dx=\\tfrac14\\)</li></ul><p><strong>Common mistake:</strong> \\(b\\) is where \\(x_i\\) ends when \\(i=n\\): \\(x_n=\\frac nn=1\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ကိုက်ညီရမည့် ပုံစံ။</strong> \\(\\Delta x\\)၊ \\(a\\)၊ \\(b\\)၊ \\(f\\) ကို ဖတ်ယူပါ။</p>\\[\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\quad\\Delta x=\\frac{b-a}n,\\quad x_i=a+i\\Delta x\\]<p><strong>အဆင့် 2. \\(\\Delta x\\)။</strong> အောက်တွင် \\(n\\) ရှိပြီး \\(i\\) မပါသော factor။</p>\\[\\displaystyle \\Delta x=\\frac1n\\]<p><strong>အဆင့် 3. \\(x_i\\) နှင့် \\(a\\)။</strong> \\(\\frac in=0+i\\cdot\\frac1n\\)၊ ထို့ကြောင့် \\(a=0\\)။</p>\\[\\displaystyle x_i=\\frac in\\ \\Rightarrow\\ a=0\\]<p><strong>အဆင့် 4. \\(b\\)။</strong> \\(b-a=1\\)။</p>\\[\\displaystyle b=1\\]<p><strong>အဆင့် 5. \\(f\\)။</strong> \\(x_i\\) ကို သုံးထပ်တင်ထားသည်။</p>\\[\\displaystyle f(x)=x^3\\]<p><strong>အဆင့် 6. ရေး၍ တွက်ပါ။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(x^3\\to\\frac{x^4}4\\)။</p>\\[\\displaystyle \\int_0^1x^3\\,dx=\\Big[\\frac{x^4}4\\Big]_0^1=\\frac14\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\int_0^1x^3\\,dx=\\tfrac14\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\(b\\) သည် \\(i=n\\) ဖြစ်သည့်အခါ \\(x_i\\) ဆုံးသည့်နေရာ ဖြစ်သည်— \\(x_n=\\frac nn=1\\)။</p></div>"
+  },
+  "337f23886631": {
+    "en": "<p>\\(\\Delta x=\\frac1n\\) on \\([0,1]\\), \\(f(x)=x^3\\): \\(\\int_0^1x^3\\,dx=\\frac14\\).</p><p class=\"ans\">\\(\\int_0^1x^3\\,dx=\\tfrac14\\)</p>",
+    "my": "<p>\\([0,1]\\) ပေါ်တွင် \\(\\Delta x=\\frac1n\\)၊ \\(f(x)=x^3\\)— \\(\\int_0^1x^3\\,dx=\\frac14\\)။</p><p class=\"ans\">\\(\\int_0^1x^3\\,dx=\\tfrac14\\)</p>"
+  },
+  "61f446292612": {
+    "en": "<strong>The pattern to match.</strong> Read off \\(\\Delta x\\), \\(a\\), \\(b\\), \\(f\\).",
+    "my": "<strong>ကိုက်ညီရမည့် ပုံစံ။</strong> \\(\\Delta x\\)၊ \\(a\\)၊ \\(b\\)၊ \\(f\\) ကို ဖတ်ယူပါ။"
+  },
+  "43d4a3d9c245": {
+    "en": "<strong>\\(\\Delta x\\).</strong> The factor with \\(n\\) on the bottom and no \\(i\\).",
+    "my": "<strong>\\(\\Delta x\\)။</strong> အောက်တွင် \\(n\\) ရှိပြီး \\(i\\) မပါသော factor။"
+  },
+  "9be3a64fc875": {
+    "en": "<strong>\\(x_i\\) and \\(a\\).</strong> \\(\\frac in=0+i\\cdot\\frac1n\\), so \\(a=0\\).",
+    "my": "<strong>\\(x_i\\) နှင့် \\(a\\)။</strong> \\(\\frac in=0+i\\cdot\\frac1n\\)၊ ထို့ကြောင့် \\(a=0\\)။"
+  },
+  "c2fd7ef50606": {
+    "en": "<strong>\\(f\\).</strong> \\(x_i\\) is cubed.",
+    "my": "<strong>\\(f\\)။</strong> \\(x_i\\) ကို သုံးထပ်တင်ထားသည်။"
+  },
+  "4724c87319bb": {
+    "en": "<strong>Write and evaluate.</strong> Power rule: \\(x^3\\to\\frac{x^4}4\\).",
+    "my": "<strong>ရေး၍ တွက်ပါ။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— \\(x^3\\to\\frac{x^4}4\\)။"
+  },
+  "9f50dddf7e42": {
+    "en": "Net area vs total area",
+    "my": "net ဧရိယာနှင့် စုစုပေါင်း ဧရိယာ"
+  },
+  "5c8ef1115af1": {
+    "en": "<p>\\(\\int\\) gives <em>net</em> area. If the question says “total area”, split at the zeros and add absolute values.</p>",
+    "my": "<p>\\(\\int\\) သည် <em>net</em> ဧရိယာကို ပေးသည်။ မေးခွန်းက “total area” ဟု ဆိုလျှင် သုညများတွင် ခွဲ၍ absolute value များကို ပေါင်းပါ။</p>"
   }
 }

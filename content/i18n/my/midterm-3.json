@@ -1,0 +1,78 @@
+{
+  "6fb4a116b8a3": {
+    "en": "Midterm 3 study plan",
+    "my": "Midterm 3 လေ့လာရေး အစီအစဉ်"
+  },
+  "921e2126f4db": {
+    "en": "Midterm 3 here covers §4.3–4.9 and Ch. 5. A 10-day plan, the sections, and a practice exam. Add your own exam date for a countdown.",
+    "my": "ဤနေရာရှိ Midterm 3 တွင် §4.3–4.9 နှင့် Ch. 5 ပါဝင်သည်။ 10 ရက် အစီအစဉ်၊ အပိုင်းများနှင့် လေ့ကျင့်ရေး စာမေးပွဲ။ နေ့ရေတွက်ရန် သင့် စာမေးပွဲ ရက်စွဲကို ထည့်ပါ။"
+  },
+  "0ea55d5bfeaf": {
+    "en": "<p class=\"callout\"><strong>Check your own coverage.</strong> This plan assumes the exam covers §4.3–4.9 and §5.1–5.5 (§4.2 is read-only here and §4.6 is skipped). If your course's review sheet says otherwise, drop what isn't on it.</p><p class=\"callout\"><strong>Last review before the exam:</strong> <a href=\"/quiz-6/\">the Ch. 5 practice set, solved step by step</a>, then the 8 things to memorize at the bottom.</p>",
+    "my": "<p class=\"callout\"><strong>သင့်သင်တန်း၏ ပါဝင်မှုကို ကိုယ်တိုင် စစ်ပါ။</strong> ဤအစီအစဉ်သည် စာမေးပွဲတွင် §4.3–4.9 နှင့် §5.1–5.5 ပါသည်ဟု ယူဆသည် (§4.2 သည် ဤနေရာတွင် ဖတ်ရန်သာ ဖြစ်ပြီး §4.6 ကို ကျော်ထားသည်)။ သင့်သင်တန်း၏ review sheet က အခြားသို့ ဆိုလျှင် မပါသည်ကို ဖယ်ပါ။</p><p class=\"callout\"><strong>စာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ခြင်း—</strong> <a href=\"/quiz-6/\">အဆင့်လိုက် ဖြေရှင်းထားသော Ch. 5 လေ့ကျင့်ခန်း အစုံ</a>၊ ထို့နောက် အောက်ခြေရှိ အလွတ်ကျက်ရမည့် အချက် 8 ချက်။</p>"
+  },
+  "b9feada7353f": {
+    "en": "What's on it",
+    "my": "ဘာတွေ ပါမလဲ"
+  },
+  "aadd9f0547f7": {
+    "en": "<span class=\"tag\">§4.3–4.7 · Quiz 5 material</span><p><a href=\"/4-3/\">4.3 shape of a graph</a> · <a href=\"/4-4/\">4.4 l'Hospital</a> · <a href=\"/4-5/\">4.5 curve sketching</a> · <a href=\"/4-7/\">4.7 optimization</a></p>",
+    "my": "<span class=\"tag\">§4.3–4.7 · Quiz 5 အကြောင်းအရာ</span><p><a href=\"/4-3/\">4.3 ဂရပ်၏ ပုံသဏ္ဌာန်</a> · <a href=\"/4-4/\">4.4 l'Hospital</a> · <a href=\"/4-5/\">4.5 curve sketching</a> · <a href=\"/4-7/\">4.7 optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)</a></p>"
+  },
+  "1f7ad66461a2": {
+    "en": "<span class=\"tag\">§4.8–4.9</span><p><a href=\"/4-8/\">4.8 Newton's method</a> · <a href=\"/4-9/\">4.9 antiderivatives</a></p>",
+    "my": "<span class=\"tag\">§4.8–4.9</span><p><a href=\"/4-8/\">4.8 Newton's method</a> · <a href=\"/4-9/\">4.9 antiderivative (ပြောင်းပြန် derivative) များ</a></p>"
+  },
+  "68c5d779a13b": {
+    "en": "<span class=\"tag\">Ch. 5 · integrals</span><p><a href=\"/5-1/\">5.1 area and Riemann sums</a> · <a href=\"/5-2/\">5.2 definite integral</a> · <a href=\"/5-3/\">5.3 Fundamental Theorem</a> · <a href=\"/5-4/\">5.4 indefinite integrals, net change</a> · <a href=\"/5-5/\">5.5 substitution</a></p>",
+    "my": "<span class=\"tag\">Ch. 5 · integral (ဧရိယာ ပေါင်းလဒ်) များ</span><p><a href=\"/5-1/\">5.1 ဧရိယာနှင့် Riemann sum (Riemann ပေါင်းလဒ်) များ</a> · <a href=\"/5-2/\">5.2 definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral)</a> · <a href=\"/5-3/\">5.3 Fundamental Theorem</a> · <a href=\"/5-4/\">5.4 indefinite integral (အပိုင်းအခြားမသတ်မှတ်သော integral) များ၊ net change</a> · <a href=\"/5-5/\">5.5 substitution</a></p>"
+  },
+  "54c6f2ef448a": {
+    "en": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Ch. 5 practice set, solved</a></strong>: 6 problems with answers, step by step.</p>",
+    "my": "<span class=\"tag\">ထို့နောက် ကိုယ့်ကိုယ်ကို စစ်ဆေးပါ</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 လေ့ကျင့်ရေး စာမေးပွဲ</a></strong>— ပုစ္ဆာ 14 ပုဒ်၊ 62 မှတ်၊ တိုက်ရိုက် ရမှတ်။<p><strong><a href=\"/quiz-6/\">Ch. 5 လေ့ကျင့်ခန်း အစုံ၊ ဖြေရှင်းပြီး</a></strong>— အဖြေပါ ပုစ္ဆာ 6 ပုဒ်၊ အဆင့်လိုက်။</p>"
+  },
+  "8fa5da253252": {
+    "en": "A 10-day plan",
+    "my": "10 ရက် အစီအစဉ်"
+  },
+  "71a1b2534fb5": {
+    "en": "<ol class=\"steps\"><li><strong>Day 1 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Day 2 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Day 3 · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Day 4 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Day 5 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Day 6 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Day 7 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Day 8 · Ch. 5, again.</strong> Buffer day: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish the Ch. 5 practice set.</li><li><strong>Day 9 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Day 10 · exam day.</strong> Morning: redo the <a href=\"/quiz-6/\">Ch. 5 practice set</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">The <a href=\"/quiz-6/\">Ch. 5 practice set</a> uses the same skills, so it doubles as practice.</p>",
+    "my": "<ol class=\"steps\"><li><strong>နေ့ 1 · ကြိုတင်လေ့ကျင့်။</strong> <a href=\"/warmup/\">algebra &amp; trig ကြိုတင်လေ့ကျင့်ခန်း</a> ပုစ္ဆာ 16 ပုဒ်ကို လုပ်ပါ။ ၎င်းတို့သည် Ch. 4–5 ပုစ္ဆာတိုင်း အတွင်း ရှိသည်။</li><li><strong>နေ့ 2 · <a href=\"/4-3/\">4.3</a>၊ <a href=\"/4-4/\">4.4</a>၊ <a href=\"/4-5/\">4.5</a>။</strong> Quiz 5 တွင် အမှန်မခြစ်ခဲ့သော ပုစ္ဆာတိုင်းကို ပြန်လုပ်ပါ။ sign map များ အလိုအလျောက် ဖြစ်လာသည်အထိ။</li><li><strong>နေ့ 3 · <a href=\"/4-7/\">4.7</a>၊ <a href=\"/4-8/\">4.8</a>၊ <a href=\"/4-9/\">4.9</a>။</strong> ပေါ့ပါးသော နေ့— 1–2 နာရီ။</li><li><strong>နေ့ 4 · <a href=\"/5-1/\">5.1</a>၊ <a href=\"/5-2/\">5.2</a>၊ <a href=\"/5-3/\">5.3</a>။</strong> လက်ဖြင့် Riemann sum (Riemann ပေါင်းလဒ်) များ၊ ပေါင်းလဒ်များ၏ limit (ကန့်သတ်တန်ဖိုး) integral (ဧရိယာ ပေါင်းလဒ်) ၊ FTC အပိုင်း နှစ်ခုစလုံး။</li><li><strong>နေ့ 5 · <a href=\"/5-4/\">5.4</a>၊ <a href=\"/5-5/\">5.5</a>။</strong> substitution သည် အကြီးဆုံး ကျွမ်းကျင်မှု ဖြစ်သည်— 5.5 ရှိ ပုစ္ဆာ 9 ပုဒ်လုံးကို လုပ်ပါ။</li><li><strong>နေ့ 6 · <a href=\"/midterm-3-practice/\">လေ့ကျင့်ရေး စာမေးပွဲ</a>။</strong> 2 နာရီ၊ အချိန်မှတ်၍ မှတ်စု မကြည့်ဘဲ။ အမှတ်ပေးပြီး debugger ဖြင့် မှားသည်တိုင်းကို ပြန်လုပ်ပါ။</li><li><strong>နေ့ 7 · ပြန်လှန်။</strong> <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> နှင့် <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheet များကို ဖတ်ပါ၊ Midterm 3 အတွက် <a href=\"/quick-quiz/\">quick quiz</a> ကို လုပ်ပါ၊ မခိုင်သေးသည်ကို ပြန်လုပ်ပါ။</li><li><strong>နေ့ 8 · Ch. 5၊ ထပ်မံ။</strong> အပို နေ့— <a href=\"/5-3/\">5.3</a> နှင့် <a href=\"/5-5/\">5.5</a> (FTC နှင့် substitution) ကို ပြန်လုပ်ပြီး Ch. 5 လေ့ကျင့်ခန်း အစုံကို အပြီးသတ်ပါ။</li><li><strong>နေ့ 9 · <a href=\"/midterm-3-practice/\">လေ့ကျင့်ရေး စာမေးပွဲ</a> ထပ်မံ။</strong> အချိန်မှတ်၍ မှတ်စု မကြည့်ဘဲ။ မှားသည်တိုင်းကို ပြန်လုပ်ပါ၊ cheat sheet များကို နောက်တစ်ကြိမ် ဖတ်ပါ။ စောစော အိပ်ပါ။</li><li><strong>နေ့ 10 · စာမေးပွဲ နေ့။</strong> မနက်— <a href=\"/quiz-6/\">Ch. 5 လေ့ကျင့်ခန်း အစုံ</a> ကို စက္ကူပေါ်တွင် ပြန်လုပ်ပြီး အဖြေနှင့် တိုက်စစ်ပါ (30 မိနစ်)။ 15 မိနစ် အလို— အောက်ပါ အလွတ်ကျက်ရမည့် အချက် 8 ချက်။</li></ol><p class=\"note\"><a href=\"/quiz-6/\">Ch. 5 လေ့ကျင့်ခန်း အစုံ</a> သည် ကျွမ်းကျင်မှု တူတူကို သုံးသဖြင့် လေ့ကျင့်ခန်းအဖြစ်ပါ အသုံးဝင်သည်။</p>"
+  },
+  "a1a21ba88cd5": {
+    "en": "The 8 things to memorize",
+    "my": "အလွတ်ကျက်ရမည့် အချက် 8 ချက်"
+  },
+  "9dd7b7cdfd92": {
+    "en": "<span class=\"tag\">Sign of f′ and f″</span><p>\\(f'\\): \\(+\\) up, \\(-\\) down; \\(+\\to-\\) max, \\(-\\to+\\) min. \\(f''\\): \\(+\\) ∪, \\(-\\) ∩; a flip is an inflection point.</p>",
+    "my": "<span class=\"tag\">f′ နှင့် f″ ၏ လက္ခဏာ</span><p>\\(f'\\)— \\(+\\) တက်၊ \\(-\\) ကျ၊ \\(+\\to-\\) max၊ \\(-\\to+\\) min။ \\(f''\\)— \\(+\\) ∪၊ \\(-\\) ∩၊ ပြောင်းခြင်းသည် inflection point (ကွေးပြောင်း အမှတ်) ဖြစ်သည်။</p>"
+  },
+  "10dc3a11d6d2": {
+    "en": "<span class=\"tag\">l'Hospital</span><p>Plug in first. \\(\\frac00,\\frac\\infty\\infty\\): \\(\\frac{f'}{g'}\\). \\(0\\cdot\\infty\\): make a fraction. Powers: \\(\\ln\\), then \\(e^L\\).</p>",
+    "my": "<span class=\"tag\">l'Hospital</span><p>အရင် အစားသွင်းပါ။ \\(\\frac00,\\frac\\infty\\infty\\)— \\(\\frac{f'}{g'}\\)။ \\(0\\cdot\\infty\\)— အပိုင်းကိန်း ဖြစ်အောင် လုပ်ပါ။ ထပ်ကိန်းများ— \\(\\ln\\)၊ ထို့နောက် \\(e^L\\)။</p>"
+  },
+  "912b411ca6eb": {
+    "en": "<span class=\"tag\">Sketching</span><p>Domain · intercepts · symmetry · asymptotes (VA, HA, slant by long division) · \\(f'\\) · \\(f''\\) · sketch.</p>",
+    "my": "<span class=\"tag\">ပုံကြမ်းဆွဲခြင်း</span><p>domain (သတ်မှတ်နယ်) · intercept များ · symmetry · asymptote (ချဉ်းကပ်မျဉ်း) များ (VA၊ HA၊ long division ဖြင့် စောင်း) · \\(f'\\) · \\(f''\\) · ပုံကြမ်း။</p>"
+  },
+  "f708fef21bcb": {
+    "en": "<span class=\"tag\">Optimization</span><p>Objective + constraint → one variable → \\(f'=0\\) → justify → answer with units.</p>",
+    "my": "<span class=\"tag\">optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)</span><p>objective + constraint → variable တစ်ခု → \\(f'=0\\) → အကြောင်းပြ → ယူနစ်နှင့် ဖြေ။</p>"
+  },
+  "2c1ca1862498": {
+    "en": "<span class=\"tag\">Newton</span><p>\\(x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\). Fails if \\(f'(x_n)=0\\).</p>",
+    "my": "<span class=\"tag\">Newton</span><p>\\(x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}\\)။ \\(f'(x_n)=0\\) ဖြစ်လျှင် မအောင်မြင်ပါ။</p>"
+  },
+  "d9e741178297": {
+    "en": "<span class=\"tag\">Antiderivatives</span><p>\\(x^n\\to\\frac{x^{n+1}}{n+1}\\), \\(\\frac1x\\to\\ln|x|\\), \\(e^x\\to e^x\\), \\(\\sin\\to-\\cos\\), \\(\\cos\\to\\sin\\), \\(\\sec^2\\to\\tan\\), \\(\\frac1{1+x^2}\\to\\tan^{-1}x\\). \\(+C\\).</p>",
+    "my": "<span class=\"tag\">antiderivative (ပြောင်းပြန် derivative) များ</span><p>\\(x^n\\to\\frac{x^{n+1}}{n+1}\\), \\(\\frac1x\\to\\ln|x|\\), \\(e^x\\to e^x\\), \\(\\sin\\to-\\cos\\), \\(\\cos\\to\\sin\\), \\(\\sec^2\\to\\tan\\), \\(\\frac1{1+x^2}\\to\\tan^{-1}x\\). \\(+C\\).</p>"
+  },
+  "8bc9a98c2884": {
+    "en": "<span class=\"tag\">Riemann sums</span><p>\\(\\Delta x=\\frac{b-a}n\\), \\(x_i=a+i\\Delta x\\). \\(\\int_a^bf=\\lim\\sum f(x_i)\\Delta x\\).</p>",
+    "my": "<span class=\"tag\">Riemann sum (Riemann ပေါင်းလဒ်) များ</span><p>\\(\\Delta x=\\frac{b-a}n\\), \\(x_i=a+i\\Delta x\\). \\(\\int_a^bf=\\lim\\sum f(x_i)\\Delta x\\).</p>"
+  },
+  "9108bd9a4404": {
+    "en": "<span class=\"tag\">FTC + substitution</span><p>\\(\\frac{d}{dx}\\int_a^{g(x)}f=f(g(x))g'(x)\\). \\(\\int_a^bf=F(b)-F(a)\\). Sub: pick \\(u\\) whose \\(du\\) is in the integral; change the limits.</p>",
+    "my": "<span class=\"tag\">FTC + substitution</span><p>\\(\\frac{d}{dx}\\int_a^{g(x)}f=f(g(x))g'(x)\\)။ \\(\\int_a^bf=F(b)-F(a)\\)။ sub— \\(du\\) သည် integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် ရှိသော \\(u\\) ကို ရွေးပါ၊ limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</p>"
+  }
+}

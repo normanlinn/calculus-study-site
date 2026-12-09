@@ -46,5 +46,453 @@
   "f95e7d9d613a": {
     "en": "Factor out \\(x\\).",
     "my": "\\(x\\) ကို factor ထုတ်ပါ။"
+  },
+  "ff557f64e7f9": {
+    "en": "Algebra & trig warm-up",
+    "my": "algebra နှင့် trig ကြိုတင်လေ့ကျင့်ခန်း"
+  },
+  "dc33615c36b6": {
+    "en": "The precalculus skills every calculus problem leans on. Most points lost on exams are algebra slips, not calculus, so fix these first.",
+    "my": "calculus ပုစ္ဆာတိုင်း မှီခိုသော precalculus ကျွမ်းကျင်မှုများ။ စာမေးပွဲတွင် ဆုံးရှုံးသော အမှတ် အများစုသည် calculus မဟုတ်ဘဲ algebra အမှားများ ဖြစ်သဖြင့် ဤတို့ကို အရင် ပြင်ပါ။"
+  },
+  "80177aeacbb4": {
+    "en": "<p class=\"callout\"><strong>Start here.</strong> Do these 16 before touching anything else. Each one is a move you will make inside a bigger calculus problem: factoring inside a limit, exponent rules before the power rule, log rules before log differentiation, unit-circle values in every trig problem. If one takes you more than 3 minutes, open its walkthrough and redo it tomorrow.</p>",
+    "my": "<p class=\"callout\"><strong>ဤနေရာမှ စပါ။</strong> အခြား ဘာမှ မလုပ်မီ ဤ 16 ပုဒ်ကို လုပ်ပါ။ တစ်ခုစီသည် ပိုကြီးသော calculus ပုစ္ဆာ အတွင်း သင်လုပ်ရမည့် လှုပ်ရှားမှု ဖြစ်သည်— limit (ကန့်သတ်တန်ဖိုး) အတွင်း factor ခွဲခြင်း၊ power rule (ထပ်ကိန်း စည်းမျဉ်း) မတိုင်မီ ထပ်ကိန်း စည်းမျဉ်းများ၊ log differentiation မတိုင်မီ log စည်းမျဉ်းများ၊ trig ပုစ္ဆာတိုင်းတွင် unit-circle တန်ဖိုးများ။ တစ်ခုက 3 မိနစ်ထက် ပိုကြာလျှင် ၎င်း၏ walkthrough ကို ဖွင့်ပြီး မနက်ဖြန် ပြန်လုပ်ပါ။</p>"
+  },
+  "64c5dedcb2bc": {
+    "en": "<span class=\"tag\">Factoring</span><p>\\(a^2-b^2=(a-b)(a+b)\\) · \\(a^3-b^3=(a-b)(a^2+ab+b^2)\\) · \\(a^3+b^3=(a+b)(a^2-ab+b^2)\\)</p><p class=\\\"note\\\">Trinomials: \\(x^2+bx+c=(x+p)(x+q)\\) where \\(pq=c\\), \\(p+q=b\\).</p>",
+    "my": "<span class=\"tag\">factor ခွဲခြင်း</span><p>\\(a^2-b^2=(a-b)(a+b)\\) · \\(a^3-b^3=(a-b)(a^2+ab+b^2)\\) · \\(a^3+b^3=(a+b)(a^2-ab+b^2)\\)</p><p class=\\\"note\\\">trinomial များ— \\(pq=c\\)၊ \\(p+q=b\\) ဖြစ်သည့် \\(x^2+bx+c=(x+p)(x+q)\\)။</p>"
+  },
+  "29ee073eee24": {
+    "en": "<span class=\"tag\">Exponents</span><p>\\(x^{-n}=\\dfrac1{x^n}\\) · \\(x^{m/n}=\\sqrt[n]{x^m}\\) · \\(x^ax^b=x^{a+b}\\) · \\(\\dfrac{x^a}{x^b}=x^{a-b}\\) · \\((x^a)^b=x^{ab}\\)</p>",
+    "my": "<span class=\"tag\">ထပ်ကိန်းများ</span><p>\\(x^{-n}=\\dfrac1{x^n}\\) · \\(x^{m/n}=\\sqrt[n]{x^m}\\) · \\(x^ax^b=x^{a+b}\\) · \\(\\dfrac{x^a}{x^b}=x^{a-b}\\) · \\((x^a)^b=x^{ab}\\)</p>"
+  },
+  "21fc6cbada25": {
+    "en": "<span class=\"tag\">Logs</span><p>\\(\\ln(ab)=\\ln a+\\ln b\\) · \\(\\ln\\dfrac ab=\\ln a-\\ln b\\) · \\(\\ln a^r=r\\ln a\\) · \\(\\ln e^x=x\\) · \\(e^{\\ln x}=x\\) · \\(\\ln1=0\\)</p>",
+    "my": "<span class=\"tag\">log များ</span><p>\\(\\ln(ab)=\\ln a+\\ln b\\) · \\(\\ln\\dfrac ab=\\ln a-\\ln b\\) · \\(\\ln a^r=r\\ln a\\) · \\(\\ln e^x=x\\) · \\(e^{\\ln x}=x\\) · \\(\\ln1=0\\)</p>"
+  },
+  "b88267b25064": {
+    "en": "<span class=\"tag\">Trig identities</span><p>\\(\\sin^2x+\\cos^2x=1\\) · \\(1+\\tan^2x=\\sec^2x\\) · \\(\\sin2x=2\\sin x\\cos x\\) · \\(\\cos2x=1-2\\sin^2x=2\\cos^2x-1\\)</p>",
+    "my": "<span class=\"tag\">trig identity များ</span><p>\\(\\sin^2x+\\cos^2x=1\\) · \\(1+\\tan^2x=\\sec^2x\\) · \\(\\sin2x=2\\sin x\\cos x\\) · \\(\\cos2x=1-2\\sin^2x=2\\cos^2x-1\\)</p>"
+  },
+  "0c985b551982": {
+    "en": "<span class=\"tag\">Unit circle</span><p>\\(\\frac\\pi6,\\frac\\pi4,\\frac\\pi3\\): \\(\\sin=\\frac12,\\frac{\\sqrt2}2,\\frac{\\sqrt3}2\\) and \\(\\cos\\) is the reverse. Signs by quadrant: All, Sin, Tan, Cos. Drill it on the <a href=\\\"/unit-circle/\\\">unit circle</a>.</p>",
+    "my": "<span class=\"tag\">unit circle (ယူနစ် စက်ဝိုင်း)</span><p>\\(\\frac\\pi6,\\frac\\pi4,\\frac\\pi3\\)— \\(\\sin=\\frac12,\\frac{\\sqrt2}2,\\frac{\\sqrt3}2\\) နှင့် \\(\\cos\\) သည် ပြောင်းပြန် ဖြစ်သည်။ quadrant အလိုက် လက္ခဏာများ— All၊ Sin၊ Tan၊ Cos။ <a href=\\\"/unit-circle/\\\">unit circle (ယူနစ် စက်ဝိုင်း)</a> တွင် လေ့ကျင့်ပါ။</p>"
+  },
+  "22fb0895d5be": {
+    "en": "<span class=\"tag\">Domain</span><p>No dividing by 0, no even root of a negative, \\(\\ln\\) only of a positive number.</p>",
+    "my": "<span class=\"tag\">domain (သတ်မှတ်နယ်)</span><p>0 ဖြင့် မစားရ၊ အနုတ်ကိန်း၏ စုံ root မယူရ၊ \\(\\ln\\) ကို အပေါင်း ကိန်းတွင်သာ ယူရ။</p>"
+  },
+  "7d7c20040917": {
+    "en": "<span class=\"tag\">Conjugate</span><p>To clear \\(\\sqrt a-b\\), multiply top and bottom by \\(\\sqrt a+b\\): \\((\\sqrt a-b)(\\sqrt a+b)=a-b^2\\).</p>",
+    "my": "<span class=\"tag\">conjugate (တွဲဖက်ပုံစံ)</span><p>\\(\\sqrt a-b\\) ကို ရှင်းရန် အပေါ်နှင့် အောက်ကို \\(\\sqrt a+b\\) ဖြင့် မြှောက်ပါ— \\((\\sqrt a-b)(\\sqrt a+b)=a-b^2\\)။</p>"
+  },
+  "6477303dce9e": {
+    "en": "Factor \\(x^3-8\\), then simplify \\(\\dfrac{x^3-8}{x-2}\\).",
+    "my": "\\(x^3-8\\) ကို factor ခွဲပြီး \\(\\dfrac{x^3-8}{x-2}\\) ကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "f1d029b9926c": {
+    "en": "<p>Difference of cubes with \\(a=x\\), \\(b=2\\).</p>",
+    "my": "<p>\\(a=x\\)၊ \\(b=2\\) ဖြင့် သုံးထပ်ကိန်း ခြားနားချက်။</p>"
+  },
+  "7ef4454815f3": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Spot the cube: \\(8=2^3\\).</p>\\[\\displaystyle x^3-8=x^3-2^3\\]<p><strong>Step 2.</strong> \\(a^3-b^3=(a-b)(a^2+ab+b^2)\\).</p>\\[\\displaystyle =(x-2)(x^2+2x+4)\\]<p><strong>Step 3.</strong> Cancel the common factor (for \\(x\\ne2\\)).</p>\\[\\displaystyle \\frac{(x-2)(x^2+2x+4)}{x-2}=x^2+2x+4\\]<p><strong>What you found:</strong></p><ul><li>\\(x^3-8=(x-2)(x^2+2x+4)\\)</li><li>\\(\\frac{x^3-8}{x-2}=x^2+2x+4\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> သုံးထပ်ကိန်းကို ရှာပါ— \\(8=2^3\\)။</p>\\[\\displaystyle x^3-8=x^3-2^3\\]<p><strong>အဆင့် ၂။</strong> \\(a^3-b^3=(a-b)(a^2+ab+b^2)\\).</p>\\[\\displaystyle =(x-2)(x^2+2x+4)\\]<p><strong>အဆင့် ၃။</strong> ဘုံ factor ကို ချေပါ (\\(x\\ne2\\) အတွက်)။</p>\\[\\displaystyle \\frac{(x-2)(x^2+2x+4)}{x-2}=x^2+2x+4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x^3-8=(x-2)(x^2+2x+4)\\)</li><li>\\(\\frac{x^3-8}{x-2}=x^2+2x+4\\)</li></ul></div>"
+  },
+  "499c5b083a50": {
+    "en": "<p>\\(x^3-8=(x-2)(x^2+2x+4)\\), so the quotient is \\(x^2+2x+4\\) for \\(x\\ne2\\).</p><p class=\"ans\">\\(x^2+2x+4\\)</p>",
+    "my": "<p>\\(x^3-8=(x-2)(x^2+2x+4)\\)၊ ထို့ကြောင့် \\(x\\ne2\\) အတွက် စားလဒ်သည် \\(x^2+2x+4\\) ဖြစ်သည်။</p><p class=\"ans\">\\(x^2+2x+4\\)</p>"
+  },
+  "ab90974a0891": {
+    "en": "Spot the cube: \\(8=2^3\\).",
+    "my": "သုံးထပ်ကိန်းကို ရှာပါ— \\(8=2^3\\)။"
+  },
+  "7365af46f7e0": {
+    "en": "Cancel the common factor (for \\(x\\ne2\\)).",
+    "my": "ဘုံ factor ကို ချေပါ (\\(x\\ne2\\) အတွက်)။"
+  },
+  "0eccacd153a7": {
+    "en": "Simplify \\(\\dfrac{\\frac1x-\\frac13}{x-3}\\).",
+    "my": "\\(\\dfrac{\\frac1x-\\frac13}{x-3}\\) ကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "0eb374ea224c": {
+    "en": "<p>Put the top over one common denominator \\(3x\\) first.</p>",
+    "my": "<p>အပေါ်ပိုင်းကို ဘုံ ပိုင်းခြေ \\(3x\\) တစ်ခုတည်းပေါ်တွင် အရင် ထားပါ။</p>"
+  },
+  "c14c5105c019": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Common denominator \\(3x\\).</p>\\[\\displaystyle \\frac1x-\\frac13=\\frac{3-x}{3x}\\]<p><strong>Step 2.</strong> Dividing by \\(x-3\\) is multiplying by \\(\\frac1{x-3}\\).</p>\\[\\displaystyle \\frac{3-x}{3x}\\cdot\\frac{1}{x-3}\\]<p><strong>Step 3.</strong> Flip the sign so the factors match.</p>\\[\\displaystyle 3-x=-(x-3)\\]<p><strong>Step 4.</strong> Cancel \\(x-3\\).</p>\\[\\displaystyle =\\frac{-(x-3)}{3x(x-3)}=-\\frac1{3x}\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\frac{1}{3x}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘုံ ပိုင်းခြေ \\(3x\\)။</p>\\[\\displaystyle \\frac1x-\\frac13=\\frac{3-x}{3x}\\]<p><strong>အဆင့် ၂။</strong> \\(x-3\\) ဖြင့် စားခြင်းသည် \\(\\frac1{x-3}\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။</p>\\[\\displaystyle \\frac{3-x}{3x}\\cdot\\frac{1}{x-3}\\]<p><strong>အဆင့် ၃။</strong> factor များ ကိုက်ညီစေရန် လက္ခဏာကို လှန်ပါ။</p>\\[\\displaystyle 3-x=-(x-3)\\]<p><strong>အဆင့် ၄။</strong> \\(x-3\\) ကို ချေပါ။</p>\\[\\displaystyle =\\frac{-(x-3)}{3x(x-3)}=-\\frac1{3x}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-\\frac{1}{3x}\\)</li></ul></div>"
+  },
+  "80cd50ee70e1": {
+    "en": "Common denominator \\(3x\\).",
+    "my": "ဘုံ ပိုင်းခြေ \\(3x\\)။"
+  },
+  "488e962086fc": {
+    "en": "Dividing by \\(x-3\\) is multiplying by \\(\\frac1{x-3}\\).",
+    "my": "\\(x-3\\) ဖြင့် စားခြင်းသည် \\(\\frac1{x-3}\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။"
+  },
+  "91469050b303": {
+    "en": "Flip the sign so the factors match.",
+    "my": "factor များ ကိုက်ညီစေရန် လက္ခဏာကို လှန်ပါ။"
+  },
+  "e25e80278a37": {
+    "en": "Simplify \\(\\dfrac{\\sqrt x-2}{x-4}\\) by rationalizing.",
+    "my": "rationalize လုပ်၍ \\(\\dfrac{\\sqrt x-2}{x-4}\\) ကို ရိုးရှင်းအောင် လုပ်ပါ။"
+  },
+  "c08c41ae7b6e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Multiply by the conjugate (that's multiplying by 1).</p>\\[\\displaystyle \\frac{\\sqrt x-2}{x-4}\\cdot\\frac{\\sqrt x+2}{\\sqrt x+2}\\]<p><strong>Step 2.</strong> Difference of squares on top.</p>\\[\\displaystyle (\\sqrt x-2)(\\sqrt x+2)=x-4\\]<p><strong>Step 3.</strong> Cancel \\(x-4\\).</p>\\[\\displaystyle =\\frac{x-4}{(x-4)(\\sqrt x+2)}=\\frac1{\\sqrt x+2}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\frac1{\\sqrt x+2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ (၎င်းသည် 1 ဖြင့် မြှောက်ခြင်း ဖြစ်သည်)။</p>\\[\\displaystyle \\frac{\\sqrt x-2}{x-4}\\cdot\\frac{\\sqrt x+2}{\\sqrt x+2}\\]<p><strong>အဆင့် ၂။</strong> အပေါ်တွင် နှစ်ထပ်ကိန်း ခြားနားချက်။</p>\\[\\displaystyle (\\sqrt x-2)(\\sqrt x+2)=x-4\\]<p><strong>အဆင့် ၃။</strong> \\(x-4\\) ကို ချေပါ။</p>\\[\\displaystyle =\\frac{x-4}{(x-4)(\\sqrt x+2)}=\\frac1{\\sqrt x+2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\frac1{\\sqrt x+2}\\)</li></ul></div>"
+  },
+  "9b53c12fd82b": {
+    "en": "<p>Multiply by \\(\\frac{\\sqrt x+2}{\\sqrt x+2}\\): the top becomes \\(x-4\\), which cancels.</p><p class=\"ans\">\\(\\dfrac1{\\sqrt x+2}\\)</p>",
+    "my": "<p>\\(\\frac{\\sqrt x+2}{\\sqrt x+2}\\) ဖြင့် မြှောက်ပါ— အပေါ်ပိုင်းသည် \\(x-4\\) ဖြစ်လာပြီး ချေပျက်သည်။</p><p class=\"ans\">\\(\\dfrac1{\\sqrt x+2}\\)</p>"
+  },
+  "0e8a81453bd8": {
+    "en": "Multiply by the conjugate (that's multiplying by 1).",
+    "my": "conjugate (တွဲဖက်ပုံစံ) ဖြင့် မြှောက်ပါ (၎င်းသည် 1 ဖြင့် မြှောက်ခြင်း ဖြစ်သည်)။"
+  },
+  "4c810117f32d": {
+    "en": "Difference of squares on top.",
+    "my": "အပေါ်တွင် နှစ်ထပ်ကိန်း ခြားနားချက်။"
+  },
+  "253aa90c0e6c": {
+    "en": "Rewrite \\(y=\\dfrac{4}{\\sqrt[3]{x^2}}+5\\sqrt{x^3}-\\dfrac{2}{x}\\) as a sum of powers of \\(x\\).",
+    "my": "\\(y=\\dfrac{4}{\\sqrt[3]{x^2}}+5\\sqrt{x^3}-\\dfrac{2}{x}\\) ကို \\(x\\) ၏ ထပ်ကိန်းများ ပေါင်းလဒ်အဖြစ် ပြန်ရေးပါ။"
+  },
+  "83709f987a95": {
+    "en": "<p>Roots become fractional exponents; anything in a denominator gets a negative exponent.</p>",
+    "my": "<p>root များသည် အပိုင်းကိန်း ထပ်ကိန်းများ ဖြစ်လာသည်၊ ပိုင်းခြေတွင် ရှိသည့် အရာတိုင်း အနုတ် ထပ်ကိန်း ရသည်။</p>"
+  },
+  "3195a43612a5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Root index goes on the bottom of the fraction.</p>\\[\\displaystyle \\sqrt[3]{x^2}=x^{2/3}\\Rightarrow\\frac4{x^{2/3}}=4x^{-2/3}\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\sqrt{x^3}=x^{3/2}\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\frac2x=2x^{-1}\\]<p><strong>Step 4.</strong> Now the power rule works term by term.</p>\\[\\displaystyle y=4x^{-2/3}+5x^{3/2}-2x^{-1}\\]<p><strong>What you found:</strong></p><ul><li>\\(y=4x^{-2/3}+5x^{3/2}-2x^{-1}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> root ညွှန်းကိန်းသည် အပိုင်းကိန်း၏ အောက်တွင် ရောက်သည်။</p>\\[\\displaystyle \\sqrt[3]{x^2}=x^{2/3}\\Rightarrow\\frac4{x^{2/3}}=4x^{-2/3}\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\sqrt{x^3}=x^{3/2}\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\frac2x=2x^{-1}\\]<p><strong>အဆင့် ၄။</strong> ယခု power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် term တစ်ခုချင်း အလုပ်ဖြစ်သည်။</p>\\[\\displaystyle y=4x^{-2/3}+5x^{3/2}-2x^{-1}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(y=4x^{-2/3}+5x^{3/2}-2x^{-1}\\)</li></ul></div>"
+  },
+  "70938efe5b6b": {
+    "en": "Root index goes on the bottom of the fraction.",
+    "my": "root ညွှန်းကိန်းသည် အပိုင်းကိန်း၏ အောက်တွင် ရောက်သည်။"
+  },
+  "296319102eeb": {
+    "en": "Now the power rule works term by term.",
+    "my": "ယခု power rule (ထပ်ကိန်း စည်းမျဉ်း) သည် term တစ်ခုချင်း အလုပ်ဖြစ်သည်။"
+  },
+  "723af6145556": {
+    "en": "Solve \\(e^{2x-1}=5\\).",
+    "my": "\\(e^{2x-1}=5\\) ကို ဖြေရှင်းပါ။"
+  },
+  "1a555e4a7f6f": {
+    "en": "<p>Take \\(\\ln\\) of both sides; \\(\\ln e^{u}=u\\).</p>",
+    "my": "<p>ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ၊ \\(\\ln e^{u}=u\\)။</p>"
+  },
+  "2acdbaec135f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Take \\(\\ln\\) of both sides.</p>\\[\\displaystyle \\ln e^{2x-1}=\\ln5\\]<p><strong>Step 2.</strong> \\(\\ln\\) undoes \\(e\\).</p>\\[\\displaystyle 2x-1=\\ln5\\]<p><strong>Step 3.</strong> Solve for \\(x\\).</p>\\[\\displaystyle x=\\frac{1+\\ln5}{2}\\]<p><strong>What you found:</strong></p><ul><li>\\(x=\\frac{1+\\ln5}{2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။</p>\\[\\displaystyle \\ln e^{2x-1}=\\ln5\\]<p><strong>အဆင့် ၂။</strong> \\(\\ln\\) က \\(e\\) ကို ပြန်ဖြေသည်။</p>\\[\\displaystyle 2x-1=\\ln5\\]<p><strong>အဆင့် ၃။</strong> \\(x\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle x=\\frac{1+\\ln5}{2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=\\frac{1+\\ln5}{2}\\)</li></ul></div>"
+  },
+  "8407a6d319b0": {
+    "en": "Take \\(\\ln\\) of both sides.",
+    "my": "ဘက်နှစ်ဖက်စလုံး၏ \\(\\ln\\) ကို ယူပါ။"
+  },
+  "35f2e1124f4e": {
+    "en": "\\(\\ln\\) undoes \\(e\\).",
+    "my": "\\(\\ln\\) က \\(e\\) ကို ပြန်ဖြေသည်။"
+  },
+  "a101c1f7a962": {
+    "en": "Solve \\(\\ln x+\\ln(x-3)=\\ln10\\).",
+    "my": "\\(\\ln x+\\ln(x-3)=\\ln10\\) ကို ဖြေရှင်းပါ။"
+  },
+  "f59122fe7c7a": {
+    "en": "<p>Combine the logs, drop the \\(\\ln\\), then check the domain.</p>",
+    "my": "<p>log များကို ပေါင်းပြီး \\(\\ln\\) ကို ဖယ်ကာ domain (သတ်မှတ်နယ်) ကို စစ်ပါ။</p>"
+  },
+  "b2eb5fa0e450": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> \\(\\ln a+\\ln b=\\ln(ab)\\).</p>\\[\\displaystyle \\ln\\big(x(x-3)\\big)=\\ln10\\]<p><strong>Step 2.</strong> Equal logs mean equal insides.</p>\\[\\displaystyle x^2-3x-10=0\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle (x-5)(x+2)=0\\Rightarrow x=5\\text{ or }x=-2\\]<p><strong>Step 4.</strong> Always check: \\(\\ln\\) needs a positive input. Reject \\(-2\\).</p>\\[\\displaystyle x=-2:\\ \\ln(-2)\\text{ undefined}\\]<p><strong>What you found:</strong></p><ul><li>\\(x=5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(\\ln a+\\ln b=\\ln(ab)\\).</p>\\[\\displaystyle \\ln\\big(x(x-3)\\big)=\\ln10\\]<p><strong>အဆင့် ၂။</strong> log တူလျှင် အတွင်း တူသည်။</p>\\[\\displaystyle x^2-3x-10=0\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle (x-5)(x+2)=0\\Rightarrow x=5\\text{ or }x=-2\\]<p><strong>အဆင့် ၄။</strong> အမြဲ စစ်ပါ— \\(\\ln\\) သည် အပေါင်း input လိုသည်။ \\(-2\\) ကို ပယ်ပါ။</p>\\[\\displaystyle x=-2:\\ \\ln(-2)\\text{ undefined}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=5\\)</li></ul></div>"
+  },
+  "def4c3dee2b8": {
+    "en": "<p>\\(x(x-3)=10\\Rightarrow(x-5)(x+2)=0\\). Only \\(x=5\\) keeps both logs defined.</p><p class=\"ans\">\\(x=5\\)</p>",
+    "my": "<p>\\(x(x-3)=10\\Rightarrow(x-5)(x+2)=0\\)။ \\(x=5\\) တစ်ခုတည်းသာ log နှစ်ခုစလုံးကို သတ်မှတ်ထားနိုင်စေသည်။</p><p class=\"ans\">\\(x=5\\)</p>"
+  },
+  "229f41a49efc": {
+    "en": "Equal logs mean equal insides.",
+    "my": "log တူလျှင် အတွင်း တူသည်။"
+  },
+  "fc024efb7804": {
+    "en": "Always check: \\(\\ln\\) needs a positive input. Reject \\(-2\\).",
+    "my": "အမြဲ စစ်ပါ— \\(\\ln\\) သည် အပေါင်း input လိုသည်။ \\(-2\\) ကို ပယ်ပါ။"
+  },
+  "806a29c97a53": {
+    "en": "Expand \\(\\ln\\dfrac{x^2\\sqrt{x+1}}{(x-3)^4}\\) into a sum of simple logs.",
+    "my": "\\(\\ln\\dfrac{x^2\\sqrt{x+1}}{(x-3)^4}\\) ကို ရိုးရှင်းသော log များ ပေါင်းလဒ်အဖြစ် ဖြန့်ပါ။"
+  },
+  "30f9323ebe60": {
+    "en": "<p>Product → sum, quotient → difference, power → coefficient.</p>",
+    "my": "<p>မြှောက်လဒ် → ပေါင်းလဒ်၊ စားလဒ် → ခြားနားချက်၊ ထပ်ကိန်း → မြှောက်ဖော်ကိန်း။</p>"
+  },
+  "a7859d1223dd": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Product and quotient rules for logs.</p>\\[\\displaystyle =\\ln x^2+\\ln\\sqrt{x+1}-\\ln(x-3)^4\\]<p><strong>Step 2.</strong></p>\\[\\displaystyle \\sqrt{x+1}=(x+1)^{1/2}\\]<p><strong>Step 3.</strong> Bring each power down in front.</p>\\[\\displaystyle =2\\ln x+\\tfrac12\\ln(x+1)-4\\ln(x-3)\\]<p><strong>What you found:</strong></p><ul><li>\\(2\\ln x+\\tfrac12\\ln(x+1)-4\\ln(x-3)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> log များအတွက် product နှင့် quotient စည်းမျဉ်းများ။</p>\\[\\displaystyle =\\ln x^2+\\ln\\sqrt{x+1}-\\ln(x-3)^4\\]<p><strong>အဆင့် ၂။</strong></p>\\[\\displaystyle \\sqrt{x+1}=(x+1)^{1/2}\\]<p><strong>အဆင့် ၃။</strong> ထပ်ကိန်းတစ်ခုစီကို ရှေ့သို့ ချပါ။</p>\\[\\displaystyle =2\\ln x+\\tfrac12\\ln(x+1)-4\\ln(x-3)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(2\\ln x+\\tfrac12\\ln(x+1)-4\\ln(x-3)\\)</li></ul></div>"
+  },
+  "0b0b872555ef": {
+    "en": "Product and quotient rules for logs.",
+    "my": "log များအတွက် product နှင့် quotient စည်းမျဉ်းများ။"
+  },
+  "2db6b855afc9": {
+    "en": "Bring each power down in front.",
+    "my": "ထပ်ကိန်းတစ်ခုစီကို ရှေ့သို့ ချပါ။"
+  },
+  "21890bef1536": {
+    "en": "Find the exact values: \\(\\sin\\frac{5\\pi}6\\), \\(\\cos\\frac{4\\pi}3\\), \\(\\tan\\frac{3\\pi}4\\), \\(\\sec\\frac\\pi3\\).",
+    "my": "တန်ဖိုး အတိအကျများကို ရှာပါ— \\(\\sin\\frac{5\\pi}6\\)၊ \\(\\cos\\frac{4\\pi}3\\)၊ \\(\\tan\\frac{3\\pi}4\\)၊ \\(\\sec\\frac\\pi3\\)။"
+  },
+  "f3526b533c4d": {
+    "en": "<p>Find the reference angle, then fix the sign by quadrant.</p>",
+    "my": "<p>reference angle ကို ရှာပြီး quadrant အလိုက် လက္ခဏာကို ပြင်ပါ။</p>"
+  },
+  "04cb599fc139": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Sine is positive in QII.</p>\\[\\displaystyle \\tfrac{5\\pi}6:\\ \\text{QII, ref }\\tfrac\\pi6\\Rightarrow\\sin=+\\tfrac12\\]<p><strong>Step 2.</strong> Cosine is negative in QIII.</p>\\[\\displaystyle \\tfrac{4\\pi}3:\\ \\text{QIII, ref }\\tfrac\\pi3\\Rightarrow\\cos=-\\tfrac12\\]<p><strong>Step 3.</strong> Tangent is negative in QII.</p>\\[\\displaystyle \\tfrac{3\\pi}4:\\ \\text{QII, ref }\\tfrac\\pi4\\Rightarrow\\tan=-1\\]<p><strong>Step 4.</strong> Secant is 1 over cosine.</p>\\[\\displaystyle \\sec\\tfrac\\pi3=\\frac1{\\cos\\frac\\pi3}=\\frac1{1/2}=2\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12,\\ -\\tfrac12,\\ -1,\\ 2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> QII တွင် sine သည် အပေါင်း။</p>\\[\\displaystyle \\tfrac{5\\pi}6:\\ \\text{QII, ref }\\tfrac\\pi6\\Rightarrow\\sin=+\\tfrac12\\]<p><strong>အဆင့် ၂။</strong> QIII တွင် cosine သည် အနုတ်။</p>\\[\\displaystyle \\tfrac{4\\pi}3:\\ \\text{QIII, ref }\\tfrac\\pi3\\Rightarrow\\cos=-\\tfrac12\\]<p><strong>အဆင့် ၃။</strong> QII တွင် tangent (ထိမျဉ်း) သည် အနုတ်။</p>\\[\\displaystyle \\tfrac{3\\pi}4:\\ \\text{QII, ref }\\tfrac\\pi4\\Rightarrow\\tan=-1\\]<p><strong>အဆင့် ၄။</strong> secant (ဖြတ်မျဉ်း) သည် 1 ÷ cosine။</p>\\[\\displaystyle \\sec\\tfrac\\pi3=\\frac1{\\cos\\frac\\pi3}=\\frac1{1/2}=2\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac12,\\ -\\tfrac12,\\ -1,\\ 2\\)</li></ul></div>"
+  },
+  "2e58b0e39644": {
+    "en": "Sine is positive in QII.",
+    "my": "QII တွင် sine သည် အပေါင်း။"
+  },
+  "ddc9a2aeca30": {
+    "en": "Cosine is negative in QIII.",
+    "my": "QIII တွင် cosine သည် အနုတ်။"
+  },
+  "c38be64196d5": {
+    "en": "Tangent is negative in QII.",
+    "my": "QII တွင် tangent (ထိမျဉ်း) သည် အနုတ်။"
+  },
+  "7842166b93d9": {
+    "en": "Secant is 1 over cosine.",
+    "my": "secant (ဖြတ်မျဉ်း) သည် 1 ÷ cosine။"
+  },
+  "22063563e2c1": {
+    "en": "Solve \\(2\\sin x-1=0\\) on \\([0,2\\pi)\\).",
+    "my": "\\([0,2\\pi)\\) ပေါ်တွင် \\(2\\sin x-1=0\\) ကို ဖြေရှင်းပါ။"
+  },
+  "175079e758a9": {
+    "en": "<p>Isolate \\(\\sin x\\), then find every angle in one full turn.</p>",
+    "my": "<p>\\(\\sin x\\) ကို သီးခြားထုတ်ပြီး တစ်ပတ်လုံးအတွင်း ထောင့်တိုင်းကို ရှာပါ။</p>"
+  },
+  "813cded64d52": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Isolate.</p>\\[\\displaystyle \\sin x=\\tfrac12\\]<p><strong>Step 2.</strong> Reference angle.</p>\\[\\displaystyle x=\\tfrac\\pi6\\]<p><strong>Step 3.</strong> Sine is also positive in QII.</p>\\[\\displaystyle x=\\pi-\\tfrac\\pi6=\\tfrac{5\\pi}6\\]<p><strong>What you found:</strong></p><ul><li>\\(x=\\tfrac\\pi6,\\ \\tfrac{5\\pi}6\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> သီးခြားထုတ်ပါ။</p>\\[\\displaystyle \\sin x=\\tfrac12\\]<p><strong>အဆင့် ၂။</strong> reference angle။</p>\\[\\displaystyle x=\\tfrac\\pi6\\]<p><strong>အဆင့် ၃။</strong> QII တွင်လည်း sine သည် အပေါင်း။</p>\\[\\displaystyle x=\\pi-\\tfrac\\pi6=\\tfrac{5\\pi}6\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=\\tfrac\\pi6,\\ \\tfrac{5\\pi}6\\)</li></ul></div>"
+  },
+  "80e50358839f": {
+    "en": "<p>\\(\\sin x=\\frac12\\) in QI and QII: \\(x=\\frac\\pi6,\\frac{5\\pi}6\\).</p><p class=\"ans\">\\(x=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6\\)</p>",
+    "my": "<p>QI နှင့် QII တွင် \\(\\sin x=\\frac12\\)— \\(x=\\frac\\pi6,\\frac{5\\pi}6\\)။</p><p class=\"ans\">\\(x=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6\\)</p>"
+  },
+  "f5065f549c37": {
+    "en": "Isolate.",
+    "my": "သီးခြားထုတ်ပါ။"
+  },
+  "98edbec1f40b": {
+    "en": "Reference angle.",
+    "my": "reference angle။"
+  },
+  "1c2145fe69a6": {
+    "en": "Sine is also positive in QII.",
+    "my": "QII တွင်လည်း sine သည် အပေါင်း။"
+  },
+  "2a33b130e084": {
+    "en": "Solve \\(2\\cos^2x-\\cos x-1=0\\) on \\([0,2\\pi)\\).",
+    "my": "\\([0,2\\pi)\\) ပေါ်တွင် \\(2\\cos^2x-\\cos x-1=0\\) ကို ဖြေရှင်းပါ။"
+  },
+  "8ee1e05e166a": {
+    "en": "<p>Treat it as \\(2u^2-u-1=0\\) with \\(u=\\cos x\\).</p>",
+    "my": "<p>\\(u=\\cos x\\) ပါသော \\(2u^2-u-1=0\\) အဖြစ် သဘောထားပါ။</p>"
+  },
+  "c2d9d39043b4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Factor like \\(2u^2-u-1=(2u+1)(u-1)\\).</p>\\[\\displaystyle (2\\cos x+1)(\\cos x-1)=0\\]<p><strong>Step 2.</strong> Cosine is negative in QII and QIII, reference \\(\\frac\\pi3\\).</p>\\[\\displaystyle \\cos x=-\\tfrac12\\Rightarrow x=\\tfrac{2\\pi}3,\\ \\tfrac{4\\pi}3\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\cos x=1\\Rightarrow x=0\\]<p><strong>What you found:</strong></p><ul><li>\\(x=0,\\ \\tfrac{2\\pi}3,\\ \\tfrac{4\\pi}3\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(2u^2-u-1=(2u+1)(u-1)\\) ကဲ့သို့ factor ခွဲပါ။</p>\\[\\displaystyle (2\\cos x+1)(\\cos x-1)=0\\]<p><strong>အဆင့် ၂။</strong> QII နှင့် QIII တွင် cosine သည် အနုတ်၊ reference \\(\\frac\\pi3\\)။</p>\\[\\displaystyle \\cos x=-\\tfrac12\\Rightarrow x=\\tfrac{2\\pi}3,\\ \\tfrac{4\\pi}3\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\cos x=1\\Rightarrow x=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=0,\\ \\tfrac{2\\pi}3,\\ \\tfrac{4\\pi}3\\)</li></ul></div>"
+  },
+  "78e44a3a1691": {
+    "en": "<p>\\((2\\cos x+1)(\\cos x-1)=0\\): \\(\\cos x=-\\frac12\\) gives \\(\\frac{2\\pi}3,\\frac{4\\pi}3\\); \\(\\cos x=1\\) gives \\(0\\).</p><p class=\"ans\">\\(x=0,\\ \\dfrac{2\\pi}3,\\ \\dfrac{4\\pi}3\\)</p>",
+    "my": "<p>\\((2\\cos x+1)(\\cos x-1)=0\\)— \\(\\cos x=-\\frac12\\) က \\(\\frac{2\\pi}3,\\frac{4\\pi}3\\) ကို ပေးသည်၊ \\(\\cos x=1\\) က \\(0\\) ကို ပေးသည်။</p><p class=\"ans\">\\(x=0,\\ \\dfrac{2\\pi}3,\\ \\dfrac{4\\pi}3\\)</p>"
+  },
+  "dbf29836e793": {
+    "en": "Factor like \\(2u^2-u-1=(2u+1)(u-1)\\).",
+    "my": "\\(2u^2-u-1=(2u+1)(u-1)\\) ကဲ့သို့ factor ခွဲပါ။"
+  },
+  "dc7ce7a01a2a": {
+    "en": "Cosine is negative in QII and QIII, reference \\(\\frac\\pi3\\).",
+    "my": "QII နှင့် QIII တွင် cosine သည် အနုတ်၊ reference \\(\\frac\\pi3\\)။"
+  },
+  "810e11f8d7b6": {
+    "en": "Find the domain of \\(f(x)=\\dfrac{\\sqrt{x-2}}{x^2-9}\\).",
+    "my": "\\(f(x)=\\dfrac{\\sqrt{x-2}}{x^2-9}\\) ၏ domain (သတ်မှတ်နယ်) ကို ရှာပါ။"
+  },
+  "766f290557bf": {
+    "en": "<p>Two rules: the square root needs \\(x-2\\ge0\\); the bottom can't be 0.</p>",
+    "my": "<p>စည်းမျဉ်း နှစ်ခု— square root သည် \\(x-2\\ge0\\) လိုသည်၊ အောက်ပိုင်း 0 မဖြစ်ရ။</p>"
+  },
+  "7fc9e71fb7d4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Even root of a non-negative number only.</p>\\[\\displaystyle x-2\\ge0\\Rightarrow x\\ge2\\]<p><strong>Step 2.</strong> These make the bottom zero.</p>\\[\\displaystyle x^2-9=0\\Rightarrow x=\\pm3\\]<p><strong>Step 3.</strong> \\(-3\\) is already excluded by \\(x\\ge2\\).</p>\\[\\displaystyle x\\ge2,\\ x\\ne3\\]<p><strong>Step 4.</strong></p>\\[\\displaystyle [2,3)\\cup(3,\\infty)\\]<p><strong>What you found:</strong></p><ul><li>\\([2,3)\\cup(3,\\infty)\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အနုတ်မဟုတ်သော ကိန်း၏ စုံ root ကိုသာ။</p>\\[\\displaystyle x-2\\ge0\\Rightarrow x\\ge2\\]<p><strong>အဆင့် ၂။</strong> ဤတို့က အောက်ပိုင်းကို သုည ဖြစ်စေသည်။</p>\\[\\displaystyle x^2-9=0\\Rightarrow x=\\pm3\\]<p><strong>အဆင့် ၃။</strong> \\(-3\\) ကို \\(x\\ge2\\) က ဖယ်ထားပြီးသား။</p>\\[\\displaystyle x\\ge2,\\ x\\ne3\\]<p><strong>အဆင့် ၄။</strong></p>\\[\\displaystyle [2,3)\\cup(3,\\infty)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\([2,3)\\cup(3,\\infty)\\)</li></ul></div>"
+  },
+  "b9ecc53e0213": {
+    "en": "<p>Need \\(x\\ge2\\) and \\(x\\ne\\pm3\\): \\([2,3)\\cup(3,\\infty)\\).</p><p class=\"ans\">\\([2,3)\\cup(3,\\infty)\\)</p>",
+    "my": "<p>\\(x\\ge2\\) နှင့် \\(x\\ne\\pm3\\) လိုသည်— \\([2,3)\\cup(3,\\infty)\\)။</p><p class=\"ans\">\\([2,3)\\cup(3,\\infty)\\)</p>"
+  },
+  "708e806995ca": {
+    "en": "Even root of a non-negative number only.",
+    "my": "အနုတ်မဟုတ်သော ကိန်း၏ စုံ root ကိုသာ။"
+  },
+  "d3dddabce4c2": {
+    "en": "These make the bottom zero.",
+    "my": "ဤတို့က အောက်ပိုင်းကို သုည ဖြစ်စေသည်။"
+  },
+  "8065eb22a84a": {
+    "en": "\\(-3\\) is already excluded by \\(x\\ge2\\).",
+    "my": "\\(-3\\) ကို \\(x\\ge2\\) က ဖယ်ထားပြီးသား။"
+  },
+  "263c439ac401": {
+    "en": "For \\(f(x)=x^2+1\\) and \\(g(x)=\\sqrt x\\), find \\(f(g(x))\\) and \\(g(f(x))\\).",
+    "my": "\\(f(x)=x^2+1\\) နှင့် \\(g(x)=\\sqrt x\\) အတွက် \\(f(g(x))\\) နှင့် \\(g(f(x))\\) ကို ရှာပါ။"
+  },
+  "9f48fc376244": {
+    "en": "<p>\\(f(g(x))\\): put \\(g(x)\\) everywhere you see \\(x\\) in \\(f\\).</p>",
+    "my": "<p>\\(f(g(x))\\)— \\(f\\) တွင် \\(x\\) မြင်သည့်နေရာတိုင်း \\(g(x)\\) ကို ထည့်ပါ။</p>"
+  },
+  "36681635f133": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> The inside \\(\\sqrt x\\) still needs \\(x\\ge0\\).</p>\\[\\displaystyle f(g(x))=(\\sqrt x)^2+1=x+1,\\ x\\ge0\\]<p><strong>Step 2.</strong> Defined for every \\(x\\) because \\(x^2+1>0\\).</p>\\[\\displaystyle g(f(x))=\\sqrt{x^2+1}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(g(x))=x+1\\ (x\\ge0)\\)</li><li>\\(g(f(x))=\\sqrt{x^2+1}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း \\(\\sqrt x\\) သည် \\(x\\ge0\\) လိုနေဆဲ။</p>\\[\\displaystyle f(g(x))=(\\sqrt x)^2+1=x+1,\\ x\\ge0\\]<p><strong>အဆင့် ၂။</strong> \\(x^2+1>0\\) ဖြစ်သောကြောင့် \\(x\\) တိုင်းအတွက် သတ်မှတ်ထားသည်။</p>\\[\\displaystyle g(f(x))=\\sqrt{x^2+1}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(g(x))=x+1\\ (x\\ge0)\\)</li><li>\\(g(f(x))=\\sqrt{x^2+1}\\)</li></ul></div>"
+  },
+  "44ebf21c0a7c": {
+    "en": "<p>\\(f(g(x))=x+1\\) for \\(x\\ge0\\); \\(g(f(x))=\\sqrt{x^2+1}\\) for all \\(x\\). Order matters.</p><p class=\"ans\">\\(f(g(x))=x+1\\ (x\\ge0)\\); \\(g(f(x))=\\sqrt{x^2+1}\\)</p>",
+    "my": "<p>\\(x\\ge0\\) အတွက် \\(f(g(x))=x+1\\)၊ \\(x\\) အားလုံးအတွက် \\(g(f(x))=\\sqrt{x^2+1}\\)။ အစီအစဉ် အရေးကြီးသည်။</p><p class=\"ans\">\\(f(g(x))=x+1\\ (x\\ge0)\\); \\(g(f(x))=\\sqrt{x^2+1}\\)</p>"
+  },
+  "2d31265d4f1a": {
+    "en": "The inside \\(\\sqrt x\\) still needs \\(x\\ge0\\).",
+    "my": "အတွင်း \\(\\sqrt x\\) သည် \\(x\\ge0\\) လိုနေဆဲ။"
+  },
+  "24b28b0267d8": {
+    "en": "Defined for every \\(x\\) because \\(x^2+1>0\\).",
+    "my": "\\(x^2+1>0\\) ဖြစ်သောကြောင့် \\(x\\) တိုင်းအတွက် သတ်မှတ်ထားသည်။"
+  },
+  "e67753727c78": {
+    "en": "<p>Write \\(y=f(x)\\), solve for \\(x\\), then swap the letters.</p>",
+    "my": "<p>\\(y=f(x)\\) ဟု ရေး၍ \\(x\\) ကို ဖြေရှင်းပြီး အက္ခရာများကို လဲပါ။</p>"
+  },
+  "225c206e5a77": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Clear the fraction.</p>\\[\\displaystyle y(x-3)=2x+1\\]<p><strong>Step 2.</strong> Collect the \\(x\\) terms on one side.</p>\\[\\displaystyle yx-3y=2x+1\\Rightarrow yx-2x=3y+1\\]<p><strong>Step 3.</strong> Factor out \\(x\\).</p>\\[\\displaystyle x(y-2)=3y+1\\Rightarrow x=\\frac{3y+1}{y-2}\\]<p><strong>Step 4.</strong> Swap the letters.</p>\\[\\displaystyle f^{-1}(x)=\\frac{3x+1}{x-2}\\]<p><strong>What you found:</strong></p><ul><li>\\(f^{-1}(x)=\\frac{3x+1}{x-2}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အပိုင်းကိန်းကို ရှင်းပါ။</p>\\[\\displaystyle y(x-3)=2x+1\\]<p><strong>အဆင့် ၂။</strong> \\(x\\) term များကို တစ်ဖက်တွင် စုပါ။</p>\\[\\displaystyle yx-3y=2x+1\\Rightarrow yx-2x=3y+1\\]<p><strong>အဆင့် ၃။</strong> \\(x\\) ကို factor ထုတ်ပါ။</p>\\[\\displaystyle x(y-2)=3y+1\\Rightarrow x=\\frac{3y+1}{y-2}\\]<p><strong>အဆင့် ၄။</strong> အက္ခရာများကို လဲပါ။</p>\\[\\displaystyle f^{-1}(x)=\\frac{3x+1}{x-2}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f^{-1}(x)=\\frac{3x+1}{x-2}\\)</li></ul></div>"
+  },
+  "b2e5874d2d28": {
+    "en": "Clear the fraction.",
+    "my": "အပိုင်းကိန်းကို ရှင်းပါ။"
+  },
+  "d0b0f2dc9581": {
+    "en": "Collect the \\(x\\) terms on one side.",
+    "my": "\\(x\\) term များကို တစ်ဖက်တွင် စုပါ။"
+  },
+  "8260808e3add": {
+    "en": "Swap the letters.",
+    "my": "အက္ခရာများကို လဲပါ။"
+  },
+  "98d52c2f42c2": {
+    "en": "If \\(\\sin\\theta=\\frac35\\) and \\(\\theta\\) is in quadrant II, find \\(\\cos\\theta\\) and \\(\\tan\\theta\\).",
+    "my": "\\(\\sin\\theta=\\frac35\\) ဖြစ်ပြီး \\(\\theta\\) သည် quadrant II တွင် ရှိလျှင် \\(\\cos\\theta\\) နှင့် \\(\\tan\\theta\\) ကို ရှာပါ။"
+  },
+  "306a92b1e2fc": {
+    "en": "<p>Draw the triangle: opposite 3, hypotenuse 5. Then fix the signs for QII.</p>",
+    "my": "<p>တြိဂံကို ဆွဲပါ— မျက်နှာချင်းဆိုင် 3၊ hypotenuse 5။ ထို့နောက် QII အတွက် လက္ခဏာများကို ပြင်ပါ။</p>"
+  },
+  "478c4fc981ad": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pythagoras.</p>\\[\\displaystyle \\text{adj}=\\sqrt{5^2-3^2}=4\\]<p><strong>Step 2.</strong> Cosine is negative in QII.</p>\\[\\displaystyle \\cos\\theta=-\\tfrac45\\]<p><strong>Step 3.</strong></p>\\[\\displaystyle \\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=\\frac{3/5}{-4/5}=-\\tfrac34\\]<p><strong>What you found:</strong></p><ul><li>\\(\\cos\\theta=-\\tfrac45\\)</li><li>\\(\\tan\\theta=-\\tfrac34\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> Pythagoras။</p>\\[\\displaystyle \\text{adj}=\\sqrt{5^2-3^2}=4\\]<p><strong>အဆင့် ၂။</strong> QII တွင် cosine သည် အနုတ်။</p>\\[\\displaystyle \\cos\\theta=-\\tfrac45\\]<p><strong>အဆင့် ၃။</strong></p>\\[\\displaystyle \\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=\\frac{3/5}{-4/5}=-\\tfrac34\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\cos\\theta=-\\tfrac45\\)</li><li>\\(\\tan\\theta=-\\tfrac34\\)</li></ul></div>"
+  },
+  "b9498afb77bf": {
+    "en": "<p>The 3-4-5 triangle gives \\(|\\cos\\theta|=\\frac45\\); in QII it is negative. \\(\\tan\\theta=-\\frac34\\).</p><p class=\"ans\">\\(\\cos\\theta=-\\tfrac45\\), \\(\\tan\\theta=-\\tfrac34\\)</p>",
+    "my": "<p>3-4-5 တြိဂံက \\(|\\cos\\theta|=\\frac45\\) ကို ပေးသည်၊ QII တွင် အနုတ် ဖြစ်သည်။ \\(\\tan\\theta=-\\frac34\\)။</p><p class=\"ans\">\\(\\cos\\theta=-\\tfrac45\\), \\(\\tan\\theta=-\\tfrac34\\)</p>"
+  },
+  "91e1b973346a": {
+    "en": "Pythagoras.",
+    "my": "Pythagoras။"
+  },
+  "1f53e841dab2": {
+    "en": "Cosine is negative in QII.",
+    "my": "QII တွင် cosine သည် အနုတ်။"
+  },
+  "a4f8bb695b49": {
+    "en": "<p>Write everything with \\(\\sin\\) and \\(\\cos\\), then use \\(1-\\cos^2x=\\sin^2x\\).</p>",
+    "my": "<p>အားလုံးကို \\(\\sin\\) နှင့် \\(\\cos\\) ဖြင့် ရေး၍ \\(1-\\cos^2x=\\sin^2x\\) ကို သုံးပါ။</p>"
+  },
+  "6dbd428f4786": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Secant is \\(\\frac1{\\cos}\\).</p>\\[\\displaystyle \\sec x-\\cos x=\\frac1{\\cos x}-\\cos x\\]<p><strong>Step 2.</strong> Common denominator.</p>\\[\\displaystyle =\\frac{1-\\cos^2x}{\\cos x}\\]<p><strong>Step 3.</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{\\sin^2x}{\\cos x}\\]<p><strong>Step 4.</strong> Split off one \\(\\sin x\\).</p>\\[\\displaystyle =\\sin x\\cdot\\frac{\\sin x}{\\cos x}=\\sin x\\tan x\\]<p><strong>What you found:</strong></p><ul><li>\\(\\sec x-\\cos x=\\sin x\\tan x\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> secant (ဖြတ်မျဉ်း) သည် \\(\\frac1{\\cos}\\) ဖြစ်သည်။</p>\\[\\displaystyle \\sec x-\\cos x=\\frac1{\\cos x}-\\cos x\\]<p><strong>အဆင့် ၂။</strong> ပိုင်းခြေတူ ယူပါ။</p>\\[\\displaystyle =\\frac{1-\\cos^2x}{\\cos x}\\]<p><strong>အဆင့် ၃။</strong> \\(\\sin^2x+\\cos^2x=1\\).</p>\\[\\displaystyle =\\frac{\\sin^2x}{\\cos x}\\]<p><strong>အဆင့် ၄။</strong> \\(\\sin x\\) တစ်ခုကို ခွဲထုတ်ပါ။</p>\\[\\displaystyle =\\sin x\\cdot\\frac{\\sin x}{\\cos x}=\\sin x\\tan x\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\sec x-\\cos x=\\sin x\\tan x\\)</li></ul></div>"
+  },
+  "a0aa157199fa": {
+    "en": "<p>\\(\\frac1{\\cos x}-\\cos x=\\frac{1-\\cos^2x}{\\cos x}=\\frac{\\sin^2x}{\\cos x}=\\sin x\\tan x\\).</p><p class=\"ans\">Shown.</p>",
+    "my": "<p>\\(\\frac1{\\cos x}-\\cos x=\\frac{1-\\cos^2x}{\\cos x}=\\frac{\\sin^2x}{\\cos x}=\\sin x\\tan x\\).</p><p class=\"ans\">ပြပြီး။</p>"
+  },
+  "a2d28e18d88f": {
+    "en": "Secant is \\(\\frac1{\\cos}\\).",
+    "my": "secant (ဖြတ်မျဉ်း) သည် \\(\\frac1{\\cos}\\) ဖြစ်သည်။"
+  },
+  "dc9121eb184a": {
+    "en": "Split off one \\(\\sin x\\).",
+    "my": "\\(\\sin x\\) တစ်ခုကို ခွဲထုတ်ပါ။"
+  },
+  "522a88b9cb0f": {
+    "en": "Write \\(|2x-6|\\) without bars (as a piecewise function), then solve \\(|2x-6|=4\\).",
+    "my": "\\(|2x-6|\\) ကို ဘား မပါဘဲ (အပိုင်းလိုက် function (ဖန်ရှင်) အဖြစ်) ရေး၍ \\(|2x-6|=4\\) ကို ဖြေရှင်းပါ။"
+  },
+  "45fc7c12395b": {
+    "en": "<p>\\(|u|=u\\) when \\(u\\ge0\\) and \\(-u\\) when \\(u<0\\). Here \\(u=2x-6\\) changes sign at \\(x=3\\).</p>",
+    "my": "<p>\\(u\\ge0\\) ဖြစ်လျှင် \\(|u|=u\\)၊ \\(u<0\\) ဖြစ်လျှင် \\(-u\\)။ ဤနေရာတွင် \\(u=2x-6\\) သည် \\(x=3\\) တွင် လက္ခဏာ ပြောင်းသည်။</p>"
+  },
+  "3554ecf1c050": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Flip the sign on the side where the inside is negative.</p>\\[\\displaystyle |2x-6|=\\begin{cases}2x-6,&x\\ge3\\\\6-2x,&x<3\\end{cases}\\]<p><strong>Step 2.</strong> Right piece (and \\(5\\ge3\\) ✓).</p>\\[\\displaystyle 2x-6=4\\Rightarrow x=5\\]<p><strong>Step 3.</strong> Left piece (and \\(1<3\\) ✓).</p>\\[\\displaystyle 6-2x=4\\Rightarrow x=1\\]<p><strong>What you found:</strong></p><ul><li>\\(x=1\\text{ or }x=5\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အတွင်း အနုတ် ဖြစ်သည့် ဘက်တွင် လက္ခဏာကို လှန်ပါ။</p>\\[\\displaystyle |2x-6|=\\begin{cases}2x-6,&x\\ge3\\\\6-2x,&x<3\\end{cases}\\]<p><strong>အဆင့် ၂။</strong> ညာ အပိုင်း (နှင့် \\(5\\ge3\\) ✓)။</p>\\[\\displaystyle 2x-6=4\\Rightarrow x=5\\]<p><strong>အဆင့် ၃။</strong> ဘယ် အပိုင်း (နှင့် \\(1<3\\) ✓)။</p>\\[\\displaystyle 6-2x=4\\Rightarrow x=1\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x=1\\text{ or }x=5\\)</li></ul></div>"
+  },
+  "1a45613fb868": {
+    "en": "<p>\\(|2x-6|=2x-6\\) for \\(x\\ge3\\) and \\(6-2x\\) for \\(x<3\\). Solutions: \\(x=5\\) and \\(x=1\\).</p><p class=\"ans\">\\(x=1\\) or \\(x=5\\)</p>",
+    "my": "<p>\\(x\\ge3\\) အတွက် \\(|2x-6|=2x-6\\) နှင့် \\(x<3\\) အတွက် \\(6-2x\\)။ အဖြေများ— \\(x=5\\) နှင့် \\(x=1\\)။</p><p class=\"ans\">\\(x=1\\) သို့မဟုတ် \\(x=5\\)</p>"
+  },
+  "e1cb1b483804": {
+    "en": "Flip the sign on the side where the inside is negative.",
+    "my": "အတွင်း အနုတ် ဖြစ်သည့် ဘက်တွင် လက္ခဏာကို လှန်ပါ။"
+  },
+  "c8aabdabd2ea": {
+    "en": "Right piece (and \\(5\\ge3\\) ✓).",
+    "my": "ညာ အပိုင်း (နှင့် \\(5\\ge3\\) ✓)။"
+  },
+  "b9c31e14283f": {
+    "en": "Left piece (and \\(1<3\\) ✓).",
+    "my": "ဘယ် အပိုင်း (နှင့် \\(1<3\\) ✓)။"
+  },
+  "eb888910ae87": {
+    "en": "Fake distributing",
+    "my": "အတု ဖြန့်ခြင်း"
+  },
+  "d61c0951f885": {
+    "en": "<p>\\((a+b)^2\\ne a^2+b^2\\), \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\), \\(\\ln(a+b)\\ne\\ln a+\\ln b\\). These cost more points than any calculus rule.</p>",
+    "my": "<p>\\((a+b)^2\\ne a^2+b^2\\)၊ \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\)၊ \\(\\ln(a+b)\\ne\\ln a+\\ln b\\)။ ဤတို့သည် မည်သည့် calculus စည်းမျဉ်းထက်မဆို အမှတ် ပိုဆုံးရှုံးစေသည်။</p>"
+  },
+  "baa1f0836b14": {
+    "en": "Cancel factors, not terms",
+    "my": "term များကို မဟုတ်ဘဲ factor များကို ချေပါ"
+  },
+  "6ccd83410f7a": {
+    "en": "<p>\\(\\frac{x^2+3}{x}\\) does not simplify to \\(x+3\\). Only something multiplied by everything on top can cancel.</p>",
+    "my": "<p>\\(\\frac{x^2+3}{x}\\) သည် \\(x+3\\) အဖြစ် မရိုးရှင်းပါ။ အပေါ်ရှိ အားလုံးကို မြှောက်ထားသော အရာသာ ချေနိုင်သည်။</p>"
+  },
+  "0a9ed3ba122c": {
+    "en": "sin⁻¹x is not 1/sin x",
+    "my": "sin⁻¹x သည် 1/sin x မဟုတ်ပါ"
+  },
+  "cafd12a162ab": {
+    "en": "<p>\\(\\sin^{-1}x=\\arcsin x\\). The reciprocal is \\(\\csc x\\).</p>",
+    "my": "<p>\\(\\sin^{-1}x=\\arcsin x\\)။ ပြောင်းပြန်ကိန်းသည် \\(\\csc x\\) ဖြစ်သည်။</p>"
+  },
+  "f4e014010577": {
+    "en": "Dividing by a variable",
+    "my": "variable ဖြင့် စားခြင်း"
+  },
+  "828a38442252": {
+    "en": "<p>Dividing both sides by \\(x\\) loses the solution \\(x=0\\). Factor instead: \\(x^2=3x\\Rightarrow x(x-3)=0\\).</p>",
+    "my": "<p>ဘက်နှစ်ဖက်စလုံးကို \\(x\\) ဖြင့် စားလျှင် အဖြေ \\(x=0\\) ပျောက်သွားသည်။ ယင်းအစား factor ခွဲပါ— \\(x^2=3x\\Rightarrow x(x-3)=0\\)။</p>"
   }
 }

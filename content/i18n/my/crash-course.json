@@ -90,5 +90,9 @@
   "329490c4b838": {
     "en": "Use a linear approximation to estimate \\(\\sqrt{4.1}\\).",
     "my": "\\(\\sqrt{4.1}\\) ကို ခန့်မှန်းရန် linear approximation (မျဉ်းဖြောင့် ခန့်မှန်းချက်) ကို သုံးပါ။"
+  },
+  "0264789c3272": {
+    "en": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>",
+    "my": "<p class=\"callout\"><strong>အကြံပြုချက်—</strong> Midterm 2 သည် Quiz 3 နှင့် Quiz 4 ပုစ္ဆာများကို မကြာခဏ ပြန်သုံးသည်။ <a href=\"/quiz-review/\">Quiz 3 &amp; 4 ပြန်လှန်ခြင်း</a>ကို လေ့လာပြီး <a href=\"/midterm-practice/\">လေ့ကျင့်ရေး စာမေးပွဲ</a> (52 မှတ်၊ 2 နာရီ) ကို ဖြေပါ။</p>"
   }
 }

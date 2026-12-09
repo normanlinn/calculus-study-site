@@ -38,5 +38,301 @@
   "802953d7fba7": {
     "en": "<p>\\(u=x^3+1\\), \\(du=3x^2dx\\), so \\(x^2dx=\\frac13du\\).</p>",
     "my": "<p>\\(u=x^3+1\\)၊ \\(du=3x^2dx\\)၊ ထို့ကြောင့် \\(x^2dx=\\frac13du\\)။</p>"
+  },
+  "17b2c9c9013f": {
+    "en": "The Substitution Rule",
+    "my": "Substitution Rule"
+  },
+  "160e2031f4dd": {
+    "en": "u-substitution: the chain rule backwards. Spot the inside function and its derivative.",
+    "my": "u-substitution— chain rule (ကွင်းဆက် စည်းမျဉ်း) ပြောင်းပြန်။ အတွင်း function (ဖန်ရှင်) နှင့် ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို ရှာဖွေပါ။"
+  },
+  "34a691a2e9df": {
+    "en": "<ol class=\"steps\"><li>Pick \\(u\\) = the <strong>inside</strong> function (under a power, root, exponent, or in a denominator).</li><li>Find \\(du=u'\\,dx\\). Its pieces should already be in the integral (up to a constant).</li><li>Rewrite everything in \\(u\\) and integrate.</li><li>Put \\(x\\) back. For a definite integral, change the limits to \\(u\\)-values instead.</li></ol>",
+    "my": "<ol class=\"steps\"><li>\\(u\\) = <strong>အတွင်း</strong> function (ဖန်ရှင်) (ထပ်ကိန်း၊ root၊ exponent အောက် သို့မဟုတ် ပိုင်းခြေတွင်) ကို ရွေးပါ။</li><li>\\(du=u'\\,dx\\) ကို ရှာပါ။ ၎င်း၏ အစိတ်အပိုင်းများသည် integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိပြီးသား ဖြစ်သင့်သည်။</li><li>အားလုံးကို \\(u\\) ဖြင့် ပြန်ရေး၍ integrate လုပ်ပါ။</li><li>\\(x\\) ကို ပြန်ထည့်ပါ။ definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) အတွက် ယင်းအစား limit (ကန့်သတ်တန်ဖိုး) များကို \\(u\\)-တန်ဖိုးများ သို့ ပြောင်းပါ။</li></ol>"
+  },
+  "2f321a920f7d": {
+    "en": "<span class=\"tag\">Substitution</span>\\[\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du\\]",
+    "my": "<span class=\"tag\">substitution</span>\\[\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du\\]"
+  },
+  "e5a6cf998cf2": {
+    "en": "<span class=\"tag\">Definite version</span>\\[\\int_a^bf(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du\\]",
+    "my": "<span class=\"tag\">definite ပုံစံ</span>\\[\\int_a^bf(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du\\]"
+  },
+  "2d2ced43fd6f": {
+    "en": "<span class=\"tag\">Symmetry</span><p>On \\([-a,a]\\): an <strong>odd</strong> \\(f\\) gives 0; an <strong>even</strong> \\(f\\) gives \\(2\\int_0^af\\).</p>",
+    "my": "<span class=\"tag\">symmetry</span><p>\\([-a,a]\\) ပေါ်တွင်— <strong>odd</strong> \\(f\\) က 0 ပေးသည်၊ <strong>even</strong> \\(f\\) က \\(2\\int_0^af\\) ပေးသည်။</p>"
+  },
+  "f5accce85055": {
+    "en": "<span class=\"tag\">Useful results</span><p>\\(\\int\\tan x\\,dx=\\ln|\\sec x|+C\\) · \\(\\int e^{kx}dx=\\frac1ke^{kx}+C\\) · \\(\\int\\cos(kx)dx=\\frac1k\\sin(kx)+C\\)</p>",
+    "my": "<span class=\"tag\">အသုံးဝင်သော ရလဒ်များ</span><p>\\(\\int\\tan x\\,dx=\\ln|\\sec x|+C\\) · \\(\\int e^{kx}dx=\\frac1ke^{kx}+C\\) · \\(\\int\\cos(kx)dx=\\frac1k\\sin(kx)+C\\)</p>"
+  },
+  "e8dc8e112ebc": {
+    "en": "Walk through \\(\\int_0^1 2x(x^2+1)^2\\,dx\\) with \\(u=x^2+1\\), \\(du=2x\\,dx\\), and see how changing limits \\([0,1]\\to[1,2]\\) transforms it into an equal-area integral \\(\\int_1^2 u^2\\,du=\\frac{7}{3}\\).",
+    "my": "\\(u=x^2+1\\)၊ \\(du=2x\\,dx\\) ဖြင့် \\(\\int_0^1 2x(x^2+1)^2\\,dx\\) ကို တစ်ဆင့်ချင်း လုပ်ကြည့်ပြီး limit (ကန့်သတ်တန်ဖိုး) များ \\([0,1]\\to[1,2]\\) ပြောင်းခြင်းက ၎င်းကို ဧရိယာ တူ integral (ဧရိယာ ပေါင်းလဒ်) \\(\\int_1^2 u^2\\,du=\\frac{7}{3}\\) အဖြစ် မည်သို့ ပြောင်းသည်ကို ကြည့်ပါ။"
+  },
+  "e7545f38a35f": {
+    "en": "<p>\\(u=x^2+1\\), \\(du=2x\\,dx\\): the \\(2x\\,dx\\) is exactly there.</p>",
+    "my": "<p>\\(u=x^2+1\\)၊ \\(du=2x\\,dx\\)— \\(2x\\,dx\\) သည် အတိအကျ ရှိနေသည်။</p>"
+  },
+  "04a448dac6fe": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The inside of the 5th power is \\(x^2+1\\), and its derivative \\(2x\\) sits in front.</p>\\[\\displaystyle u=x^2+1\\]<p><strong>Step 3. Find \\(du\\).</strong> </p>\\[\\displaystyle du=2x\\,dx\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> \\((x^2+1)^5\\to u^5\\) and \\(2x\\,dx\\to du\\). No \\(x\\) left.</p>\\[\\displaystyle \\int2x(x^2+1)^5\\,dx=\\int u^5\\,du\\]<p><strong>Step 5. Integrate.</strong> Power rule.</p>\\[\\displaystyle \\int u^5\\,du=\\frac{u^6}6+C\\]<p><strong>Step 6. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac{(x^2+1)^6}{6}+C\\]<p><strong>Step 7. Check.</strong> Chain rule: \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\).</p>\\[\\displaystyle \\Big(\\tfrac{(x^2+1)^6}6\\Big)'=(x^2+1)^5\\cdot2x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{(x^2+1)^6}{6}+C\\)</li></ul><p><strong>Substitution recipe:</strong> 1) pick \\(u\\); 2) find \\(du\\); 3) solve for what's in the integral; 4) rewrite all in \\(u\\); 5) integrate; 6) back to \\(x\\) (or change the limits).</p><p><strong>Why it works:</strong> substitution is the chain rule run backwards.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> ၅ ထပ်ကိန်း၏ အတွင်းသည် \\(x^2+1\\) ဖြစ်ပြီး ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် ရှေ့တွင် ရှိသည်။</p>\\[\\displaystyle u=x^2+1\\]<p><strong>အဆင့် 3. \\(du\\) ကို ရှာပါ။</strong> </p>\\[\\displaystyle du=2x\\,dx\\]<p><strong>အဆင့် 4. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\((x^2+1)^5\\to u^5\\) နှင့် \\(2x\\,dx\\to du\\)။ \\(x\\) မကျန်တော့ပါ။</p>\\[\\displaystyle \\int2x(x^2+1)^5\\,dx=\\int u^5\\,du\\]<p><strong>အဆင့် 5. integrate လုပ်ပါ။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ။</p>\\[\\displaystyle \\int u^5\\,du=\\frac{u^6}6+C\\]<p><strong>အဆင့် 6. \\(x\\) သို့ ပြန်ပါ။</strong> </p>\\[\\displaystyle \\frac{(x^2+1)^6}{6}+C\\]<p><strong>အဆင့် 7. စစ်ပါ။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\)။</p>\\[\\displaystyle \\Big(\\tfrac{(x^2+1)^6}6\\Big)'=(x^2+1)^5\\cdot2x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac{(x^2+1)^6}{6}+C\\)</li></ul><p><strong>substitution နည်းလမ်း—</strong> ၁) \\(u\\) ကို ရွေးပါ၊ ၂) \\(du\\) ကို ရှာပါ၊ ၃) integral (ဧရိယာ ပေါင်းလဒ်) ထဲရှိသည်ကို ဖြေရှင်းပါ၊ ၄) အားလုံးကို \\(u\\) ဖြင့် ပြန်ရေးပါ၊ ၅) integrate လုပ်ပါ၊ ၆) \\(x\\) သို့ ပြန်ပါ (သို့မဟုတ် limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ)။</p><p><strong>ဘာကြောင့် အလုပ်ဖြစ်သနည်း—</strong> substitution သည် chain rule (ကွင်းဆက် စည်းမျဉ်း) ကို ပြောင်းပြန် လုပ်ခြင်း ဖြစ်သည်။</p></div>"
+  },
+  "5d760c88069e": {
+    "en": "<strong>How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.",
+    "my": "<strong>\\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။"
+  },
+  "e5b46dc534af": {
+    "en": "<strong>Pick \\(u\\).</strong> The inside of the 5th power is \\(x^2+1\\), and its derivative \\(2x\\) sits in front.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> ၅ ထပ်ကိန်း၏ အတွင်းသည် \\(x^2+1\\) ဖြစ်ပြီး ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် ရှေ့တွင် ရှိသည်။"
+  },
+  "b8e1252b3610": {
+    "en": "<strong>Find \\(du\\).</strong> ",
+    "my": "<strong>\\(du\\) ကို ရှာပါ။</strong> "
+  },
+  "ad80eb3c8a75": {
+    "en": "<strong>Rewrite in \\(u\\).</strong> \\((x^2+1)^5\\to u^5\\) and \\(2x\\,dx\\to du\\). No \\(x\\) left.",
+    "my": "<strong>\\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\((x^2+1)^5\\to u^5\\) နှင့် \\(2x\\,dx\\to du\\)။ \\(x\\) မကျန်တော့ပါ။"
+  },
+  "476ef2564ad7": {
+    "en": "<strong>Integrate.</strong> Power rule.",
+    "my": "<strong>integrate လုပ်ပါ။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း) ။"
+  },
+  "64476da15607": {
+    "en": "<strong>Back to \\(x\\).</strong> ",
+    "my": "<strong>\\(x\\) သို့ ပြန်ပါ။</strong> "
+  },
+  "83d75c1a2ce6": {
+    "en": "<strong>Check.</strong> Chain rule: \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\).",
+    "my": "<strong>စစ်ပါ။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း)— \\(\\frac{6(x^2+1)^5}{6}\\cdot2x\\)။"
+  },
+  "32bb7ce88290": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> Inside the root: \\(x^3+1\\). Its derivative \\(3x^2\\) matches the \\(x^2\\) up to a 3.</p>\\[\\displaystyle u=x^3+1\\]<p><strong>Step 3. Find \\(du\\).</strong> </p>\\[\\displaystyle du=3x^2\\,dx\\]<p><strong>Step 4. Solve for what's there.</strong> The integral has \\(x^2\\,dx\\), not \\(3x^2\\,dx\\): divide by 3.</p>\\[\\displaystyle x^2\\,dx=\\tfrac13\\,du\\]<p><strong>Step 5. Rewrite in \\(u\\).</strong> \\(\\sqrt{u}=u^{1/2}\\).</p>\\[\\displaystyle \\int x^2\\sqrt{x^3+1}\\,dx=\\frac13\\int u^{1/2}\\,du\\]<p><strong>Step 6. Integrate.</strong> \\(\\frac12+1=\\frac32\\); dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).</p>\\[\\displaystyle \\frac13\\cdot\\frac{u^{3/2}}{3/2}=\\frac13\\cdot\\frac23u^{3/2}=\\frac29u^{3/2}\\]<p><strong>Step 7. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac29(x^3+1)^{3/2}+C\\]<p><strong>Step 8. Check.</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)</p>\\[\\displaystyle \\Big(\\tfrac29(x^3+1)^{3/2}\\Big)'=x^2\\sqrt{x^3+1}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac29(x^3+1)^{3/2}+C\\)</li></ul><p><strong>Substitution recipe:</strong> 1) pick \\(u\\); 2) find \\(du\\); 3) solve for what's in the integral; 4) rewrite all in \\(u\\); 5) integrate; 6) back to \\(x\\) (or change the limits).</p><p><strong>Common mistake:</strong> forgetting the \\(\\frac13\\) from solving for \\(x^2dx\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> root ၏ အတွင်း— \\(x^3+1\\)။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(3x^2\\) သည် 3 ဆ အထိ \\(x^2\\) နှင့် ကိုက်ညီသည်။</p>\\[\\displaystyle u=x^3+1\\]<p><strong>အဆင့် 3. \\(du\\) ကို ရှာပါ။</strong> </p>\\[\\displaystyle du=3x^2\\,dx\\]<p><strong>အဆင့် 4. ရှိနေသည်ကို ဖြေရှင်းပါ။</strong> integral (ဧရိယာ ပေါင်းလဒ်) တွင် \\(3x^2\\,dx\\) မဟုတ်ဘဲ \\(x^2\\,dx\\) ရှိသည်— 3 ဖြင့် စားပါ။</p>\\[\\displaystyle x^2\\,dx=\\tfrac13\\,du\\]<p><strong>အဆင့် 5. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\(\\sqrt{u}=u^{1/2}\\)။</p>\\[\\displaystyle \\int x^2\\sqrt{x^3+1}\\,dx=\\frac13\\int u^{1/2}\\,du\\]<p><strong>အဆင့် 6. integrate လုပ်ပါ။</strong> \\(\\frac12+1=\\frac32\\)၊ \\(\\frac32\\) ဖြင့် စားခြင်းသည် \\(\\frac23\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။</p>\\[\\displaystyle \\frac13\\cdot\\frac{u^{3/2}}{3/2}=\\frac13\\cdot\\frac23u^{3/2}=\\frac29u^{3/2}\\]<p><strong>အဆင့် 7. \\(x\\) သို့ ပြန်ပါ။</strong> </p>\\[\\displaystyle \\frac29(x^3+1)^{3/2}+C\\]<p><strong>အဆင့် 8. စစ်ပါ။</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)</p>\\[\\displaystyle \\Big(\\tfrac29(x^3+1)^{3/2}\\Big)'=x^2\\sqrt{x^3+1}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac29(x^3+1)^{3/2}+C\\)</li></ul><p><strong>substitution နည်းလမ်း—</strong> ၁) \\(u\\) ကို ရွေးပါ၊ ၂) \\(du\\) ကို ရှာပါ၊ ၃) integral (ဧရိယာ ပေါင်းလဒ်) ထဲရှိသည်ကို ဖြေရှင်းပါ၊ ၄) အားလုံးကို \\(u\\) ဖြင့် ပြန်ရေးပါ၊ ၅) integrate လုပ်ပါ၊ ၆) \\(x\\) သို့ ပြန်ပါ (သို့မဟုတ် limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ)။</p><p><strong>အဖြစ်များသော အမှား—</strong> \\(x^2dx\\) ကို ဖြေရှင်းရာမှ ရသော \\(\\frac13\\) ကို မေ့ခြင်း။</p></div>"
+  },
+  "33cc1a0ab405": {
+    "en": "<strong>Pick \\(u\\).</strong> Inside the root: \\(x^3+1\\). Its derivative \\(3x^2\\) matches the \\(x^2\\) up to a 3.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> root ၏ အတွင်း— \\(x^3+1\\)။ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(3x^2\\) သည် 3 ဆ အထိ \\(x^2\\) နှင့် ကိုက်ညီသည်။"
+  },
+  "570de9263936": {
+    "en": "<strong>Solve for what's there.</strong> The integral has \\(x^2\\,dx\\), not \\(3x^2\\,dx\\): divide by 3.",
+    "my": "<strong>ရှိနေသည်ကို ဖြေရှင်းပါ။</strong> integral (ဧရိယာ ပေါင်းလဒ်) တွင် \\(3x^2\\,dx\\) မဟုတ်ဘဲ \\(x^2\\,dx\\) ရှိသည်— 3 ဖြင့် စားပါ။"
+  },
+  "51fc2bc7a418": {
+    "en": "<strong>Rewrite in \\(u\\).</strong> \\(\\sqrt{u}=u^{1/2}\\).",
+    "my": "<strong>\\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\(\\sqrt{u}=u^{1/2}\\)။"
+  },
+  "6bfe8906df05": {
+    "en": "<strong>Integrate.</strong> \\(\\frac12+1=\\frac32\\); dividing by \\(\\frac32\\) is multiplying by \\(\\frac23\\).",
+    "my": "<strong>integrate လုပ်ပါ။</strong> \\(\\frac12+1=\\frac32\\)၊ \\(\\frac32\\) ဖြင့် စားခြင်းသည် \\(\\frac23\\) ဖြင့် မြှောက်ခြင်း ဖြစ်သည်။"
+  },
+  "5d1bd81d623a": {
+    "en": "<strong>Check.</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)",
+    "my": "<strong>စစ်ပါ။</strong> \\(\\frac29\\cdot\\frac32(x^3+1)^{1/2}\\cdot3x^2=x^2\\sqrt{x^3+1}\\ \\checkmark\\)"
+  },
+  "be6cb8d93d11": {
+    "en": "<p>\\(u=3x\\) (\\(dx=\\frac13du\\)) and \\(u=5x\\) (\\(dx=\\frac15du\\)). Shortcut: divide by the inside's coefficient.</p>",
+    "my": "<p>\\(u=3x\\) (\\(dx=\\frac13du\\)) နှင့် \\(u=5x\\) (\\(dx=\\frac15du\\))။ အတိုကောက်— အတွင်း၏ ကိန်းဖော်ဖြင့် စားပါ။</p>"
+  },
+  "cdcebbe80da4": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. First: pick \\(u\\).</strong> The inside of \\(\\cos\\) is \\(3x\\).</p>\\[\\displaystyle u=3x,\\quad du=3\\,dx\\ \\Rightarrow\\ dx=\\tfrac13du\\]<p><strong>Step 2. Rewrite and integrate.</strong> \\(\\int\\cos u=\\sin u\\).</p>\\[\\displaystyle \\int\\cos(3x)\\,dx=\\frac13\\int\\cos u\\,du=\\frac13\\sin u+C\\]<p><strong>Step 3. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac13\\sin(3x)+C\\]<p><strong>Step 4. Second: pick \\(u\\).</strong> The exponent \\(5x\\).</p>\\[\\displaystyle u=5x,\\quad dx=\\tfrac15du\\]<p><strong>Step 5. Rewrite and integrate.</strong> \\(\\int e^u=e^u\\).</p>\\[\\displaystyle \\int e^{5x}\\,dx=\\frac15\\int e^u\\,du=\\frac15e^{5x}+C\\]<p><strong>Step 6. Shortcut for a linear inside \\(ax\\).</strong> Integrate as usual, then divide by \\(a\\). (Differentiating would multiply by \\(a\\), so integrating divides.)</p>\\[\\displaystyle \\int f(ax)\\,dx=\\frac1aF(ax)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac13\\sin3x+C\\)</li><li>\\(\\tfrac15e^{5x}+C\\)</li></ul><p><strong>Common mistakes:</strong> multiplying by 3 or 5 instead of dividing. Check: \\((\\frac13\\sin3x)'=\\frac13\\cdot3\\cos3x=\\cos3x\\ \\checkmark\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ပထမ— \\(u\\) ကို ရွေးပါ။</strong> \\(\\cos\\) ၏ အတွင်းသည် \\(3x\\) ဖြစ်သည်။</p>\\[\\displaystyle u=3x,\\quad du=3\\,dx\\ \\Rightarrow\\ dx=\\tfrac13du\\]<p><strong>အဆင့် 2. ပြန်ရေး၍ integrate လုပ်ပါ။</strong> \\(\\int\\cos u=\\sin u\\)။</p>\\[\\displaystyle \\int\\cos(3x)\\,dx=\\frac13\\int\\cos u\\,du=\\frac13\\sin u+C\\]<p><strong>အဆင့် 3. \\(x\\) သို့ ပြန်ပါ။</strong> </p>\\[\\displaystyle \\frac13\\sin(3x)+C\\]<p><strong>အဆင့် 4. ဒုတိယ— \\(u\\) ကို ရွေးပါ။</strong> exponent (ထပ်ကိန်း) \\(5x\\)။</p>\\[\\displaystyle u=5x,\\quad dx=\\tfrac15du\\]<p><strong>အဆင့် 5. ပြန်ရေး၍ integrate လုပ်ပါ။</strong> \\(\\int e^u=e^u\\)။</p>\\[\\displaystyle \\int e^{5x}\\,dx=\\frac15\\int e^u\\,du=\\frac15e^{5x}+C\\]<p><strong>အဆင့် 6. linear အတွင်း \\(ax\\) အတွက် အတိုကောက်။</strong> ပုံမှန်အတိုင်း integrate လုပ်ပြီး \\(a\\) ဖြင့် စားပါ။ (differentiate လုပ်လျှင် \\(a\\) ဖြင့် မြှောက်မည်ဖြစ်၍ integrate လုပ်လျှင် စားရသည်။)</p>\\[\\displaystyle \\int f(ax)\\,dx=\\frac1aF(ax)+C\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac13\\sin3x+C\\)</li><li>\\(\\tfrac15e^{5x}+C\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> စားမည့်အစား 3 သို့မဟုတ် 5 ဖြင့် မြှောက်ခြင်း။ စစ်ပါ— \\((\\frac13\\sin3x)'=\\frac13\\cdot3\\cos3x=\\cos3x\\ \\checkmark\\)။</p></div>"
+  },
+  "9f8b7335bf9c": {
+    "en": "<strong>First: pick \\(u\\).</strong> The inside of \\(\\cos\\) is \\(3x\\).",
+    "my": "<strong>ပထမ— \\(u\\) ကို ရွေးပါ။</strong> \\(\\cos\\) ၏ အတွင်းသည် \\(3x\\) ဖြစ်သည်။"
+  },
+  "9bac41364062": {
+    "en": "<strong>Rewrite and integrate.</strong> \\(\\int\\cos u=\\sin u\\).",
+    "my": "<strong>ပြန်ရေး၍ integrate လုပ်ပါ။</strong> \\(\\int\\cos u=\\sin u\\)။"
+  },
+  "6c4b7a4f5737": {
+    "en": "<strong>Second: pick \\(u\\).</strong> The exponent \\(5x\\).",
+    "my": "<strong>ဒုတိယ— \\(u\\) ကို ရွေးပါ။</strong> exponent (ထပ်ကိန်း) \\(5x\\)။"
+  },
+  "7200765d6cf0": {
+    "en": "<strong>Rewrite and integrate.</strong> \\(\\int e^u=e^u\\).",
+    "my": "<strong>ပြန်ရေး၍ integrate လုပ်ပါ။</strong> \\(\\int e^u=e^u\\)။"
+  },
+  "7c411bfd8c66": {
+    "en": "<strong>Shortcut for a linear inside \\(ax\\).</strong> Integrate as usual, then divide by \\(a\\). (Differentiating would multiply by \\(a\\), so integrating divides.)",
+    "my": "<strong>linear အတွင်း \\(ax\\) အတွက် အတိုကောက်။</strong> ပုံမှန်အတိုင်း integrate လုပ်ပြီး \\(a\\) ဖြင့် စားပါ။ (differentiate လုပ်လျှင် \\(a\\) ဖြင့် မြှောက်မည်ဖြစ်၍ integrate လုပ်လျှင် စားရသည်။)"
+  },
+  "5d72ff1a9793": {
+    "en": "<p>\\(u=\\ln x\\), \\(du=\\frac1x\\,dx\\). It becomes \\(\\int u\\,du\\).</p>",
+    "my": "<p>\\(u=\\ln x\\)၊ \\(du=\\frac1x\\,dx\\)။ ၎င်းသည် \\(\\int u\\,du\\) ဖြစ်လာသည်။</p>"
+  },
+  "cba8d3c9ac70": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. See the pieces.</strong> Split: \\(\\ln x\\) times \\(\\frac1x\\,dx\\).</p>\\[\\displaystyle \\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> \\((\\ln x)'=\\frac1x\\), which is right there.</p>\\[\\displaystyle u=\\ln x,\\qquad du=\\frac1x\\,dx\\]<p><strong>Step 3. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int u\\,du\\]<p><strong>Step 4. Integrate.</strong> </p>\\[\\displaystyle \\frac{u^2}2+C\\]<p><strong>Step 5. Back to \\(x\\).</strong> </p>\\[\\displaystyle \\frac{(\\ln x)^2}2+C\\]<p><strong>Step 6. Check.</strong> Chain rule.</p>\\[\\displaystyle \\Big(\\tfrac{(\\ln x)^2}2\\Big)'=\\ln x\\cdot\\tfrac1x\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac{(\\ln x)^2}{2}+C\\)</li></ul><p><strong>Common mistake:</strong> \\((\\ln x)^2\\) is not \\(\\ln(x^2)\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အစိတ်အပိုင်းများကို ကြည့်ပါ။</strong> ခွဲပါ— \\(\\ln x\\) × \\(\\frac1x\\,dx\\)။</p>\\[\\displaystyle \\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\cdot\\frac1x\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> \\((\\ln x)'=\\frac1x\\)၊ ၎င်းသည် ထိုနေရာတွင် ရှိနေသည်။</p>\\[\\displaystyle u=\\ln x,\\qquad du=\\frac1x\\,dx\\]<p><strong>အဆင့် 3. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle \\int u\\,du\\]<p><strong>အဆင့် 4. integrate လုပ်ပါ။</strong> </p>\\[\\displaystyle \\frac{u^2}2+C\\]<p><strong>အဆင့် 5. \\(x\\) သို့ ပြန်ပါ။</strong> </p>\\[\\displaystyle \\frac{(\\ln x)^2}2+C\\]<p><strong>အဆင့် 6. စစ်ပါ။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) ။</p>\\[\\displaystyle \\Big(\\tfrac{(\\ln x)^2}2\\Big)'=\\ln x\\cdot\\tfrac1x\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac{(\\ln x)^2}{2}+C\\)</li></ul><p><strong>အဖြစ်များသော အမှား—</strong> \\((\\ln x)^2\\) သည် \\(\\ln(x^2)\\) မဟုတ်ပါ။</p></div>"
+  },
+  "82a40ca87ed2": {
+    "en": "<strong>See the pieces.</strong> Split: \\(\\ln x\\) times \\(\\frac1x\\,dx\\).",
+    "my": "<strong>အစိတ်အပိုင်းများကို ကြည့်ပါ။</strong> ခွဲပါ— \\(\\ln x\\) × \\(\\frac1x\\,dx\\)။"
+  },
+  "fc79f06592ae": {
+    "en": "<strong>Pick \\(u\\).</strong> \\((\\ln x)'=\\frac1x\\), which is right there.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> \\((\\ln x)'=\\frac1x\\)၊ ၎င်းသည် ထိုနေရာတွင် ရှိနေသည်။"
+  },
+  "9d99b40dcfdc": {
+    "en": "<strong>Rewrite in \\(u\\).</strong> ",
+    "my": "<strong>\\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> "
+  },
+  "f16ed64dd397": {
+    "en": "<strong>Integrate.</strong> ",
+    "my": "<strong>integrate လုပ်ပါ။</strong> "
+  },
+  "df4fe039a0ef": {
+    "en": "<strong>Check.</strong> Chain rule.",
+    "my": "<strong>စစ်ပါ။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) ။"
+  },
+  "35a3313eb287": {
+    "en": "<p>\\(u=x^2+4\\), \\(du=2x\\,dx\\), so \\(x\\,dx=\\frac12du\\). Then \\(\\int\\frac{du}u=\\ln|u|\\).</p>",
+    "my": "<p>\\(u=x^2+4\\)၊ \\(du=2x\\,dx\\)၊ ထို့ကြောင့် \\(x\\,dx=\\frac12du\\)။ ထို့နောက် \\(\\int\\frac{du}u=\\ln|u|\\)။</p>"
+  },
+  "6b89f0c7234a": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The bottom \\(x^2+4\\); its derivative \\(2x\\) matches the \\(x\\) on top.</p>\\[\\displaystyle u=x^2+4,\\qquad du=2x\\,dx\\]<p><strong>Step 3. Solve for what's there.</strong> </p>\\[\\displaystyle x\\,dx=\\tfrac12\\,du\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int\\frac{x}{x^2+4}\\,dx=\\frac12\\int\\frac{du}{u}\\]<p><strong>Step 5. Integrate.</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\).</p>\\[\\displaystyle \\frac12\\ln|u|+C\\]<p><strong>Step 6. Back to \\(x\\).</strong> \\(x^2+4\\) is always positive, so the absolute value can go.</p>\\[\\displaystyle \\frac12\\ln(x^2+4)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12\\ln(x^2+4)+C\\)</li></ul><p><strong>Pattern:</strong> when the top is (a multiple of) the derivative of the bottom, the answer is a \\(\\ln\\). <strong>Don't confuse with</strong> \\(\\int\\frac{1}{x^2+4}dx\\) (no \\(x\\) on top): that one is an arctan.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> အောက်ပိုင်း \\(x^2+4\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် အပေါ်ရှိ \\(x\\) နှင့် ကိုက်ညီသည်။</p>\\[\\displaystyle u=x^2+4,\\qquad du=2x\\,dx\\]<p><strong>အဆင့် 3. ရှိနေသည်ကို ဖြေရှင်းပါ။</strong> </p>\\[\\displaystyle x\\,dx=\\tfrac12\\,du\\]<p><strong>အဆင့် 4. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle \\int\\frac{x}{x^2+4}\\,dx=\\frac12\\int\\frac{du}{u}\\]<p><strong>အဆင့် 5. integrate လုပ်ပါ။</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\)။</p>\\[\\displaystyle \\frac12\\ln|u|+C\\]<p><strong>အဆင့် 6. \\(x\\) သို့ ပြန်ပါ။</strong> \\(x^2+4\\) သည် အမြဲ အပေါင်း ဖြစ်သဖြင့် absolute value ကို ဖယ်နိုင်သည်။</p>\\[\\displaystyle \\frac12\\ln(x^2+4)+C\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac12\\ln(x^2+4)+C\\)</li></ul><p><strong>ပုံစံ—</strong> အပေါ်ပိုင်းသည် အောက်ပိုင်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) (၏ မြှောက်ကိန်း) ဖြစ်လျှင် အဖြေသည် \\(\\ln\\) ဖြစ်သည်။ \\(\\int\\frac{1}{x^2+4}dx\\) (အပေါ်တွင် \\(x\\) မပါ) နှင့် <strong>မရောထွေးပါနှင့်</strong>— ၎င်းသည် arctan ဖြစ်သည်။</p></div>"
+  },
+  "1ea2a9ab0db1": {
+    "en": "<strong>Pick \\(u\\).</strong> The bottom \\(x^2+4\\); its derivative \\(2x\\) matches the \\(x\\) on top.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> အောက်ပိုင်း \\(x^2+4\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် အပေါ်ရှိ \\(x\\) နှင့် ကိုက်ညီသည်။"
+  },
+  "94735d4e4881": {
+    "en": "<strong>Solve for what's there.</strong> ",
+    "my": "<strong>ရှိနေသည်ကို ဖြေရှင်းပါ။</strong> "
+  },
+  "3d73af1248af": {
+    "en": "<strong>Integrate.</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\).",
+    "my": "<strong>integrate လုပ်ပါ။</strong> \\(\\int\\frac1u\\,du=\\ln|u|\\)။"
+  },
+  "3599cfe24c39": {
+    "en": "<strong>Back to \\(x\\).</strong> \\(x^2+4\\) is always positive, so the absolute value can go.",
+    "my": "<strong>\\(x\\) သို့ ပြန်ပါ။</strong> \\(x^2+4\\) သည် အမြဲ အပေါင်း ဖြစ်သဖြင့် absolute value ကို ဖယ်နိုင်သည်။"
+  },
+  "4e07fbe8515d": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Rewrite.</strong> There's no table rule for \\(\\tan\\), so write it as sine over cosine.</p>\\[\\displaystyle \\int\\tan x\\,dx=\\int\\frac{\\sin x}{\\cos x}\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The bottom \\(\\cos x\\); its derivative \\(-\\sin x\\) matches the top up to a sign.</p>\\[\\displaystyle u=\\cos x,\\qquad du=-\\sin x\\,dx\\ \\Rightarrow\\ \\sin x\\,dx=-du\\]<p><strong>Step 3. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int\\frac{\\sin x\\,dx}{\\cos x}=-\\int\\frac{du}{u}\\]<p><strong>Step 4. Integrate.</strong> </p>\\[\\displaystyle -\\ln|u|+C=-\\ln|\\cos x|+C\\]<p><strong>Step 5. Nicer form.</strong> \\(-\\ln a=\\ln\\frac1a\\), and \\(\\frac1{\\cos x}=\\sec x\\).</p>\\[\\displaystyle -\\ln|\\cos x|=\\ln\\Big|\\frac1{\\cos x}\\Big|=\\ln|\\sec x|\\]<p><strong>What you found:</strong></p><ul><li>\\(\\ln|\\sec x|+C\\ \\ (=-\\ln|\\cos x|+C)\\)</li></ul><p>Both forms are correct. <strong>Common mistake:</strong> losing the minus from \\(du=-\\sin x\\,dx\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. ပြန်ရေးပါ။</strong> \\(\\tan\\) အတွက် ဇယား စည်းမျဉ်း မရှိသဖြင့် sine ÷ cosine အဖြစ် ရေးပါ။</p>\\[\\displaystyle \\int\\tan x\\,dx=\\int\\frac{\\sin x}{\\cos x}\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> အောက်ပိုင်း \\(\\cos x\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(-\\sin x\\) သည် လက္ခဏာ မှလွဲ၍ အပေါ်ပိုင်းနှင့် ကိုက်ညီသည်။</p>\\[\\displaystyle u=\\cos x,\\qquad du=-\\sin x\\,dx\\ \\Rightarrow\\ \\sin x\\,dx=-du\\]<p><strong>အဆင့် 3. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle \\int\\frac{\\sin x\\,dx}{\\cos x}=-\\int\\frac{du}{u}\\]<p><strong>အဆင့် 4. integrate လုပ်ပါ။</strong> </p>\\[\\displaystyle -\\ln|u|+C=-\\ln|\\cos x|+C\\]<p><strong>အဆင့် 5. ပိုကောင်းသော ပုံစံ။</strong> \\(-\\ln a=\\ln\\frac1a\\) နှင့် \\(\\frac1{\\cos x}=\\sec x\\)။</p>\\[\\displaystyle -\\ln|\\cos x|=\\ln\\Big|\\frac1{\\cos x}\\Big|=\\ln|\\sec x|\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\ln|\\sec x|+C\\ \\ (=-\\ln|\\cos x|+C)\\)</li></ul><p>ပုံစံ နှစ်ခုစလုံး မှန်သည်။ <strong>အဖြစ်များသော အမှား—</strong> \\(du=-\\sin x\\,dx\\) မှ အနုတ်ကို ဆုံးရှုံးခြင်း။</p></div>"
+  },
+  "076805fc4e61": {
+    "en": "<strong>Rewrite.</strong> There's no table rule for \\(\\tan\\), so write it as sine over cosine.",
+    "my": "<strong>ပြန်ရေးပါ။</strong> \\(\\tan\\) အတွက် ဇယား စည်းမျဉ်း မရှိသဖြင့် sine ÷ cosine အဖြစ် ရေးပါ။"
+  },
+  "50af37fc3953": {
+    "en": "<strong>Pick \\(u\\).</strong> The bottom \\(\\cos x\\); its derivative \\(-\\sin x\\) matches the top up to a sign.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> အောက်ပိုင်း \\(\\cos x\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(-\\sin x\\) သည် လက္ခဏာ မှလွဲ၍ အပေါ်ပိုင်းနှင့် ကိုက်ညီသည်။"
+  },
+  "29b93e1505d4": {
+    "en": "<strong>Nicer form.</strong> \\(-\\ln a=\\ln\\frac1a\\), and \\(\\frac1{\\cos x}=\\sec x\\).",
+    "my": "<strong>ပိုကောင်းသော ပုံစံ။</strong> \\(-\\ln a=\\ln\\frac1a\\) နှင့် \\(\\frac1{\\cos x}=\\sec x\\)။"
+  },
+  "92c64e30b42d": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^1xe^{x^2}\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_0^1xe^{x^2}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "b8da2723d843": {
+    "en": "<p>\\(u=x^2\\), \\(x\\,dx=\\frac12du\\). New limits: \\(0\\to0\\), \\(1\\to1\\).</p>",
+    "my": "<p>\\(u=x^2\\)၊ \\(x\\,dx=\\frac12du\\)။ limit (ကန့်သတ်တန်ဖိုး) အသစ်များ— \\(0\\to0\\)၊ \\(1\\to1\\)။</p>"
+  },
+  "e86c12575753": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> The exponent \\(x^2\\); its derivative \\(2x\\) matches the \\(x\\) in front.</p>\\[\\displaystyle u=x^2,\\qquad du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\tfrac12du\\]<p><strong>Step 3. Change the limits.</strong> Plug the \\(x\\)-limits into \\(u=x^2\\). Then you never go back to \\(x\\).</p>\\[\\displaystyle x=0\\to u=0,\\qquad x=1\\to u=1\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> </p>\\[\\displaystyle \\int_0^1xe^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du\\]<p><strong>Step 5. Integrate and evaluate.</strong> \\(e^0=1\\).</p>\\[\\displaystyle \\frac12\\Big[e^u\\Big]_0^1=\\frac12(e-1)\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12(e-1)\\)</li></ul><p><strong>Definite substitution:</strong> either change the limits to \\(u\\)-values (as here), or go back to \\(x\\) and use the old limits. Never mix the two.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> exponent (ထပ်ကိန်း) \\(x^2\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် ရှေ့ရှိ \\(x\\) နှင့် ကိုက်ညီသည်။</p>\\[\\displaystyle u=x^2,\\qquad du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\tfrac12du\\]<p><strong>အဆင့် 3. limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</strong> \\(x\\)-limit များကို \\(u=x^2\\) ထဲ အစားသွင်းပါ။ ထို့နောက် \\(x\\) သို့ ဘယ်တော့မှ ပြန်မသွားရပါ။</p>\\[\\displaystyle x=0\\to u=0,\\qquad x=1\\to u=1\\]<p><strong>အဆင့် 4. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> </p>\\[\\displaystyle \\int_0^1xe^{x^2}\\,dx=\\frac12\\int_0^1e^u\\,du\\]<p><strong>အဆင့် 5. integrate လုပ်၍ တွက်ပါ။</strong> \\(e^0=1\\)။</p>\\[\\displaystyle \\frac12\\Big[e^u\\Big]_0^1=\\frac12(e-1)\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac12(e-1)\\)</li></ul><p><strong>definite substitution—</strong> limit (ကန့်သတ်တန်ဖိုး) များကို \\(u\\)-တန်ဖိုးများ သို့ ပြောင်းပါ (ဤနေရာကဲ့သို့)၊ သို့မဟုတ် \\(x\\) သို့ ပြန်၍ limit အဟောင်းများကို သုံးပါ။ နှစ်မျိုးကို ဘယ်တော့မှ မရောပါနှင့်။</p></div>"
+  },
+  "8d125c68a571": {
+    "en": "<strong>Pick \\(u\\).</strong> The exponent \\(x^2\\); its derivative \\(2x\\) matches the \\(x\\) in front.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> exponent (ထပ်ကိန်း) \\(x^2\\)၊ ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) \\(2x\\) သည် ရှေ့ရှိ \\(x\\) နှင့် ကိုက်ညီသည်။"
+  },
+  "da4f217441d0": {
+    "en": "<strong>Change the limits.</strong> Plug the \\(x\\)-limits into \\(u=x^2\\). Then you never go back to \\(x\\).",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</strong> \\(x\\)-limit များကို \\(u=x^2\\) ထဲ အစားသွင်းပါ။ ထို့နောက် \\(x\\) သို့ ဘယ်တော့မှ ပြန်မသွားရပါ။"
+  },
+  "efcce8410afc": {
+    "en": "<strong>Integrate and evaluate.</strong> \\(e^0=1\\).",
+    "my": "<strong>integrate လုပ်၍ တွက်ပါ။</strong> \\(e^0=1\\)။"
+  },
+  "2a26041485d8": {
+    "en": "Evaluate \\(\\displaystyle\\int_0^{\\pi/4}\\sec^2x\\tan x\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_0^{\\pi/4}\\sec^2x\\tan x\\,dx\\) ကို တွက်ပါ။"
+  },
+  "e318e05a1fbc": {
+    "en": "<p>\\(u=\\tan x\\), \\(du=\\sec^2x\\,dx\\). Limits: \\(\\tan0=0\\), \\(\\tan\\frac\\pi4=1\\).</p>",
+    "my": "<p>\\(u=\\tan x\\)၊ \\(du=\\sec^2x\\,dx\\)။ limit (ကန့်သတ်တန်ဖိုး) များ— \\(\\tan0=0\\)၊ \\(\\tan\\frac\\pi4=1\\)။</p>"
+  },
+  "271a4b3cf1be": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. How to pick \\(u\\).</strong> Look for an \"inside\" function whose derivative is also in the integral (up to a constant). Usually the inside of a power, root, exponent, or the bottom of a fraction.</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>Step 2. Pick \\(u\\).</strong> \\((\\tan x)'=\\sec^2x\\), which is right there.</p>\\[\\displaystyle u=\\tan x,\\qquad du=\\sec^2x\\,dx\\]<p><strong>Step 3. Change the limits.</strong> </p>\\[\\displaystyle x=0\\to u=\\tan0=0,\\qquad x=\\tfrac\\pi4\\to u=\\tan\\tfrac\\pi4=1\\]<p><strong>Step 4. Rewrite in \\(u\\).</strong> \\(\\tan x\\to u\\), \\(\\sec^2x\\,dx\\to du\\).</p>\\[\\displaystyle \\int_0^{\\pi/4}\\tan x\\,\\sec^2x\\,dx=\\int_0^1u\\,du\\]<p><strong>Step 5. Integrate and evaluate.</strong> </p>\\[\\displaystyle \\Big[\\tfrac{u^2}2\\Big]_0^1=\\tfrac12\\]<p><strong>What you found:</strong></p><ul><li>\\(\\tfrac12\\)</li></ul><p><strong>Note:</strong> \\(u=\\sec x\\) also works (\\(du=\\sec x\\tan x\\,dx\\)), giving \\(\\big[\\frac{\\sec^2x}2\\big]_0^{\\pi/4}=\\frac22-\\frac12=\\frac12\\ \\checkmark\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. \\(u\\) ကို ဘယ်လို ရွေးမလဲ။</strong> ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) သည်လည်း integral (ဧရိယာ ပေါင်းလဒ်) ထဲတွင် (ကိန်းသေ တစ်ခုအထိ) ရှိသော \"အတွင်း\" function (ဖန်ရှင်) ကို ရှာပါ။ များသောအားဖြင့် ထပ်ကိန်း၊ root၊ exponent (ထပ်ကိန်း) ၏ အတွင်း သို့မဟုတ် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle u=\\text{inside},\\quad du=u'\\,dx\\]<p><strong>အဆင့် 2. \\(u\\) ကို ရွေးပါ။</strong> \\((\\tan x)'=\\sec^2x\\)၊ ၎င်းသည် ထိုနေရာတွင် ရှိနေသည်။</p>\\[\\displaystyle u=\\tan x,\\qquad du=\\sec^2x\\,dx\\]<p><strong>အဆင့် 3. limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</strong> </p>\\[\\displaystyle x=0\\to u=\\tan0=0,\\qquad x=\\tfrac\\pi4\\to u=\\tan\\tfrac\\pi4=1\\]<p><strong>အဆင့် 4. \\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\(\\tan x\\to u\\)၊ \\(\\sec^2x\\,dx\\to du\\)။</p>\\[\\displaystyle \\int_0^{\\pi/4}\\tan x\\,\\sec^2x\\,dx=\\int_0^1u\\,du\\]<p><strong>အဆင့် 5. integrate လုပ်၍ တွက်ပါ။</strong> </p>\\[\\displaystyle \\Big[\\tfrac{u^2}2\\Big]_0^1=\\tfrac12\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\tfrac12\\)</li></ul><p><strong>မှတ်ချက်—</strong> \\(u=\\sec x\\) လည်း အလုပ်ဖြစ်သည် (\\(du=\\sec x\\tan x\\,dx\\))၊ \\(\\big[\\frac{\\sec^2x}2\\big]_0^{\\pi/4}=\\frac22-\\frac12=\\frac12\\ \\checkmark\\) ကို ပေးသည်။</p></div>"
+  },
+  "32ce56498b76": {
+    "en": "<p>Limits \\(0\\to1\\): \\(\\int_0^1u\\,du=\\frac12\\).</p><p class=\"ans\">\\(\\tfrac12\\)</p>",
+    "my": "<p>limit (ကန့်သတ်တန်ဖိုး) များ \\(0\\to1\\)— \\(\\int_0^1u\\,du=\\frac12\\)။</p><p class=\"ans\">\\(\\tfrac12\\)</p>"
+  },
+  "ac2ac9cedbdb": {
+    "en": "<strong>Pick \\(u\\).</strong> \\((\\tan x)'=\\sec^2x\\), which is right there.",
+    "my": "<strong>\\(u\\) ကို ရွေးပါ။</strong> \\((\\tan x)'=\\sec^2x\\)၊ ၎င်းသည် ထိုနေရာတွင် ရှိနေသည်။"
+  },
+  "d7c7fc536ba5": {
+    "en": "<strong>Change the limits.</strong> ",
+    "my": "<strong>limit (ကန့်သတ်တန်ဖိုး) များကို ပြောင်းပါ။</strong> "
+  },
+  "b121b6895092": {
+    "en": "<strong>Rewrite in \\(u\\).</strong> \\(\\tan x\\to u\\), \\(\\sec^2x\\,dx\\to du\\).",
+    "my": "<strong>\\(u\\) ဖြင့် ပြန်ရေးပါ။</strong> \\(\\tan x\\to u\\)၊ \\(\\sec^2x\\,dx\\to du\\)။"
+  },
+  "15196c2f284e": {
+    "en": "<strong>Integrate and evaluate.</strong> ",
+    "my": "<strong>integrate လုပ်၍ တွက်ပါ။</strong> "
+  },
+  "ba53e6d93641": {
+    "en": "Evaluate \\(\\displaystyle\\int_{-2}^{2}x^3\\cos x\\,dx\\).",
+    "my": "\\(\\displaystyle\\int_{-2}^{2}x^3\\cos x\\,dx\\) ကို တွက်ပါ။"
+  },
+  "8f81179f42b0": {
+    "en": "<p>Check if the function is odd: \\(f(-x)=-f(x)\\). An odd function on \\([-a,a]\\) integrates to 0.</p>",
+    "my": "<p>function (ဖန်ရှင်) သည် odd ဖြစ်မဖြစ် စစ်ပါ— \\(f(-x)=-f(x)\\)။ \\([-a,a]\\) ပေါ်ရှိ odd function ၏ integral (ဧရိယာ ပေါင်းလဒ်) သည် 0 ဖြစ်သည်။</p>"
+  },
+  "1d45d0aa10c1": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. Don't integrate yet: check symmetry.</strong> The interval \\([-2,2]\\) is symmetric. That's the signal to check odd/even.</p>\\[\\displaystyle [-a,a]=[-2,2]\\]<p><strong>Step 2. Plug in \\(-x\\).</strong> \\((-x)^3=-x^3\\) (odd power), \\(\\cos(-x)=\\cos x\\) (cosine is even).</p>\\[\\displaystyle f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)\\]<p><strong>Step 3. So \\(f\\) is odd.</strong> Odd means the graph is symmetric through the origin: every bit of area on the right has a matching bit below on the left.</p>\\[\\displaystyle f(-x)=-f(x)\\]<p><strong>Step 4. Odd on a symmetric interval.</strong> The signed areas cancel exactly.</p>\\[\\displaystyle \\int_{-a}^af(x)\\,dx=0\\]<p><strong>Step 5. Answer.</strong> </p>\\[\\displaystyle \\int_{-2}^2x^3\\cos x\\,dx=0\\]<p><strong>What you found:</strong></p><ul><li>\\(0\\)</li></ul><p><strong>Rules:</strong> odd \\(\\Rightarrow\\int_{-a}^a=0\\). Even (\\(f(-x)=f(x)\\)) \\(\\Rightarrow\\int_{-a}^a=2\\int_0^a\\). Odd \\(\\times\\) even = odd.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. integrate မလုပ်သေးပါနှင့်— symmetry ကို စစ်ပါ။</strong> interval \\([-2,2]\\) သည် symmetric ဖြစ်သည်။ ၎င်းသည် odd/even ကို စစ်ရန် အချက်ပြ ဖြစ်သည်။</p>\\[\\displaystyle [-a,a]=[-2,2]\\]<p><strong>အဆင့် 2. \\(-x\\) ကို အစားသွင်းပါ။</strong> \\((-x)^3=-x^3\\) (မ ထပ်ကိန်း)၊ \\(\\cos(-x)=\\cos x\\) (cosine သည် even)။</p>\\[\\displaystyle f(-x)=(-x)^3\\cos(-x)=-x^3\\cos x=-f(x)\\]<p><strong>အဆင့် 3. ထို့ကြောင့် \\(f\\) သည် odd ဖြစ်သည်။</strong> odd ဆိုသည်မှာ ဂရပ်သည် မူလအမှတ်ကို ဖြတ်၍ symmetric ဖြစ်သည်— ညာဘက်ရှိ ဧရိယာ အပိုင်းတိုင်းတွင် ဘယ်ဘက် အောက်၌ ကိုက်ညီသော အပိုင်း ရှိသည်။</p>\\[\\displaystyle f(-x)=-f(x)\\]<p><strong>အဆင့် 4. symmetric interval ပေါ်ရှိ odd။</strong> လက္ခဏာပါ ဧရိယာများ အတိအကျ ချေပျက်သည်။</p>\\[\\displaystyle \\int_{-a}^af(x)\\,dx=0\\]<p><strong>အဆင့် 5. အဖြေ။</strong> </p>\\[\\displaystyle \\int_{-2}^2x^3\\cos x\\,dx=0\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(0\\)</li></ul><p><strong>စည်းမျဉ်းများ—</strong> odd \\(\\Rightarrow\\int_{-a}^a=0\\)။ even (\\(f(-x)=f(x)\\)) \\(\\Rightarrow\\int_{-a}^a=2\\int_0^a\\)။ odd \\(\\times\\) even = odd။</p></div>"
+  },
+  "834e6a63db46": {
+    "en": "<p>\\((-x)^3\\cos(-x)=-x^3\\cos x\\): odd, on a symmetric interval, so the integral is \\(0\\).</p><p class=\"ans\">\\(0\\)</p>",
+    "my": "<p>\\((-x)^3\\cos(-x)=-x^3\\cos x\\)— odd ဖြစ်ပြီး symmetric interval ပေါ်တွင် ရှိသဖြင့် integral (ဧရိယာ ပေါင်းလဒ်) သည် \\(0\\) ဖြစ်သည်။</p><p class=\"ans\">\\(0\\)</p>"
+  },
+  "7716db41f83f": {
+    "en": "<strong>Don't integrate yet: check symmetry.</strong> The interval \\([-2,2]\\) is symmetric. That's the signal to check odd/even.",
+    "my": "<strong>integrate မလုပ်သေးပါနှင့်— symmetry ကို စစ်ပါ။</strong> interval \\([-2,2]\\) သည် symmetric ဖြစ်သည်။ ၎င်းသည် odd/even ကို စစ်ရန် အချက်ပြ ဖြစ်သည်။"
+  },
+  "8c89001b881a": {
+    "en": "<strong>Plug in \\(-x\\).</strong> \\((-x)^3=-x^3\\) (odd power), \\(\\cos(-x)=\\cos x\\) (cosine is even).",
+    "my": "<strong>\\(-x\\) ကို အစားသွင်းပါ။</strong> \\((-x)^3=-x^3\\) (မ ထပ်ကိန်း)၊ \\(\\cos(-x)=\\cos x\\) (cosine သည် even)။"
+  },
+  "258ad76236df": {
+    "en": "<strong>So \\(f\\) is odd.</strong> Odd means the graph is symmetric through the origin: every bit of area on the right has a matching bit below on the left.",
+    "my": "<strong>ထို့ကြောင့် \\(f\\) သည် odd ဖြစ်သည်။</strong> odd ဆိုသည်မှာ ဂရပ်သည် မူလအမှတ်ကို ဖြတ်၍ symmetric ဖြစ်သည်— ညာဘက်ရှိ ဧရိယာ အပိုင်းတိုင်းတွင် ဘယ်ဘက် အောက်၌ ကိုက်ညီသော အပိုင်း ရှိသည်။"
+  },
+  "1a2de2224308": {
+    "en": "<strong>Odd on a symmetric interval.</strong> The signed areas cancel exactly.",
+    "my": "<strong>symmetric interval ပေါ်ရှိ odd။</strong> လက္ခဏာပါ ဧရိယာများ အတိအကျ ချေပျက်သည်။"
+  },
+  "3689c246ea5f": {
+    "en": "<strong>Answer.</strong> ",
+    "my": "<strong>အဖြေ။</strong> "
+  },
+  "6091fc81613a": {
+    "en": "Leaving x in the u-integral",
+    "my": "u-integral ထဲတွင် x ကို ချန်ထားခြင်း"
+  },
+  "76a8d418619a": {
+    "en": "<p>Everything must turn into \\(u\\), including \\(dx\\). If an \\(x\\) is left over, pick a different \\(u\\).</p>",
+    "my": "<p>\\(dx\\) အပါအဝင် အားလုံးသည် \\(u\\) ဖြစ်လာရမည်။ \\(x\\) ကျန်နေလျှင် အခြား \\(u\\) ကို ရွေးပါ။</p>"
+  },
+  "c0932bb7aed5": {
+    "en": "Old limits after substituting",
+    "my": "အစားထိုးပြီးနောက် limit (ကန့်သတ်တန်ဖိုး) အဟောင်းများ"
+  },
+  "d20396576658": {
+    "en": "<p>For definite integrals, either change the limits to \\(u\\)-values or substitute \\(x\\) back. Don't mix them.</p>",
+    "my": "<p>definite integral (အပိုင်းအခြားသတ်မှတ်ထားသော integral) များအတွက် limit (ကန့်သတ်တန်ဖိုး) များကို \\(u\\)-တန်ဖိုးများ သို့ ပြောင်းပါ သို့မဟုတ် \\(x\\) ကို ပြန်အစားထိုးပါ။ ၎င်းတို့ကို မရောပါနှင့်။</p>"
   }
 }

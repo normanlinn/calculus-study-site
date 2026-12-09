@@ -42,5 +42,9 @@
   "a43d727ea979": {
     "en": "<p>Factor: \\(x+2\\to4\\).</p>",
     "my": "<p>factor ခွဲပါ— \\(x+2\\to4\\)။</p>"
+  },
+  "e770e07e58ec": {
+    "en": "<p>\\(\\frac{x^2+1}{x}=x+\\frac1x\\), and \\(\\frac1x\\to0\\).</p>",
+    "my": "<p>\\(\\frac{x^2+1}{x}=x+\\frac1x\\) နှင့် \\(\\frac1x\\to0\\)။</p>"
   }
 }

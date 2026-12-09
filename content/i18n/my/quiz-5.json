@@ -1,0 +1,70 @@
+{
+  "d191a4158590": {
+    "en": "Quiz 5 study plan",
+    "my": "Quiz 5 လေ့လာရေး အစီအစဉ်"
+  },
+  "40993e95f81c": {
+    "en": "Quiz 5 covers §4.3, 4.4, 4.5 and 4.7. What's typically assigned, where each skill is taught, and a study plan.",
+    "my": "Quiz 5 တွင် §4.3၊ 4.4၊ 4.5 နှင့် 4.7 ပါဝင်သည်။ များသောအားဖြင့် သတ်မှတ်သည်များ၊ ကျွမ်းကျင်မှုတစ်ခုစီ သင်ပြသည့်နေရာနှင့် လေ့လာရေး အစီအစဉ်။"
+  },
+  "4f9378d48b3d": {
+    "en": "<p class=\"callout\"><strong>On the quiz:</strong> §4.3, §4.4, §4.5 and §4.7. §4.2, §4.8 and §4.9 are under the <strong>Final</strong> tab. Section numbers follow Stewart's <em>Calculus: Early Transcendentals</em>, 9th edition. The practice problems match each homework range but aren't copied from the textbook, so do some of the real assigned numbers too.</p>",
+    "my": "<p class=\"callout\"><strong>quiz တွင်—</strong> §4.3၊ §4.4၊ §4.5 နှင့် §4.7။ §4.2၊ §4.8 နှင့် §4.9 သည် <strong>Final</strong> tab အောက်တွင် ရှိသည်။ အပိုင်း နံပါတ်များသည် Stewart ၏ <em>Calculus: Early Transcendentals</em> (၉ ကြိမ်မြောက် ထုတ်ဝေမှု) အတိုင်း ဖြစ်သည်။ လေ့ကျင့်ခန်း ပုစ္ဆာများသည် အိမ်စာ အပိုင်းတစ်ခုစီနှင့် ကိုက်ညီသော်လည်း ပြဋ္ဌာန်းစာအုပ်မှ ကူးယူထားခြင်း မဟုတ်သဖြင့် သတ်မှတ်ထားသော နံပါတ် အစစ်အချို့ကိုလည်း လုပ်ပါ။</p>"
+  },
+  "3d25dad2bef1": {
+    "en": "On Quiz 5",
+    "my": "Quiz 5 တွင်"
+  },
+  "3c7757ccc7ab": {
+    "en": "<span class=\"tag\">§4.3 · homework 1–29 odd, 45–65 odd</span><p><strong><a href=\"/4-3/\">Shape of a graph (f′ and f″)</a></strong></p><p class=\"note\">10 practice problems, each solved line by line: <a href=\"/4-3/#p43-1\">#1</a>, <a href=\"/4-3/#p43-2\">#2</a>, <a href=\"/4-3/#p43-3\">#3</a>, <a href=\"/4-3/#p43-4\">#4</a>, <a href=\"/4-3/#p43-5\">#5</a>, <a href=\"/4-3/#p43-6\">#6</a>, <a href=\"/4-3/#p43-7\">#7</a>, <a href=\"/4-3/#p43-8\">#8</a>, <a href=\"/4-3/#p43-9\">#9</a>, <a href=\"/4-3/#p43-10\">#10</a></p>",
+    "my": "<span class=\"tag\">§4.3 · အိမ်စာ 1–29 မ၊ 45–65 မ</span><p><strong><a href=\"/4-3/\">ဂရပ်၏ ပုံသဏ္ဌာန် (f′ နှင့် f″)</a></strong></p><p class=\"note\">လေ့ကျင့်ခန်း ပုစ္ဆာ 10 ပုဒ်၊ တစ်ကြောင်းချင်း ဖြေရှင်းထားသည်— <a href=\"/4-3/#p43-1\">#1</a>, <a href=\"/4-3/#p43-2\">#2</a>, <a href=\"/4-3/#p43-3\">#3</a>, <a href=\"/4-3/#p43-4\">#4</a>, <a href=\"/4-3/#p43-5\">#5</a>, <a href=\"/4-3/#p43-6\">#6</a>, <a href=\"/4-3/#p43-7\">#7</a>, <a href=\"/4-3/#p43-8\">#8</a>, <a href=\"/4-3/#p43-9\">#9</a>, <a href=\"/4-3/#p43-10\">#10</a></p>"
+  },
+  "dd62df0955f9": {
+    "en": "<span class=\"tag\">§4.4 · homework 1–69 odd</span><p><strong><a href=\"/4-4/\">l'Hospital's Rule</a></strong></p><p class=\"note\">11 practice problems, each solved line by line: <a href=\"/4-4/#p44-1\">#1</a>, <a href=\"/4-4/#p44-2\">#2</a>, <a href=\"/4-4/#p44-3\">#3</a>, <a href=\"/4-4/#p44-4\">#4</a>, <a href=\"/4-4/#p44-5\">#5</a>, <a href=\"/4-4/#p44-6\">#6</a>, <a href=\"/4-4/#p44-7\">#7</a>, <a href=\"/4-4/#p44-8\">#8</a>, <a href=\"/4-4/#p44-9\">#9</a>, <a href=\"/4-4/#p44-10\">#10</a>, <a href=\"/4-4/#p44-11\">#11</a></p>",
+    "my": "<span class=\"tag\">§4.4 · အိမ်စာ 1–69 မ</span><p><strong><a href=\"/4-4/\">l'Hospital's Rule</a></strong></p><p class=\"note\">လေ့ကျင့်ခန်း ပုစ္ဆာ 11 ပုဒ်၊ တစ်ကြောင်းချင်း ဖြေရှင်းထားသည်— <a href=\"/4-4/#p44-1\">#1</a>, <a href=\"/4-4/#p44-2\">#2</a>, <a href=\"/4-4/#p44-3\">#3</a>, <a href=\"/4-4/#p44-4\">#4</a>, <a href=\"/4-4/#p44-5\">#5</a>, <a href=\"/4-4/#p44-6\">#6</a>, <a href=\"/4-4/#p44-7\">#7</a>, <a href=\"/4-4/#p44-8\">#8</a>, <a href=\"/4-4/#p44-9\">#9</a>, <a href=\"/4-4/#p44-10\">#10</a>, <a href=\"/4-4/#p44-11\">#11</a></p>"
+  },
+  "c3423e81dcb6": {
+    "en": "<span class=\"tag\">§4.5 · homework 7–53 odd</span><p><strong><a href=\"/4-5/\">Curve sketching</a></strong></p><p class=\"note\">6 practice problems, each solved line by line: <a href=\"/4-5/#p45-1\">#1</a>, <a href=\"/4-5/#p45-2\">#2</a>, <a href=\"/4-5/#p45-3\">#3</a>, <a href=\"/4-5/#p45-4\">#4</a>, <a href=\"/4-5/#p45-5\">#5</a>, <a href=\"/4-5/#p45-6\">#6</a></p>",
+    "my": "<span class=\"tag\">§4.5 · အိမ်စာ 7–53 မ</span><p><strong><a href=\"/4-5/\">curve sketching</a></strong></p><p class=\"note\">လေ့ကျင့်ခန်း ပုစ္ဆာ 6 ပုဒ်၊ တစ်ကြောင်းချင်း ဖြေရှင်းထားသည်— <a href=\"/4-5/#p45-1\">#1</a>, <a href=\"/4-5/#p45-2\">#2</a>, <a href=\"/4-5/#p45-3\">#3</a>, <a href=\"/4-5/#p45-4\">#4</a>, <a href=\"/4-5/#p45-5\">#5</a>, <a href=\"/4-5/#p45-6\">#6</a></p>"
+  },
+  "9bf795b6e56d": {
+    "en": "<span class=\"tag\">§4.7 · homework 3–7 odd, 25, 26, 27</span><p><strong><a href=\"/4-7/\">Optimization</a></strong></p><p class=\"note\">8 practice problems, each solved line by line: <a href=\"/4-7/#p47-1\">#1</a>, <a href=\"/4-7/#p47-2\">#2</a>, <a href=\"/4-7/#p47-3\">#3</a>, <a href=\"/4-7/#p47-4\">#4</a>, <a href=\"/4-7/#p47-5\">#5</a>, <a href=\"/4-7/#p47-6\">#6</a>, <a href=\"/4-7/#p47-7\">#7</a>, <a href=\"/4-7/#p47-8\">#8</a></p>",
+    "my": "<span class=\"tag\">§4.7 · အိမ်စာ 3–7 မ၊ 25၊ 26၊ 27</span><p><strong><a href=\"/4-7/\">optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)</a></strong></p><p class=\"note\">လေ့ကျင့်ခန်း ပုစ္ဆာ 8 ပုဒ်၊ တစ်ကြောင်းချင်း ဖြေရှင်းထားသည်— <a href=\"/4-7/#p47-1\">#1</a>, <a href=\"/4-7/#p47-2\">#2</a>, <a href=\"/4-7/#p47-3\">#3</a>, <a href=\"/4-7/#p47-4\">#4</a>, <a href=\"/4-7/#p47-5\">#5</a>, <a href=\"/4-7/#p47-6\">#6</a>, <a href=\"/4-7/#p47-7\">#7</a>, <a href=\"/4-7/#p47-8\">#8</a></p>"
+  },
+  "311f217352e4": {
+    "en": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/quiz-5-practice/\">Quiz 5 practice quiz</a></strong>: 7 problems, 10 points, with a live score.</p>",
+    "my": "<span class=\"tag\">ထို့နောက် ကိုယ့်ကိုယ်ကို စစ်ဆေးပါ</span><p><strong><a href=\"/quiz-5-practice/\">Quiz 5 လေ့ကျင့်ရေး quiz</a></strong>— ပုစ္ဆာ 7 ပုဒ်၊ 10 မှတ်၊ တိုက်ရိုက် ရမှတ်ဖြင့်။</p>"
+  },
+  "e15956148a73": {
+    "en": "Study plan before the quiz",
+    "my": "quiz မတိုင်မီ လေ့လာရေး အစီအစဉ်"
+  },
+  "511344961734": {
+    "en": "<p class=\"callout\">About 4 hours, in this order. Each block ends with a check: if you can do it without opening the solution, move on.</p><ol class=\"steps\"><li><strong>60 min · <a href=\"/4-3/\">§4.3 shape of a graph</a>.</strong> Read the 5 rules. Do #1, then #7 and #8 with the <em>Sign-map walkthrough</em> open. Then #3 on paper alone. <em>Check:</em> you can draw the number line, pick test points and write intervals, extremes and inflection points.</li><li><strong>50 min · <a href=\"/4-4/\">§4.4 l'Hospital</a>.</strong> #1–#4 (0/0 and ∞/∞), #5–#7 (rewrite first), #8–#10 (take ln, answer e^L), #11 (check the form!). <em>Check:</em> #9 on paper alone.</li><li><strong>10 min · break.</strong></li><li><strong>40 min · <a href=\"/4-5/\">§4.5 curve sketching</a>.</strong> Do #3 and #5 with the A–H checklist: domain, intercepts, symmetry, asymptotes, then the two sign maps. <em>Check:</em> you can find a slant asymptote by long division.</li><li><strong>40 min · <a href=\"/4-7/\">§4.7 optimization</a>.</strong> #1, #4, #5, #7, #8. Always: objective, constraint, one variable, derivative = 0, justify. <em>Check:</em> #5 (box) on paper alone.</li><li><strong>30 min · <a href=\"/quiz-5-practice/\">practice quiz</a></strong> (10 points), timed, closed notes. Tick what you got right and check the score bar.</li><li><strong>10 min ·</strong> read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5 cheat sheet</a> once, then rest. A clear head beats one more hour of cramming.</li></ol><p><strong>Right before the quiz (15 min):</strong> the <a href=\"/quick-quiz/\">quick quiz</a> on Quiz 5, the <a href=\"/memory-tricks/\">Quiz 5 flashcards</a>, and the 5 things to memorize below.</p>",
+    "my": "<p class=\"callout\">ဤအစီအစဉ်အတိုင်း 4 နာရီခန့်။ အပိုင်းတစ်ခုစီသည် စစ်ဆေးချက်ဖြင့် ဆုံးသည်— အဖြေကို မဖွင့်ဘဲ လုပ်နိုင်လျှင် ဆက်သွားပါ။</p><ol class=\"steps\"><li><strong>60 မိနစ် · <a href=\"/4-3/\">§4.3 ဂရပ်၏ ပုံသဏ္ဌာန်</a>။</strong> စည်းမျဉ်း 5 ခုကို ဖတ်ပါ။ #1 ကို လုပ်ပြီး <em>Sign-map walkthrough</em> ကို ဖွင့်ထား၍ #7 နှင့် #8 ကို လုပ်ပါ။ ထို့နောက် #3 ကို စက္ကူပေါ်တွင် တစ်ယောက်တည်း။ <em>စစ်ဆေးချက်—</em> ကိန်းမျဉ်းကို ဆွဲ၍ စမ်းသပ်အမှတ်များ ရွေးကာ interval များ၊ extreme များနှင့် inflection point (ကွေးပြောင်း အမှတ်) များကို ရေးနိုင်ရမည်။</li><li><strong>50 မိနစ် · <a href=\"/4-4/\">§4.4 l'Hospital</a>။</strong> #1–#4 (0/0 နှင့် ∞/∞)၊ #5–#7 (အရင် ပြန်ရေး)၊ #8–#10 (ln ယူ၍ e^L ဖြေ)၊ #11 (form ကို စစ်ပါ!)။ <em>စစ်ဆေးချက်—</em> #9 ကို စက္ကူပေါ်တွင် တစ်ယောက်တည်း။</li><li><strong>10 မိနစ် · အနားယူ။</strong></li><li><strong>40 မိနစ် · <a href=\"/4-5/\">§4.5 curve sketching</a>။</strong> A–H စစ်ဆေးစာရင်းဖြင့် #3 နှင့် #5 ကို လုပ်ပါ— domain (သတ်မှတ်နယ်) ၊ intercept များ၊ symmetry၊ asymptote (ချဉ်းကပ်မျဉ်း) များ၊ ထို့နောက် sign map နှစ်ခု။ <em>စစ်ဆေးချက်—</em> long division ဖြင့် စောင်း asymptote ကို ရှာနိုင်ရမည်။</li><li><strong>40 မိနစ် · <a href=\"/4-7/\">§4.7 optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)</a>။</strong> #1၊ #4၊ #5၊ #7၊ #8။ အမြဲ— objective၊ constraint၊ variable တစ်ခု၊ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) = 0၊ အကြောင်းပြ။ <em>စစ်ဆေးချက်—</em> #5 (သေတ္တာ) ကို စက္ကူပေါ်တွင် တစ်ယောက်တည်း။</li><li><strong>30 မိနစ် · <a href=\"/quiz-5-practice/\">လေ့ကျင့်ရေး quiz</a></strong> (10 မှတ်)၊ အချိန်မှတ်၍ မှတ်စု မကြည့်ဘဲ။ မှန်သည်များကို အမှန်ခြစ်ပြီး ရမှတ်ဘားကို စစ်ပါ။</li><li><strong>10 မိနစ် ·</strong> <a href=\"/cheat-sheet/#quiz-5\">Quiz 5 cheat sheet</a> ကို တစ်ကြိမ် ဖတ်ပြီး အနားယူပါ။ ကြည်လင်သော ဦးနှောက်က နောက်ထပ် တစ်နာရီ အလွတ်ကျက်ခြင်းထက် ပိုကောင်းသည်။</li></ol><p><strong>quiz မတိုင်မီ ချက်ချင်း (15 မိနစ်)—</strong> Quiz 5 အတွက် <a href=\"/quick-quiz/\">quick quiz</a>၊ <a href=\"/memory-tricks/\">Quiz 5 flashcard များ</a> နှင့် အောက်ပါ အလွတ်ကျက်ရမည့် အချက် 5 ချက်။</p>"
+  },
+  "1395f7cd5bcf": {
+    "en": "The 5 things to memorize",
+    "my": "အလွတ်ကျက်ရမည့် အချက် 5 ချက်"
+  },
+  "3d04751554ab": {
+    "en": "<span class=\"tag\">Sign of f′</span><p>\\(+\\) up, \\(-\\) down. \\(+\\to-\\) max, \\(-\\to+\\) min.</p>",
+    "my": "<span class=\"tag\">f′ ၏ လက္ခဏာ</span><p>\\(+\\) တက်၊ \\(-\\) ကျ။ \\(+\\to-\\) max၊ \\(-\\to+\\) min။</p>"
+  },
+  "1d32ff51c976": {
+    "en": "<span class=\"tag\">Sign of f″</span><p>\\(+\\) cup, \\(-\\) cap. A flip means an inflection point.</p>",
+    "my": "<span class=\"tag\">f″ ၏ လက္ခဏာ</span><p>\\(+\\) ခွက်၊ \\(-\\) ဦးထုပ်။ ပြောင်းခြင်းသည် inflection point (ကွေးပြောင်း အမှတ်) ဖြစ်သည်။</p>"
+  },
+  "a384e6526637": {
+    "en": "<span class=\"tag\">l'Hospital</span><p>\\(\\frac00\\) or \\(\\frac\\infty\\infty\\): \\(\\frac{f'}{g'}\\). \\(0\\cdot\\infty\\): make a fraction. Powers: take \\(\\ln\\), answer \\(e^{L}\\).</p>",
+    "my": "<span class=\"tag\">l'Hospital</span><p>\\(\\frac00\\) သို့မဟုတ် \\(\\frac\\infty\\infty\\)— \\(\\frac{f'}{g'}\\)။ \\(0\\cdot\\infty\\)— အပိုင်းကိန်း ဖြစ်အောင် လုပ်ပါ။ ထပ်ကိန်းများ— \\(\\ln\\) ယူ၍ \\(e^{L}\\) ဖြေပါ။</p>"
+  },
+  "c75587197d35": {
+    "en": "<span class=\"tag\">Sketching</span><p>Domain · intercepts · symmetry · asymptotes · \\(f'\\) · max/min · \\(f''\\) · sketch</p>",
+    "my": "<span class=\"tag\">ပုံကြမ်းဆွဲခြင်း</span><p>domain (သတ်မှတ်နယ်) · intercept များ · symmetry · asymptote (ချဉ်းကပ်မျဉ်း) များ · \\(f'\\) · max/min · \\(f''\\) · ပုံကြမ်း</p>"
+  },
+  "b8fb34a9a84d": {
+    "en": "<span class=\"tag\">Optimization</span><p>Objective + constraint → one variable → \\(f'=0\\) → justify max/min → answer with units.</p>",
+    "my": "<span class=\"tag\">optimization (အကောင်းဆုံးတန်ဖိုး ရှာခြင်း)</span><p>objective + constraint → variable တစ်ခု → \\(f'=0\\) → max/min ကို အကြောင်းပြ → ယူနစ်နှင့် ဖြေ။</p>"
+  }
+}

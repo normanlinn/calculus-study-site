@@ -1,0 +1,14 @@
+{
+  "3cb8cfb4503e": {
+    "en": "Grade calculator",
+    "my": "အမှတ် တွက်စက်"
+  },
+  "0bd5cfa26713": {
+    "en": "Enter your course's weights and your scores to see your grade so far, and what you need on the rest for an A or B.",
+    "my": "သင့်သင်တန်း၏ အလေးချိန်များနှင့် ရမှတ်များကို ထည့်၍ ယခုထိ ရမှတ်နှင့် A သို့မဟုတ် B ရရန် ကျန်သည်တွင် ဘယ်လောက် လိုသည်ကို ကြည့်ပါ။"
+  },
+  "d322a55bc5b4": {
+    "en": "<p>Type in your course's grading rules from your syllabus (the weights for quizzes, midterms and the final, and whether the lowest quiz is dropped), then your scores. You'll see your grade so far and what you need on the rest for an A or a B.</p>\n<p class=\"callout\">Some courses let a strong final replace your whole grade. If yours does, tick <strong>The final alone can replace the course grade</strong>.</p>",
+    "my": "<p>သင့် syllabus မှ သင်တန်း၏ အမှတ်ပေး စည်းမျဉ်းများ (quiz များ၊ midterm များနှင့် final ၏ အလေးချိန်များ၊ အနိမ့်ဆုံး quiz ကို ဖယ်သလား) ကို ရိုက်ထည့်ပြီး သင့်ရမှတ်များကို ထည့်ပါ။ ယခုထိ ရမှတ်နှင့် A သို့မဟုတ် B ရရန် ကျန်သည်တွင် ဘယ်လောက် လိုသည်ကို မြင်ရမည်။</p>\n<p class=\"callout\">သင်တန်းအချို့တွင် final ကောင်းလျှင် အမှတ် တစ်ခုလုံးကို အစားထိုးနိုင်သည်။ သင့်သင်တန်းတွင် ထိုသို့ ဖြစ်လျှင် <strong>The final alone can replace the course grade</strong> ကို အမှန်ခြစ်ပါ။</p>"
+  }
+}

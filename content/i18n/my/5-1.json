@@ -6,5 +6,245 @@
   "01238c835c10": {
     "en": "Traps",
     "my": "သတိထားရမည့် အမှားများ"
+  },
+  "43ae8190efba": {
+    "en": "Areas and Distances",
+    "my": "ဧရိယာများနှင့် အကွာအဝေးများ"
+  },
+  "cf6f4b8510a1": {
+    "en": "Estimate the area under a curve with rectangles: left, right and midpoint sums.",
+    "my": "ထောင့်မှန်စတုဂံများဖြင့် မျဉ်းကွေးအောက် ဧရိယာကို ခန့်မှန်းပါ— left၊ right နှင့် midpoint sum များ။"
+  },
+  "25f44531e6e7": {
+    "en": "<p>Chop \\([a,b]\\) into \\(n\\) strips of width \\(\\Delta x\\). Make each strip a rectangle whose height is \\(f\\) at one point of the strip. Add the areas. More strips give a better estimate, and in the limit you get the exact area (§5.2).</p>",
+    "my": "<p>\\([a,b]\\) ကို အနံ \\(\\Delta x\\) ရှိ အစင်း \\(n\\) ခု ဖြတ်ပါ။ အစင်းတစ်ခုစီကို ၎င်း၏ အမှတ်တစ်ခုတွင် အမြင့် \\(f\\) ရှိသော ထောင့်မှန်စတုဂံ ဖြစ်စေပါ။ ဧရိယာများကို ပေါင်းပါ။ အစင်း ပိုများလျှင် ခန့်မှန်းချက် ပိုကောင်းပြီး limit (ကန့်သတ်တန်ဖိုး) တွင် ဧရိယာ အတိအကျ ရသည် (§5.2)။</p>"
+  },
+  "3a3808dc2f59": {
+    "en": "<span class=\"tag\">Width and points</span>\\[\\Delta x=\\frac{b-a}{n},\\qquad x_i=a+i\\,\\Delta x\\]",
+    "my": "<span class=\"tag\">အနံနှင့် အမှတ်များ</span>\\[\\Delta x=\\frac{b-a}{n},\\qquad x_i=a+i\\,\\Delta x\\]"
+  },
+  "8b964045ff8b": {
+    "en": "<span class=\"tag\">Right sum \\(R_n\\)</span><p>Heights at the right ends \\(x_1,\\dots,x_n\\): \\(R_n=\\Delta x\\,[f(x_1)+\\dots+f(x_n)]\\).</p>",
+    "my": "<span class=\"tag\">right sum \\(R_n\\)</span><p>ညာအစွန်း \\(x_1,\\dots,x_n\\) များရှိ အမြင့်များ— \\(R_n=\\Delta x\\,[f(x_1)+\\dots+f(x_n)]\\)။</p>"
+  },
+  "fe76e7540bec": {
+    "en": "<span class=\"tag\">Left sum \\(L_n\\)</span><p>Heights at the left ends \\(x_0,\\dots,x_{n-1}\\).</p>",
+    "my": "<span class=\"tag\">left sum \\(L_n\\)</span><p>ဘယ်အစွန်း \\(x_0,\\dots,x_{n-1}\\) များရှိ အမြင့်များ။</p>"
+  },
+  "b10d1f67bbde": {
+    "en": "<span class=\"tag\">Midpoint sum \\(M_n\\)</span><p>Heights at the middle of each strip, \\(\\bar x_i=\\frac{x_{i-1}+x_i}{2}\\). Usually the best of the three.</p>",
+    "my": "<span class=\"tag\">midpoint sum \\(M_n\\)</span><p>အစင်းတစ်ခုစီ၏ အလယ် \\(\\bar x_i=\\frac{x_{i-1}+x_i}{2}\\) ရှိ အမြင့်များ။ များသောအားဖြင့် သုံးမျိုးထဲ အကောင်းဆုံး။</p>"
+  },
+  "d519bfe83bc8": {
+    "en": "<span class=\"tag\">Over or under?</span><p>If \\(f\\) is <strong>increasing</strong>, the left sum underestimates and the right sum overestimates. For a decreasing \\(f\\) it's the reverse.</p>",
+    "my": "<span class=\"tag\">ပိုသလား လျော့သလား</span><p>\\(f\\) သည် <strong>တက်</strong>နေလျှင် left sum က လျော့ခန့်မှန်းပြီး right sum က ပိုခန့်မှန်းသည်။ ကျနေသော \\(f\\) အတွက် ပြောင်းပြန် ဖြစ်သည်။</p>"
+  },
+  "2ac0e994a124": {
+    "en": "<span class=\"tag\">Distance</span><p>Distance ≈ Σ velocity × time step. Same idea with \\(v(t)\\) instead of \\(f(x)\\).</p>",
+    "my": "<span class=\"tag\">အကွာအဝေး</span><p>အကွာအဝေး ≈ Σ velocity (အလျင်) × အချိန်အပိုင်း။ \\(f(x)\\) အစား \\(v(t)\\) ဖြင့် အယူအဆ တူသည်။</p>"
+  },
+  "f44298d11303": {
+    "en": "Compare \\(L_4\\), \\(R_4\\), and \\(M_4\\) under \\(f(x)=x^2\\) on \\([0,2]\\), then watch the approximation tighten as \\(n\\to 32\\) toward the exact area \\(\\frac{8}{3}\\).",
+    "my": "\\([0,2]\\) ပေါ်ရှိ \\(f(x)=x^2\\) အောက်တွင် \\(L_4\\)၊ \\(R_4\\) နှင့် \\(M_4\\) ကို နှိုင်းယှဉ်ပြီး \\(n\\to 32\\) ဖြစ်လာသည်နှင့်အမျှ ခန့်မှန်းချက်သည် ဧရိယာ အတိအကျ \\(\\frac{8}{3}\\) ဘက်သို့ ကျဉ်းလာသည်ကို ကြည့်ပါ။"
+  },
+  "0967d54b976b": {
+    "en": "Estimate the area under \\(f(x)=x^2\\) on \\([0,2]\\) using \\(R_4\\) (4 rectangles, right endpoints).",
+    "my": "\\(R_4\\) (ထောင့်မှန်စတုဂံ 4 ခု၊ ညာအစွန်းများ) ကို သုံး၍ \\([0,2]\\) ပေါ်ရှိ \\(f(x)=x^2\\) အောက် ဧရိယာကို ခန့်မှန်းပါ။"
+  },
+  "b302b76a6fbc": {
+    "en": "<p>\\(\\Delta x=\\frac{2-0}4=0.5\\). Right endpoints: \\(0.5,1,1.5,2\\).</p>",
+    "my": "<p>\\(\\Delta x=\\frac{2-0}4=0.5\\)။ ညာအစွန်းများ— \\(0.5,1,1.5,2\\)။</p>"
+  },
+  "dcec3ee29f5e": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> Split \\([0,2]\\) into 4 equal pieces.</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{2-0}{4}=0.5\\]<p><strong>Step 3. Cut points.</strong> Start at 0 and add 0.5 each time.</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>Step 4. Right endpoints.</strong> The right edge of each strip: drop the first point (0).</p>\\[\\displaystyle 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>Step 5. Heights.</strong> Square each one.</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0.5 & 1 & 1.5 & 2\\\\\\hline x^2 & 0.25 & 1 & 2.25 & 4\\end{array}\\]<p><strong>Step 6. Add the heights, times the width.</strong> </p>\\[\\displaystyle R_4=0.5\\,(0.25+1+2.25+4)=0.5\\,(7.5)=3.75\\]<p><strong>Step 7. Too high or too low?</strong> \\(x^2\\) is increasing on \\([0,2]\\), so the right edge is the tallest point of each strip: every rectangle pokes above the curve. Overestimate.</p>\\[\\displaystyle R_4=3.75>\\tfrac83\\approx2.67=\\text{exact area}\\]<p><strong>What you found:</strong></p><ul><li>\\(R_4=3.75\\)</li></ul><p><strong>Rule:</strong> for an increasing function, \\(L_n\\) is too low and \\(R_n\\) is too high. For a decreasing one, it's the other way around.</p><p><strong>Common mistakes:</strong> using 0 as a right endpoint. Forgetting to multiply by \\(\\Delta x=0.5\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> မျဉ်းကွေးအောက် ဧရိယာကို ထောင့်မှန်စတုဂံများဖြင့် ဖြည့်ပြီး ၎င်းတို့၏ ဧရိယာများကို ပေါင်းပါ— အနံ \\(\\Delta x\\) × အမြင့် \\(f(\\text{sample point})\\)။ <em>L</em> = ဘယ်အနားများ၊ <em>R</em> = ညာအနားများ၊ <em>M</em> = အလယ်မှတ်များ၊ ကိန်းသည် ထောင့်မှန်စတုဂံ အရေအတွက် ဖြစ်သည်။</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>အဆင့် 2. အနံ။</strong> \\([0,2]\\) ကို တူညီသော အပိုင်း 4 ပိုင်း ခွဲပါ။</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{2-0}{4}=0.5\\]<p><strong>အဆင့် 3. ဖြတ်မှတ်များ။</strong> 0 မှ စ၍ တစ်ကြိမ်လျှင် 0.5 ပေါင်းပါ။</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>အဆင့် 4. ညာအစွန်းများ။</strong> အစင်းတစ်ခုစီ၏ ညာအနား— ပထမ အမှတ် (0) ကို ဖယ်ပါ။</p>\\[\\displaystyle 0.5,\\ 1,\\ 1.5,\\ 2\\]<p><strong>အဆင့် 5. အမြင့်များ။</strong> တစ်ခုစီကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0.5 & 1 & 1.5 & 2\\\\\\hline x^2 & 0.25 & 1 & 2.25 & 4\\end{array}\\]<p><strong>အဆင့် 6. အမြင့်များကို ပေါင်း၍ အနံဖြင့် မြှောက်ပါ။</strong> </p>\\[\\displaystyle R_4=0.5\\,(0.25+1+2.25+4)=0.5\\,(7.5)=3.75\\]<p><strong>အဆင့် 7. ပိုလား လျော့လား။</strong> \\(x^2\\) သည် \\([0,2]\\) ပေါ်တွင် တက်နေသဖြင့် ညာအနားသည် အစင်းတစ်ခုစီ၏ အမြင့်ဆုံး အမှတ် ဖြစ်သည်— ထောင့်မှန်စတုဂံတိုင်း မျဉ်းကွေးအထက်သို့ ထိုးထွက်နေသည်။ ပိုခန့်မှန်းခြင်း။</p>\\[\\displaystyle R_4=3.75>\\tfrac83\\approx2.67=\\text{exact area}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(R_4=3.75\\)</li></ul><p><strong>စည်းမျဉ်း—</strong> တက်နေသော function (ဖန်ရှင်) အတွက် \\(L_n\\) သည် နိမ့်လွန်းပြီး \\(R_n\\) သည် မြင့်လွန်းသည်။ ကျနေသော function အတွက် ပြောင်းပြန် ဖြစ်သည်။</p><p><strong>အဖြစ်များသော အမှားများ—</strong> 0 ကို ညာအစွန်းအဖြစ် သုံးခြင်း။ \\(\\Delta x=0.5\\) ဖြင့် မြှောက်ရန် မေ့ခြင်း။</p></div>"
+  },
+  "86f607a489a3": {
+    "en": "<p>\\(0.5\\,(0.25+1+2.25+4)=0.5(7.5)=3.75\\). The exact area is \\(\\frac83\\approx2.67\\); \\(R_4\\) overestimates because \\(x^2\\) is increasing.</p><p class=\"ans\">\\(R_4=3.75\\)</p>",
+    "my": "<p>\\(0.5\\,(0.25+1+2.25+4)=0.5(7.5)=3.75\\)။ ဧရိယာ အတိအကျသည် \\(\\frac83\\approx2.67\\) ဖြစ်သည်။ \\(x^2\\) သည် တက်နေသဖြင့် \\(R_4\\) က ပိုခန့်မှန်းသည်။</p><p class=\"ans\">\\(R_4=3.75\\)</p>"
+  },
+  "8bb4b7b7f625": {
+    "en": "<strong>The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.",
+    "my": "<strong>အယူအဆ။</strong> မျဉ်းကွေးအောက် ဧရိယာကို ထောင့်မှန်စတုဂံများဖြင့် ဖြည့်ပြီး ၎င်းတို့၏ ဧရိယာများကို ပေါင်းပါ— အနံ \\(\\Delta x\\) × အမြင့် \\(f(\\text{sample point})\\)။ <em>L</em> = ဘယ်အနားများ၊ <em>R</em> = ညာအနားများ၊ <em>M</em> = အလယ်မှတ်များ၊ ကိန်းသည် ထောင့်မှန်စတုဂံ အရေအတွက် ဖြစ်သည်။"
+  },
+  "3d0e3b240290": {
+    "en": "<strong>Width.</strong> Split \\([0,2]\\) into 4 equal pieces.",
+    "my": "<strong>အနံ။</strong> \\([0,2]\\) ကို တူညီသော အပိုင်း 4 ပိုင်း ခွဲပါ။"
+  },
+  "0642db1101f9": {
+    "en": "<strong>Cut points.</strong> Start at 0 and add 0.5 each time.",
+    "my": "<strong>ဖြတ်မှတ်များ။</strong> 0 မှ စ၍ တစ်ကြိမ်လျှင် 0.5 ပေါင်းပါ။"
+  },
+  "3de4d10d606f": {
+    "en": "<strong>Right endpoints.</strong> The right edge of each strip: drop the first point (0).",
+    "my": "<strong>ညာအစွန်းများ။</strong> အစင်းတစ်ခုစီ၏ ညာအနား— ပထမ အမှတ် (0) ကို ဖယ်ပါ။"
+  },
+  "dd8ed04a4f5b": {
+    "en": "<strong>Heights.</strong> Square each one.",
+    "my": "<strong>အမြင့်များ။</strong> တစ်ခုစီကို နှစ်ထပ်တင်ပါ။"
+  },
+  "946530f74147": {
+    "en": "<strong>Add the heights, times the width.</strong> ",
+    "my": "<strong>အမြင့်များကို ပေါင်း၍ အနံဖြင့် မြှောက်ပါ။</strong> "
+  },
+  "9711b9f15173": {
+    "en": "<strong>Too high or too low?</strong> \\(x^2\\) is increasing on \\([0,2]\\), so the right edge is the tallest point of each strip: every rectangle pokes above the curve. Overestimate.",
+    "my": "<strong>ပိုလား လျော့လား။</strong> \\(x^2\\) သည် \\([0,2]\\) ပေါ်တွင် တက်နေသဖြင့် ညာအနားသည် အစင်းတစ်ခုစီ၏ အမြင့်ဆုံး အမှတ် ဖြစ်သည်— ထောင့်မှန်စတုဂံတိုင်း မျဉ်းကွေးအထက်သို့ ထိုးထွက်နေသည်။ ပိုခန့်မှန်းခြင်း။"
+  },
+  "cf3758263847": {
+    "en": "Same function and interval: find \\(L_4\\).",
+    "my": "function (ဖန်ရှင်) နှင့် interval တူတူ— \\(L_4\\) ကို ရှာပါ။"
+  },
+  "29026bc73d3c": {
+    "en": "<p>Same \\(\\Delta x=0.5\\). Left endpoints: \\(0,0.5,1,1.5\\).</p>",
+    "my": "<p>\\(\\Delta x=0.5\\) တူတူ။ ဘယ်အစွန်းများ— \\(0,0.5,1,1.5\\)။</p>"
+  },
+  "aa43593649c0": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> Same as before.</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{4}=0.5\\]<p><strong>Step 3. Left endpoints.</strong> The left edge of each strip: drop the last point (2).</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5\\]<p><strong>Step 4. Heights.</strong> Square each one.</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0 & 0.5 & 1 & 1.5\\\\\\hline x^2 & 0 & 0.25 & 1 & 2.25\\end{array}\\]<p><strong>Step 5. Add the heights, times the width.</strong> </p>\\[\\displaystyle L_4=0.5\\,(0+0.25+1+2.25)=0.5\\,(3.5)=1.75\\]<p><strong>Step 6. Too high or too low?</strong> \\(x^2\\) is increasing, so the left edge is the lowest point of each strip: underestimate.</p>\\[\\displaystyle L_4=1.75<\\tfrac83<3.75=R_4\\]<p><strong>Step 7. Shortcut.</strong> \\(L_4\\) and \\(R_4\\) share the middle heights; only the ends differ.</p>\\[\\displaystyle R_4-L_4=\\Delta x\\,[f(2)-f(0)]=0.5(4-0)=2\\ \\checkmark\\]<p><strong>What you found:</strong></p><ul><li>\\(L_4=1.75\\)</li></ul><p><strong>The true area is trapped:</strong> \\(1.75<\\frac83<3.75\\). More rectangles squeeze the gap.</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> မျဉ်းကွေးအောက် ဧရိယာကို ထောင့်မှန်စတုဂံများဖြင့် ဖြည့်ပြီး ၎င်းတို့၏ ဧရိယာများကို ပေါင်းပါ— အနံ \\(\\Delta x\\) × အမြင့် \\(f(\\text{sample point})\\)။ <em>L</em> = ဘယ်အနားများ၊ <em>R</em> = ညာအနားများ၊ <em>M</em> = အလယ်မှတ်များ၊ ကိန်းသည် ထောင့်မှန်စတုဂံ အရေအတွက် ဖြစ်သည်။</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>အဆင့် 2. အနံ။</strong> ယခင်အတိုင်း။</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{4}=0.5\\]<p><strong>အဆင့် 3. ဘယ်အစွန်းများ။</strong> အစင်းတစ်ခုစီ၏ ဘယ်အနား— နောက်ဆုံး အမှတ် (2) ကို ဖယ်ပါ။</p>\\[\\displaystyle 0,\\ 0.5,\\ 1,\\ 1.5\\]<p><strong>အဆင့် 4. အမြင့်များ။</strong> တစ်ခုစီကို နှစ်ထပ်တင်ပါ။</p>\\[\\displaystyle \\begin{array}{c|cccc} x & 0 & 0.5 & 1 & 1.5\\\\\\hline x^2 & 0 & 0.25 & 1 & 2.25\\end{array}\\]<p><strong>အဆင့် 5. အမြင့်များကို ပေါင်း၍ အနံဖြင့် မြှောက်ပါ။</strong> </p>\\[\\displaystyle L_4=0.5\\,(0+0.25+1+2.25)=0.5\\,(3.5)=1.75\\]<p><strong>အဆင့် 6. ပိုလား လျော့လား။</strong> \\(x^2\\) သည် တက်နေသဖြင့် ဘယ်အနားသည် အစင်းတစ်ခုစီ၏ အနိမ့်ဆုံး အမှတ် ဖြစ်သည်— လျော့ခန့်မှန်းခြင်း။</p>\\[\\displaystyle L_4=1.75<\\tfrac83<3.75=R_4\\]<p><strong>အဆင့် 7. အတိုကောက်။</strong> \\(L_4\\) နှင့် \\(R_4\\) သည် အလယ် အမြင့်များ တူသည်၊ အစွန်းများသာ ကွာသည်။</p>\\[\\displaystyle R_4-L_4=\\Delta x\\,[f(2)-f(0)]=0.5(4-0)=2\\ \\checkmark\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(L_4=1.75\\)</li></ul><p><strong>ဧရိယာ အမှန်သည် ပိတ်မိနေသည်—</strong> \\(1.75<\\frac83<3.75\\)။ ထောင့်မှန်စတုဂံ ပိုများလျှင် ကွာဟချက် ကျဉ်းလာသည်။</p></div>"
+  },
+  "596f5f7f1b40": {
+    "en": "<p>\\(0.5(0+0.25+1+2.25)=1.75\\). This underestimates. The exact area \\(\\frac83\\) lies between \\(L_4\\) and \\(R_4\\).</p><p class=\"ans\">\\(L_4=1.75\\)</p>",
+    "my": "<p>\\(0.5(0+0.25+1+2.25)=1.75\\)။ ၎င်းသည် လျော့ခန့်မှန်းသည်။ ဧရိယာ အတိအကျ \\(\\frac83\\) သည် \\(L_4\\) နှင့် \\(R_4\\) ကြားတွင် ရှိသည်။</p><p class=\"ans\">\\(L_4=1.75\\)</p>"
+  },
+  "c53ac36529cc": {
+    "en": "<strong>Width.</strong> Same as before.",
+    "my": "<strong>အနံ။</strong> ယခင်အတိုင်း။"
+  },
+  "abc57b550755": {
+    "en": "<strong>Left endpoints.</strong> The left edge of each strip: drop the last point (2).",
+    "my": "<strong>ဘယ်အစွန်းများ။</strong> အစင်းတစ်ခုစီ၏ ဘယ်အနား— နောက်ဆုံး အမှတ် (2) ကို ဖယ်ပါ။"
+  },
+  "db4bd728f772": {
+    "en": "<strong>Too high or too low?</strong> \\(x^2\\) is increasing, so the left edge is the lowest point of each strip: underestimate.",
+    "my": "<strong>ပိုလား လျော့လား။</strong> \\(x^2\\) သည် တက်နေသဖြင့် ဘယ်အနားသည် အစင်းတစ်ခုစီ၏ အနိမ့်ဆုံး အမှတ် ဖြစ်သည်— လျော့ခန့်မှန်းခြင်း။"
+  },
+  "714e2260790e": {
+    "en": "<strong>Shortcut.</strong> \\(L_4\\) and \\(R_4\\) share the middle heights; only the ends differ.",
+    "my": "<strong>အတိုကောက်။</strong> \\(L_4\\) နှင့် \\(R_4\\) သည် အလယ် အမြင့်များ တူသည်၊ အစွန်းများသာ ကွာသည်။"
+  },
+  "684418dc3e83": {
+    "en": "Estimate the area under \\(f(x)=x^3\\) on \\([0,2]\\) with \\(M_2\\).",
+    "my": "\\(M_2\\) ဖြင့် \\([0,2]\\) ပေါ်ရှိ \\(f(x)=x^3\\) အောက် ဧရိယာကို ခန့်မှန်းပါ။"
+  },
+  "b199dd3850f4": {
+    "en": "<p>\\(\\Delta x=1\\). Midpoints of \\([0,1]\\) and \\([1,2]\\): \\(0.5\\) and \\(1.5\\).</p>",
+    "my": "<p>\\(\\Delta x=1\\)။ \\([0,1]\\) နှင့် \\([1,2]\\) ၏ အလယ်မှတ်များ— \\(0.5\\) နှင့် \\(1.5\\)။</p>"
+  },
+  "f5a773d0a300": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Fill the area under the curve with rectangles and add their areas: width \\(\\Delta x\\) times height \\(f(\\text{sample point})\\). <em>L</em> = left edges, <em>R</em> = right edges, <em>M</em> = midpoints; the number is how many rectangles.</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>Step 2. Width.</strong> 2 rectangles on \\([0,2]\\).</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{2}=1\\]<p><strong>Step 3. Strips and midpoints.</strong> The midpoint is the average of the two ends.</p>\\[\\displaystyle [0,1]\\to\\tfrac{0+1}2=0.5,\\qquad[1,2]\\to\\tfrac{1+2}2=1.5\\]<p><strong>Step 4. Heights.</strong> Cube each midpoint.</p>\\[\\displaystyle 0.5^3=0.125,\\qquad1.5^3=3.375\\]<p><strong>Step 5. Add, times the width.</strong> </p>\\[\\displaystyle M_2=1\\cdot(0.125+3.375)=3.5\\]<p><strong>Step 6. How close?</strong> The exact area (FTC) is 4, so \\(M_2\\) is close with only 2 rectangles. Midpoints usually beat left and right.</p>\\[\\displaystyle \\int_0^2x^3\\,dx=\\Big[\\tfrac{x^4}4\\Big]_0^2=4\\]<p><strong>What you found:</strong></p><ul><li>\\(M_2=3.5\\)</li></ul><p><strong>Common mistakes:</strong> using the cut points 0, 1, 2 instead of the midpoints. \\(1.5^3=1.5\\cdot1.5\\cdot1.5=3.375\\).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> မျဉ်းကွေးအောက် ဧရိယာကို ထောင့်မှန်စတုဂံများဖြင့် ဖြည့်ပြီး ၎င်းတို့၏ ဧရိယာများကို ပေါင်းပါ— အနံ \\(\\Delta x\\) × အမြင့် \\(f(\\text{sample point})\\)။ <em>L</em> = ဘယ်အနားများ၊ <em>R</em> = ညာအနားများ၊ <em>M</em> = အလယ်မှတ်များ၊ ကိန်းသည် ထောင့်မှန်စတုဂံ အရေအတွက် ဖြစ်သည်။</p>\\[\\displaystyle \\text{area}\\approx\\Delta x\\,[f(x_1^*)+f(x_2^*)+\\cdots+f(x_n^*)]\\]<p><strong>အဆင့် 2. အနံ။</strong> \\([0,2]\\) ပေါ်တွင် ထောင့်မှန်စတုဂံ 2 ခု။</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{2}=1\\]<p><strong>အဆင့် 3. အစင်းများနှင့် အလယ်မှတ်များ။</strong> အလယ်မှတ်သည် အစွန်း နှစ်ခု၏ ပျမ်းမျှ ဖြစ်သည်။</p>\\[\\displaystyle [0,1]\\to\\tfrac{0+1}2=0.5,\\qquad[1,2]\\to\\tfrac{1+2}2=1.5\\]<p><strong>အဆင့် 4. အမြင့်များ။</strong> အလယ်မှတ် တစ်ခုစီကို သုံးထပ်တင်ပါ။</p>\\[\\displaystyle 0.5^3=0.125,\\qquad1.5^3=3.375\\]<p><strong>အဆင့် 5. ပေါင်း၍ အနံဖြင့် မြှောက်ပါ။</strong> </p>\\[\\displaystyle M_2=1\\cdot(0.125+3.375)=3.5\\]<p><strong>အဆင့် 6. ဘယ်လောက် နီးသလဲ။</strong> ဧရိယာ အတိအကျ (FTC) သည် 4 ဖြစ်သဖြင့် ထောင့်မှန်စတုဂံ 2 ခုတည်းဖြင့် \\(M_2\\) သည် နီးသည်။ အလယ်မှတ်များက များသောအားဖြင့် ဘယ်နှင့် ညာကို အနိုင်ရသည်။</p>\\[\\displaystyle \\int_0^2x^3\\,dx=\\Big[\\tfrac{x^4}4\\Big]_0^2=4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(M_2=3.5\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> အလယ်မှတ်များ အစား ဖြတ်မှတ် 0၊ 1၊ 2 ကို သုံးခြင်း။ \\(1.5^3=1.5\\cdot1.5\\cdot1.5=3.375\\)။</p></div>"
+  },
+  "e79e3f30c76b": {
+    "en": "<p>\\(1\\cdot(0.125+3.375)=3.5\\). The exact area is 4.</p><p class=\"ans\">\\(M_2=3.5\\)</p>",
+    "my": "<p>\\(1\\cdot(0.125+3.375)=3.5\\)။ ဧရိယာ အတိအကျသည် 4 ဖြစ်သည်။</p><p class=\"ans\">\\(M_2=3.5\\)</p>"
+  },
+  "1ffbca30d8d9": {
+    "en": "<strong>Width.</strong> 2 rectangles on \\([0,2]\\).",
+    "my": "<strong>အနံ။</strong> \\([0,2]\\) ပေါ်တွင် ထောင့်မှန်စတုဂံ 2 ခု။"
+  },
+  "dc257110c7b2": {
+    "en": "<strong>Strips and midpoints.</strong> The midpoint is the average of the two ends.",
+    "my": "<strong>အစင်းများနှင့် အလယ်မှတ်များ။</strong> အလယ်မှတ်သည် အစွန်း နှစ်ခု၏ ပျမ်းမျှ ဖြစ်သည်။"
+  },
+  "b53135a4b598": {
+    "en": "<strong>Heights.</strong> Cube each midpoint.",
+    "my": "<strong>အမြင့်များ။</strong> အလယ်မှတ် တစ်ခုစီကို သုံးထပ်တင်ပါ။"
+  },
+  "5b3d1e80658f": {
+    "en": "<strong>Add, times the width.</strong> ",
+    "my": "<strong>ပေါင်း၍ အနံဖြင့် မြှောက်ပါ။</strong> "
+  },
+  "744472454aa0": {
+    "en": "<strong>How close?</strong> The exact area (FTC) is 4, so \\(M_2\\) is close with only 2 rectangles. Midpoints usually beat left and right.",
+    "my": "<strong>ဘယ်လောက် နီးသလဲ။</strong> ဧရိယာ အတိအကျ (FTC) သည် 4 ဖြစ်သဖြင့် ထောင့်မှန်စတုဂံ 2 ခုတည်းဖြင့် \\(M_2\\) သည် နီးသည်။ အလယ်မှတ်များက များသောအားဖြင့် ဘယ်နှင့် ညာကို အနိုင်ရသည်။"
+  },
+  "49e28ee61d13": {
+    "en": "A car's speed is measured every second: \\(t=0,1,2,3\\) s gives \\(v=2,4,7,9\\) m/s. Estimate the distance travelled in 3 seconds using left and right endpoints.",
+    "my": "ကားတစ်စီး၏ အမြန်နှုန်းကို တစ်စက္ကန့်တိုင်း တိုင်းသည်— \\(t=0,1,2,3\\) s တွင် \\(v=2,4,7,9\\) m/s။ ဘယ်နှင့် ညာ အစွန်းများကို သုံး၍ 3 စက္ကန့်အတွင်း သွားခဲ့သော အကွာအဝေးကို ခန့်မှန်းပါ။"
+  },
+  "c434a994de61": {
+    "en": "<p>Distance \\(\\approx\\) speed \\(\\times\\) time on each 1-second piece. Left uses \\(t=0,1,2\\); right uses \\(t=1,2,3\\).</p>",
+    "my": "<p>1 စက္ကန့် အပိုင်းတစ်ခုစီတွင် အကွာအဝေး \\(\\approx\\) အမြန်နှုန်း \\(\\times\\) အချိန်။ ဘယ်က \\(t=0,1,2\\) ကို သုံးသည်၊ ညာက \\(t=1,2,3\\) ကို သုံးသည်။</p>"
+  },
+  "bb41cd0ecc34": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The idea.</strong> Over a short time, distance \\(\\approx\\) speed \\(\\times\\) time. So distance is the area under the speed graph, estimated with rectangles.</p>\\[\\displaystyle \\text{distance}\\approx\\sum v(t_i^*)\\,\\Delta t\\]<p><strong>Step 2. Width.</strong> Measurements are every second.</p>\\[\\displaystyle \\Delta t=1\\text{ s}\\quad\\text{pieces: }[0,1],[1,2],[2,3]\\]<p><strong>Step 3. Left endpoints.</strong> Speed at the start of each second: \\(t=0,1,2\\) (not 3).</p>\\[\\displaystyle L=1\\cdot(v(0)+v(1)+v(2))=2+4+7=13\\text{ m}\\]<p><strong>Step 4. Right endpoints.</strong> Speed at the end of each second: \\(t=1,2,3\\) (not 0).</p>\\[\\displaystyle R=1\\cdot(v(1)+v(2)+v(3))=4+7+9=20\\text{ m}\\]<p><strong>Step 5. Which is closer?</strong> The speed keeps increasing, so left uses the slowest speed in each second (too low) and right the fastest (too high).</p>\\[\\displaystyle 13<\\text{true distance}<20\\]<p><strong>What you found:</strong></p><ul><li>\\(\\text{Left }13\\text{ m},\\ \\text{right }20\\text{ m}\\)</li></ul><p><strong>Better guess:</strong> the average of the two, \\(\\frac{13+20}2=16.5\\) m.</p><p><strong>Common mistakes:</strong> adding all 4 speeds (that's 4 rectangles, but there are only 3 seconds).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အယူအဆ။</strong> အချိန်တိုအတွင်း အကွာအဝေး \\(\\approx\\) အမြန်နှုန်း \\(\\times\\) အချိန်။ ထို့ကြောင့် အကွာအဝေးသည် အမြန်နှုန်း ဂရပ်အောက် ဧရိယာ ဖြစ်ပြီး ထောင့်မှန်စတုဂံများဖြင့် ခန့်မှန်းသည်။</p>\\[\\displaystyle \\text{distance}\\approx\\sum v(t_i^*)\\,\\Delta t\\]<p><strong>အဆင့် 2. အနံ။</strong> တိုင်းတာမှုများသည် တစ်စက္ကန့်တိုင်း ဖြစ်သည်။</p>\\[\\displaystyle \\Delta t=1\\text{ s}\\quad\\text{pieces: }[0,1],[1,2],[2,3]\\]<p><strong>အဆင့် 3. ဘယ်အစွန်းများ။</strong> စက္ကန့်တစ်ခုစီ၏ အစရှိ အမြန်နှုန်း— \\(t=0,1,2\\) (3 မဟုတ်)။</p>\\[\\displaystyle L=1\\cdot(v(0)+v(1)+v(2))=2+4+7=13\\text{ m}\\]<p><strong>အဆင့် 4. ညာအစွန်းများ။</strong> စက္ကန့်တစ်ခုစီ၏ အဆုံးရှိ အမြန်နှုန်း— \\(t=1,2,3\\) (0 မဟုတ်)။</p>\\[\\displaystyle R=1\\cdot(v(1)+v(2)+v(3))=4+7+9=20\\text{ m}\\]<p><strong>အဆင့် 5. ဘယ်ဟာ ပိုနီးသလဲ။</strong> အမြန်နှုန်းသည် ဆက်တက်နေသဖြင့် ဘယ်က စက္ကန့်တစ်ခုစီရှိ အနှေးဆုံး အမြန်နှုန်း (နိမ့်လွန်း)၊ ညာက အမြန်ဆုံး (မြင့်လွန်း) ကို သုံးသည်။</p>\\[\\displaystyle 13<\\text{true distance}<20\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\text{Left }13\\text{ m},\\ \\text{right }20\\text{ m}\\)</li></ul><p><strong>ပိုကောင်းသော ခန့်မှန်းချက်—</strong> နှစ်ခု၏ ပျမ်းမျှ \\(\\frac{13+20}2=16.5\\) m။</p><p><strong>အဖြစ်များသော အမှားများ—</strong> အမြန်နှုန်း 4 ခုလုံးကို ပေါင်းခြင်း (၎င်းသည် ထောင့်မှန်စတုဂံ 4 ခု ဖြစ်သော်လည်း 3 စက္ကန့်သာ ရှိသည်)။</p></div>"
+  },
+  "5f9481e828d6": {
+    "en": "<p>Left: \\(2+4+7=13\\) m. Right: \\(4+7+9=20\\) m. The speed is increasing, so the true distance is between them.</p><p class=\"ans\">Left \\(13\\) m, right \\(20\\) m</p>",
+    "my": "<p>ဘယ်— \\(2+4+7=13\\) m။ ညာ— \\(4+7+9=20\\) m။ အမြန်နှုန်း တက်နေသဖြင့် အကွာအဝေး အမှန်သည် ၎င်းတို့ကြားတွင် ရှိသည်။</p><p class=\"ans\">ဘယ် \\(13\\) m၊ ညာ \\(20\\) m</p>"
+  },
+  "a26930f6c0d8": {
+    "en": "<strong>The idea.</strong> Over a short time, distance \\(\\approx\\) speed \\(\\times\\) time. So distance is the area under the speed graph, estimated with rectangles.",
+    "my": "<strong>အယူအဆ။</strong> အချိန်တိုအတွင်း အကွာအဝေး \\(\\approx\\) အမြန်နှုန်း \\(\\times\\) အချိန်။ ထို့ကြောင့် အကွာအဝေးသည် အမြန်နှုန်း ဂရပ်အောက် ဧရိယာ ဖြစ်ပြီး ထောင့်မှန်စတုဂံများဖြင့် ခန့်မှန်းသည်။"
+  },
+  "ee3f05d6518d": {
+    "en": "<strong>Width.</strong> Measurements are every second.",
+    "my": "<strong>အနံ။</strong> တိုင်းတာမှုများသည် တစ်စက္ကန့်တိုင်း ဖြစ်သည်။"
+  },
+  "cc54e2943656": {
+    "en": "<strong>Left endpoints.</strong> Speed at the start of each second: \\(t=0,1,2\\) (not 3).",
+    "my": "<strong>ဘယ်အစွန်းများ။</strong> စက္ကန့်တစ်ခုစီ၏ အစရှိ အမြန်နှုန်း— \\(t=0,1,2\\) (3 မဟုတ်)။"
+  },
+  "c38591b68122": {
+    "en": "<strong>Right endpoints.</strong> Speed at the end of each second: \\(t=1,2,3\\) (not 0).",
+    "my": "<strong>ညာအစွန်းများ။</strong> စက္ကန့်တစ်ခုစီ၏ အဆုံးရှိ အမြန်နှုန်း— \\(t=1,2,3\\) (0 မဟုတ်)။"
+  },
+  "d698f9675280": {
+    "en": "<strong>Which is closer?</strong> The speed keeps increasing, so left uses the slowest speed in each second (too low) and right the fastest (too high).",
+    "my": "<strong>ဘယ်ဟာ ပိုနီးသလဲ။</strong> အမြန်နှုန်းသည် ဆက်တက်နေသဖြင့် ဘယ်က စက္ကန့်တစ်ခုစီရှိ အနှေးဆုံး အမြန်နှုန်း (နိမ့်လွန်း)၊ ညာက အမြန်ဆုံး (မြင့်လွန်း) ကို သုံးသည်။"
+  },
+  "947f72a3b7db": {
+    "en": "Write the area under \\(f(x)=x^2\\) on \\([1,4]\\) as a limit of right sums. (Don't evaluate.)",
+    "my": "\\([1,4]\\) ပေါ်ရှိ \\(f(x)=x^2\\) အောက် ဧရိယာကို right sum များ၏ limit (ကန့်သတ်တန်ဖိုး) အဖြစ် ရေးပါ။ (မတွက်ပါနှင့်။)"
+  },
+  "076e8d779ab6": {
+    "en": "<p>\\(\\Delta x=\\frac{4-1}n=\\frac3n\\), \\(x_i=1+i\\cdot\\frac3n\\). Plug \\(x_i\\) into \\(x^2\\) and multiply by \\(\\Delta x\\).</p>",
+    "my": "<p>\\(\\Delta x=\\frac{4-1}n=\\frac3n\\)၊ \\(x_i=1+i\\cdot\\frac3n\\)။ \\(x_i\\) ကို \\(x^2\\) ထဲ အစားသွင်း၍ \\(\\Delta x\\) ဖြင့် မြှောက်ပါ။</p>"
+  },
+  "a933e5a4bf2f": {
+    "en": "<div class=\"walk\"><p><strong>Step 1. The definition.</strong> The exact area is the limit of right sums as the number of rectangles \\(n\\to\\infty\\).</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>Step 2. Width.</strong> \\(a=1\\), \\(b=4\\).</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{4-1}{n}=\\frac3n\\]<p><strong>Step 3. Right endpoints.</strong> Start at \\(a=1\\) and take \\(i\\) steps of \\(\\Delta x\\).</p>\\[\\displaystyle x_i=a+i\\,\\Delta x=1+\\frac{3i}{n}\\]<p><strong>Step 4. Heights.</strong> Plug \\(x_i\\) into \\(f(x)=x^2\\).</p>\\[\\displaystyle f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2\\]<p><strong>Step 5. Put it together.</strong> Height times width, summed, then the limit.</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\Big(1+\\frac{3i}{n}\\Big)^2\\frac{3}{n}\\]<p><strong>Step 6. Check the end.</strong> When \\(i=n\\) (last rectangle), \\(x_n=1+3=4=b\\ \\checkmark\\). (Its value is \\(\\int_1^4x^2=21\\), but don't evaluate here.)</p>\\[\\displaystyle x_n=1+\\frac{3n}n=4\\]<p><strong>What you found:</strong></p><ul><li>\\(\\lim_{n\\to\\infty}\\sum_{i=1}^n\\big(1+\\tfrac{3i}n\\big)^2\\tfrac3n\\)</li></ul><p><strong>Common mistakes:</strong> \\(x_i=\\frac{3i}n\\) (forgot to start at \\(a=1\\)). \\(\\Delta x=\\frac4n\\) (it's \\(b-a\\), not \\(b\\)).</p></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် 1. အဓိပ္ပာယ်ဖွင့်ဆိုချက်။</strong> ဧရိယာ အတိအကျသည် ထောင့်မှန်စတုဂံ အရေအတွက် \\(n\\to\\infty\\) ဖြစ်လာသည့်အခါ right sum များ၏ limit (ကန့်သတ်တန်ဖိုး) ဖြစ်သည်။</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x\\]<p><strong>အဆင့် 2. အနံ။</strong> \\(a=1\\)၊ \\(b=4\\)။</p>\\[\\displaystyle \\Delta x=\\frac{b-a}{n}=\\frac{4-1}{n}=\\frac3n\\]<p><strong>အဆင့် 3. ညာအစွန်းများ။</strong> \\(a=1\\) မှ စ၍ \\(\\Delta x\\) ခြေလှမ်း \\(i\\) လှမ်း သွားပါ။</p>\\[\\displaystyle x_i=a+i\\,\\Delta x=1+\\frac{3i}{n}\\]<p><strong>အဆင့် 4. အမြင့်များ။</strong> \\(x_i\\) ကို \\(f(x)=x^2\\) ထဲ အစားသွင်းပါ။</p>\\[\\displaystyle f(x_i)=\\Big(1+\\frac{3i}n\\Big)^2\\]<p><strong>အဆင့် 5. ပေါင်းစပ်ပါ။</strong> အမြင့် × အနံ၊ ပေါင်းပြီး limit (ကန့်သတ်တန်ဖိုး) ယူပါ။</p>\\[\\displaystyle A=\\lim_{n\\to\\infty}\\sum_{i=1}^n\\Big(1+\\frac{3i}{n}\\Big)^2\\frac{3}{n}\\]<p><strong>အဆင့် 6. အဆုံးကို စစ်ပါ။</strong> \\(i=n\\) (နောက်ဆုံး ထောင့်မှန်စတုဂံ) ဖြစ်လျှင် \\(x_n=1+3=4=b\\ \\checkmark\\)။ (၎င်း၏ တန်ဖိုးသည် \\(\\int_1^4x^2=21\\) ဖြစ်သော်လည်း ဤနေရာတွင် မတွက်ပါနှင့်။)</p>\\[\\displaystyle x_n=1+\\frac{3n}n=4\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\lim_{n\\to\\infty}\\sum_{i=1}^n\\big(1+\\tfrac{3i}n\\big)^2\\tfrac3n\\)</li></ul><p><strong>အဖြစ်များသော အမှားများ—</strong> \\(x_i=\\frac{3i}n\\) (\\(a=1\\) မှ စရန် မေ့)။ \\(\\Delta x=\\frac4n\\) (၎င်းသည် \\(b\\) မဟုတ်ဘဲ \\(b-a\\))။</p></div>"
+  },
+  "ea9730e5fde4": {
+    "en": "<strong>The definition.</strong> The exact area is the limit of right sums as the number of rectangles \\(n\\to\\infty\\).",
+    "my": "<strong>အဓိပ္ပာယ်ဖွင့်ဆိုချက်။</strong> ဧရိယာ အတိအကျသည် ထောင့်မှန်စတုဂံ အရေအတွက် \\(n\\to\\infty\\) ဖြစ်လာသည့်အခါ right sum များ၏ limit (ကန့်သတ်တန်ဖိုး) ဖြစ်သည်။"
+  },
+  "2140eb8c8e3b": {
+    "en": "<strong>Width.</strong> \\(a=1\\), \\(b=4\\).",
+    "my": "<strong>အနံ။</strong> \\(a=1\\)၊ \\(b=4\\)။"
+  },
+  "4f1f6b2eed7f": {
+    "en": "<strong>Right endpoints.</strong> Start at \\(a=1\\) and take \\(i\\) steps of \\(\\Delta x\\).",
+    "my": "<strong>ညာအစွန်းများ။</strong> \\(a=1\\) မှ စ၍ \\(\\Delta x\\) ခြေလှမ်း \\(i\\) လှမ်း သွားပါ။"
+  },
+  "c1fe15643cd3": {
+    "en": "<strong>Heights.</strong> Plug \\(x_i\\) into \\(f(x)=x^2\\).",
+    "my": "<strong>အမြင့်များ။</strong> \\(x_i\\) ကို \\(f(x)=x^2\\) ထဲ အစားသွင်းပါ။"
+  },
+  "46352f554af6": {
+    "en": "<strong>Put it together.</strong> Height times width, summed, then the limit.",
+    "my": "<strong>ပေါင်းစပ်ပါ။</strong> အမြင့် × အနံ၊ ပေါင်းပြီး limit (ကန့်သတ်တန်ဖိုး) ယူပါ။"
+  },
+  "1f712f2ab92a": {
+    "en": "<strong>Check the end.</strong> When \\(i=n\\) (last rectangle), \\(x_n=1+3=4=b\\ \\checkmark\\). (Its value is \\(\\int_1^4x^2=21\\), but don't evaluate here.)",
+    "my": "<strong>အဆုံးကို စစ်ပါ။</strong> \\(i=n\\) (နောက်ဆုံး ထောင့်မှန်စတုဂံ) ဖြစ်လျှင် \\(x_n=1+3=4=b\\ \\checkmark\\)။ (၎င်း၏ တန်ဖိုးသည် \\(\\int_1^4x^2=21\\) ဖြစ်သော်လည်း ဤနေရာတွင် မတွက်ပါနှင့်။)"
+  },
+  "d83f09a744f2": {
+    "en": "Off-by-one endpoints",
+    "my": "တစ်ခု လွဲသော အစွန်းများ"
+  },
+  "301622dcc1dd": {
+    "en": "<p>Left sums use \\(x_0\\) to \\(x_{n-1}\\); right sums use \\(x_1\\) to \\(x_n\\). Write the list of x-values before plugging in.</p>",
+    "my": "<p>left sum များသည် \\(x_0\\) မှ \\(x_{n-1}\\) ကို သုံးသည်၊ right sum များသည် \\(x_1\\) မှ \\(x_n\\) ကို သုံးသည်။ အစားမသွင်းမီ x-တန်ဖိုး စာရင်းကို ရေးပါ။</p>"
+  },
+  "00341e7b5d02": {
+    "en": "Forgetting × Δx",
+    "my": "× Δx ကို မေ့ခြင်း"
+  },
+  "98fb16d39aba": {
+    "en": "<p>Adding the heights isn't the area. Multiply by the width.</p>",
+    "my": "<p>အမြင့်များကို ပေါင်းခြင်းသည် ဧရိယာ မဟုတ်ပါ။ အနံဖြင့် မြှောက်ပါ။</p>"
   }
 }

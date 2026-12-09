@@ -14,5 +14,261 @@
   "9e2e4dfdbe9b": {
     "en": "Combine: \\((e-1)(e+1)=e^2-1\\).",
     "my": "ပေါင်းပါ— \\((e-1)(e+1)=e^2-1\\)။"
+  },
+  "7ad3b72853aa": {
+    "en": "Ch. 5 practice set, solved step by step",
+    "my": "Ch. 5 လေ့ကျင့်ခန်း အစုံ၊ အဆင့်လိုက် ဖြေရှင်းထားသည်"
+  },
+  "b6edb0354a5a": {
+    "en": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it makes a good last review before that exam.",
+    "my": "အဖြေပါ ပုစ္ဆာ ခြောက်ပုဒ်— Newton's method၊ antiderivative (ပြောင်းပြန် derivative) များ၊ FTC၊ substitution နှင့် Riemann sum (Riemann ပေါင်းလဒ်) များ၏ limit (ကန့်သတ်တန်ဖိုး) ။ အားလုံး Midterm 3 ကျွမ်းကျင်မှုများ ဖြစ်သဖြင့် ထိုစာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ရန် ကောင်းသည်။"
+  },
+  "4adbff2d20b3": {
+    "en": "<p class=\"callout\"><strong>Last review before an exam?</strong> Cover each answer and redo the problem on paper (about 30 minutes for all 6). Then open <strong>Full solution</strong> to check. If you miss one, use <strong>Step through it like a debugger</strong> to find the exact line where it went wrong.</p>",
+    "my": "<p class=\"callout\"><strong>စာမေးပွဲ မတိုင်မီ နောက်ဆုံး ပြန်လှန်ခြင်းလား။</strong> အဖြေတစ်ခုစီကို ဖုံးပြီး ပုစ္ဆာကို စက္ကူပေါ်တွင် ပြန်လုပ်ပါ (6 ပုဒ်လုံးအတွက် 30 မိနစ်ခန့်)။ ထို့နောက် စစ်ရန် <strong>Full solution</strong> ကို ဖွင့်ပါ။ တစ်ခု လွဲလျှင် မှားသွားသည့် စာကြောင်း အတိအကျကို ရှာရန် <strong>Step through it like a debugger</strong> ကို သုံးပါ။</p>"
+  },
+  "8c8c34666597": {
+    "en": "§4.8–4.9 · Newton's method and antiderivatives",
+    "my": "§4.8–4.9 · Newton's method နှင့် antiderivative (ပြောင်းပြန် derivative) များ"
+  },
+  "945b5c951ab1": {
+    "en": "<b>1.</b> Use Newton's method to find the third approximation \\(x_3\\) (as a fraction) of \\(\\sqrt[3]{2}\\) with initial approximation \\(x_1=1\\). (Hint: use \\(f(x)=x^3-2\\).)",
+    "my": "<b>1.</b> ကနဦး ခန့်မှန်းချက် \\(x_1=1\\) ဖြင့် \\(\\sqrt[3]{2}\\) ၏ တတိယ ခန့်မှန်းချက် \\(x_3\\) (အပိုင်းကိန်းအဖြစ်) ကို ရှာရန် Newton's method ကို သုံးပါ။ (အရိပ်အမြွက်— \\(f(x)=x^3-2\\) ကို သုံးပါ။)"
+  },
+  "53ab47c45893": {
+    "en": "<p>\\(x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}\\) with \\(f'(x)=3x^2\\). Keep everything as fractions.</p>",
+    "my": "<p>\\(f'(x)=3x^2\\) ဖြင့် \\(x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}\\)။ အားလုံးကို အပိုင်းကိန်းအဖြစ် ထားပါ။</p>"
+  },
+  "1ffdc478e4c5": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Derivative and the Newton formula.</p>\\[\\displaystyle f'(x)=3x^2,\\quad x_{n+1}=x_n-\\frac{x_n^3-2}{3x_n^2}\\]<p><strong>Step 2.</strong> First step from \\(x_1=1\\).</p>\\[\\displaystyle x_2=1-\\frac{1^3-2}{3(1)^2}=1+\\frac13=\\frac43\\]<p><strong>Step 3.</strong> Top of the fraction at \\(x_2\\).</p>\\[\\displaystyle \\left(\\tfrac43\\right)^3-2=\\tfrac{64}{27}-\\tfrac{54}{27}=\\tfrac{10}{27}\\]<p><strong>Step 4.</strong> Bottom of the fraction at \\(x_2\\).</p>\\[\\displaystyle 3\\left(\\tfrac43\\right)^2=3\\cdot\\tfrac{16}{9}=\\tfrac{16}{3}\\]<p><strong>Step 5.</strong> Divide: multiply by the flip.</p>\\[\\displaystyle \\frac{10/27}{16/3}=\\frac{10}{27}\\cdot\\frac{3}{16}=\\frac{5}{72}\\]<p><strong>Step 6.</strong> Subtract with a common denominator: \\(\\tfrac43=\\tfrac{96}{72}\\).</p>\\[\\displaystyle x_3=\\frac{96}{72}-\\frac{5}{72}=\\frac{91}{72}\\]<p><strong>What you found:</strong></p><ul><li>\\(x_3=\\dfrac{91}{72}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် Newton ပုံသေနည်း။</p>\\[\\displaystyle f'(x)=3x^2,\\quad x_{n+1}=x_n-\\frac{x_n^3-2}{3x_n^2}\\]<p><strong>အဆင့် ၂။</strong> \\(x_1=1\\) မှ ပထမ အဆင့်။</p>\\[\\displaystyle x_2=1-\\frac{1^3-2}{3(1)^2}=1+\\frac13=\\frac43\\]<p><strong>အဆင့် ၃။</strong> \\(x_2\\) တွင် အပိုင်းကိန်း၏ အပေါ်ပိုင်း။</p>\\[\\displaystyle \\left(\\tfrac43\\right)^3-2=\\tfrac{64}{27}-\\tfrac{54}{27}=\\tfrac{10}{27}\\]<p><strong>အဆင့် ၄။</strong> \\(x_2\\) တွင် အပိုင်းကိန်း၏ အောက်ပိုင်း။</p>\\[\\displaystyle 3\\left(\\tfrac43\\right)^2=3\\cdot\\tfrac{16}{9}=\\tfrac{16}{3}\\]<p><strong>အဆင့် ၅။</strong> စားပါ— လှန်ထားသည်ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle \\frac{10/27}{16/3}=\\frac{10}{27}\\cdot\\frac{3}{16}=\\frac{5}{72}\\]<p><strong>အဆင့် ၆။</strong> ဘုံ ပိုင်းခြေဖြင့် နုတ်ပါ— \\(\\tfrac43=\\tfrac{96}{72}\\)။</p>\\[\\displaystyle x_3=\\frac{96}{72}-\\frac{5}{72}=\\frac{91}{72}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(x_3=\\dfrac{91}{72}\\)</li></ul></div>"
+  },
+  "56bbcd2e0bff": {
+    "en": "<p>\\(x_2=1-\\frac{-1}{3}=\\frac43\\). Then \\(x_3=\\frac43-\\frac{10/27}{16/3}=\\frac43-\\frac{5}{72}=\\frac{91}{72}\\approx1.2639\\) (true value \\(\\sqrt[3]2\\approx1.2599\\)).</p><p class=\"ans\">\\(x_3=\\dfrac{91}{72}\\)</p>",
+    "my": "<p>\\(x_2=1-\\frac{-1}{3}=\\frac43\\)။ ထို့နောက် \\(x_3=\\frac43-\\frac{10/27}{16/3}=\\frac43-\\frac{5}{72}=\\frac{91}{72}\\approx1.2639\\) (အမှန် တန်ဖိုး \\(\\sqrt[3]2\\approx1.2599\\))။</p><p class=\"ans\">\\(x_3=\\dfrac{91}{72}\\)</p>"
+  },
+  "dda72b7fc1c1": {
+    "en": "Derivative and the Newton formula.",
+    "my": "derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) နှင့် Newton ပုံသေနည်း။"
+  },
+  "a4d0fc002016": {
+    "en": "First step from \\(x_1=1\\).",
+    "my": "\\(x_1=1\\) မှ ပထမ အဆင့်။"
+  },
+  "2095f60f3b9a": {
+    "en": "Top of the fraction at \\(x_2\\).",
+    "my": "\\(x_2\\) တွင် အပိုင်းကိန်း၏ အပေါ်ပိုင်း။"
+  },
+  "3e632fb55288": {
+    "en": "Bottom of the fraction at \\(x_2\\).",
+    "my": "\\(x_2\\) တွင် အပိုင်းကိန်း၏ အောက်ပိုင်း။"
+  },
+  "c48d0673d4d6": {
+    "en": "Divide: multiply by the flip.",
+    "my": "စားပါ— လှန်ထားသည်ဖြင့် မြှောက်ပါ။"
+  },
+  "cfd2b5e257c3": {
+    "en": "Subtract with a common denominator: \\(\\tfrac43=\\tfrac{96}{72}\\).",
+    "my": "ဘုံ ပိုင်းခြေဖြင့် နုတ်ပါ— \\(\\tfrac43=\\tfrac{96}{72}\\)။"
+  },
+  "609d0dd211c4": {
+    "en": "<b>2.</b> Find \\(f\\): \\(f''(x)=e^x-2\\sin x\\), \\(f(0)=3\\), \\(f(\\pi/2)=0\\).",
+    "my": "<b>2.</b> \\(f\\) ကို ရှာပါ— \\(f''(x)=e^x-2\\sin x\\)၊ \\(f(0)=3\\)၊ \\(f(\\pi/2)=0\\)။"
+  },
+  "0c088b6645f6": {
+    "en": "<p>Antidifferentiate twice: two constants \\(C\\) and \\(D\\). Use \\(f(0)\\) first (it kills \\(Cx\\)), then \\(f(\\pi/2)\\).</p>",
+    "my": "<p>နှစ်ကြိမ် antidifferentiate လုပ်ပါ— ကိန်းသေ နှစ်ခု \\(C\\) နှင့် \\(D\\)။ \\(f(0)\\) ကို အရင် သုံးပါ (၎င်းက \\(Cx\\) ကို ဖျက်သည်)၊ ထို့နောက် \\(f(\\pi/2)\\)။</p>"
+  },
+  "29e9004a3385": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Antiderivative of \\(-2\\sin x\\) is \\(+2\\cos x\\).</p>\\[\\displaystyle f'(x)=e^x+2\\cos x+C\\]<p><strong>Step 2.</strong> Antidifferentiate again: \\(\\int C\\,dx=Cx\\).</p>\\[\\displaystyle f(x)=e^x+2\\sin x+Cx+D\\]<p><strong>Step 3.</strong> Plug in \\(x=0\\): \\(e^0=1\\), \\(\\sin0=0\\).</p>\\[\\displaystyle f(0)=1+0+0+D=3\\Rightarrow D=2\\]<p><strong>Step 4.</strong> Plug in \\(x=\\pi/2\\): \\(\\sin\\frac\\pi2=1\\).</p>\\[\\displaystyle f(\\tfrac\\pi2)=e^{\\pi/2}+2+C\\tfrac\\pi2+2=0\\]<p><strong>Step 5.</strong> Solve for \\(C\\).</p>\\[\\displaystyle C\\tfrac\\pi2=-(e^{\\pi/2}+4)\\Rightarrow C=-\\frac{2(e^{\\pi/2}+4)}{\\pi}\\]<p><strong>What you found:</strong></p><ul><li>\\(f(x)=e^x+2\\sin x-\\dfrac{2(e^{\\pi/2}+4)}{\\pi}\\,x+2\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(-2\\sin x\\) ၏ antiderivative (ပြောင်းပြန် derivative) သည် \\(+2\\cos x\\) ဖြစ်သည်။</p>\\[\\displaystyle f'(x)=e^x+2\\cos x+C\\]<p><strong>အဆင့် ၂။</strong> ထပ်မံ antidifferentiate လုပ်ပါ— \\(\\int C\\,dx=Cx\\)။</p>\\[\\displaystyle f(x)=e^x+2\\sin x+Cx+D\\]<p><strong>အဆင့် ၃။</strong> \\(x=0\\) ကို အစားသွင်းပါ— \\(e^0=1\\)၊ \\(\\sin0=0\\)။</p>\\[\\displaystyle f(0)=1+0+0+D=3\\Rightarrow D=2\\]<p><strong>အဆင့် ၄။</strong> \\(x=\\pi/2\\) ကို အစားသွင်းပါ— \\(\\sin\\frac\\pi2=1\\)။</p>\\[\\displaystyle f(\\tfrac\\pi2)=e^{\\pi/2}+2+C\\tfrac\\pi2+2=0\\]<p><strong>အဆင့် ၅။</strong> \\(C\\) အတွက် ဖြေရှင်းပါ။</p>\\[\\displaystyle C\\tfrac\\pi2=-(e^{\\pi/2}+4)\\Rightarrow C=-\\frac{2(e^{\\pi/2}+4)}{\\pi}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(f(x)=e^x+2\\sin x-\\dfrac{2(e^{\\pi/2}+4)}{\\pi}\\,x+2\\)</li></ul></div>"
+  },
+  "c5dbaed6db24": {
+    "en": "Antiderivative of \\(-2\\sin x\\) is \\(+2\\cos x\\).",
+    "my": "\\(-2\\sin x\\) ၏ antiderivative (ပြောင်းပြန် derivative) သည် \\(+2\\cos x\\) ဖြစ်သည်။"
+  },
+  "ab34bcbaa518": {
+    "en": "Antidifferentiate again: \\(\\int C\\,dx=Cx\\).",
+    "my": "ထပ်မံ antidifferentiate လုပ်ပါ— \\(\\int C\\,dx=Cx\\)။"
+  },
+  "93b92f16b1a9": {
+    "en": "Plug in \\(x=0\\): \\(e^0=1\\), \\(\\sin0=0\\).",
+    "my": "\\(x=0\\) ကို အစားသွင်းပါ— \\(e^0=1\\)၊ \\(\\sin0=0\\)။"
+  },
+  "c1f1f640c245": {
+    "en": "Plug in \\(x=\\pi/2\\): \\(\\sin\\frac\\pi2=1\\).",
+    "my": "\\(x=\\pi/2\\) ကို အစားသွင်းပါ— \\(\\sin\\frac\\pi2=1\\)။"
+  },
+  "2714d7893f0f": {
+    "en": "§5.3, 5.5 · Evaluate the integral",
+    "my": "§5.3၊ 5.5 · integral (ဧရိယာ ပေါင်းလဒ်) ကို တွက်ပါ"
+  },
+  "881e9c4fbd6a": {
+    "en": "<b>3a.</b> Evaluate \\(\\displaystyle\\int_1^4\\frac{2+x^2}{\\sqrt x}\\,dx\\).",
+    "my": "<b>3a.</b> \\(\\displaystyle\\int_1^4\\frac{2+x^2}{\\sqrt x}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "ef122d6160c7": {
+    "en": "<p>Split the fraction first: divide each term on top by \\(x^{1/2}\\).</p>",
+    "my": "<p>အပိုင်းကိန်းကို အရင် ခွဲပါ— အပေါ်ရှိ term တစ်ခုစီကို \\(x^{1/2}\\) ဖြင့် စားပါ။</p>"
+  },
+  "73e671a8a421": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Split and rewrite as powers.</p>\\[\\displaystyle \\frac{2+x^2}{\\sqrt x}=2x^{-1/2}+x^{3/2}\\]<p><strong>Step 2.</strong> Power rule: add 1, divide by the new power.</p>\\[\\displaystyle \\int(2x^{-1/2}+x^{3/2})dx=4\\sqrt x+\\tfrac25x^{5/2}\\]<p><strong>Step 3.</strong> Top limit: \\(\\sqrt4=2\\), \\(4^{5/2}=32\\).</p>\\[\\displaystyle F(4)=8+\\tfrac{64}{5}\\]<p><strong>Step 4.</strong> Bottom limit.</p>\\[\\displaystyle F(1)=4+\\tfrac25\\]<p><strong>Step 5.</strong> Subtract.</p>\\[\\displaystyle \\left(8+\\tfrac{64}5\\right)-\\left(4+\\tfrac25\\right)=4+\\tfrac{62}5=\\tfrac{82}{5}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac{82}{5}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> ခွဲ၍ ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။</p>\\[\\displaystyle \\frac{2+x^2}{\\sqrt x}=2x^{-1/2}+x^{3/2}\\]<p><strong>အဆင့် ၂။</strong> power rule (ထပ်ကိန်း စည်းမျဉ်း)— 1 ပေါင်း၍ ထပ်ကိန်း အသစ်ဖြင့် စားပါ။</p>\\[\\displaystyle \\int(2x^{-1/2}+x^{3/2})dx=4\\sqrt x+\\tfrac25x^{5/2}\\]<p><strong>အဆင့် ၃။</strong> အပေါ် limit (ကန့်သတ်တန်ဖိုး)— \\(\\sqrt4=2\\)၊ \\(4^{5/2}=32\\)။</p>\\[\\displaystyle F(4)=8+\\tfrac{64}{5}\\]<p><strong>အဆင့် ၄။</strong> အောက် limit (ကန့်သတ်တန်ဖိုး) ။</p>\\[\\displaystyle F(1)=4+\\tfrac25\\]<p><strong>အဆင့် ၅။</strong> နုတ်ပါ။</p>\\[\\displaystyle \\left(8+\\tfrac{64}5\\right)-\\left(4+\\tfrac25\\right)=4+\\tfrac{62}5=\\tfrac{82}{5}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dfrac{82}{5}\\)</li></ul></div>"
+  },
+  "3948ff7a3a2d": {
+    "en": "Split and rewrite as powers.",
+    "my": "ခွဲ၍ ထပ်ကိန်းများအဖြစ် ပြန်ရေးပါ။"
+  },
+  "18f83fc2e8f2": {
+    "en": "Power rule: add 1, divide by the new power.",
+    "my": "power rule (ထပ်ကိန်း စည်းမျဉ်း)— 1 ပေါင်း၍ ထပ်ကိန်း အသစ်ဖြင့် စားပါ။"
+  },
+  "893e6d8a318b": {
+    "en": "Top limit: \\(\\sqrt4=2\\), \\(4^{5/2}=32\\).",
+    "my": "အပေါ် limit (ကန့်သတ်တန်ဖိုး)— \\(\\sqrt4=2\\)၊ \\(4^{5/2}=32\\)။"
+  },
+  "96a495599a0b": {
+    "en": "Bottom limit.",
+    "my": "အောက် limit (ကန့်သတ်တန်ဖိုး) ။"
+  },
+  "00936c1d7d2e": {
+    "en": "<b>3b.</b> Evaluate \\(\\displaystyle\\int_0^1(x^e+e^x)\\,dx\\).",
+    "my": "<b>3b.</b> \\(\\displaystyle\\int_0^1(x^e+e^x)\\,dx\\) ကို တွက်ပါ။"
+  },
+  "415972b9a42c": {
+    "en": "<p>\\(x^e\\) is a <em>power</em> (\\(e\\) is just a number, about 2.718): use the power rule. \\(e^x\\) is its own antiderivative.</p>",
+    "my": "<p>\\(x^e\\) သည် <em>ထပ်ကိန်း</em> ဖြစ်သည် (\\(e\\) သည် ကိန်း တစ်ခုသာ၊ 2.718 ခန့်)— power rule (ထပ်ကိန်း စည်းမျဉ်း) ကို သုံးပါ။ \\(e^x\\) သည် ၎င်း၏ ကိုယ်ပိုင် antiderivative (ပြောင်းပြန် derivative) ဖြစ်သည်။</p>"
+  },
+  "9f31d01809d9": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Power rule on \\(x^e\\); \\(e^x\\) stays \\(e^x\\).</p>\\[\\displaystyle \\int(x^e+e^x)dx=\\frac{x^{e+1}}{e+1}+e^x\\]<p><strong>Step 2.</strong> Top limit \\(x=1\\).</p>\\[\\displaystyle F(1)=\\frac{1}{e+1}+e\\]<p><strong>Step 3.</strong> Bottom limit \\(x=0\\): \\(0^{e+1}=0\\), \\(e^0=1\\).</p>\\[\\displaystyle F(0)=0+1=1\\]<p><strong>Step 4.</strong> Subtract.</p>\\[\\displaystyle \\frac1{e+1}+e-1\\]<p><strong>Step 5.</strong> Combine: \\((e-1)(e+1)=e^2-1\\).</p>\\[\\displaystyle \\frac{1+(e^2-1)}{e+1}=\\frac{e^2}{e+1}\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac{e^2}{e+1}\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(x^e\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ \\(e^x\\) သည် \\(e^x\\) အတိုင်း ရှိသည်။</p>\\[\\displaystyle \\int(x^e+e^x)dx=\\frac{x^{e+1}}{e+1}+e^x\\]<p><strong>အဆင့် ၂။</strong> အပေါ် limit (ကန့်သတ်တန်ဖိုး) \\(x=1\\)။</p>\\[\\displaystyle F(1)=\\frac{1}{e+1}+e\\]<p><strong>အဆင့် ၃။</strong> အောက် limit (ကန့်သတ်တန်ဖိုး) \\(x=0\\)— \\(0^{e+1}=0\\)၊ \\(e^0=1\\)။</p>\\[\\displaystyle F(0)=0+1=1\\]<p><strong>အဆင့် ၄။</strong> နုတ်ပါ။</p>\\[\\displaystyle \\frac1{e+1}+e-1\\]<p><strong>အဆင့် ၅။</strong> ပေါင်းပါ— \\((e-1)(e+1)=e^2-1\\)။</p>\\[\\displaystyle \\frac{1+(e^2-1)}{e+1}=\\frac{e^2}{e+1}\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dfrac{e^2}{e+1}\\)</li></ul></div>"
+  },
+  "bada0310d078": {
+    "en": "Power rule on \\(x^e\\); \\(e^x\\) stays \\(e^x\\).",
+    "my": "\\(x^e\\) တွင် power rule (ထပ်ကိန်း စည်းမျဉ်း) ၊ \\(e^x\\) သည် \\(e^x\\) အတိုင်း ရှိသည်။"
+  },
+  "532164bc5418": {
+    "en": "Top limit \\(x=1\\).",
+    "my": "အပေါ် limit (ကန့်သတ်တန်ဖိုး) \\(x=1\\)။"
+  },
+  "dbfe5b46f6fd": {
+    "en": "Bottom limit \\(x=0\\): \\(0^{e+1}=0\\), \\(e^0=1\\).",
+    "my": "အောက် limit (ကန့်သတ်တန်ဖိုး) \\(x=0\\)— \\(0^{e+1}=0\\)၊ \\(e^0=1\\)။"
+  },
+  "a3b93d6b2c38": {
+    "en": "<b>3c.</b> Evaluate \\(\\displaystyle\\int\\frac{\\sin 2x}{1+\\cos^2x}\\,dx\\).",
+    "my": "<b>3c.</b> \\(\\displaystyle\\int\\frac{\\sin 2x}{1+\\cos^2x}\\,dx\\) ကို တွက်ပါ။"
+  },
+  "f791ce5d3c9f": {
+    "en": "<p>Let \\(u=1+\\cos^2x\\). Remember \\(\\sin2x=2\\sin x\\cos x\\).</p>",
+    "my": "<p>\\(u=1+\\cos^2x\\) ဟု ထားပါ။ \\(\\sin2x=2\\sin x\\cos x\\) ကို သတိရပါ။</p>"
+  },
+  "2961a86e8939": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Pick \\(u\\) = the bottom.</p>\\[\\displaystyle u=1+\\cos^2x\\]<p><strong>Step 2.</strong> Chain rule, then the double-angle identity.</p>\\[\\displaystyle du=-2\\sin x\\cos x\\,dx=-\\sin2x\\,dx\\]<p><strong>Step 3.</strong> So the top \\(\\sin2x\\,dx=-du\\).</p>\\[\\displaystyle \\int\\frac{\\sin2x}{1+\\cos^2x}dx=-\\int\\frac{du}{u}\\]<p><strong>Step 4.</strong> Integrate \\(1/u\\).</p>\\[\\displaystyle =-\\ln|u|+C\\]<p><strong>Step 5.</strong> Back to \\(x\\). \\(1+\\cos^2x>0\\), so drop the bars.</p>\\[\\displaystyle =-\\ln(1+\\cos^2x)+C\\]<p><strong>What you found:</strong></p><ul><li>\\(-\\ln(1+\\cos^2x)+C\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> \\(u\\) = အောက်ပိုင်း ကို ရွေးပါ။</p>\\[\\displaystyle u=1+\\cos^2x\\]<p><strong>အဆင့် ၂။</strong> chain rule (ကွင်းဆက် စည်းမျဉ်း) ၊ ထို့နောက် double-angle identity။</p>\\[\\displaystyle du=-2\\sin x\\cos x\\,dx=-\\sin2x\\,dx\\]<p><strong>အဆင့် ၃။</strong> ထို့ကြောင့် အပေါ်ပိုင်း \\(\\sin2x\\,dx=-du\\)။</p>\\[\\displaystyle \\int\\frac{\\sin2x}{1+\\cos^2x}dx=-\\int\\frac{du}{u}\\]<p><strong>အဆင့် ၄။</strong> \\(1/u\\) ကို integrate လုပ်ပါ။</p>\\[\\displaystyle =-\\ln|u|+C\\]<p><strong>အဆင့် ၅။</strong> \\(x\\) သို့ ပြန်ပါ။ \\(1+\\cos^2x>0\\)၊ ထို့ကြောင့် ဘားများကို ဖယ်ပါ။</p>\\[\\displaystyle =-\\ln(1+\\cos^2x)+C\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(-\\ln(1+\\cos^2x)+C\\)</li></ul></div>"
+  },
+  "67fda35f2a6c": {
+    "en": "Pick \\(u\\) = the bottom.",
+    "my": "\\(u\\) = အောက်ပိုင်း ကို ရွေးပါ။"
+  },
+  "337b830f51ca": {
+    "en": "Chain rule, then the double-angle identity.",
+    "my": "chain rule (ကွင်းဆက် စည်းမျဉ်း) ၊ ထို့နောက် double-angle identity။"
+  },
+  "76788ed7684c": {
+    "en": "So the top \\(\\sin2x\\,dx=-du\\).",
+    "my": "ထို့ကြောင့် အပေါ်ပိုင်း \\(\\sin2x\\,dx=-du\\)။"
+  },
+  "9ba3393a47b2": {
+    "en": "Integrate \\(1/u\\).",
+    "my": "\\(1/u\\) ကို integrate လုပ်ပါ။"
+  },
+  "2aed05aef20c": {
+    "en": "Back to \\(x\\). \\(1+\\cos^2x>0\\), so drop the bars.",
+    "my": "\\(x\\) သို့ ပြန်ပါ။ \\(1+\\cos^2x>0\\)၊ ထို့ကြောင့် ဘားများကို ဖယ်ပါ။"
+  },
+  "2224792b7a65": {
+    "en": "§5.2 · Integral as a limit of sums",
+    "my": "§5.2 · ပေါင်းလဒ်များ၏ limit (ကန့်သတ်တန်ဖိုး) အဖြစ် integral (ဧရိယာ ပေါင်းလဒ်)"
+  },
+  "5bd716b12e7f": {
+    "en": "<b>4.</b> Use \\(\\displaystyle\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\Delta x\\) (right endpoints) to evaluate \\(\\displaystyle\\int_0^2(2-x^2)\\,dx\\).",
+    "my": "<b>4.</b> \\(\\displaystyle\\int_0^2(2-x^2)\\,dx\\) ကို တွက်ရန် \\(\\displaystyle\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\Delta x\\) (ညာအစွန်းများ) ကို သုံးပါ။"
+  },
+  "76d1d4091bc7": {
+    "en": "<p>\\(\\Delta x=\\frac2n\\), \\(x_i=\\frac{2i}n\\). You need \\(\\sum1=n\\) and \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\).</p>",
+    "my": "<p>\\(\\Delta x=\\frac2n\\)၊ \\(x_i=\\frac{2i}n\\)။ \\(\\sum1=n\\) နှင့် \\(\\sum i^2=\\frac{n(n+1)(2n+1)}6\\) လိုသည်။</p>"
+  },
+  "9ad728912d83": {
+    "en": "<div class=\"walk\"><p><strong>Step 1.</strong> Width and right endpoints.</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{n}=\\frac2n,\\quad x_i=0+i\\Delta x=\\frac{2i}{n}\\]<p><strong>Step 2.</strong> Plug \\(x_i\\) into \\(f\\) and multiply by \\(\\Delta x\\).</p>\\[\\displaystyle \\sum_{i=1}^n\\left(2-\\frac{4i^2}{n^2}\\right)\\frac2n\\]<p><strong>Step 3.</strong> Distribute and split the sum.</p>\\[\\displaystyle \\frac4n\\sum_{i=1}^n1-\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>Step 4.</strong> Use the sum formulas.</p>\\[\\displaystyle \\frac4n\\cdot n-\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>Step 5.</strong> Simplify: one \\(n\\) goes into each factor.</p>\\[\\displaystyle 4-\\frac43\\left(1+\\frac1n\\right)\\left(2+\\frac1n\\right)\\]<p><strong>Step 6.</strong> Let \\(n\\to\\infty\\): \\(\\frac1n\\to0\\).</p>\\[\\displaystyle 4-\\frac43(1)(2)=4-\\frac83=\\frac43\\]<p><strong>What you found:</strong></p><ul><li>\\(\\dfrac43\\)</li></ul></div>",
+    "my": "<div class=\"walk\"><p><strong>အဆင့် ၁။</strong> အနံနှင့် ညာအစွန်းများ။</p>\\[\\displaystyle \\Delta x=\\frac{2-0}{n}=\\frac2n,\\quad x_i=0+i\\Delta x=\\frac{2i}{n}\\]<p><strong>အဆင့် ၂။</strong> \\(x_i\\) ကို \\(f\\) ထဲ အစားသွင်း၍ \\(\\Delta x\\) ဖြင့် မြှောက်ပါ။</p>\\[\\displaystyle \\sum_{i=1}^n\\left(2-\\frac{4i^2}{n^2}\\right)\\frac2n\\]<p><strong>အဆင့် ၃။</strong> ဖြန့်၍ ပေါင်းလဒ်ကို ခွဲပါ။</p>\\[\\displaystyle \\frac4n\\sum_{i=1}^n1-\\frac8{n^3}\\sum_{i=1}^ni^2\\]<p><strong>အဆင့် ၄။</strong> ပေါင်းလဒ် ပုံသေနည်းများကို သုံးပါ။</p>\\[\\displaystyle \\frac4n\\cdot n-\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6\\]<p><strong>အဆင့် ၅။</strong> ရိုးရှင်းအောင် လုပ်ပါ— factor တစ်ခုစီထဲ \\(n\\) တစ်ခုစီ ဝင်သည်။</p>\\[\\displaystyle 4-\\frac43\\left(1+\\frac1n\\right)\\left(2+\\frac1n\\right)\\]<p><strong>အဆင့် ၆။</strong> \\(n\\to\\infty\\) ထားပါ— \\(\\frac1n\\to0\\)။</p>\\[\\displaystyle 4-\\frac43(1)(2)=4-\\frac83=\\frac43\\]<p><strong>ရှာတွေ့ခဲ့သည်များ—</strong></p><ul><li>\\(\\dfrac43\\)</li></ul></div>"
+  },
+  "18fa758d3d8b": {
+    "en": "<p>\\(\\lim\\left(4-\\frac43(1+\\frac1n)(2+\\frac1n)\\right)=4-\\frac83=\\frac43\\). Check with the FTC: \\(\\left[2x-\\frac{x^3}3\\right]_0^2=4-\\frac83=\\frac43\\). ✓</p><p class=\"ans\">\\(\\dfrac43\\)</p>",
+    "my": "<p>\\(\\lim\\left(4-\\frac43(1+\\frac1n)(2+\\frac1n)\\right)=4-\\frac83=\\frac43\\)။ FTC ဖြင့် စစ်ပါ— \\(\\left[2x-\\frac{x^3}3\\right]_0^2=4-\\frac83=\\frac43\\)။ ✓</p><p class=\"ans\">\\(\\dfrac43\\)</p>"
+  },
+  "5c3eb830ab85": {
+    "en": "Width and right endpoints.",
+    "my": "အနံနှင့် ညာအစွန်းများ။"
+  },
+  "da2e4128f0df": {
+    "en": "Plug \\(x_i\\) into \\(f\\) and multiply by \\(\\Delta x\\).",
+    "my": "\\(x_i\\) ကို \\(f\\) ထဲ အစားသွင်း၍ \\(\\Delta x\\) ဖြင့် မြှောက်ပါ။"
+  },
+  "cf1e908b8547": {
+    "en": "Distribute and split the sum.",
+    "my": "ဖြန့်၍ ပေါင်းလဒ်ကို ခွဲပါ။"
+  },
+  "eb79eedf25fd": {
+    "en": "Use the sum formulas.",
+    "my": "ပေါင်းလဒ် ပုံသေနည်းများကို သုံးပါ။"
+  },
+  "e457e9b1e3f0": {
+    "en": "Simplify: one \\(n\\) goes into each factor.",
+    "my": "ရိုးရှင်းအောင် လုပ်ပါ— factor တစ်ခုစီထဲ \\(n\\) တစ်ခုစီ ဝင်သည်။"
+  },
+  "c75906df38f8": {
+    "en": "Let \\(n\\to\\infty\\): \\(\\frac1n\\to0\\).",
+    "my": "\\(n\\to\\infty\\) ထားပါ— \\(\\frac1n\\to0\\)။"
+  },
+  "88204e6e8edf": {
+    "en": "x^e is a power, e^x is not",
+    "my": "x^e သည် ထပ်ကိန်း ဖြစ်ပြီး e^x မဟုတ်ပါ"
+  },
+  "3c94cffa9035": {
+    "en": "<p>\\(\\int x^e\\,dx=\\frac{x^{e+1}}{e+1}\\) (power rule). \\(\\int e^x\\,dx=e^x\\). Don't mix them up.</p>",
+    "my": "<p>\\(\\int x^e\\,dx=\\frac{x^{e+1}}{e+1}\\) (power rule (ထပ်ကိန်း စည်းမျဉ်း))။ \\(\\int e^x\\,dx=e^x\\)။ ၎င်းတို့ကို မရောပါနှင့်။</p>"
+  },
+  "f91552da7e04": {
+    "en": "Two constants for f″",
+    "my": "f″ အတွက် ကိန်းသေ နှစ်ခု"
+  },
+  "90090a5d2d24": {
+    "en": "<p>Going from \\(f''\\) to \\(f\\) gives \\(Cx+D\\), not just \\(+C\\). Use the condition at \\(x=0\\) first, because it makes \\(Cx\\) vanish.</p>",
+    "my": "<p>\\(f''\\) မှ \\(f\\) သို့ သွားလျှင် \\(+C\\) တစ်ခုတည်း မဟုတ်ဘဲ \\(Cx+D\\) ရသည်။ \\(Cx\\) ကို ပျောက်စေသဖြင့် \\(x=0\\) ရှိ condition ကို အရင် သုံးပါ။</p>"
+  },
+  "1c564dc226ff": {
+    "en": "Sign of the cosine antiderivative",
+    "my": "cosine antiderivative (ပြောင်းပြန် derivative) ၏ လက္ခဏာ"
+  },
+  "b1d86e04eee1": {
+    "en": "<p>\\(\\int\\sin x=-\\cos x\\) and \\(\\int\\cos x=\\sin x\\). So \\(\\int-2\\sin x=+2\\cos x\\).</p>",
+    "my": "<p>\\(\\int\\sin x=-\\cos x\\) နှင့် \\(\\int\\cos x=\\sin x\\)။ ထို့ကြောင့် \\(\\int-2\\sin x=+2\\cos x\\)။</p>"
+  },
+  "6b4774fa9204": {
+    "en": "Split before integrating",
+    "my": "integrate မလုပ်မီ ခွဲပါ"
+  },
+  "4cb968987c80": {
+    "en": "<p>\\(\\frac{2+x^2}{\\sqrt x}\\) has no quotient rule for integrals. Divide each term by \\(x^{1/2}\\) first.</p>",
+    "my": "<p>\\(\\frac{2+x^2}{\\sqrt x}\\)— integral (ဧရိယာ ပေါင်းလဒ်) များအတွက် quotient rule (စားလဒ် စည်းမျဉ်း) မရှိပါ။ term တစ်ခုစီကို \\(x^{1/2}\\) ဖြင့် အရင် စားပါ။</p>"
+  },
+  "4c8979c6d5a2": {
+    "en": "Limit of sums: finish the limit",
+    "my": "ပေါင်းလဒ်များ၏ limit (ကန့်သတ်တန်ဖိုး)— limit ကို အဆုံးသတ်ပါ"
+  },
+  "002cedfdc4a2": {
+    "en": "<p>After the sum formulas, write it in terms of \\(\\frac1n\\), then let \\(n\\to\\infty\\). Check the answer with the FTC.</p>",
+    "my": "<p>ပေါင်းလဒ် ပုံသေနည်းများ ပြီးနောက် \\(\\frac1n\\) ဖြင့် ရေး၍ \\(n\\to\\infty\\) ထားပါ။ အဖြေကို FTC ဖြင့် စစ်ပါ။</p>"
   }
 }

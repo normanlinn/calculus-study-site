@@ -1,0 +1,26 @@
+{
+  "ba77b1795b85": {
+    "en": "Problem generator",
+    "my": "ပုစ္ဆာ ထုတ်ပေးစက်"
+  },
+  "71041e235dcf": {
+    "en": "Unlimited new practice problems with step-by-step solutions, plus a checker for any derivative you make up yourself.",
+    "my": "အဆင့်လိုက် အဖြေများပါ အကန့်အသတ်မရှိ လေ့ကျင့်ခန်း ပုစ္ဆာ အသစ်များ၊ ထို့အပြင် သင်ကိုယ်တိုင် တီထွင်သော derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) မည်သည့်ကိုမဆို စစ်ပေးသည့် ကိရိယာ။"
+  },
+  "0e450b5474f2": {
+    "en": "Generate a new problem",
+    "my": "ပုစ္ဆာ အသစ် ထုတ်ပါ"
+  },
+  "361f621cace4": {
+    "en": "<p>Pick a section, or <strong>Everything, Ch. 2–5</strong> for final-exam variety. Every problem is new: the numbers are random, but the steps are the same ones you'll use on the quiz. Number answers are checked for you. For the others, open the solution and mark whether you got it.</p>",
+    "my": "<p>အပိုင်း တစ်ခု သို့မဟုတ် final စာမေးပွဲ အမျိုးမျိုးအတွက် <strong>Everything, Ch. 2–5</strong> ကို ရွေးပါ။ ပုစ္ဆာတိုင်း အသစ် ဖြစ်သည်— ကိန်းများ ကျပန်း ဖြစ်သော်လည်း အဆင့်များသည် quiz တွင် သုံးမည့် အဆင့်များ ဖြစ်သည်။ ကိန်း အဖြေများကို သင့်အတွက် စစ်ပေးသည်။ အခြားများအတွက် အဖြေကို ဖွင့်ပြီး ရ/မရ ကို မှတ်ပါ။</p>"
+  },
+  "d1f945291e35": {
+    "en": "Make your own problem",
+    "my": "ကိုယ်ပိုင် ပုစ္ဆာ ပြုလုပ်ပါ"
+  },
+  "280cf81b4ac5": {
+    "en": "<p>Type any function, work out its derivative on paper, and type your answer. The page compares your answer with the real slope of the function at many points, and graphs both so you can see where they differ.</p>",
+    "my": "<p>မည်သည့် function (ဖန်ရှင်) ကိုမဆို ရိုက်ထည့်ပြီး ၎င်း၏ derivative (ပြောင်းလဲမှုနှုန်း ဖန်ရှင်) ကို စက္ကူပေါ်တွင် တွက်ကာ သင့်အဖြေကို ရိုက်ထည့်ပါ။ စာမျက်နှာက သင့်အဖြေကို function ၏ အမှတ်များစွာရှိ slope (လျှောစောက်) အစစ်နှင့် နှိုင်းယှဉ်ပြီး ကွာခြားသည့်နေရာကို မြင်နိုင်ရန် နှစ်ခုစလုံးကို ဂရပ်ဆွဲပေးသည်။</p>"
+  }
+}
