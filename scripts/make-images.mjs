@@ -46,9 +46,9 @@ function preview() {
   return h("div", { style: { width: "100%", height: "100%", display: "flex", alignItems: "center", gap: 44, padding: "56px 60px", background: C.bg } },
     h("div", { style: { display: "flex", flexDirection: "column", gap: 20, width: 520 } },
       mark(104),
-      h("div", { style: { display: "flex", fontFamily: "Bricolage", fontWeight: 800, fontSize: 70, color: C.ink, lineHeight: 1.02, letterSpacing: -2 } }, "Derivatives Field Guide"),
-      h("div", { style: { display: "flex", fontFamily: "Serif", fontWeight: 400, fontSize: 28, color: C.muted, lineHeight: 1.35, flexDirection: "column" } }, h("span", null, "Stewart Calculus 2.8 and 3.1–3.5"), h("span", null, "Math 190 quiz prep")),
-      h("div", { style: { display: "flex", flexWrap: "wrap", gap: 10, marginTop: 4 } }, chip("Interactive graphs"), chip("77 practice problems"), chip("Flashcards"))),
+      h("div", { style: { display: "flex", fontFamily: "Bricolage", fontWeight: 800, fontSize: 70, color: C.ink, lineHeight: 1.02, letterSpacing: -2 } }, "Calculus Field Guide"),
+      h("div", { style: { display: "flex", fontFamily: "Serif", fontWeight: 400, fontSize: 28, color: C.muted, lineHeight: 1.35, flexDirection: "column" } }, h("span", null, "Limits, derivatives and integrals"), h("span", null, "Free and open source")),
+      h("div", { style: { display: "flex", flexWrap: "wrap", gap: 10, marginTop: 4 } }, chip("Interactive graphs"), chip("Step-by-step solutions"), chip("Flashcards"))),
     graph(520, 330));
 }
 

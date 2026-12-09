@@ -14,7 +14,7 @@ export type Block =
   | { type: "sheet"; items: SheetCard[] }
   | { type: "generator" }
   | { type: "checker" }
-  | { type: "countdown"; target: string; label: string }
+  | { type: "countdown"; label: string }
   | { type: "mock" }
   | { type: "gradecalc" }
   | { type: "invtrig" }
@@ -58,7 +58,7 @@ export interface Flashcard {
 
 export interface QuizItem {
   question: string;
-  /** Which quiz the question practices; untagged questions are Quiz 3. */
+  /** Which topic group the question practices; untagged questions are derivative rules. */
   unit?: Unit;
   options: { html: string; correct: boolean }[];
   explain: string;

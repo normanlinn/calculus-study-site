@@ -9,25 +9,25 @@ import UpdateNotice from "@/components/UpdateNotice";
 const FONTS =
   "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap";
 
-const DESCRIPTION = "Interactive study guide for Stewart Calculus §2.8 and §3.1–3.5: visual labs, worked examples and practice problems with full solutions.";
+const DESCRIPTION = "A free, open-source Calculus I study app: limits, derivatives and integrals with interactive labs, worked examples, embedded videos and practice problems with step-by-step solutions.";
 
 const BASE = process.env.PAGES_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://normanlinn.github.io"),
   icons: { icon: { url: `${BASE}/icon.svg`, type: "image/svg+xml" }, apple: `${BASE}/apple-touch-icon.png` },
-  title: { default: "Derivatives Field Guide", template: "%s · Derivatives Field Guide" },
+  title: { default: "Calculus Field Guide", template: "%s · Calculus Field Guide" },
   description: DESCRIPTION,
-  applicationName: "Derivatives Field Guide",
+  applicationName: "Calculus Field Guide",
   openGraph: {
     type: "website",
-    siteName: "Derivatives Field Guide",
-    title: "Derivatives Field Guide",
+    siteName: "Calculus Field Guide",
+    title: "Calculus Field Guide",
     description: DESCRIPTION,
     url: `${BASE}/`,
-    images: [{ url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: "Derivatives Field Guide: Stewart Calculus 2.8 and 3.1–3.5" }],
+    images: [{ url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: "Calculus Field Guide: an open-source Calculus I study app" }],
   },
-  twitter: { card: "summary_large_image", title: "Derivatives Field Guide", description: DESCRIPTION, images: [`${BASE}/og-image.png`] },
+  twitter: { card: "summary_large_image", title: "Calculus Field Guide", description: DESCRIPTION, images: [`${BASE}/og-image.png`] },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#18212e" };
@@ -50,11 +50,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Nav />
           <main className="wrap">{children}</main>
           <footer className="wrap">
-            Practice problems follow the exercise numbering in Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em>, 9th ed.
-            Your “I can do this” ticks are saved in this browser only.
+            Calculus Field Guide is free and open source (MIT license).{" "}
+            <a href="https://github.com/normanlinn/calculus-study-site">Source code, issues and contributions on GitHub</a>.
+            Section numbers follow Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em>, 9th ed.
+            Your ticks, exam dates and grades are saved in this browser only.
             <br />
             Last updated{" "}
-            {new Date(process.env.NEXT_PUBLIC_BUILD_TIME ?? Date.now()).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Los_Angeles" })}.
+            {new Date(process.env.NEXT_PUBLIC_BUILD_TIME ?? Date.now()).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}.
             This page tells you when a newer version is published.
           </footer>
           <UpdateNotice />

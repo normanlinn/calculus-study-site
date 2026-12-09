@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "motion/react";
 
-const WORDS = ["The", "derivative,", "from", "f′", "to", "implicit", "curves"];
+const WORDS = ["Calculus,", "from", "limits", "to", "f′", "to", "∫"];
 
 export function HeroTitle() {
   return (

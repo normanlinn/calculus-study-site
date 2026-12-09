@@ -8,8 +8,8 @@ Sign-in uses Firebase (free Spark plan). Until `lib/firebase-config.ts` has a co
 
 ## 2. Register the website
 1. On the project overview, click the **Web** icon (`</>`).
-2. App nickname: `Derivatives Field Guide`. Leave "Firebase Hosting" unchecked → **Register app**.
-3. Copy the `firebaseConfig = { ... }` block it shows. Send it to Claude, or paste it into `lib/firebase-config.ts`.
+2. App nickname: `Calculus Field Guide`. Leave "Firebase Hosting" unchecked → **Register app**.
+3. Copy the `firebaseConfig = { ... }` block it shows. Paste it into `lib/firebase-config.ts`.
 
 ## 3. Turn on sign-in methods
 **Build → Authentication → Get started → Sign-in method**
@@ -17,7 +17,7 @@ Sign-in uses Firebase (free Spark plan). Until `lib/firebase-config.ts` has a co
 - **Google** → Enable → choose your support email → Save.
 
 ## 4. Allow the website's address
-**Authentication → Settings → Authorized domains → Add domain** → `normanlinn.github.io`
+**Authentication → Settings → Authorized domains → Add domain** → your site's domain (for example `yourname.github.io`)
 (`localhost` is already listed, for testing.)
 
 ## 5. Create the database

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { motion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   STUDIO_AUDIO_META,
@@ -10,6 +10,7 @@ import {
   type StudioTabId,
 } from "@/content/studio";
 import { YOUTUBE_REFS } from "@/content/youtube";
+import YouTubePlayer from "./YouTubePlayer";
 import { setDone, useDone } from "@/lib/progress";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -281,6 +282,7 @@ export default function StudioPlayer() {
   const [autoNext, setAutoNext] = useState(true);
   const [query, setQuery] = useState("");
   const [onlyTodo, setOnlyTodo] = useState(false);
+  const [showYt, setShowYt] = useState(false);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -486,9 +488,9 @@ export default function StudioPlayer() {
               </div>
               <div className="studio-links">
                 {ytRef && (
-                  <a href={ytRef.url} target="_blank" rel="noopener noreferrer" className="yt-pill" title={`${ytRef.title} (${ytRef.channel})`}>
-                    ▶ YouTube ({ytRef.match}) ↗
-                  </a>
+                  <button type="button" className="yt-pill" aria-expanded={showYt} onClick={() => { if (!showYt) stopAll(); setShowYt((v) => !v); }} title={`${ytRef.title} (${ytRef.channel})`}>
+                    {showYt ? "▾ Hide video" : "▶ Watch on this page"}
+                  </button>
                 )}
                 <Link href={`/${currentTab.slug}/#${current.id}`} className="src-link">
                   Open problem ↗
@@ -496,6 +498,13 @@ export default function StudioPlayer() {
               </div>
             </div>
             <h3 className="studio-q">{current.question}</h3>
+            <AnimatePresence initial={false}>
+              {ytRef && showYt && (
+                <motion.div key={current.id} className="video-drawer" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}>
+                  <YouTubePlayer video={ytRef} autoStart />
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
 
           {/* Transport & Audio Bar */}

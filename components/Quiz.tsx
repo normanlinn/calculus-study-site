@@ -51,7 +51,7 @@ export default function Quiz({ items: all }: { items: QuizItem[] }) {
   const [answered, setAnswered] = useState(0);
   const [round, setRound] = useState(0);
   const [unit, setUnit] = useSharedUnit();
-  // "all" is Midterm 2 mode: every question from both quizzes
+  // "everything" mixes every topic group
   const [everything, setEverything] = useState(false);
   const units = UNITS.filter((u) => all.some((q) => (q.unit ?? "q3") === u.id));
   const items = units.length > 1 && !everything ? all.filter((q) => (q.unit ?? "q3") === unit) : all;
@@ -62,7 +62,7 @@ export default function Quiz({ items: all }: { items: QuizItem[] }) {
     <div className="quiz">
       {units.length > 1 && (
         <div className="controls">
-          <div className="seg" role="group" aria-label="Which quiz">
+          <div className="seg" role="group" aria-label="Which topic">
             <button type="button" className={everything ? "on" : ""} aria-pressed={everything} onClick={() => setEverything(true)}>
               Everything
             </button>

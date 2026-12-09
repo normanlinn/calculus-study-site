@@ -10,10 +10,10 @@ const GROUPS: { label: string; items: { id: Pick; label: string }[] }[] = [
   { label: "Final", items: [{ id: "mixed-final", label: "Everything, Ch. 2–5" }] },
   { label: "Ch. 5", items: [{ id: "mixed-ch5", label: "Mix" }, { id: "5.1", label: "5.1" }, { id: "5.2", label: "5.2" }, { id: "5.3", label: "5.3" }, { id: "5.4", label: "5.4" }, { id: "5.5", label: "5.5" }] },
   { label: "Ch. 4", items: [{ id: "mixed-ch4", label: "Mix" }, { id: "4.1", label: "4.1" }, { id: "4.3", label: "4.3" }, { id: "4.4", label: "4.4" }, { id: "4.7", label: "4.7" }, { id: "4.9", label: "4.9" }] },
-  { label: "Midterm 2", items: [{ id: "mixed", label: "Everything" }] },
+  { label: "§2.8–4.1", items: [{ id: "mixed", label: "Everything" }] },
   { label: "Ch. 2", items: [{ id: "mixed-ch2", label: "Mix" }, { id: "2.3", label: "2.3" }, { id: "2.5", label: "2.5" }, { id: "2.6", label: "2.6" }, { id: "2.7", label: "2.7" }, { id: "2.8", label: "2.8" }] },
-  { label: "Quiz 4", items: [{ id: "mixed-q4", label: "Mix" }, { id: "3.6", label: "3.6" }, { id: "3.9", label: "3.9" }, { id: "3.10", label: "3.10" }, { id: "3.11", label: "3.11" }, { id: "4.1", label: "4.1" }] },
-  { label: "Quiz 3", items: [{ id: "mixed-q3", label: "Mix" }, { id: "2.8", label: "2.8" }, { id: "3.1", label: "3.1" }, { id: "3.2", label: "3.2" }, { id: "3.3", label: "3.3" }, { id: "3.4", label: "3.4" }, { id: "3.5", label: "3.5" }] },
+  { label: "§3.6–4.1", items: [{ id: "mixed-q4", label: "Mix" }, { id: "3.6", label: "3.6" }, { id: "3.9", label: "3.9" }, { id: "3.10", label: "3.10" }, { id: "3.11", label: "3.11" }, { id: "4.1", label: "4.1" }] },
+  { label: "§2.8–3.5", items: [{ id: "mixed-q3", label: "Mix" }, { id: "2.8", label: "2.8" }, { id: "3.1", label: "3.1" }, { id: "3.2", label: "3.2" }, { id: "3.3", label: "3.3" }, { id: "3.4", label: "3.4" }, { id: "3.5", label: "3.5" }] },
 ];
 
 type Verdict = "right" | "wrong" | null;

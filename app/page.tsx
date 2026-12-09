@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { sections } from "@/content/sections";
-import { unitProblemIds } from "@/content/nav";
+import { allProblemIds } from "@/content/nav";
 import type { Section } from "@/content/types";
 import { plain, problemIds } from "@/lib/tex";
 import HeroGraph from "@/components/HeroGraph";
 import { CardBar, Ring } from "@/components/Progress";
 import { Stagger } from "@/components/Reveal";
 import { HeroTitle, HeroFade } from "@/components/HeroTitle";
-import Countdown from "@/components/Countdown";
+import MyExams from "@/components/MyExams";
 import MathGlyphs from "@/components/MathGlyphs";
+import ChapterHead from "@/components/ChapterHead";
 
 function Cards({ list }: { list: Section[] }) {
   return (
@@ -26,92 +27,73 @@ function Cards({ list }: { list: Section[] }) {
   );
 }
 
-const studyPackets = [
-  {
-    file: "targeted-final-practice.pdf",
-    title: "Targeted final practice",
-    description: "20 new problems with worked answers, based on the mistakes marked on the quizzes and midterms.",
-  },
-  {
-    file: "blank-quizzes-and-midterms.pdf",
-    title: "Blank quizzes and midterms",
-    description: "Redo Quizzes 1–6 and Midterms 1 and 3 with blank graphs and space to show your work.",
-  },
-  {
-    file: "quiz-midterm-comparison.pdf",
-    title: "Quiz and midterm comparison",
-    description: "See which problem types repeat and how the midterms change them.",
-  },
-  {
-    file: "annotated-assessment-scans.pdf",
-    title: "Annotated assessment scans",
-    description: "Scans of Quizzes 1–6 and Midterms 1 and 3 with handwritten work and feedback. Names and total scores are covered. Midterm 2 is unavailable.",
-  },
+const by = (slugs: string[]) => slugs.map((sl) => sections.find((s) => s.slug === sl)).filter((s): s is Section => !!s);
+
+// Lessons grouped by chapter, in textbook order.
+const CHAPTERS: { title: string; note: string; slugs: string[] }[] = [
+  { title: "Start here", note: "Algebra and trig you'll use everywhere", slugs: ["warmup", "unit-circle"] },
+  { title: "Ch. 2 · Limits and derivatives", note: "§2.1–2.8", slugs: ["2-1", "2-2", "2-3", "2-4", "2-5", "2-6", "2-7", "2-8"] },
+  { title: "Ch. 3 · Differentiation rules", note: "§3.1–3.11", slugs: ["3-1", "3-2", "3-3", "3-4", "3-5", "3-6", "3-9", "3-10", "3-11"] },
+  { title: "Ch. 4 · Applications of differentiation", note: "§4.1–4.9", slugs: ["4-1", "4-2", "4-3", "4-4", "4-5", "4-7", "4-8", "4-9"] },
+  { title: "Ch. 5 · Integrals", note: "§5.1–5.5", slugs: ["5-1", "5-2", "5-3", "5-4", "5-5"] },
 ];
 
+// Exam prep, grouped the way a typical one-semester course runs.
+const EXAMS: { title: string; note: string; slugs: string[] }[] = [
+  { title: "Derivatives", note: "§2.8–4.1 · Quizzes 3–4, Midterm 2", slugs: ["practice-quiz", "quiz-4", "quiz-review", "crash-course", "midterm-2", "midterm-practice"] },
+  { title: "Graphs, optimization and integrals", note: "§4.3–5.5 · Quiz 5, Midterm 3", slugs: ["quiz-5", "quiz-5-practice", "midterm-3", "quiz-6", "midterm-3-practice", "midterm-3-solved"] },
+  { title: "Cumulative final", note: "Ch. 2–5", slugs: ["final", "final-practice"] },
+];
+
+const TOOLS = ["generate", "quick-quiz", "memory-tricks", "cheat-sheet", "studio", "grades"];
+
 export default function Home() {
-  const m3Own = sections.filter((s) => s.unit === "m3");
-  const m3 = [m3Own[0], ...sections.filter((s) => s.also?.includes("m3")), ...m3Own.slice(1)];
-  const q5 = sections.filter((s) => s.unit === "q5");
-  const later = sections.filter((s) => s.unit === "later");
-  const q4 = sections.filter((s) => s.unit === "q4");
-  const q3 = sections.filter((s) => s.unit === "q3");
-  const tools = sections.filter((s) => !s.unit);
   return (
     <>
       <section className="home-hero">
         <MathGlyphs />
-        <HeroFade delay={0}><span className="eyebrow">Stewart · Calculus: Early Transcendentals 9e · Math 190</span></HeroFade>
+        <HeroFade delay={0}><span className="eyebrow">Free and open source · Calculus I · limits, derivatives, integrals</span></HeroFade>
         <HeroTitle />
         <HeroFade delay={0.35}>
           <p className="lede">
-            Midterm 3 is done. Next is the final on Tue, Dec 8 (everything, Ch. 1–5). Start by redoing the real Midterm 3, now solved step by step.
-            Every section has a short lesson and practice problems you can step through line by line, plus a practice exam for each test and a day-by-day plan.
+            A short lesson for every section, interactive graphs, videos that play right on the page, and practice problems you can step through line by line.
+            Add your own exam dates for a countdown, track what you've mastered, and generate fresh problems whenever you want more.
           </p>
         </HeroFade>
         <HeroFade delay={0.45}>
-          <div className="countdowns">
-                        <Link href="/final/"><Countdown target="2026-12-08" label="Final" /></Link>
-          </div>
+          <MyExams compact />
         </HeroFade>
         <HeroGraph />
         <HeroFade delay={0.5}>
           <div className="cta-row">
-            <Link className="cta" href="/final/#plan">Final plan →</Link>
-            <Link className="cta ghost" href="/studio/">Video &amp; audio studio</Link>
-            <Link className="cta ghost" href="/midterm-3-solved/">Midterm 3 solved</Link>
-            <Link className="cta ghost" href="/final-practice/">Practice final</Link>
-            <a className="cta ghost" href="#study-packets">Study PDFs</a>
-            <Link className="cta ghost" href="/warmup/">Warm-up</Link>
-            <Ring ids={unitProblemIds("later")} />
+            <Link className="cta" href="/2-1/">Start with limits →</Link>
+            <Link className="cta ghost" href="/generate/">Generate problems</Link>
+            <Link className="cta ghost" href="/studio/">Video studio</Link>
+            <Link className="cta ghost" href="/cheat-sheet/">Cheat sheet</Link>
+            <Ring ids={allProblemIds} />
           </div>
         </HeroFade>
       </section>
-      <section aria-labelledby="study-packets">
-        <h2 className="unit-head" id="study-packets">Study PDFs</h2>
-        <Stagger className="cards">
-          {studyPackets.map(({ file, title, description }) => (
-            <a key={file} className="card" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/study-packets/${file}`}>
-              <span className="num">PDF</span>
-              <h3>{title}</h3>
-              <p>{description}</p>
-              <span className="go" aria-hidden>→</span>
-            </a>
-          ))}
-        </Stagger>
-      </section>
-      <h2 className="unit-head">Final · Ch. 1–5, plus Midterm 1 material <span>Tue, Dec 8</span></h2>
-      <Cards list={later} />
-      <h2 className="unit-head">Midterm 3 · §4.3–5.5 <span>Done · Dec 3</span></h2>
-      <Cards list={m3} />
-      <h2 className="unit-head">Quiz 5 · §4.3–4.5, 4.7 <span>Done · Nov 17</span></h2>
-      <Cards list={q5} />
-      <h2 className="unit-head">Quiz 4 · §3.6–4.1 <span>Midterm 2 review</span></h2>
-      <Cards list={q4} />
-      <h2 className="unit-head">Quiz 3 · §2.8–3.5 <span>Midterm 2 review</span></h2>
-      <Cards list={q3} />
-      <h2 className="unit-head">Study tools</h2>
-      <Cards list={tools} />
+
+      <h2 className="unit-head" id="lessons">Lessons</h2>
+      {CHAPTERS.map((c) => (
+        <section key={c.title} aria-label={c.title}>
+          <ChapterHead title={c.title} note={c.note} />
+          <Cards list={by(c.slugs)} />
+        </section>
+      ))}
+
+      <h2 className="unit-head" id="exam-prep">Exam prep <span>study plans, practice exams, solved sets</span></h2>
+      <p className="note home-note">Organized like a typical one-semester course. Every plan says which sections it covers, so match it to your own syllabus.</p>
+      {EXAMS.map((c) => (
+        <section key={c.title} aria-label={c.title}>
+          <ChapterHead title={c.title} note={c.note} />
+          <Cards list={by(c.slugs)} />
+        </section>
+      ))}
+
+      <h2 className="unit-head" id="tools">Study tools</h2>
+      <Cards list={by(TOOLS)} />
     </>
   );
 }

@@ -5,9 +5,9 @@ export const sections: Section[] = [
  {
   "id": "mq",
   "slug": "practice-quiz",
-  "num": "Math 190 · your packet",
-  "title": "Practice quiz, solved step by step",
-  "lede": "All 18 questions from your study packet. Time target: 50–60 minutes. Try each one on paper first, then open the steps. The tag on each question links to the lesson below that teaches it.",
+  "num": "Practice set · §2.8–3.5",
+  "title": "Derivatives practice set, solved step by step",
+  "lede": "18 questions on §2.8–3.5, the derivative rules. Time target: 50–60 minutes. Try each one on paper first, then open the steps. The tag on each question links to the lesson that teaches it.",
   "blocks": [
    {
     "type": "rules",
@@ -4240,13 +4240,12 @@ export const sections: Section[] = [
  {
   "id": "q4",
   "slug": "quiz-4",
-  "num": "Quiz 4 · Tue, Oct 27",
+  "num": "Quiz 4 · §3.6–4.1",
   "title": "Quiz 4 study plan",
   "lede": "Sections 3.6, 3.9, 3.10, 3.11 and 4.1: what's assigned, what's solved here, and a day-by-day plan.",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-10-27",
     "label": "Quiz 4"
    },
    {
@@ -4288,7 +4287,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Thu Oct 22</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Fri Oct 23</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Sat Oct 24</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Sun Oct 25</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Mon Oct 26</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to the Quiz 4 sections.</td></tr>\n<tr><th>Tue Oct 27</th><td>Quiz day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>"
+    "html": "<div class=\"compare\"><table><thead><tr><th>Day</th><th>Focus</th><th>Do this</th></tr></thead><tbody>\n<tr><th>Day 1</th><td>§3.6 logs</td><td>Lesson + lab, then #5–21 odd. Drill the ln and log<sub>b</sub> flashcards.</td></tr>\n<tr><th>Day 2</th><td>§3.6 log diff + §3.11</td><td>#45–59 odd (log differentiation), then hyperbolic #1–27 odd and #35–45 odd.</td></tr>\n<tr><th>Day 3</th><td>§3.9 related rates</td><td>The biggest topic. Learn the recipe, play with the ladder lab, do #1–33 odd. Draw a picture every time.</td></tr>\n<tr><th>Day 4</th><td>§3.10 + §4.1</td><td>Linearization #1–37 odd. Then critical numbers #29–47 odd.</td></tr>\n<tr><th>Day 5</th><td>§4.1 + review</td><td>Closed Interval Method #51–65 odd. Then 20 mixed problems on the Generate page, set to the Quiz 4 sections.</td></tr>\n<tr><th>Day 6</th><td>Test day</td><td>Light review only: cheat sheet and a round of flashcards.</td></tr>\n</tbody></table></div>"
    },
    {
     "type": "heading",
@@ -10373,19 +10372,18 @@ export const sections: Section[] = [
  {
   "id": "q5",
   "slug": "quiz-5",
-  "num": "Quiz 5 · Tue, Nov 17",
+  "num": "Quiz 5 · §4.3–4.7",
   "unit": "q5",
   "title": "Quiz 5 study plan",
-  "lede": "Quiz 5 is today, Tue, Nov 17, and covers §4.3, 4.4, 4.5 and 4.7. What's assigned, where each skill is taught, and a study plan.",
+  "lede": "Quiz 5 covers §4.3, 4.4, 4.5 and 4.7. What's typically assigned, where each skill is taught, and a study plan.",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-11-17",
     "label": "Quiz 5"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>On the quiz:</strong> §4.3, §4.4, §4.5 and §4.7. §4.2, §4.8 and §4.9 are under the <strong>Final</strong> tab. The practice problems match each homework range but aren't copied from the textbook, so do some of the real assigned numbers too.</p>"
+    "html": "<p class=\"callout\"><strong>On the quiz:</strong> §4.3, §4.4, §4.5 and §4.7. §4.2, §4.8 and §4.9 are under the <strong>Final</strong> tab. Section numbers follow Stewart's <em>Calculus: Early Transcendentals</em>, 9th edition. The practice problems match each homework range but aren't copied from the textbook, so do some of the real assigned numbers too.</p>"
    },
    {
     "type": "heading",
@@ -13568,19 +13566,18 @@ export const sections: Section[] = [
  {
   "id": "m3plan",
   "slug": "midterm-3",
-  "num": "Midterm 3 · Thu, Dec 3",
+  "num": "Midterm 3 · §4.3–5.5",
   "title": "Midterm 3 study plan",
-  "lede": "Midterm 3 moved to Thu, Dec 3 (weather in LA). It most likely covers everything since Midterm 2: §4.3–4.9 and Ch. 5. A week-long plan, the sections, and a practice exam.",
+  "lede": "Midterm 3 here covers §4.3–4.9 and Ch. 5. A 10-day plan, the sections, and a practice exam. Add your own exam date for a countdown.",
   "unit": "m3",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-12-03",
     "label": "Midterm 3"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Today:</strong> Midterm 3. Last review: <a href=\"/quiz-6/\">Quiz 6, solved step by step</a>, then the 8 things to memorize at the bottom.</p><p class=\"callout\"><strong>Check the coverage in class.</strong> The syllabus said Dec 1; it moved to Thu, Dec 3 because of the weather. This plan assumes it covers §4.3–4.9 and §5.1–5.5 (everything after Midterm 2; §4.2 was read-only and §4.6 is skipped). If the review day says otherwise, drop what isn't on it.</p>"
+    "html": "<p class=\"callout\"><strong>Check your own coverage.</strong> This plan assumes the exam covers §4.3–4.9 and §5.1–5.5 (§4.2 is read-only here and §4.6 is skipped). If your course's review sheet says otherwise, drop what isn't on it.</p><p class=\"callout\"><strong>Last review before the exam:</strong> <a href=\"/quiz-6/\">the Ch. 5 practice set, solved step by step</a>, then the 8 things to memorize at the bottom.</p>"
    },
    {
     "type": "heading",
@@ -13603,17 +13600,17 @@ export const sections: Section[] = [
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Quiz 6, solved</a></strong>: 6 problems with the answer key, step by step.</p>"
+      "html": "<span class=\"tag\">Then test yourself</span><p><strong><a href=\"/midterm-3-practice/\">Midterm 3 practice exam</a></strong>: 14 problems, 62 points, live score.<p><strong><a href=\"/quiz-6/\">Ch. 5 practice set, solved</a></strong>: 6 problems with answers, step by step.</p>"
      }
     ]
    },
    {
     "type": "heading",
-    "text": "Day by day to Dec 3"
+    "text": "A 10-day plan"
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Tue Nov 24 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Wed Nov 25 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Thu Nov 26 (Thanksgiving) · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Fri Nov 27 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Sat Nov 28 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Sun Nov 29 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Mon Nov 30 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Tue Dec 1 · Ch. 5, again.</strong> The midterm moved, so use today: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish Quiz 6.</li><li><strong>Wed Dec 2 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Thu Dec 3 · Midterm 3 (today).</strong> Morning: redo <a href=\"/quiz-6/\">Quiz 6</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">Quiz 6 (take-home) is due with the midterm. Its problems are the same skills, so it doubles as practice.</p>"
+    "html": "<ol class=\"steps\"><li><strong>Day 1 · warm-up.</strong> Do the 16 <a href=\"/warmup/\">algebra &amp; trig warm-up</a> problems. They are inside every Ch. 4–5 problem.</li><li><strong>Day 2 · <a href=\"/4-3/\">4.3</a>, <a href=\"/4-4/\">4.4</a>, <a href=\"/4-5/\">4.5</a>.</strong> Redo every problem you didn't tick on Quiz 5. Sign maps until they are automatic.</li><li><strong>Day 3 · <a href=\"/4-7/\">4.7</a>, <a href=\"/4-8/\">4.8</a>, <a href=\"/4-9/\">4.9</a>.</strong> Light day: 1–2 hours.</li><li><strong>Day 4 · <a href=\"/5-1/\">5.1</a>, <a href=\"/5-2/\">5.2</a>, <a href=\"/5-3/\">5.3</a>.</strong> Riemann sums by hand, the limit-of-sums integral, both parts of the FTC.</li><li><strong>Day 5 · <a href=\"/5-4/\">5.4</a>, <a href=\"/5-5/\">5.5</a>.</strong> Substitution is the biggest skill: do all 9 problems in 5.5.</li><li><strong>Day 6 · <a href=\"/midterm-3-practice/\">practice exam</a>.</strong> 2 hours, timed, closed notes. Grade it, then redo every miss with the debugger.</li><li><strong>Day 7 · review.</strong> Read the <a href=\"/cheat-sheet/#quiz-5\">Quiz 5</a> and <a href=\"/cheat-sheet/#later\">Midterm 3 &amp; final</a> cheat sheets, do the <a href=\"/quick-quiz/\">quick quiz</a> on Midterm 3, redo anything still shaky.</li><li><strong>Day 8 · Ch. 5, again.</strong> Buffer day: redo <a href=\"/5-3/\">5.3</a> and <a href=\"/5-5/\">5.5</a> (FTC and substitution) and finish the Ch. 5 practice set.</li><li><strong>Day 9 · <a href=\"/midterm-3-practice/\">practice exam</a> again.</strong> Timed, closed notes. Redo every miss, read the cheat sheets once more. Sleep early.</li><li><strong>Day 10 · exam day.</strong> Morning: redo the <a href=\"/quiz-6/\">Ch. 5 practice set</a> on paper and check it against the key (30 min). 15 minutes before: the 8 things to memorize below.</li></ol><p class=\"note\">The <a href=\"/quiz-6/\">Ch. 5 practice set</a> uses the same skills, so it doubles as practice.</p>"
    },
    {
     "type": "heading",
@@ -13668,7 +13665,7 @@ export const sections: Section[] = [
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>On Midterm 3 (Thu, Dec 3) and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>"
+    "html": "<p class=\"callout\"><strong>On the Ch. 4–5 exam and the final.</strong> See the <a href=\"/midterm-3/\">Midterm 3 plan</a> for where this fits.</p>"
    },
    {
     "type": "prose",
@@ -18093,14 +18090,14 @@ export const sections: Section[] = [
  {
   "id": "q6",
   "slug": "quiz-6",
-  "num": "Quiz 6 · answer key",
-  "title": "Quiz 6, solved step by step",
-  "lede": "The take-home Quiz 6 with the answer key: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it's your last review before the exam.",
+  "num": "Practice set · Ch. 5",
+  "title": "Ch. 5 practice set, solved step by step",
+  "lede": "Six problems with answers: Newton's method, antiderivatives, FTC, substitution and a limit of Riemann sums. All Midterm 3 skills, so it makes a good last review before that exam.",
   "unit": "m3",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>Midterm 3 is today.</strong> Cover each answer and redo the problem on paper (about 30 minutes for all 6). Then open <strong>Full solution</strong> to check. If you miss one, use <strong>Step through it like a debugger</strong> to find the exact line where it went wrong.</p>"
+    "html": "<p class=\"callout\"><strong>Last review before an exam?</strong> Cover each answer and redo the problem on paper (about 30 minutes for all 6). Then open <strong>Full solution</strong> to check. If you miss one, use <strong>Step through it like a debugger</strong> to find the exact line where it went wrong.</p>"
    },
    {
     "type": "heading",
@@ -18459,42 +18456,41 @@ export const sections: Section[] = [
  {
   "id": "fplan",
   "slug": "final",
-  "num": "Final · Tue, Dec 8",
+  "num": "Final · cumulative",
   "unit": "later",
   "title": "Final exam plan",
-  "lede": "Tue, Dec 8, 2:25–4:25 pm. Comprehensive: everything from Ch. 1 review through §5.5, closed book, no calculator. A checklist of every section and a day-by-day plan.",
+  "lede": "A comprehensive final: everything from Ch. 1 review through §5.5, assumed closed book with no calculator. A checklist of every section, a timed mock final and a 5-day plan. Add your exam date for a countdown.",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-12-08",
     "label": "Final exam"
    },
    {
     "type": "heading",
-    "text": "What the syllabus says"
+    "text": "What this plan assumes"
    },
    {
     "type": "rules",
     "items": [
      {
       "key": true,
-      "html": "<span class=\"tag\">Final · Tue Dec 8, 2:25–4:25 pm</span><p><strong>Comprehensive</strong> (Ch. 2–5), 2 hours, closed book and notes, <strong>no calculator</strong>.</p>"
+      "html": "<span class=\"tag\">Final</span><p><strong>Comprehensive</strong> (Ch. 2–5), 2 hours, closed book and notes, <strong>no calculator</strong>.</p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Midterm 3 · Thu Dec 3</span><p>Most likely the rest of Ch. 4 and Ch. 5 (whatever is covered after Midterm 2). A review is held the class before each exam.</p>"
+      "html": "<span class=\"tag\">Midterm 3</span><p>The rest of Ch. 4 and Ch. 5 (whatever is covered after Midterm 2).</p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Grade = the better of two</span><p>Quizzes 10% (lowest dropped) + midterms 50% + final 40%, <strong>or the final alone</strong>, whichever is higher.</p>"
+      "html": "<span class=\"tag\">Your grade</span><p>Every course weights quizzes, midterms and the final differently. Type your syllabus's weights into the <a href=\"/grades/\">grade calculator</a> to see what you need.</p>"
      },
      {
       "key": true,
-      "html": "<span class=\"tag\">Scale</span><p>A 90% · B 80% · C 70% · D 60%</p>"
+      "html": "<span class=\"tag\">Typical scale</span><p>A 90% · B 80% · C 70% · D 60%</p>"
      },
      {
       "key": false,
-      "html": "<span class=\"tag\">Skipped sections</span><p>§3.7, §3.8 and §4.6 aren't taught, so they won't be tested.</p>"
+      "html": "<span class=\"tag\">Skipped sections</span><p>§3.7, §3.8 and §4.6 aren't covered on this site. Check whether your course includes them.</p>"
      }
     ]
    },
@@ -18505,16 +18501,16 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\">The final-only rule is your safety net: <strong>score 80% on the final and you get at least a B. Score 90% and you get an A</strong>, no matter what happened earlier. Whatever happened on the midterms, the final can still decide your grade.</p><p>Put your real scores into the <a href=\"/grades/\">grade calculator</a> to see exactly what you need on each remaining exam. Sign in and it saves to your account.</p>"
+    "html": "<p class=\"callout\">The final usually carries the most weight, so a strong final can make up for a weak midterm. Some courses even let the final alone replace your grade if it's higher: turn that on in the calculator if yours does.</p><p>Put your real scores into the <a href=\"/grades/\">grade calculator</a> to see exactly what you need on each remaining exam. Sign in and it saves to your account.</p>"
    },
    {
     "type": "heading",
-    "text": "Day by day to Dec 8",
+    "text": "A 5-day plan",
     "id": "plan"
    },
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li><strong>Fri Dec 4 · redo Midterm 3:</strong> work the <a href=\"/midterm-3-solved/\">real Midterm 3</a> again on paper, then open the walkthrough for every part you missed. Redo those parts once more before bed. Midterm 3 topics are a big part of the final.</li><li><strong>Fri Dec 4 (evening) · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Sat Dec 5 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Sat Dec 5 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Sun Dec 6 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Sun Dec 6 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Mon Dec 7 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Tue Dec 8 · final, 2:25 pm.</strong> Do the problems you are sure of first, then come back.</li></ol>"
+    "html": "<ol class=\"steps\"><li><strong>Day 1 · redo Midterm 3:</strong> work the <a href=\"/midterm-3-solved/\">sample Midterm 3</a> again on paper, then open the walkthrough for every part you missed. Redo those parts once more before bed. Midterm 3 topics are a big part of the final.</li><li><strong>Day 1 (evening) · Midterm 1 material, part 1:</strong> <a href=\"/2-1/\">§2.1</a>, <a href=\"/2-2/\">§2.2</a>, <a href=\"/2-3/\">§2.3</a>, <a href=\"/2-4/\">§2.4</a>. Limits by factoring, conjugates and combining fractions.</li><li><strong>Day 2 · Midterm 1 material, part 2:</strong> <a href=\"/2-5/\">§2.5</a>, <a href=\"/2-6/\">§2.6</a>, <a href=\"/2-7/\">§2.7</a>, then <a href=\"/2-8/\">§2.8</a>. Continuity, IVT, limits at infinity, the limit definition of the derivative.</li><li><strong>Day 2 (afternoon) · derivative rules:</strong> <a href=\"/crash-course/\">crash course</a> lessons 1–6 (§2.8–3.6). Every rule once, fast.</li><li><strong>Day 3 (morning) · applications of derivatives:</strong> crash course lessons 7–10 (<a href=\"/3-9/\">related rates</a>, <a href=\"/4-1/\">max/min</a>, <a href=\"/3-10/\">linear approximation</a>, <a href=\"/3-11/\">hyperbolic</a>), then the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>.</li><li><strong>Day 3 (afternoon) · <a href=\"/final-practice/\">practice final</a>:</strong> 2 hours, timed, closed notes. Grade it with the score bar.</li><li><strong>Day 4 · fix and review:</strong> redo every miss with the debugger, read all four groups of the <a href=\"/cheat-sheet/\">cheat sheet</a>, do the <a href=\"/quick-quiz/\">quick quiz</a> with <em>Everything</em> on. Sleep early.</li><li><strong>Day 5 · exam day.</strong> Do the problems you are sure of first, then come back.</li></ol>"
    },
    {
     "type": "heading",
@@ -18555,16 +18551,16 @@ export const sections: Section[] = [
     ]
    },
    {
-     "type": "heading",
-     "text": "Timed mock final",
-     "id": "mock-final"
+    "type": "heading",
+    "text": "Timed mock final",
+    "id": "mock-final"
    },
    {
-     "type": "prose",
-     "html": "<p>Fresh problems from every chapter each time, weighted toward Ch. 4 and 5. Set a timer, work on paper with no calculator, then check. Missed sections are linked at the end. Want more of one kind? Use the <a href=\"/generate/\">problem generator</a>.</p>"
+    "type": "prose",
+    "html": "<p>Fresh problems from every chapter each time, weighted toward Ch. 4 and 5. Set a timer, work on paper with no calculator, then check. Missed sections are linked at the end. Want more of one kind? Use the <a href=\"/generate/\">problem generator</a>.</p>"
    },
    {
-     "type": "mock"
+    "type": "mock"
    },
    {
     "type": "heading",
@@ -18592,14 +18588,14 @@ export const sections: Section[] = [
  {
   "id": "m3s",
   "slug": "midterm-3-solved",
-  "num": "Midterm 3 · solved",
-  "title": "Midterm 3, solved step by step",
-  "lede": "The real Midterm 3 (Dec 3): 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is on the final too.",
+  "num": "Midterm 3 · sample, solved",
+  "title": "Sample Midterm 3, solved step by step",
+  "lede": "A full Ch. 4–5 exam: 14 parts, 4 points each, 56 points. Every problem worked out in detail. Redo it before the final: all of it is fair game there too.",
   "unit": "later",
   "blocks": [
    {
     "type": "prose",
-    "html": "<ol class=\"steps\"><li>Redo the whole exam on paper first, without looking: about 1 hour 45 minutes.</li><li>Check each part with <strong>Full solution</strong> and tick <strong>I can do this</strong> when you got it fully right. The score bar adds up your points out of 56.</li><li>For every miss, open the <strong>Step-by-step walkthrough</strong> or <strong>Step through it like a debugger</strong> to find the exact step, then redo that part the next day.</li></ol><p class=\"callout\"><strong>Why this matters for the final:</strong> the final is comprehensive, and if your final exam percentage is higher than your weighted grade, the final alone counts. A strong final can make up for any midterm.</p>"
+    "html": "<ol class=\"steps\"><li>Redo the whole exam on paper first, without looking: about 1 hour 45 minutes.</li><li>Check each part with <strong>Full solution</strong> and tick <strong>I can do this</strong> when you got it fully right. The score bar adds up your points out of 56.</li><li>For every miss, open the <strong>Step-by-step walkthrough</strong> or <strong>Step through it like a debugger</strong> to find the exact step, then redo that part the next day.</li></ol><p class=\"callout\"><strong>Why this matters for the final:</strong> the final is comprehensive, so every skill here comes back. A strong final can make up for a weak midterm.</p>"
    },
    {
     "type": "examscore",
@@ -22160,7 +22156,7 @@ export const sections: Section[] = [
   "num": "§4.2",
   "unit": "later",
   "title": "The Mean Value Theorem",
-  "lede": "Rolle's Theorem and the MVT. Read-only: your instructor says it won't be on the test.",
+  "lede": "Rolle's Theorem and the Mean Value Theorem: the ideas and the statements. Read-only for now: no practice set yet.",
   "blocks": [
    {
     "type": "prose",
@@ -23423,11 +23419,11 @@ export const sections: Section[] = [
   "slug": "quiz-review",
   "num": "Midterm 2 · from Quiz 3 + 4",
   "title": "Quiz 3 & 4 review",
-  "lede": "Every Quiz 3 and Quiz 4 problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid. Midterm 2 is built from these.",
+  "lede": "Every Quiz 3 and Quiz 4 problem with the correct answer, a line-by-line walkthrough, and the mistake to avoid.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>Every problem from <strong>Quiz 3</strong> (§3.1–3.6) and <strong>Quiz 4</strong> (§3.6–4.1), solved correctly. Your professor said Midterm 2 comes from these two quizzes, so this is the most important page to study.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>"
+    "html": "<p>Every problem from <strong>Quiz 3</strong> (§3.1–3.6) and <strong>Quiz 4</strong> (§3.6–4.1), solved correctly. Midterms are often built from earlier quizzes, so this is a good page to start with.</p>\n<ol class=\"steps\">\n<li>Cover the solution and do the problem on paper first.</li>\n<li>Open <strong>Step through it like a debugger</strong> and compare line by line. The first line that differs is what to fix.</li>\n<li>Open <strong>Common mistake</strong> to see the error people usually make on that problem.</li>\n</ol>\n<p class=\"callout\">After this page, take the <a href=\"/midterm-practice/\">Midterm 2 practice exam</a>: 52 points in 2 hours, the same style as these quizzes.</p>"
    },
    {
     "type": "heading",
@@ -25493,17 +25489,17 @@ export const sections: Section[] = [
  {
   "id": "cc",
   "slug": "crash-course",
-  "num": "Midterm 2 · start here",
+  "num": "Midterm 2 · crash course",
   "title": "Midterm 2 crash course",
   "lede": "Every section on Midterm 2, from §2.8 to §4.1, in 10 short lessons. Each lesson explains the idea, gives the recipe, and walks through examples one line at a time.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>New:</strong> Midterm 2 comes from Quiz 3 and Quiz 4. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
+    "html": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
    },
    {
     "type": "prose",
-    "html": "<p>Midterm 2 is tomorrow, so this page is the shortest path through every section on it, from §2.8 to §4.1. Each lesson gives you:</p>\n<ol class=\"steps\">\n<li><strong>The idea in plain words</strong>: what the section is actually about.</li>\n<li><strong>The recipe</strong>: the steps you follow on the exam, every time.</li>\n<li><strong>Worked examples</strong>. Click <strong>Step through it like a debugger</strong> under each one and press <strong>Step ▶</strong> (or →) one line at a time. Before each step, try to guess the next line yourself.</li>\n</ol>\n<p class=\"callout\"><strong>How to use it tonight:</strong> Part 1 is a fast refresh of §2.8–3.6 (about an hour). Part 2 teaches §3.9, §4.1, §3.10 and §3.11 from scratch (about 1½ hours), most points first. Then take the <a href=\"/midterm-2/#mock\">mock midterm</a>. Have paper next to you and write every example down as you step through it; writing it is what makes it stick.</p>"
+    "html": "<p>This page is the shortest path through every section on it, from §2.8 to §4.1. Each lesson gives you:</p>\n<ol class=\"steps\">\n<li><strong>The idea in plain words</strong>: what the section is actually about.</li>\n<li><strong>The recipe</strong>: the steps you follow on the exam, every time.</li>\n<li><strong>Worked examples</strong>. Click <strong>Step through it like a debugger</strong> under each one and press <strong>Step ▶</strong> (or →) one line at a time. Before each step, try to guess the next line yourself.</li>\n</ol>\n<p class=\"callout\"><strong>How to use it the night before:</strong> Part 1 is a fast refresh of §2.8–3.6 (about an hour). Part 2 teaches §3.9, §4.1, §3.10 and §3.11 from scratch (about 1½ hours), most points first. Then take the <a href=\"/midterm-2/#mock\">mock midterm</a>. Have paper next to you and write every example down as you step through it; writing it is what makes it stick.</p>"
    },
    {
     "type": "heading",
@@ -26813,22 +26809,21 @@ export const sections: Section[] = [
  {
   "id": "mt2",
   "slug": "midterm-2",
-  "num": "Midterm 2 · Thu, Nov 5",
+  "num": "Midterm 2 · §2.8–4.1",
   "title": "Midterm 2 study plan",
-  "lede": "Midterm 2 moved to tomorrow, Thu, Nov 5. Here's a plan for tonight, a checklist for every section, and a timed mock midterm.",
+  "lede": "Midterm 2 here covers §2.8 through §4.1. A plan for the night before, a checklist for every section, and a timed mock midterm.",
   "blocks": [
    {
     "type": "countdown",
-    "target": "2026-11-05",
     "label": "Midterm 2"
    },
    {
     "type": "prose",
-    "html": "<p class=\"callout\"><strong>New:</strong> Midterm 2 comes from Quiz 3 and Quiz 4. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
+    "html": "<p class=\"callout\"><strong>Tip:</strong> Midterm 2 often reuses Quiz 3 and Quiz 4 problems. Study the <a href=\"/quiz-review/\">Quiz 3 &amp; 4 review</a>, then take the <a href=\"/midterm-practice/\">practice exam</a> (52 points, 2 hours).</p>"
    },
    {
     "type": "heading",
-    "text": "Tonight's plan",
+    "text": "The night-before plan",
     "id": "tonight"
    },
    {
@@ -26899,7 +26894,7 @@ export const sections: Section[] = [
    },
    {
     "type": "prose",
-    "html": "<p>Midterm 1 was on Sep 29, so Midterm 2 most likely covers everything taught since then: the end of Chapter 2 through §4.1. The syllabus skips §3.7 and §3.8. If your instructor added anything after §4.1 when the date moved, check your notes from the review class.</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>The derivative as a function</span></a><a href=\"/3-1/\"><b>§3.1</b><span>Power rule, eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>Product & quotient rules</span></a><a href=\"/3-3/\"><b>§3.3</b><span>Trig derivatives & limits</span></a><a href=\"/3-4/\"><b>§3.4</b><span>Chain rule</span></a><a href=\"/3-5/\"><b>§3.5</b><span>Implicit differentiation</span></a><a href=\"/3-6/\"><b>§3.6</b><span>Logs & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>Related rates</span></a><a href=\"/3-10/\"><b>§3.10</b><span>Linear approximation</span></a><a href=\"/3-11/\"><b>§3.11</b><span>Hyperbolic functions</span></a><a href=\"/4-1/\"><b>§4.1</b><span>Max & min values</span></a></div><p class='callout'><strong>Closed book, closed notes, no calculator.</strong> You have to know every formula by heart and do the arithmetic by hand. That's what the Memorize page and the mock midterm below are for.</p>"
+    "html": "<p>Midterm 2 here covers everything after Midterm 1: the end of Chapter 2 through §4.1, skipping §3.7 and §3.8. If your course's exam covers more, check its review sheet.</p><div class=\"cover-grid\"><a href=\"/2-8/\"><b>§2.8</b><span>The derivative as a function</span></a><a href=\"/3-1/\"><b>§3.1</b><span>Power rule, eˣ</span></a><a href=\"/3-2/\"><b>§3.2</b><span>Product & quotient rules</span></a><a href=\"/3-3/\"><b>§3.3</b><span>Trig derivatives & limits</span></a><a href=\"/3-4/\"><b>§3.4</b><span>Chain rule</span></a><a href=\"/3-5/\"><b>§3.5</b><span>Implicit differentiation</span></a><a href=\"/3-6/\"><b>§3.6</b><span>Logs & inverse trig</span></a><a href=\"/3-9/\"><b>§3.9</b><span>Related rates</span></a><a href=\"/3-10/\"><b>§3.10</b><span>Linear approximation</span></a><a href=\"/3-11/\"><b>§3.11</b><span>Hyperbolic functions</span></a><a href=\"/4-1/\"><b>§4.1</b><span>Max & min values</span></a></div><p class='callout'><strong>Closed book, closed notes, no calculator.</strong> You have to know every formula by heart and do the arithmetic by hand. That's what the Memorize page and the mock midterm below are for.</p>"
    },
    {
     "type": "heading",
@@ -26970,11 +26965,11 @@ export const sections: Section[] = [
   "slug": "grades",
   "num": "Grades",
   "title": "Grade calculator",
-  "lede": "Enter your scores to see your grade so far, and what you need on the rest for an A or B.",
+  "lede": "Enter your course's weights and your scores to see your grade so far, and what you need on the rest for an A or B.",
   "blocks": [
    {
     "type": "prose",
-    "html": "<p>This uses the grading rules from the Math 190 syllabus (Martinez, Fall 2026):</p>\n<ul class=\"steps\"><li><strong>Quizzes 10%</strong> (lowest quiz dropped), <strong>midterms 50%</strong> (three tests), <strong>final 40%</strong>,</li><li><strong>or the final exam alone</strong>, whichever is better,</li><li>A 90%+, B 80%+, C 70%+, D 60%+. No curve.</li></ul>\n<p class=\"callout\">The “final alone” rule is your safety net: <strong>90% on the comprehensive final is an A</strong>, and 80% is a B, no matter how the midterms went.</p>"
+    "html": "<p>Type in your course's grading rules from your syllabus (the weights for quizzes, midterms and the final, and whether the lowest quiz is dropped), then your scores. You'll see your grade so far and what you need on the rest for an A or a B.</p>\n<p class=\"callout\">Some courses let a strong final replace your whole grade. If yours does, tick <strong>The final alone can replace the course grade</strong>.</p>"
    },
    {
     "type": "gradecalc"
@@ -30054,8 +30049,8 @@ export const sections: Section[] = [
   "id": "studio",
   "slug": "studio",
   "num": "Visual + Audio",
-  "title": "Final & Integrals Video Studio",
-  "lede": "Interactive step-by-step animated graphs, spoken audio walkthroughs, and verified YouTube references in exact study order: §5.1–§5.5, Quiz 5, Quiz 6, Midterm 3, and the Practice Final.",
+  "title": "Integrals and exam review studio",
+  "lede": "Animated step-by-step graphs, spoken audio walkthroughs and an embedded video for every problem, in study order: §5.1–5.5, the Quiz 5 practice, the Ch. 5 practice set, Midterm 3 and the practice final.",
   "unit": "later",
   "blocks": [
    {

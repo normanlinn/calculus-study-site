@@ -6,7 +6,7 @@ import Quiz from "./Quiz";
 import Flashcards from "./Flashcards";
 import SheetCards from "./SheetCards";
 import { LazyChecker, LazyGenerator, LazyGrades, LazyInvTrig, LazyMock, LazyStudio, LazyUnitCircle } from "./GenerateTools";
-import Countdown from "./Countdown";
+import MyExams from "./MyExams";
 import Reveal, { Stagger } from "./Reveal";
 import ExamScore from "./ExamScore";
 
@@ -60,7 +60,7 @@ function BlockView({ b }: { b: Block }) {
     case "checker":
       return <LazyChecker />;
     case "countdown":
-      return <Countdown target={b.target} label={b.label} />;
+      return <MyExams suggest={b.label} />;
     case "mock":
       return <LazyMock />;
     case "gradecalc":

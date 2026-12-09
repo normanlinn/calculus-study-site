@@ -3,7 +3,7 @@ import type { Unit } from "./types";
 
 /** Short labels for the top bar, in reading order. */
 const SHORT: Record<string, string> = {
-  "practice-quiz": "Practice quiz",
+  "practice-quiz": "Derivatives practice",
   "2-8": "2.8",
   "3-1": "3.1",
   "3-2": "3.2",
@@ -29,8 +29,8 @@ const SHORT: Record<string, string> = {
   "2-7": "2.7",
   "midterm-3": "Midterm 3 plan",
   "midterm-3-practice": "Practice exam",
-  "quiz-6": "Quiz 6",
-  "midterm-3-solved": "Midterm 3 solved",
+  "quiz-6": "Ch. 5 practice",
+  "midterm-3-solved": "Sample Midterm 3",
   "final-practice": "Practice final",
   "5-1": "5.1",
   "5-2": "5.2",
@@ -57,12 +57,13 @@ const SHORT: Record<string, string> = {
   "studio": "Video studio",
 };
 
-export const UNITS: { id: Unit; label: string; long: string; date: string | null }[] = [
-  { id: "m3", label: "Midterm 3", long: "Midterm 3 · §4.3–5.5", date: "2026-12-03" },
-  { id: "later", label: "Final", long: "Final · everything, Ch. 1–5", date: "2026-12-08" },
-  { id: "q5", label: "Q5", long: "Quiz 5 · §4.3, 4.4, 4.5, 4.7", date: "2026-11-17" },
-  { id: "q4", label: "Q4", long: "Quiz 4 · §3.6–4.1", date: "2026-10-27" },
-  { id: "q3", label: "Q3", long: "Quiz 3 · §2.8–3.5", date: null },
+/** Topic groups, in the order a Calculus I course usually meets them. Exam dates are the visitor's own (see lib/exams.ts). */
+export const UNITS: { id: Unit; label: string; long: string }[] = [
+  { id: "q3", label: "Rules", long: "Derivative rules · §2.8–3.5" },
+  { id: "q4", label: "Applications", long: "Logs, related rates, max/min · §3.6–4.1" },
+  { id: "q5", label: "Graphs", long: "Graphs, l'Hospital, optimization · §4.3–4.7" },
+  { id: "m3", label: "Integrals", long: "Antiderivatives and integrals · §4.8–5.5" },
+  { id: "later", label: "Everything", long: "Cumulative review · Ch. 2–5" },
 ];
 export const LATEST_UNIT: Unit = "later";
 

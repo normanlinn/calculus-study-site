@@ -16,7 +16,8 @@ function Burst() {
   );
 }
 import type { Problem as P } from "@/content/types";
-import { YOUTUBE_REFS } from "@/content/youtube";
+import { YOUTUBE_REFS, type YouTubeRef } from "@/content/youtube";
+import YouTubePlayer from "./YouTubePlayer";
 import { setDone, useDone } from "@/lib/progress";
 import DebugStepper from "./DebugStepper";
 
@@ -129,22 +130,32 @@ export default function Problem({ p }: { p: P }) {
       <div className="reveals">
         {p.debug && <DebugToggle lines={p.debug} />}
         {p.reveals.map((r, i) => <Disclosure key={i} label={r.label} html={r.html} />)}
-        {YOUTUBE_REFS[p.id] && (
-          <a
-            href={YOUTUBE_REFS[p.id].url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="reveal-btn yt-ref-btn"
-            title={`${YOUTUBE_REFS[p.id].title} — ${YOUTUBE_REFS[p.id].channel} (${YOUTUBE_REFS[p.id].duration})`}
-          >
-            <span aria-hidden>▶</span>
-            <span>
-              YouTube ({YOUTUBE_REFS[p.id].match}): {YOUTUBE_REFS[p.id].channel}
-              {YOUTUBE_REFS[p.id].duration ? ` · ${YOUTUBE_REFS[p.id].duration}` : ""} ↗
-            </span>
-          </a>
-        )}
+        {YOUTUBE_REFS[p.id] && <VideoToggle video={YOUTUBE_REFS[p.id]} />}
       </div>
     </motion.div>
+  );
+}
+
+/** "Watch a video" opens an embedded player under the problem, so nobody has to leave the page. */
+function VideoToggle({ video }: { video: YouTubeRef }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="video-toggle">
+      <button type="button" className={"reveal-btn yt-ref-btn" + (open ? " open" : "")} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+        <span aria-hidden>{open ? "▾" : "▶"}</span>
+        <span>
+          {open ? "Hide video" : "Watch a video"}: {video.channel}
+          {video.duration ? ` · ${video.duration}` : ""}
+          {video.match === "Exact" ? " · same problem" : ""}
+        </span>
+      </button>
+      <AnimatePresence initial={false}>
+        {open && (
+          <motion.div className="video-drawer" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}>
+            <YouTubePlayer video={video} autoStart />
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
   );
 }

@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 .next/
 out/
 next-env.d.ts
@@ -7,3 +7,4 @@ next-env.d.ts
 public/version.json
 __pycache__/
 *.pyc
+.tex_cache/

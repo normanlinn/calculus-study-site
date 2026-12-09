@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+
 import hashlib
 import re
 from pathlib import Path
@@ -40,7 +42,8 @@ C_BAD = "#ff8a80"
 FONT_DISPLAY = "Avenir Next"
 FONT_MONO = "Menlo"
 
-TEX_CACHE = Path("/Users/zawlinnaing/.gemini/antigravity/scratch/manim_build/tex_cache")
+# Rendered TeX snippets are cached next to this script (override with TEX_CACHE=/some/dir).
+TEX_CACHE = Path(os.environ.get("TEX_CACHE", Path(__file__).resolve().parent / ".tex_cache"))
 TEX_CACHE.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams["mathtext.fontset"] = "cm"

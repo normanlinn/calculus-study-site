@@ -205,7 +205,7 @@ export default function Nav() {
       <motion.div className="scrollbar" style={{ scaleX }} aria-hidden />
       <header className="topbar topbar-animated" ref={navWrapRef}>
         <div className="topbar-inner">
-          <Link href="/" className="brand" aria-label="Derivatives Field Guide home">
+          <Link href="/" className="brand" aria-label="Calculus Field Guide home">
             <motion.span
               className="brand-mark brand-mark-fx"
               whileHover={{ scale: 1.08, rotate: -4 }}
@@ -232,7 +232,7 @@ export default function Nav() {
             <Link
               href="/studio/"
               className={"navlink nav-studio-link" + (isStudio ? " active" : "")}
-              title="Visual + Audio Video Studio (§5.1–§5.5, Quiz 5 & 6, Midterm 3, Final)"
+              title="Video and audio studio: integrals and exam review"
               aria-current={isStudio ? "page" : undefined}
             >
               {isStudio && <motion.span layoutId="nav-pill" className="pill" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}

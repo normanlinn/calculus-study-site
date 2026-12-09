@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import type { Unit } from "@/content/types";
 import { LATEST_UNIT } from "@/content/nav";
 
-// The Quiz 5 / 4 / 3 choice in the nav, shared with pages that filter by unit.
+// The topic-group choice, shared between pages that filter by unit (quick quiz, flashcards).
 const KEY = "deriv-guide-unit";
 const EVENT = "deriv-guide-unit";
 

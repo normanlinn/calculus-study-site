@@ -6,7 +6,9 @@ export const GRADES_KEY = "deriv-guide-grades";
 
 export interface Score { got: string; out: string }
 /** `extra` is extra credit in percentage points added to the final course grade (as typed, may be ""). */
-export interface GradeState { quizzes: Score[]; mids: Score[]; fin: Score; future: number; extra: string }
+/** The course's grading rules, typed in by the visitor (percent weights as strings, as typed). */
+export interface GradeRules { quizW: string; midW: string; finW: string; dropLowest: boolean; finalAlone: boolean }
+export interface GradeState { quizzes: Score[]; mids: Score[]; fin: Score; future: number; extra: string; rules?: GradeRules }
 /** What is stored: the scores plus when they were last changed (ms), so the newer copy wins when syncing. */
 export type StoredGrades = Partial<GradeState> & { at?: number };
 

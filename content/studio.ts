@@ -50,8 +50,8 @@ export const STUDIO_TABS: StudioTab[] = [
   { id: "5-4", label: "4. §5.4 Net Change", slug: "5-4" },
   { id: "5-5", label: "5. §5.5 u-Sub", slug: "5-5" },
   { id: "quiz5", label: "6. Quiz 5", slug: "quiz-5-practice" },
-  { id: "quiz6", label: "7. Quiz 6", slug: "quiz-6" },
-  { id: "mt3s", label: "8. Midterm 3 Solved", slug: "midterm-3-solved" },
+  { id: "quiz6", label: "7. Ch. 5 practice set", slug: "quiz-6" },
+  { id: "mt3s", label: "8. Sample Midterm 3", slug: "midterm-3-solved" },
   { id: "mt3p", label: "9. Midterm 3 Practice", slug: "midterm-3-practice" },
   { id: "final", label: "10. Practice Final", slug: "final-practice" }
 ];
@@ -495,7 +495,7 @@ export const STUDIO_PROBLEMS: StudioProblem[] = [
     ]
   },
 
-  // 7. Quiz 6 Solved (§4.8, 4.9, 5.2, 5.3, 5.5) (6)
+  // 7. Ch. 5 practice set (§4.8, 4.9, 5.2, 5.3, 5.5) (6)
   {
     id: "q6-1", tab: "quiz6", topic: "§4.8 Newton's Method",
     question: "1. Use Newton's method to find x₃ (as a fraction) for ³√2 starting at x₁ = 1 using f(x) = x³ − 2.",
@@ -559,7 +559,7 @@ export const STUDIO_PROBLEMS: StudioProblem[] = [
       { title: "Take limit as n → ∞", math: "= 4 − (8/6)(2) = 4 − 8/3 = 4/3", say: "As n goes to infinity, 8 sixths times 2 becomes 8 thirds. 4 minus 8 thirds equals 4 thirds." }
     ]
   },
-  // 8. Midterm 3 Solved (15)
+  // 8. Sample Midterm 3 (15)
   {
     id: "mt3-1a", tab: "mt3s", topic: "§4.3 Increasing / Decreasing",
     question: "1a. For f(x) = x e^(−x): find the intervals on which f is increasing or decreasing.",

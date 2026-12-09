@@ -1,4 +1,6 @@
-// Auto-generated verified YouTube video references for every problem.
+// The YouTube video matched to each practice problem, keyed by problem id.
+// match: "Exact" = the video works this same problem; "Similar" = same skill, different numbers.
+// Every video was checked to be live and embeddable on Dec 8, 2026.
 export interface YouTubeRef {
   url: string;
   title: string;
@@ -255,14 +257,14 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p23-1": {
     "url": "https://www.youtube.com/watch?v=AIj0iudoVP0",
-    "title": "Calculus Help: Find the limits: lim (x\u2192-3)\u2061 (x^2+3x)/(x^2-x-12), lim (x\u2192-2)\u2061 (x^2-x-6)/(3x^2+5x-2)",
+    "title": "Calculus Help: Find the limits: lim (x→-3)⁡ (x^2+3x)/(x^2-x-12), lim (x→-2)⁡ (x^2-x-6)/(3x^2+5x-2)",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "3:22",
     "match": "Similar"
   },
   "p23-2": {
     "url": "https://www.youtube.com/watch?v=U-ygW6G9L_w",
-    "title": "Calculus Help: Find the limits: lim (x\u21923)\u2061 (x^2-3^2)/(x^2-x-6) - Techniques of Factorization",
+    "title": "Calculus Help: Find the limits: lim (x→3)⁡ (x^2-3^2)/(x^2-x-6) - Techniques of Factorization",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "2:03",
     "match": "Similar"
@@ -360,7 +362,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p25-6": {
     "url": "https://www.youtube.com/watch?v=qNuZjoxFpCI",
-    "title": "Evaluate the limit as x approaches pi/2 for (1- sin x)/(1+ cos(2x)). l\u2019Hopital\u2019s Rule",
+    "title": "Evaluate the limit as x approaches pi/2 for (1- sin x)/(1+ cos(2x)). l’Hopital’s Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "3:24",
     "match": "Exact"
@@ -401,10 +403,10 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "match": "Similar"
   },
   "p26-6": {
-    "url": "https://www.youtube.com/watch?v=nrVpBz4zep0",
-    "title": "Derivatives of inverse trigonometric functions sin-1(2x), cos-1 (x^2), tan-1 (x/2) sec-1 (1+x^2)",
-    "channel": "The Organic Chemistry Tutor",
-    "duration": "11:52",
+    "url": "https://www.youtube.com/watch?v=j9pYZ5ZMQ8Q",
+    "title": "Limits at Infinity Involving Arctangent",
+    "channel": "Andrew Misseldine",
+    "duration": "7:36",
     "match": "Similar"
   },
   "p27-1": {
@@ -878,7 +880,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p35-7": {
     "url": "https://www.youtube.com/watch?v=rXjglUUn_O4",
-    "title": "Find f\u2019(1) + x^2[f(x)]^3 = 10 when f(1) = 2. Implicit Differentiation",
+    "title": "Find f’(1) + x^2[f(x)]^3 = 10 when f(1) = 2. Implicit Differentiation",
     "channel": "Ms Shaws Math Class",
     "duration": "4:01",
     "match": "Exact"
@@ -1067,7 +1069,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p36-15": {
     "url": "https://www.youtube.com/watch?v=zJDdrdqdxMs",
-    "title": "Derivatives of Logarithmic Functions Explained Visually | Differentiate ln(x) and log\u2090(x)",
+    "title": "Derivatives of Logarithmic Functions Explained Visually | Differentiate ln(x) and logₐ(x)",
     "channel": "Web School",
     "duration": "4:41",
     "match": "Similar"
@@ -1081,7 +1083,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p36-19": {
     "url": "https://www.youtube.com/watch?v=zJDdrdqdxMs",
-    "title": "Derivatives of Logarithmic Functions Explained Visually | Differentiate ln(x) and log\u2090(x)",
+    "title": "Derivatives of Logarithmic Functions Explained Visually | Differentiate ln(x) and logₐ(x)",
     "channel": "Web School",
     "duration": "4:41",
     "match": "Similar"
@@ -1161,7 +1163,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "title": "Calculus 1, Section 3.9, problems 3, 7, 13, 17 from Stewart Calculus, 9th Edition",
     "channel": "Jonathan Segal",
     "duration": "13:49",
-    "match": "Exact"
+    "match": "Similar"
   },
   "p39-3": {
     "url": "https://www.youtube.com/watch?v=w9S844OstqU",
@@ -1189,7 +1191,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "title": "Calculus 1, Section 3.9, problems 3, 7, 13, 17 from Stewart Calculus, 9th Edition",
     "channel": "Jonathan Segal",
     "duration": "13:49",
-    "match": "Exact"
+    "match": "Similar"
   },
   "p39-13": {
     "url": "https://www.youtube.com/watch?v=_sbq6yZ9Kt8",
@@ -1276,10 +1278,10 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "match": "Exact"
   },
   "p310-7": {
-    "url": "https://www.youtube.com/watch?v=_niP0JaOgHY",
-    "title": "Derivatives of Trigonometric Functions - Product Rule Quotient & Chain Rule - Calculus Tutorial",
+    "url": "https://www.youtube.com/watch?v=FIbpibkywmk",
+    "title": "Linear Approximation, Differentials, Tangent Line, Linearization, f(x), dy, dx - Calculus",
     "channel": "The Organic Chemistry Tutor",
-    "duration": "35:01",
+    "duration": "54:42",
     "match": "Similar"
   },
   "p310-11": {
@@ -1364,7 +1366,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "title": "Calculus 1, Section 3.11, Problems 35-41 from the Stewart Calculus, 9th Edition",
     "channel": "Jonathan Segal",
     "duration": "27:39",
-    "match": "Exact"
+    "match": "Similar"
   },
   "p311-3": {
     "url": "https://www.youtube.com/watch?v=HTepyOm20fQ",
@@ -1556,11 +1558,11 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "match": "Exact"
   },
   "p41-55": {
-    "url": "https://www.youtube.com/watch?v=RRwww98FT1Q",
-    "title": "Find the absolute maximum and minimum values of the function f(x)=3x^4 - 4x^3 - 12x^2 + 1 on [-2,3]",
-    "channel": "4G Silver Academy \u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
-    "duration": "14:10",
-    "match": "Exact"
+    "url": "https://www.youtube.com/watch?v=3wrXDw5ETh4",
+    "title": "Finding Absolute Maximum and Minimum Values - Absolute Extrema",
+    "channel": "The Organic Chemistry Tutor",
+    "duration": "17:16",
+    "match": "Similar"
   },
   "p41-57": {
     "url": "https://www.youtube.com/watch?v=3LQwOQClBUo",
@@ -1704,7 +1706,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p44-3": {
     "url": "https://www.youtube.com/watch?v=x_ycxFrZ_vE",
-    "title": "Find the limit as x approaches 0^+ for (x - sin x)/x^3. l\u2019Hopital\u2019s Rule",
+    "title": "Find the limit as x approaches 0^+ for (x - sin x)/x^3. l’Hopital’s Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "2:28",
     "match": "Exact"
@@ -1732,7 +1734,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p44-7": {
     "url": "https://www.youtube.com/watch?v=J5mJN-Gswzk",
-    "title": "Limit of 1/x-1/(e^x-1) as x goes to 0+ (L'H\u00f4pital's Rule)",
+    "title": "Limit of 1/x-1/(e^x-1) as x goes to 0+ (L'Hôpital's Rule)",
     "channel": "blackpenredpen",
     "duration": "4:38",
     "match": "Similar"
@@ -1847,7 +1849,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "title": "Find the points on straight lines 2x+3y=6 which is closest to the origin",
     "channel": "+2 mathematics lessons",
     "duration": "9:06",
-    "match": "Exact"
+    "match": "Similar"
   },
   "p47-7": {
     "url": "https://www.youtube.com/watch?v=-cnt9Q0Rqn4",
@@ -1970,7 +1972,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p49-6": {
     "url": "https://www.youtube.com/watch?v=4crgzIfWMl4",
-    "title": "Find Antiderivative f given second derivative f\u201d = x^6 - 4x^4 + x +1.",
+    "title": "Find Antiderivative f given second derivative f” = x^6 - 4x^4 + x +1.",
     "channel": "Ms Shaws Math Class",
     "duration": "3:38",
     "match": "Similar"
@@ -2096,14 +2098,14 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p53-3": {
     "url": "https://www.youtube.com/watch?v=BAA_hBAPbfo",
-    "title": "d/dx \u222b_(x^3)^(x^4) e^(-t^2 ) dt | Fundamental theorem of calculus | derivative of Definite integral",
+    "title": "d/dx ∫_(x^3)^(x^4) e^(-t^2 ) dt | Fundamental theorem of calculus | derivative of Definite integral",
     "channel": "math experts",
     "duration": "6:16",
     "match": "Exact"
   },
   "p53-4": {
     "url": "https://www.youtube.com/watch?v=nXz__IRRovU",
-    "title": "Calculus Help: Find dy/dx  where y= \u222b 1 cosx log7\u2061 (1+t^3 ) dt - Derivative of Integrals",
+    "title": "Calculus Help: Find dy/dx  where y= ∫ 1 cosx log7⁡ (1+t^3 ) dt - Derivative of Integrals",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "1:33",
     "match": "Exact"
@@ -2180,7 +2182,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p55-1": {
     "url": "https://www.youtube.com/watch?v=gljtuWfFUMk",
-    "title": "Calculus Help: Integral \u222b 2x/(x^2+1) dx - Integration by substitution - Techniques",
+    "title": "Calculus Help: Integral ∫ 2x/(x^2+1) dx - Integration by substitution - Techniques",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "1:02",
     "match": "Exact"
@@ -2194,7 +2196,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p55-3": {
     "url": "https://www.youtube.com/watch?v=5BGyeYeg78A",
-    "title": "Calculus Help: Integral \u222b cos^5\u2061 (3x) dx - Integration by substitution - Techniques",
+    "title": "Calculus Help: Integral ∫ cos^5⁡ (3x) dx - Integration by substitution - Techniques",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "4:05",
     "match": "Exact"
@@ -2222,7 +2224,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "p55-7": {
     "url": "https://www.youtube.com/watch?v=R4fAcxEjaHI",
-    "title": "Calculus Help: Improper Integral - Integral  \u222b -\u221e to (-1) xe^(-x^2 ) dx- Integration by substitution",
+    "title": "Calculus Help: Improper Integral - Integral  ∫ -∞ to (-1) xe^(-x^2 ) dx- Integration by substitution",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "3:52",
     "match": "Exact"
@@ -2348,7 +2350,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "mq-16": {
     "url": "https://www.youtube.com/watch?v=eaev3jOxQSQ",
-    "title": "Calculus Help: Implicit Differentiation\u2192x^2+y^2=25 ,find dy/dx  ,(d^2 y)/(dx^2 )",
+    "title": "Calculus Help: Implicit Differentiation→x^2+y^2=25 ,find dy/dx  ,(d^2 y)/(dx^2 )",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "4:11",
     "match": "Exact"
@@ -2509,14 +2511,14 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "q5p-3": {
     "url": "https://www.youtube.com/watch?v=iT2qDnfBje4",
-    "title": "Calculus Help: Find the limit: lim (x\u21920) (1-cos2x)/x^2 - Techniques to solve the limits",
+    "title": "Calculus Help: Find the limit: lim (x→0) (1-cos2x)/x^2 - Techniques to solve the limits",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "1:31",
     "match": "Exact"
   },
   "q5p-4": {
     "url": "https://www.youtube.com/watch?v=YUmy4SjnmPg",
-    "title": "Find the limit as x approaches 0^+ for sin x ln x. l\u2019Hopitals\u2019 Rule",
+    "title": "Find the limit as x approaches 0^+ for sin x ln x. l’Hopitals’ Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "3:32",
     "match": "Exact"
@@ -2733,7 +2735,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "m3-2": {
     "url": "https://www.youtube.com/watch?v=x_ycxFrZ_vE",
-    "title": "Find the limit as x approaches 0^+ for (x - sin x)/x^3. l\u2019Hopital\u2019s Rule",
+    "title": "Find the limit as x approaches 0^+ for (x - sin x)/x^3. l’Hopital’s Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "2:28",
     "match": "Exact"
@@ -2768,7 +2770,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "m3-7": {
     "url": "https://www.youtube.com/watch?v=gbXT7i2kWKc",
-    "title": "Find Antiderivative f given second derivative f\u201d(x) = -2 + 12x -12x^22, f(0) = 4, f\u2019(0)= 12",
+    "title": "Find Antiderivative f given second derivative f”(x) = -2 + 12x -12x^22, f(0) = 4, f’(0)= 12",
     "channel": "Ms Shaws Math Class",
     "duration": "3:50",
     "match": "Similar"
@@ -2803,14 +2805,14 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "m3-12": {
     "url": "https://www.youtube.com/watch?v=ce9140hT-ic",
-    "title": "Evaluate the Integral e^x sqrt(1 + e^x) dx",
+    "title": "Evaluate the Integral e^x sqrt(1 + e^x) dx. Natural exponential function",
     "channel": "Ms Shaws Math Class",
     "duration": "1:55",
     "match": "Similar"
   },
   "m3-13": {
     "url": "https://www.youtube.com/watch?v=4SoWJZRuNvk",
-    "title": "Integration by u substitution - Jake's Math Lessons",
+    "title": "Integral of x/(x^2+1)^2 dx -The easy way to apply integration by u substitution |Jake's Math Lessons",
     "channel": "Jake's Math Lessons",
     "duration": "8:24",
     "match": "Similar"
@@ -2859,14 +2861,14 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "mt3-2b": {
     "url": "https://www.youtube.com/watch?v=JWRsHDGktnM",
-    "title": "Find the limit as x approaches 1^+ for (ln x tan(pi x/2)) l\u2019Hopital\u2019s Rule",
+    "title": "Find the limit as x approaches 1^+ for (ln x tan(pi x/2)) l’Hopital’s Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "2:48",
     "match": "Exact"
   },
   "mt3-2c": {
     "url": "https://www.youtube.com/watch?v=7aVACcV0I4o",
-    "title": "Find the limit as x approaches 0^+ for (sin x)^x. l\u2019Hopital\u2019s Rule for indeterminate form 0^0",
+    "title": "Find the limit as x approaches 0^+ for (sin x)^x. l’Hopital’s Rule for indeterminate form 0^0",
     "channel": "Ms Shaws Math Class",
     "duration": "5:12",
     "match": "Similar"
@@ -2929,7 +2931,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "fx-1": {
     "url": "https://www.youtube.com/watch?v=mXcc5PWkTwc",
-    "title": "Calculus Help: Find the limits: lim (x\u2192-3)\u2061 (x^2-9)/(x^2+2x-3) and lim\u252c(x\u21920)\u2061 x^3/tan^3\u2061 (2x)",
+    "title": "Calculus Help: Find the limits: lim (x→-3)⁡ (x^2-9)/(x^2+2x-3) and lim┬(x→0)⁡ x^3/tan^3⁡ (2x)",
     "channel": "Calculus Physics Chem Accounting Tam Mai Thanh Cao",
     "duration": "2:59",
     "match": "Exact"
@@ -3027,7 +3029,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "fx-15": {
     "url": "https://www.youtube.com/watch?v=kQOQH0ki6hY",
-    "title": "Calculus AB/BC \u2013 4.7 Using L'Hopital's Rule for Determining Limits of Indeterminate Forms",
+    "title": "Calculus AB/BC – 4.7 Using L'Hopital's Rule for Determining Limits of Indeterminate Forms",
     "channel": "The Algebros",
     "duration": "10:09",
     "match": "Similar"
@@ -3048,7 +3050,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "fx-18": {
     "url": "https://www.youtube.com/watch?v=jZERVhizGFs",
-    "title": "Find Antiderivative f given first derivative f\u2019(x) = 1 + 3sqrt(x) and f(4) = 25",
+    "title": "Find Antiderivative f given first derivative f’(x) = 1 + 3sqrt(x) and f(4) = 25",
     "channel": "Ms Shaws Math Class",
     "duration": "2:55",
     "match": "Similar"
@@ -3058,7 +3060,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
     "title": "Calculus 1: Newton's Method (Section 4.8) | Math with Professor V",
     "channel": "Math with Professor V",
     "duration": "15:57",
-    "match": "Exact"
+    "match": "Similar"
   },
   "fx-20": {
     "url": "https://www.youtube.com/watch?v=AkUa9Fkz2rw",
@@ -3132,7 +3134,7 @@ export const YOUTUBE_REFS: Record<string, YouTubeRef> = {
   },
   "cc-5": {
     "url": "https://www.youtube.com/watch?v=2HFDk0-nZY0",
-    "title": "Evaluate the limit as x approaches 0 for sin(5x)/x. l\u2019Hopital\u2019s Rule",
+    "title": "Evaluate the limit as x approaches 0 for sin(5x)/x. l’Hopital’s Rule",
     "channel": "Ms Shaws Math Class",
     "duration": "2:37",
     "match": "Exact"

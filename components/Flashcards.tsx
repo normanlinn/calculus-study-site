@@ -7,8 +7,8 @@ import { useSharedUnit } from "@/lib/unit";
 type Filter = "all" | "q5" | "q4" | "trig" | "rules";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All cards" },
-  { id: "q5", label: "Quiz 5" },
-  { id: "q4", label: "Quiz 4" },
+  { id: "q5", label: "Graphs §4.3–4.7" },
+  { id: "q4", label: "Applications §3.6–4.1" },
   { id: "trig", label: "Trig" },
   { id: "rules", label: "Rules" },
 ];
