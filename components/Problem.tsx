@@ -18,6 +18,7 @@ function Burst() {
 import type { Problem as P } from "@/content/types";
 import { YOUTUBE_REFS, type YouTubeRef } from "@/content/youtube";
 import YouTubePlayer from "./YouTubePlayer";
+import T from "./T";
 import { setDone, useDone } from "@/lib/progress";
 import DebugStepper from "./DebugStepper";
 
@@ -27,7 +28,7 @@ function Disclosure({ label, html }: { label: string; html: string }) {
     <div>
       <button type="button" className="reveal-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
         <motion.span className="chev" animate={{ rotate: open ? 90 : 0 }} transition={{ type: "spring", stiffness: 400, damping: 25 }}>▸</motion.span>
-        {open ? `Hide ${label.toLowerCase()}` : `Show ${label.toLowerCase()}`}
+        <T en={label.startsWith("Show ") ? (open ? label.replace(/^Show/, "Hide") : label) : `${open ? "Hide" : "Show"} ${label.toLowerCase()}`} />
       </button>
       <AnimatePresence initial={false}>
         {open && (
@@ -57,7 +58,7 @@ function DebugToggle({ lines }: { lines: NonNullable<P["debug"]> }) {
   return (
     <div>
       <button type="button" className="reveal-btn dbg-open" aria-expanded={open} onClick={() => setOpen(!open)}>
-        <span aria-hidden>{open ? "■" : "▶"}</span> {open ? "Stop debugging" : "Step through it like a debugger"}
+        <span aria-hidden>{open ? "■" : "▶"}</span> <T en={open ? "Stop debugging" : "Step through it like a debugger"} />
       </button>
       <AnimatePresence initial={false}>
         {open && (
@@ -70,8 +71,20 @@ function DebugToggle({ lines }: { lines: NonNullable<P["debug"]> }) {
   );
 }
 
-/** Solution steps appear one line at a time. */
+const MY_OPEN = '<div class="l-my" lang="my">';
+/** Solution steps appear one line at a time. Bilingual solutions animate each language separately. */
 function StepLines({ html }: { html: string }) {
+  if (html.startsWith('<div class="l-en">') && html.includes("</div>" + MY_OPEN)) {
+    const cut = html.indexOf("</div>" + MY_OPEN);
+    const en = html.slice('<div class="l-en">'.length, cut);
+    const my = html.slice(cut + "</div>".length + MY_OPEN.length, -"</div>".length);
+    return (
+      <>
+        <div className="l-en"><StepLines html={en} /></div>
+        <div className="l-my" lang="my"><StepLines html={my} /></div>
+      </>
+    );
+  }
   // A written walkthrough comes wrapped in <div class="walk">; keep the wrapper whole and animate its pieces.
   const WALK = '<div class="walk">';
   const walk = html.startsWith(WALK) && html.endsWith("</div>");
@@ -124,7 +137,7 @@ export default function Problem({ p }: { p: P }) {
               <motion.path d="M3 8.5l3.2 3L13 4.5" initial={false} animate={{ pathLength: on ? 1 : 0 }} transition={{ duration: 0.3 }} />
             </svg>
           </span>
-          I can do this
+          <T en="I can do this" />
         </motion.button>
       </div>
       <div className="reveals">
@@ -144,9 +157,9 @@ function VideoToggle({ video }: { video: YouTubeRef }) {
       <button type="button" className={"reveal-btn yt-ref-btn" + (open ? " open" : "")} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
         <span aria-hidden>{open ? "▾" : "▶"}</span>
         <span>
-          {open ? "Hide video" : "Watch a video"}: {video.channel}
+          <T en={open ? "Hide video" : "Watch a video"} />: {video.channel}
           {video.duration ? ` · ${video.duration}` : ""}
-          {video.match === "Exact" ? " · same problem" : ""}
+          {video.match === "Exact" ? <> · <T en="same problem" /></> : null}
         </span>
       </button>
       <AnimatePresence initial={false}>

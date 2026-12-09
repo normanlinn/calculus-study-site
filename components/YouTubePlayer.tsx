@@ -2,6 +2,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { YouTubeRef } from "@/content/youtube";
+import T from "./T";
 
 // Minimal typings for the parts of the YouTube IFrame Player API used here.
 interface YTPlayer {
@@ -193,8 +194,8 @@ export default function YouTubePlayer({ video, autoStart = false }: { video: You
         <span className="ytp-title">{video.title}</span>
         <span className="ytp-sub">
           {video.channel}
-          {video.match === "Exact" ? <em className="ytp-tag exact">Same problem</em> : <em className="ytp-tag">Similar problem</em>}
-          <a href={video.url} target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+          {video.match === "Exact" ? <em className="ytp-tag exact"><T en="Same problem" /></em> : <em className="ytp-tag"><T en="Similar problem" /></em>}
+          <a href={video.url} target="_blank" rel="noopener noreferrer"><T en="Open on YouTube ↗" /></a>
         </span>
       </div>
     </div>

@@ -1,5 +1,6 @@
 "use client";
 import { AnimatePresence, motion } from "motion/react";
+import T from "./T";
 import { useEffect, useRef, useState } from "react";
 import type { DebugLine } from "@/content/types";
 
@@ -28,8 +29,8 @@ export default function DebugStepper({ lines }: { lines: DebugLine[] }) {
       <div className="dbg-toolbar">
         <button type="button" onClick={() => go(0)} disabled={i === 0} title="Restart">⟲ Restart</button>
         <button type="button" onClick={() => by(-1)} disabled={i === 0} title="Back one line (←)">◀ Back</button>
-        <button type="button" className="dbg-step" onClick={() => by(1)} disabled={i === last} title="Next line (→)">Step ▶</button>
-        <button type="button" onClick={() => go(last)} disabled={i === last} title="Run to the end">Run to end ⏭</button>
+        <button type="button" className="dbg-step" onClick={() => by(1)} disabled={i === last} title="Next line (→)"><T en="Step ▶" /></button>
+        <button type="button" onClick={() => go(last)} disabled={i === last} title="Run to the end"><T en="Run to end ⏭" /></button>
         <span className="dbg-pos">line {i + 1} / {lines.length}</span>
       </div>
       <div className="dbg-body">
@@ -50,7 +51,7 @@ export default function DebugStepper({ lines }: { lines: DebugLine[] }) {
           </AnimatePresence>
           {watch.size > 0 && (
             <div className="dbg-watch">
-              <span className="dbg-label">Watch</span>
+              <span className="dbg-label"><T en="Watch" /></span>
               <table>
                 <tbody>
                   {[...watch.entries()].map(([n, { v, at }]) => (

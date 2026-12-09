@@ -15,7 +15,7 @@ const H = ({ html, className }: { html: string; className?: string }) => <div cl
 function BlockView({ b }: { b: Block }) {
   switch (b.type) {
     case "heading":
-      return <Reveal><h3 id={b.id}>{b.text}</h3></Reveal>;
+      return <Reveal><h3 id={b.id} dangerouslySetInnerHTML={{ __html: b.text }} /></Reveal>;
     case "prose":
       return <Reveal><H className="prose" html={b.html} /></Reveal>;
     case "lab":
@@ -40,7 +40,7 @@ function BlockView({ b }: { b: Block }) {
         <div className="examples">
           {b.items.map((e, i) => (
             <Reveal key={i}>
-              <div className="ex"><span className="label">{e.label}</span><H html={e.html} /></div>
+              <div className="ex"><span className="label" dangerouslySetInnerHTML={{ __html: e.label }} /><H html={e.html} /></div>
             </Reveal>
           ))}
         </div>

@@ -10,6 +10,8 @@ import { HeroTitle, HeroFade } from "@/components/HeroTitle";
 import MyExams from "@/components/MyExams";
 import MathGlyphs from "@/components/MathGlyphs";
 import ChapterHead from "@/components/ChapterHead";
+import T from "@/components/T";
+import { biPlain, biText } from "@/lib/render";
 
 function Cards({ list }: { list: Section[] }) {
   return (
@@ -17,8 +19,8 @@ function Cards({ list }: { list: Section[] }) {
       {list.map((s) => (
         <Link key={s.slug} href={`/${s.slug}/`} className="card">
           <span className="num">{s.num}</span>
-          <h3>{s.title}</h3>
-          <p>{plain(s.lede)}</p>
+          <h3 dangerouslySetInnerHTML={{ __html: biText(s.title) }} />
+          <p dangerouslySetInnerHTML={{ __html: biPlain(s.lede, plain) }} />
           <CardBar ids={problemIds(s)} />
           <span className="go" aria-hidden>→</span>
         </Link>
@@ -52,12 +54,11 @@ export default function Home() {
     <>
       <section className="home-hero">
         <MathGlyphs />
-        <HeroFade delay={0}><span className="eyebrow">Free and open source · Calculus I · limits, derivatives, integrals</span></HeroFade>
+        <HeroFade delay={0}><span className="eyebrow"><T en="Free and open source · Calculus I · limits, derivatives, integrals" /></span></HeroFade>
         <HeroTitle />
         <HeroFade delay={0.35}>
           <p className="lede">
-            A short lesson for every section, interactive graphs, videos that play right on the page, and practice problems you can step through line by line.
-            Add your own exam dates for a countdown, track what you've mastered, and generate fresh problems whenever you want more.
+            <T en="A short lesson for every section, interactive graphs, videos that play right on the page, and practice problems you can step through line by line. Add your own exam dates for a countdown, track what you've mastered, and generate fresh problems whenever you want more." />
           </p>
         </HeroFade>
         <HeroFade delay={0.45}>
@@ -66,16 +67,16 @@ export default function Home() {
         <HeroGraph />
         <HeroFade delay={0.5}>
           <div className="cta-row">
-            <Link className="cta" href="/2-1/">Start with limits →</Link>
-            <Link className="cta ghost" href="/generate/">Generate problems</Link>
-            <Link className="cta ghost" href="/studio/">Video studio</Link>
-            <Link className="cta ghost" href="/cheat-sheet/">Cheat sheet</Link>
+            <Link className="cta" href="/2-1/"><T en="Start with limits →" /></Link>
+            <Link className="cta ghost" href="/generate/"><T en="Generate problems" /></Link>
+            <Link className="cta ghost" href="/studio/"><T en="Video studio" /></Link>
+            <Link className="cta ghost" href="/cheat-sheet/"><T en="Cheat sheet" /></Link>
             <Ring ids={allProblemIds} />
           </div>
         </HeroFade>
       </section>
 
-      <h2 className="unit-head" id="lessons">Lessons</h2>
+      <h2 className="unit-head" id="lessons"><T en="Lessons" /></h2>
       {CHAPTERS.map((c) => (
         <section key={c.title} aria-label={c.title}>
           <ChapterHead title={c.title} note={c.note} />
@@ -83,8 +84,8 @@ export default function Home() {
         </section>
       ))}
 
-      <h2 className="unit-head" id="exam-prep">Exam prep <span>study plans, practice exams, solved sets</span></h2>
-      <p className="note home-note">Organized like a typical one-semester course. Every plan says which sections it covers, so match it to your own syllabus.</p>
+      <h2 className="unit-head" id="exam-prep"><T en="Exam prep" /> <span><T en="study plans, practice exams, solved sets" /></span></h2>
+      <p className="note home-note"><T en="Organized like a typical one-semester course. Every plan says which sections it covers, so match it to your own syllabus." /></p>
       {EXAMS.map((c) => (
         <section key={c.title} aria-label={c.title}>
           <ChapterHead title={c.title} note={c.note} />
@@ -92,7 +93,7 @@ export default function Home() {
         </section>
       ))}
 
-      <h2 className="unit-head" id="tools">Study tools</h2>
+      <h2 className="unit-head" id="tools"><T en="Study tools" /></h2>
       <Cards list={by(TOOLS)} />
     </>
   );

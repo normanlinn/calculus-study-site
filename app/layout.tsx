@@ -4,10 +4,11 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import Providers from "@/components/Providers";
 import UpdateNotice from "@/components/UpdateNotice";
+import { langScript } from "@/lib/i18n";
 
 // Fonts load in the browser from Google Fonts, so the build never needs to download them.
 const FONTS =
-  "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap";
+  "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap";
 
 const DESCRIPTION = "A free, open-source Calculus I study app: limits, derivatives and integrals with interactive labs, worked examples, embedded videos and practice problems with step-by-step solutions.";
 
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript + langScript }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}

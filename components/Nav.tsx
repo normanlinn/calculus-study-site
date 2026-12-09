@@ -1,5 +1,7 @@
 "use client";
 import Link from "next/link";
+import LangToggle from "./LangToggle";
+import T from "./T";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useScroll, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
@@ -77,7 +79,7 @@ function GroupMenu({
         onClick={onToggle}
       >
         {isActive && <motion.span layoutId="nav-pill" className="pill" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}
-        <span>{current && group.id !== "exams" ? `${group.label} · ${current.label}` : group.label}</span>
+        <span>{current && group.id !== "exams" ? `${group.label} · ${current.label}` : <T en={group.label} />}</span>
         <motion.svg width="11" height="11" viewBox="0 0 12 12" aria-hidden animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.18 }}>
           <path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
         </motion.svg>
@@ -131,7 +133,7 @@ function ToolsMenu({ path, open, onToggle }: { path: string; open: boolean; onTo
     <div className="tools">
       <button type="button" className={"navlink tools-btn" + (current ? " active" : "")} aria-expanded={open} aria-haspopup="menu" onClick={onToggle}>
         {current && <motion.span layoutId="nav-pill" className="pill" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}
-        <span>{current ? current.label : "Tools"}</span>
+        <span>{current ? current.label : <T en="Tools" />}</span>
         <motion.svg width="11" height="11" viewBox="0 0 12 12" aria-hidden animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.18 }}>
           <path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
         </motion.svg>
@@ -236,7 +238,7 @@ export default function Nav() {
               aria-current={isStudio ? "page" : undefined}
             >
               {isStudio && <motion.span layoutId="nav-pill" className="pill" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}
-              <span>Studio</span>
+              <span><T en="Studio" /></span>
             </Link>
 
             <ToolsMenu
@@ -259,6 +261,7 @@ export default function Nav() {
               </svg>
               {doneCount}/{totalCount}
             </motion.span>
+            <LangToggle />
             <AccountButton />
             <ThemeToggle />
           </div>
